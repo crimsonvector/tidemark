@@ -1,0 +1,1326 @@
+{
+ "meta": {
+  "title": "Tidemark",
+  "publisher": "CrimsonVector",
+  "attribution": "Tidemark, CrimsonVector",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "site": "https://crimsonvector.com/tidemark/",
+  "generated": "2026-12-19T19:28:53Z",
+  "data_cutoff": "2026-12-19",
+  "counts": {
+   "events": 96,
+   "campaigns": 13,
+   "entities": 98,
+   "tools": 3,
+   "vulnerabilities": 5,
+   "observed": 3,
+   "sources": 243
+  }
+ },
+ "entities": [
+  {
+   "id": "ORG-1984-ehf",
+   "name": "1984 ehf.",
+   "aliases": [
+    "1984",
+    "1984 Hosting"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": "51",
+   "country": "IS",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-aarp",
+   "name": "AARP",
+   "aliases": [],
+   "kind": "nonprofit",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-abrigo",
+   "name": "Abrigo",
+   "aliases": [
+    "Sageworks"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-agco",
+   "name": "AGCO",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "manufacturing_industrial",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "AGCO"
+  },
+  {
+   "id": "ORG-allstate",
+   "name": "The Allstate Corporation",
+   "aliases": [
+    "Allstate"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": "524",
+   "country": "US",
+   "public_company": true,
+   "ticker": "ALL"
+  },
+  {
+   "id": "ORG-alwaysdata",
+   "name": "alwaysdata",
+   "aliases": [
+    "alwaysdata SAS"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": "51",
+   "country": "FR",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-amadeus",
+   "name": "Amadeus IT Group",
+   "aliases": [
+    "Amadeus"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "ES",
+   "public_company": true,
+   "ticker": "AMS"
+  },
+  {
+   "id": "ORG-american-bar-association",
+   "name": "American Bar Association",
+   "aliases": [
+    "ABA"
+   ],
+   "kind": "nonprofit",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-athene-holding",
+   "name": "Athene Holding",
+   "aliases": [
+    "Athene"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "BM",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-austria-dsn",
+   "name": "Direktion Staatsschutz und Nachrichtendienst (DSN)",
+   "aliases": [
+    "DSN",
+    "Directorate State Protection and Intelligence Service"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "AT",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-bank-of-khyber",
+   "name": "Bank of Khyber",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "PK",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-banks-in-ghana",
+   "name": "Banks in Ghana (GCB, Fidelity Bank Ghana, Stanbic, Access Bank, First Atlantic and others)",
+   "aliases": [],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "GH",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-banque-delubac",
+   "name": "Banque Delubac & Cie",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "FR",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-beget",
+   "name": "Beget",
+   "aliases": [
+    "Бегет"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": "51",
+   "country": "RU",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-bell-financial-group",
+   "name": "Bell Financial Group",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "BFG"
+  },
+  {
+   "id": "ORG-best-egg",
+   "name": "Best Egg",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-bullhorn",
+   "name": "Bullhorn",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-caixa-vida-e-previdencia",
+   "name": "Caixa Vida e Previdência (Caixa Seguridade)",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "BR",
+   "public_company": true,
+   "ticker": null
+  },
+  {
+   "id": "ORG-cia-odni-nga-osint-system",
+   "name": "Open-source intelligence system shared by the CIA, ODNI and NGA",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-city-of-omaha",
+   "name": "City of Omaha",
+   "aliases": [
+    "Omaha"
+   ],
+   "kind": "government",
+   "government_level": "local",
+   "sector_group": "government",
+   "naics": "92",
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-coles-group",
+   "name": "Coles Group Limited",
+   "aliases": [
+    "Coles",
+    "Liquorland"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "ASX: COL"
+  },
+  {
+   "id": "ORG-college-board",
+   "name": "College Board",
+   "aliases": [],
+   "kind": "nonprofit",
+   "government_level": null,
+   "sector_group": "education_research",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-connectwise",
+   "name": "ConnectWise",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-credit-mutuel-arkea",
+   "name": "Crédit Mutuel Arkéa",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "FR",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-cyber-folks",
+   "name": "cyber_Folks S.A.",
+   "aliases": [
+    "cyber_Folks",
+    "CyberFolks"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": "51",
+   "country": "PL",
+   "public_company": true,
+   "ticker": "CBF"
+  },
+  {
+   "id": "ORG-czech-ministry-of-the-interior",
+   "name": "Ministry of the Interior of the Czech Republic",
+   "aliases": [
+    "Ministerstvo vnitra",
+    "Czech Interior Ministry"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "CZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-deloitte-us",
+   "name": "Deloitte (US)",
+   "aliases": [
+    "Deloitte",
+    "Deloitte LLP"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "US",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-doordash",
+   "name": "DoorDash",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "DASH"
+  },
+  {
+   "id": "ORG-douglas-county-nebraska",
+   "name": "Douglas County, Nebraska",
+   "aliases": [
+    "Douglas County"
+   ],
+   "kind": "government",
+   "government_level": "local",
+   "sector_group": "government",
+   "naics": "92",
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-easyequities",
+   "name": "EasyEquities (Purple Group)",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "ZA",
+   "public_company": true,
+   "ticker": null
+  },
+  {
+   "id": "ORG-employees-retirement-system-of-texas",
+   "name": "Employees Retirement System of Texas",
+   "aliases": [
+    "ERS"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-european-commission",
+   "name": "European Commission",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "supranational",
+   "sector_group": "government",
+   "naics": null,
+   "country": "BE",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-federal-aviation-administration",
+   "name": "Federal Aviation Administration",
+   "aliases": [
+    "FAA"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-fincen",
+   "name": "Financial Crimes Enforcement Network (US Treasury)",
+   "aliases": [
+    "FinCEN"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-france-dg-tresor",
+   "name": "Direction générale du Trésor (France)",
+   "aliases": [
+    "French Treasury",
+    "DG Trésor"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "FR",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-france-ministry-of-health",
+   "name": "Ministère de la Santé (France)",
+   "aliases": [
+    "French Ministry of Health"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "FR",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-france-ministry-of-labour",
+   "name": "Ministère du Travail (France)",
+   "aliases": [
+    "French Ministry of Labour"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "FR",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-fukoku-mutual-life",
+   "name": "Fukoku Mutual Life Insurance",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-general-insurance-association-of-japan",
+   "name": "General Insurance Association of Japan",
+   "aliases": [],
+   "kind": "nonprofit",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-get-covered-illinois",
+   "name": "Get Covered Illinois",
+   "aliases": [
+    "Illinois state health insurance marketplace"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": "92",
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-global-affairs-canada",
+   "name": "Global Affairs Canada",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "CA",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-globetopper",
+   "name": "GlobeTopper",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-gmo-internet",
+   "name": "GMO Internet, Inc.",
+   "aliases": [
+    "Onamae.com",
+    "お名前.com",
+    "GMO Internet"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": "51",
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-hanwha-life-insurance",
+   "name": "Hanwha Life Insurance",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "KR",
+   "public_company": true,
+   "ticker": null
+  },
+  {
+   "id": "ORG-helsana",
+   "name": "Helsana",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "CH",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-hilltop-national-bank",
+   "name": "Hilltop National Bank",
+   "aliases": [
+    "Hilltop Bank"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-hostinger",
+   "name": "Hostinger",
+   "aliases": [
+    "Hostinger International"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": "51",
+   "country": "LT",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-infomaniak",
+   "name": "Infomaniak Network SA",
+   "aliases": [
+    "Infomaniak"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": "51",
+   "country": "CH",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-interac",
+   "name": "Interac",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "CA",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-international-bancshares",
+   "name": "International Bancshares Corporation",
+   "aliases": [
+    "International Bank of Commerce"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "IBOC"
+  },
+  {
+   "id": "ORG-ionos",
+   "name": "IONOS Group SE",
+   "aliases": [
+    "IONOS",
+    "IONOS Cloud"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": "51",
+   "country": "DE",
+   "public_company": true,
+   "ticker": "IOS"
+  },
+  {
+   "id": "ORG-kentucky-state-government",
+   "name": "Commonwealth of Kentucky state government",
+   "aliases": [
+    "Kentucky state government"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": "92",
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-kontist",
+   "name": "Kontist",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "DE",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-lg-energy-solution",
+   "name": "LG Energy Solution",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "manufacturing_industrial",
+   "naics": null,
+   "country": "KR",
+   "public_company": true,
+   "ticker": "373220"
+  },
+  {
+   "id": "ORG-luxembourg-igss",
+   "name": "Inspection générale de la sécurité sociale (IGSS)",
+   "aliases": [
+    "IGSS",
+    "General Inspectorate of Social Security"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "LU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-medicare-life",
+   "name": "Medicare Life",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-megaport",
+   "name": "Megaport Limited",
+   "aliases": [
+    "Megaport",
+    "Latitude.sh"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": "51",
+   "country": "AU",
+   "public_company": true,
+   "ticker": "MP1"
+  },
+  {
+   "id": "ORG-metlife",
+   "name": "MetLife",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "MET"
+  },
+  {
+   "id": "ORG-ms-ad-insurance-group",
+   "name": "MS&AD Insurance Group (Mitsui Sumitomo Insurance, Aioi Nissay Dowa Insurance)",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": true,
+   "ticker": "8725"
+  },
+  {
+   "id": "ORG-munich-re",
+   "name": "Munich Re Group",
+   "aliases": [
+    "Munich Re",
+    "ERGO",
+    "MEAG"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "DE",
+   "public_company": true,
+   "ticker": "MUV2"
+  },
+  {
+   "id": "ORG-nevada-health-link",
+   "name": "Nevada Health Link",
+   "aliases": [
+    "Silver State Health Insurance Exchange",
+    "Nevada state health insurance marketplace"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": "92",
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-nova-scotia-government",
+   "name": "Government of Nova Scotia",
+   "aliases": [
+    "Nova Scotia government",
+    "Province of Nova Scotia"
+   ],
+   "kind": "government",
+   "government_level": "provincial",
+   "sector_group": "government",
+   "naics": "92",
+   "country": "CA",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-nrg-energy",
+   "name": "NRG Energy",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "NRG"
+  },
+  {
+   "id": "ORG-omni-insurance",
+   "name": "Omni Insurance",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-orlen",
+   "name": "Orlen",
+   "aliases": [
+    "PKN Orlen",
+    "Orlen Baltics Retail",
+    "Orlen Unipetrol"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "PL",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-osaic-wealth",
+   "name": "Osaic Wealth",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-pacific-blue-cross",
+   "name": "Pacific Blue Cross",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "CA",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-principal-financial-group",
+   "name": "Principal Financial Group",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "PFG"
+  },
+  {
+   "id": "ORG-prudential-financial",
+   "name": "Prudential Financial",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "PRU"
+  },
+  {
+   "id": "ORG-psg-financial-services",
+   "name": "PSG Financial Services Limited",
+   "aliases": [
+    "PSG Financial Services",
+    "PSG"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "ZA",
+   "public_company": true,
+   "ticker": "JSE: KST"
+  },
+  {
+   "id": "ORG-quest-diagnostics",
+   "name": "Quest Diagnostics Incorporated",
+   "aliases": [
+    "Quest Diagnostics",
+    "Quest"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "NYSE: DGX"
+  },
+  {
+   "id": "ORG-redsys",
+   "name": "Redsys",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "ES",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-reserve-bank-of-new-zealand",
+   "name": "Reserve Bank of New Zealand",
+   "aliases": [
+    "RBNZ"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "NZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-retirement-systems-of-alabama",
+   "name": "Retirement Systems of Alabama",
+   "aliases": [
+    "RSA"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-san-diego-superior-court",
+   "name": "Superior Court of California, County of San Diego",
+   "aliases": [
+    "San Diego Superior Court"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-shinhan-bank",
+   "name": "Shinhan Bank",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "KR",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-sony-life-insurance",
+   "name": "Sony Life Insurance",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-standard-chartered",
+   "name": "Standard Chartered",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "GB",
+   "public_company": true,
+   "ticker": "STAN"
+  },
+  {
+   "id": "ORG-state-bank-of-india",
+   "name": "State Bank of India",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "IN",
+   "public_company": true,
+   "ticker": "SBIN"
+  },
+  {
+   "id": "ORG-state-bar-of-texas",
+   "name": "State Bar of Texas",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-tesouro-nacional",
+   "name": "Brazil National Treasury (Tesouro Nacional)",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "BR",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-texas-commission-on-environmental-quality",
+   "name": "Texas Commission on Environmental Quality",
+   "aliases": [
+    "TCEQ"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-texas-workforce-commission",
+   "name": "Texas Workforce Commission",
+   "aliases": [
+    "TWC"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-transnet",
+   "name": "Transnet",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "ZA",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-trend-micro",
+   "name": "Trend Micro Incorporated",
+   "aliases": [
+    "Trend Micro"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
+   "public_company": true,
+   "ticker": "4704"
+  },
+  {
+   "id": "ORG-trustage",
+   "name": "TruStage Financial Group",
+   "aliases": [
+    "TruStage"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-uk-department-for-work-and-pensions",
+   "name": "UK Department for Work and Pensions",
+   "aliases": [
+    "DWP"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "GB",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-us-air-force",
+   "name": "US Air Force",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-us-department-of-agriculture",
+   "name": "US Department of Agriculture",
+   "aliases": [
+    "USDA"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-us-department-of-energy",
+   "name": "US Department of Energy",
+   "aliases": [
+    "Energy Department",
+    "DOE"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": "92",
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-us-department-of-justice",
+   "name": "US Department of Justice",
+   "aliases": [
+    "Justice Department",
+    "DOJ"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": "92",
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-us-department-of-state",
+   "name": "US Department of State",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-us-federal-courts",
+   "name": "United States federal courts",
+   "aliases": [
+    "federal courts",
+    "US federal judiciary"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": "92",
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-us-state-unemployment-agencies",
+   "name": "US state unemployment insurance agencies (at least 17 states)",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-uspto",
+   "name": "United States Patent and Trademark Office",
+   "aliases": [
+    "USPTO",
+    "US Patent Office",
+    "Patent Office"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": "92",
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-vimo",
+   "name": "Vimo Inc.",
+   "aliases": [
+    "Vimo"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-woolworths-group",
+   "name": "Woolworths Group",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "WOW"
+  },
+  {
+   "id": "ORG-workos",
+   "name": "WorkOS",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  }
+ ]
+}

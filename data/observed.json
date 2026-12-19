@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "title": "Tidemark",
+  "publisher": "CrimsonVector",
+  "attribution": "Tidemark, CrimsonVector",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "site": "https://crimsonvector.com/tidemark/",
+  "generated": "2026-12-19T19:28:53Z",
+  "data_cutoff": "2026-12-19",
+  "counts": {
+   "events": 96,
+   "campaigns": 13,
+   "entities": 98,
+   "tools": 3,
+   "vulnerabilities": 5,
+   "observed": 3,
+   "sources": 243
+  }
+ },
+ "observed": [
+  {
+   "id": "OBS-crowdstrike-ai-intrusions-2026-10-11",
+   "reporter": "CrowdStrike",
+   "reporter_type": "vendor",
+   "metric": "AI-assisted intrusions observed",
+   "value": 600,
+   "qualifier": "about",
+   "unit": "intrusions",
+   "sector_group": null,
+   "window": {
+    "start": "2026-10-01",
+    "end": "2026-11-30"
+   },
+   "statement": "CrowdStrike's Adam Meyers told Axios that the company observed roughly 600 AI-assisted intrusions in October and November 2026, part of an almost 100-fold rise since July.",
+   "sources": [
+    "SRC-aec6fd72b5"
+   ],
+   "status": "ready",
+   "notes": "Intrusions observed across CrowdStrike's customers and incident response work.",
+   "first_seen": "2026-12-18",
+   "last_updated": "2026-12-18"
+  },
+  {
+   "id": "OBS-group-ib-financial-orgs-2026",
+   "reporter": "Group-IB",
+   "reporter_type": "vendor",
+   "metric": "financial organizations reached by AI-driven intrusions",
+   "value": 54,
+   "qualifier": "exactly",
+   "unit": "organizations",
+   "sector_group": "finance_insurance",
+   "window": {
+    "start": "2026-08-01",
+    "end": "2026-12-10"
+   },
+   "statement": "Group-IB reports finding evidence of AI-driven intrusions reaching 54 financial organizations between August and early December 2026, up from one in the first half of the year.",
+   "sources": [
+    "SRC-66dcfb1d96"
+   ],
+   "status": "ready",
+   "notes": "Group-IB's own counts. Since September, it says six banks and nine payment companies were confirmed compromised.",
+   "first_seen": "2026-12-18",
+   "last_updated": "2026-12-18"
+  },
+  {
+   "id": "OBS-unit42-ai-targeted-orgs-2026",
+   "reporter": "Palo Alto Networks Unit 42",
+   "reporter_type": "vendor",
+   "metric": "organizations targeted by autonomous AI hacking tools",
+   "value": 700,
+   "qualifier": "more_than",
+   "unit": "organizations",
+   "sector_group": null,
+   "window": {
+    "start": "2026-09-01",
+    "end": "2026-12-10"
+   },
+   "statement": "Unit 42's Sam Rubin told Axios that more than 700 organizations have been targeted by autonomous AI hacking tools since September 2026.",
+   "sources": [
+    "SRC-aec6fd72b5"
+   ],
+   "status": "ready",
+   "notes": "Targeted, not necessarily compromised.",
+   "first_seen": "2026-12-18",
+   "last_updated": "2026-12-18"
+  }
+ ]
+}

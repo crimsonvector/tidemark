@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "title": "Tidemark",
+  "publisher": "CrimsonVector",
+  "attribution": "Tidemark, CrimsonVector",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "site": "https://crimsonvector.com/tidemark/",
+  "generated": "2026-12-19T19:28:53Z",
+  "data_cutoff": "2026-12-19",
+  "counts": {
+   "events": 96,
+   "campaigns": 13,
+   "entities": 98,
+   "tools": 3,
+   "vulnerabilities": 5,
+   "observed": 3,
+   "sources": 243
+  }
+ },
+ "tools": [
+  {
+   "id": "TOOL-artex",
+   "name": "ARTEX",
+   "aliases": [
+    "Artex"
+   ],
+   "category": "agentic_offensive_framework",
+   "description": "Forbes describes ARTEX as a tool that uses multiple AI models to carry out cyberattacks; Microsoft says attackers have used public agentic tools such as ARTEX to find and target vulnerable systems at scale.",
+   "sources": [
+    "SRC-1790448214"
+   ]
+  },
+  {
+   "id": "TOOL-cairn",
+   "name": "Cairn",
+   "aliases": [],
+   "category": "agentic_offensive_framework",
+   "description": "The Register describes Cairn as an agentic offensive framework similar to ARTEX; researchers it cites assess with medium confidence that Cairn was used to break into payment providers.",
+   "sources": [
+    "SRC-d11013726b"
+   ]
+  },
+  {
+   "id": "TOOL-strix",
+   "name": "Strix",
+   "aliases": [],
+   "category": "autonomous_pentest_agent",
+   "description": "The Register describes Strix as an autonomous penetration-testing agent and reports its use to probe 26 affiliate and payment providers between November 17 and 25, 2026.",
+   "sources": [
+    "SRC-d11013726b"
+   ]
+  }
+ ]
+}

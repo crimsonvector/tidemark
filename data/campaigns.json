@@ -1,0 +1,1159 @@
+{
+ "meta": {
+  "title": "Tidemark",
+  "publisher": "CrimsonVector",
+  "attribution": "Tidemark, CrimsonVector",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "site": "https://crimsonvector.com/tidemark/",
+  "generated": "2026-12-19T19:29:03Z",
+  "data_cutoff": "2026-12-19",
+  "counts": {
+   "events": 96,
+   "campaigns": 13,
+   "entities": 98,
+   "tools": 3,
+   "vulnerabilities": 5,
+   "observed": 3,
+   "sources": 243
+  }
+ },
+ "campaigns": [
+  {
+   "id": "CMP-ai-agent-card-skimming-2026",
+   "name": "AI agent card-skimming attacks on online retailers",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-09-23",
+    "precision": "on_or_before",
+    "claims": [
+     "#C2"
+    ]
+   },
+   "operators": [],
+   "tools": [],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations",
+     "scale_automation"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Gambit Security publishes its investigation of attack projects run by autonomous agents; framework names in secondary reporting are not yet tied to a primary source.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": []
+   },
+   "scale": {
+    "min": 27,
+    "max": null,
+    "claims": [
+     "#C1"
+    ]
+   },
+   "summary": "Gambit Security counts 105 attack projects run by AI agents in five days in September 2026, with at least 27 organizations compromised. BleepingComputer reports that malicious AI agents stole about 600,000 credit cards and infected more than 100 sites with skimmers.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security counts 105 attack projects run by AI agents in five days in September 2026, with at least 27 organizations compromised.",
+     "sources": [
+      "SRC-6f94d43f92"
+     ],
+     "date": "2026-12-06"
+    },
+    {
+     "id": "C2",
+     "speaker": "BleepingComputer",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports that malicious AI agents stole about 600,000 credit cards and infected more than 100 sites with skimmers.",
+     "sources": [
+      "SRC-3656b7a20f"
+     ],
+     "date": "2026-09-23"
+    },
+    {
+     "id": "C3",
+     "speaker": "Cloud Security Alliance",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "The Cloud Security Alliance describes autonomous AI agents running skimming rings at roughly US$25 of model cost per company breached.",
+     "sources": [
+      "SRC-e7dbb42253"
+     ],
+     "date": "2026-09-26"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "members": []
+  },
+  {
+   "id": "CMP-ai-agent-payment-processor-breaches",
+   "name": "AI agent breaches of payment processors and affiliate networks",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-11-30",
+    "precision": "day",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [],
+   "tools": [
+    "TOOL-strix",
+    "TOOL-cairn"
+   ],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-strix",
+     "TOOL-cairn"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "SOCRadar publishes exfiltration manifests and agent activity tying Strix and Cairn to the breaches.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "Strix",
+     "Cairn"
+    ]
+   },
+   "summary": "SOCRadar documents AI agents built on Strix and Cairn breaching payment processors and affiliate networks in November 2026, with card data stolen from a Spanish payment orchestration platform, a UK gateway and a Russia-facing aggregator, and counts 737,793 cards.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "SOCRadar",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "SOCRadar documents AI agents built on Strix and Cairn breaching payment processors and affiliate networks in November 2026, with card data stolen from a Spanish payment orchestration platform, a UK gateway and a Russia-facing aggregator, and counts 737,793 cards.",
+     "sources": [
+      "SRC-b8d2d8acf3"
+     ],
+     "date": "2026-11-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "SOCRadar",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "SOCRadar reports, as covered by CyberInsider, that an operator ran 28 Strix assessments against 26 payment and affiliate providers between November 17 and 25, 2026, and assesses with medium confidence that Cairn was used to take 737,793 distinct card numbers from three processors.",
+     "sources": [
+      "SRC-c57b57fc05"
+     ],
+     "date": "2026-11-30"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-18",
+   "members": []
+  },
+  {
+   "id": "CMP-artex-cloud-credential-theft-amazon",
+   "name": "ARTEX campaigns observed by Amazon Threat Intelligence",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-11-13",
+    "precision": "day",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [],
+   "tools": [
+    "TOOL-artex"
+   ],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "social_engineering",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Amazon publishes honeypot observations tying ARTEX to both campaigns.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "summary": "Amazon Threat Intelligence reports two ARTEX campaigns between October 3 and November 5, 2026: theft of AI model credentials to fund operations, and real-time deepfake attempts to pass identity checks at two cryptocurrency exchanges, all of which were rejected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Amazon Threat Intelligence",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Amazon Threat Intelligence reports two ARTEX campaigns between October 3 and November 5, 2026: theft of AI model credentials to fund operations, and real-time deepfake attempts to pass identity checks at two cryptocurrency exchanges, all of which were rejected.",
+     "sources": [
+      "SRC-02c5fa85c6"
+     ],
+     "date": "2026-11-13"
+    },
+    {
+     "id": "C2",
+     "speaker": "Amazon Threat Intelligence",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Amazon Threat Intelligence reports, as covered by Security Affairs, that ARTEX ran, by its moderate-confidence assessment, two campaigns its MadPot sensors recorded between October 3 and November 5, 2026: self-funding theft of AI model credentials and real-time deepfake attempts on identity checks at two cryptocurrency exchanges.",
+     "sources": [
+      "SRC-ab141f2f3d"
+     ],
+     "date": "2026-11-16"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-18",
+   "members": []
+  },
+  {
+   "id": "CMP-artex-korea-financial-2026",
+   "name": "ARTEX intrusions at South Korean financial institutions",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-10-03",
+    "precision": "on_or_before",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [],
+   "tools": [
+    "TOOL-artex"
+   ],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "initial_access"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "A Financial Security Institute official, quoted by The Herald Business, traces Shinhan's attack logs to ARTEX, and an FBI alert reported by Beinsure cites the campaign; the primary documents are not yet cited.",
+    "claims": [
+     "#C1",
+     "#C3"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "summary": "The Herald Business reports, citing a Financial Security Institute official, that attack IPs and server logs at Shinhan Bank point to ARTEX. Shinhan Bank, KB Kookmin Bank and Hana Bank disclosed intrusions through internet-facing staff and partner tools in late September 2026, while Woori and NH NongHyup said they blocked attempts.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "The Herald Business",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Herald Business reports, citing a Financial Security Institute official, that attack IPs and server logs at Shinhan Bank point to ARTEX.",
+     "sources": [
+      "SRC-4b5be66c02"
+     ],
+     "date": "2026-10-03"
+    },
+    {
+     "id": "C2",
+     "speaker": "South Korean banks",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Shinhan Bank, KB Kookmin Bank and Hana Bank disclosed intrusions through internet-facing staff and partner tools in late September 2026, while Woori and NH NongHyup said they blocked attempts.",
+     "sources": [
+      "SRC-257df63f3b",
+      "SRC-4b5be66c02",
+      "SRC-df99ec8d10"
+     ],
+     "date": "2026-10-04"
+    },
+    {
+     "id": "C3",
+     "speaker": "FBI",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The FBI warns in a FLASH alert that ARTEX is accelerating cyberattacks worldwide and cites the attacks on South Korean financial institutions.",
+     "sources": [
+      "SRC-19bf023d1a"
+     ],
+     "date": "2026-11-18"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-18",
+   "members": [
+    "EV-20261001-shinhan-bank"
+   ]
+  },
+  {
+   "id": "CMP-artex-nemesiis-us-government",
+   "name": "ARTEX operator's NemesIIS intrusions at US government servers",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-12-11",
+    "precision": "day",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [
+    "Chinese-speaking actor reported by Infrawatch"
+   ],
+   "tools": [
+    "TOOL-artex"
+   ],
+   "vulnerabilities": [
+    "CVE-2026-142748"
+   ],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [
+     "CVE-2026-142748"
+    ],
+    "defender_use": false,
+    "rationale": "Infrawatch publishes host indicators and rates the actor's use of ARTEX highly likely.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "scale": {
+    "value": 81,
+    "claims": [
+     "#C1"
+    ]
+   },
+   "summary": "Infrawatch reports that a Chinese-speaking actor using ARTEX planted web shells on 81 US government servers on December 9 to 10, 2026, with full SYSTEM control on 31, about 23 hours after Microsoft's patch.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Infrawatch",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Infrawatch reports that a Chinese-speaking actor using ARTEX planted web shells on 81 US government servers on December 9 to 10, 2026, with full SYSTEM control on 31, about 23 hours after Microsoft's patch.",
+     "sources": [
+      "SRC-46c4219c9c"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C2",
+     "speaker": "Infrawatch",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Infrawatch counts 10 federal entities, including one independent financial regulator and three federal courts, 10 state agencies and 45 local bodies in 24 states, and reports that attempts against military servers and a defense contractor failed.",
+     "sources": [
+      "SRC-46c4219c9c"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C3",
+     "speaker": "Infrawatch",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Infrawatch reports, as covered by SecurityWeek, that a Chinese-speaking actor that likely used ARTEX planted web-shell backdoors on 81 US government servers in under 13 hours on December 9 and 10, 2026, with full system-level control on 31, completing at least 928 tasks.",
+     "sources": [
+      "SRC-44bca9b37b"
+     ],
+     "date": "2026-12-11"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-18",
+   "members": [
+    "EV-20261214-us-federal-courts"
+   ]
+  },
+  {
+   "id": "CMP-cairn-cloud-credential-hunting",
+   "name": "Cairn agents hunting cloud credentials for AI inference",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-12-02",
+    "precision": "day",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [],
+   "tools": [
+    "TOOL-cairn"
+   ],
+   "vulnerabilities": [
+    "VULN-cairn-medical-imaging-2026"
+   ],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "discovery",
+     "initial_access",
+     "scale_automation"
+    ],
+    "tools": [
+     "TOOL-cairn"
+    ],
+    "vulnerabilities": [
+     "VULN-cairn-medical-imaging-2026"
+    ],
+    "defender_use": false,
+    "rationale": "The Cloud Security Alliance publishes its analysis tying Cairn to the credential hunting and to an attacker-side zero-day discovery.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "Cairn"
+    ]
+   },
+   "summary": "Perplexity says an autonomous agent probed its systems for AWS and Bedrock credentials with about 48,000 requests in 13 minutes across more than 40 accounts and about 290 proxies, and gained no access.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Perplexity",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Perplexity says an autonomous agent probed its systems for AWS and Bedrock credentials with about 48,000 requests in 13 minutes across more than 40 accounts and about 290 proxies, and gained no access.",
+     "sources": [
+      "SRC-156c3889c8",
+      "SRC-e3569e0999"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "Cloud Security Alliance",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "The Cloud Security Alliance identifies the agent as Cairn-based and reports that Cairn agents run by China-nexus actors found a zero-day in a medical imaging AI application at an East Asian university on their own.",
+     "sources": [
+      "SRC-c623678e92"
+     ],
+     "date": "2026-12-03"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "members": []
+  },
+  {
+   "id": "CMP-cl-sta-1238",
+   "name": "CL-STA-1238 operations with a customized Cairn fork",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-11-12",
+    "precision": "day",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [
+    "CL-STA-1238"
+   ],
+   "tools": [
+    "TOOL-cairn"
+   ],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-cairn"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Unit 42 publishes its research tying a Cairn fork to the operations.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "Cairn"
+    ]
+   },
+   "scale": {
+    "value": 19,
+    "claims": [
+     "#C1"
+    ]
+   },
+   "summary": "Unit 42 reports that CL-STA-1238 used a customized fork of Cairn for 25 operations in August and September 2026 against semiconductor, defense and civil society targets, breaching 10 of 19 targeted organizations.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Unit 42",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Unit 42 reports that CL-STA-1238 used a customized fork of Cairn for 25 operations in August and September 2026 against semiconductor, defense and civil society targets, breaching 10 of 19 targeted organizations.",
+     "sources": [
+      "SRC-4667871d85"
+     ],
+     "date": "2026-11-12"
+    },
+    {
+     "id": "C2",
+     "speaker": "Unit 42",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Unit 42 reports, as covered by GovInfoSecurity, that a Chinese-speaking actor ran 25 operations with a customized Cairn configuration against at least 19 US semiconductor, defense and human rights organizations over two weeks in August and September 2026, breaching 10.",
+     "sources": [
+      "SRC-2f7b0d3d29"
+     ],
+     "date": "2026-11-13"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-18",
+   "members": []
+  },
+  {
+   "id": "CMP-crafty-falcon",
+   "name": "CRAFTY FALCON fund-transfer attacks on Indian financial firms",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-11-04",
+    "precision": "on_or_before",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [
+    "CRAFTY FALCON"
+   ],
+   "tools": [],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "CERT-In describes CRAFTY FALCON as AI-assisted without naming a tool or model.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "summary": "CERT-In warns in critical advisory CIAD-2026-0058 that CRAFTY FALCON, an AI-assisted financial threat actor, made unauthorized fund transfers by invoking victims' own payment and disbursement APIs and moved money to mule accounts.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "CERT-In",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "CERT-In warns in critical advisory CIAD-2026-0058 that CRAFTY FALCON, an AI-assisted financial threat actor, made unauthorized fund transfers by invoking victims' own payment and disbursement APIs and moved money to mule accounts.",
+     "sources": [
+      "SRC-65ad21beea",
+      "SRC-6a37715b5d",
+      "SRC-7a61c36bc6"
+     ],
+     "date": "2026-11-04"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-18",
+   "members": []
+  },
+  {
+   "id": "CMP-nemesiis-2026",
+   "name": "NemesIIS (CVE-2026-142748) exploitation wave",
+   "kind": "wave",
+   "status": "published",
+   "first_public": {
+    "date": "2026-12-10",
+    "precision": "on_or_before",
+    "claims": [
+     "#C4"
+    ]
+   },
+   "operators": [
+    "Chinese-speaking operator reported by Infrawatch",
+    "Unattributed second operator documented by SOCRadar"
+   ],
+   "tools": [
+    "TOOL-artex"
+   ],
+   "vulnerabilities": [
+    "CVE-2026-142748"
+   ],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [
+     "CVE-2026-142748"
+    ],
+    "defender_use": false,
+    "rationale": "Infrawatch and SOCRadar each publish findings tying ARTEX to exploitation of the flaw by separate operators. The flaw was found by a researcher with help from OpenAI models, as Forbes and BleepingComputer report; that is provenance of the flaw, not attacker use of AI.",
+    "claims": [
+     "#C1",
+     "#C2",
+     "#C3"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "summary": "Exploitation of CVE-2026-142748 in Microsoft's .NET Framework and IIS by at least two operators. Infrawatch and SOCRadar each document ARTEX in the activity; CISA says ransomware groups also exploit the flaw. Forbes reports the flaw was found using an OpenAI model.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Infrawatch",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Infrawatch reports that Chinese-speaking operators used ARTEX to exploit the flaw against as many as 80 US state and federal servers within 13 hours, as cited by Forbes.",
+     "sources": [
+      "SRC-46c4219c9c",
+      "SRC-1790448214"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "SOCRadar",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "SOCRadar documents a second, unattributed operator that planted loaders on 532 IIS servers in 56 countries and used ARTEX agents to scout US federal portals, including payment, tax and benefits portals.",
+     "sources": [
+      "SRC-7179997f14"
+     ],
+     "date": "2026-12-12"
+    },
+    {
+     "id": "C3",
+     "speaker": "Forbes",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Forbes reports that the NemesIIS flaw was discovered using an OpenAI model.",
+     "sources": [
+      "SRC-1790448214"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C4",
+     "speaker": "New York State Department of Financial Services",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The New York State Department of Financial Services warned regulated entities about CVE-2026-142748 in an industry letter dated December 10, 2026.",
+     "sources": [
+      "SRC-69dfb936ac"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C5",
+     "speaker": "CISA",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "CISA says ransomware groups are exploiting the vulnerability, according to Forbes and SecurityWeek.",
+     "sources": [
+      "SRC-1790448214",
+      "SRC-44bca9b37b"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C6",
+     "speaker": "Microsoft",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Microsoft's Ben Hope says attackers have used public agentic tools such as ARTEX to find and target vulnerable systems at scale, as reported by Forbes.",
+     "sources": [
+      "SRC-1790448214"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C7",
+     "speaker": "Reuters",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Reuters reports that data it reviewed, including logs two hackers left exposed online, lists about 80 US government victims of a recently revealed Microsoft IIS flaw, among them NASA, the Energy Department, the US Patent and Trademark Office, the National Park Service, federal courts and agencies in Kentucky, Mississippi and New Mexico.",
+     "sources": [
+      "SRC-ad7401e58e"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C8",
+     "speaker": "Reuters",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Reuters reports that the data includes a step-by-step account of how the hackers' AI tools helped them compromise targets, and that SOCRadar, Hudson Rock and Infrawatch detected the intrusions after the hackers exposed their data.",
+     "sources": [
+      "SRC-ad7401e58e"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C9",
+     "speaker": "Hudson Rock and SOCRadar",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Hudson Rock and SOCRadar put the potential victims of the two hackers above 300, as reported by Reuters.",
+     "sources": [
+      "SRC-ad7401e58e"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C10",
+     "speaker": "Huntress",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Huntress says at least 3,722 servers across about 3,354 organizations have been affected, as reported by SecurityWeek.",
+     "sources": [
+      "SRC-5708428973"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C11",
+     "speaker": "BleepingComputer",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports that Searchlight Cyber researcher Adam Kues found the NemesIIS flaw with help from OpenAI models.",
+     "sources": [
+      "SRC-e9f6f05f07"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C12",
+     "speaker": "ESET",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "ESET reports a self-spreading worm, NemesIIS Autohunt, that scans for, exploits and reports vulnerable IIS and ASP.NET servers and issues status messages in Simplified Chinese, as reported by Help Net Security and BleepingComputer.",
+     "sources": [
+      "SRC-6bd5dc429b",
+      "SRC-e9f6f05f07"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C13",
+     "speaker": "Security Affairs",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Security Affairs reports that the hackers used the NemesIIS flaw against NASA, the Energy Department, the US Patent Office and dozens of other government organizations.",
+     "sources": [
+      "SRC-5dc6fe3886"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C14",
+     "speaker": "CrowdStrike",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "CrowdStrike reports a campaign against about 290 organizations in nearly 60 countries, as reported by Security Affairs.",
+     "sources": [
+      "SRC-5dc6fe3886"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C15",
+     "speaker": "The Record",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Record reports that ThreatDown and Sophos observed Weaxor ransomware actors exploiting the flaw, that Arctic Wolf saw a server compromised twice with the second intrusion deploying Sorry ransomware, and that CISA tagged the flaw as used in ransomware campaigns.",
+     "sources": [
+      "SRC-ab60c85c03"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C16",
+     "speaker": "Huntress",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Huntress manager Ben Bernstein told The Record that ransomware had been deployed on 13 servers since December 12, 2026, among at least 3,700 exploited servers at about 3,300 organizations, most of them small and mid-sized businesses.",
+     "sources": [
+      "SRC-ab60c85c03"
+     ],
+     "date": "2026-12-16"
+    }
+   ],
+   "first_seen": "2026-12-11",
+   "last_updated": "2026-12-17",
+   "members": [
+    "EV-20261209-luxembourg-igss",
+    "EV-20261213-us-doj-alert-system",
+    "EV-20261214-kentucky-state-government",
+    "EV-20261214-san-diego-superior-court",
+    "EV-20261214-us-department-of-energy",
+    "EV-20261214-us-federal-courts",
+    "EV-20261214-uspto",
+    "EV-20261215-trend-micro"
+   ]
+  },
+  {
+   "id": "CMP-nemesiis-second-operator-socradar",
+   "name": "Second NemesIIS operator documented by SOCRadar",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-12-12",
+    "precision": "day",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [
+    "Unattributed operator documented by SOCRadar"
+   ],
+   "tools": [
+    "TOOL-artex"
+   ],
+   "vulnerabilities": [
+    "CVE-2026-142748"
+   ],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [
+     "CVE-2026-142748"
+    ],
+    "defender_use": false,
+    "rationale": "SOCRadar publishes its findings tying ARTEX agents to this operator's activity.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "scale": {
+    "value": 532,
+    "claims": [
+     "#C1"
+    ]
+   },
+   "summary": "SOCRadar documents a second, unattributed NemesIIS operator that planted loaders on 532 IIS servers in 56 countries and used ARTEX agents to scout US federal portals, including payment, tax and benefits portals.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "SOCRadar",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "SOCRadar documents a second, unattributed NemesIIS operator that planted loaders on 532 IIS servers in 56 countries and used ARTEX agents to scout US federal portals, including payment, tax and benefits portals.",
+     "sources": [
+      "SRC-7179997f14"
+     ],
+     "date": "2026-12-12"
+    },
+    {
+     "id": "C2",
+     "speaker": "SOCRadar",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "SOCRadar reports, as covered by GovInfoSecurity, that the second NemesIIS operator paired ARTEX with the DeepSeek v4.1 Flash model, reached 532 servers in 56 countries with the United States most affected, and probed US identity, payment, tax, benefits and procurement portals.",
+     "sources": [
+      "SRC-2f818c314c"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-18",
+   "members": []
+  },
+  {
+   "id": "CMP-storm-0940",
+   "name": "Storm-0940 ConnectWise Cloud Backup compromise",
+   "kind": "operator",
+   "status": "published",
+   "operators": [
+    "Storm-0940"
+   ],
+   "tools": [
+    "TOOL-artex"
+   ],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "initial_access"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Microsoft names ARTEX for Storm-0940 in its own November 25 overview; earlier claims cite press coverage of Microsoft's reports.",
+    "claims": [
+     "#C2",
+     "#C1"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "summary": "Microsoft reports that Storm-0940 used ARTEX after a supply chain compromise of ConnectWise Cloud Backup, followed by attempted sign-ins across more than 2,250 Microsoft 365 tenants.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Microsoft",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Microsoft reports that Storm-0940 used ARTEX after a supply chain compromise of ConnectWise Cloud Backup, followed by attempted sign-ins across more than 2,250 Microsoft 365 tenants.",
+     "sources": [
+      "SRC-c6a0eb28b7",
+      "SRC-27106b68b0"
+     ],
+     "date": "2026-11-26"
+    },
+    {
+     "id": "C2",
+     "speaker": "Microsoft Threat Intelligence",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Microsoft Threat Intelligence lists Storm-0940 among the state-sponsored and financially motivated actors it has observed integrating ARTEX into their operations as of November 2026.",
+     "sources": [
+      "SRC-ef26ebb6c8"
+     ],
+     "date": "2026-11-25"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "members": [
+    "EV-20261021-connectwise"
+   ]
+  },
+  {
+   "id": "CMP-storm-3358",
+   "name": "Storm-3358 ARTEX attacks on financial organizations",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-11-06",
+    "precision": "on_or_before",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [
+    "Storm-3358"
+   ],
+   "tools": [
+    "TOOL-artex"
+   ],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "initial_access"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Microsoft names ARTEX for Storm-3358 in its own November 25 overview; earlier claims cite press coverage of Microsoft's reports.",
+    "claims": [
+     "#C2",
+     "#C1"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "summary": "Microsoft reports that Storm-3358, a financially motivated cluster it places in Cambodia, began using ARTEX against banks and financial organizations in October 2026, exploiting internet-facing systems and deploying remote access trojans.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Microsoft",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Microsoft reports that Storm-3358, a financially motivated cluster it places in Cambodia, began using ARTEX against banks and financial organizations in October 2026, exploiting internet-facing systems and deploying remote access trojans.",
+     "sources": [
+      "SRC-c3513268c1",
+      "SRC-c6a0eb28b7"
+     ],
+     "date": "2026-11-06"
+    },
+    {
+     "id": "C2",
+     "speaker": "Microsoft Threat Intelligence",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Microsoft Threat Intelligence lists Storm-3358 among the state-sponsored and financially motivated actors it has observed integrating ARTEX into their operations as of November 2026.",
+     "sources": [
+      "SRC-ef26ebb6c8"
+     ],
+     "date": "2026-11-25"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "members": []
+  },
+  {
+   "id": "CMP-vapor-panda",
+   "name": "VAPOR PANDA ARTEX intrusions in 14 countries",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-10-29",
+    "precision": "day",
+    "claims": [
+     "#C3"
+    ]
+   },
+   "operators": [
+    "VAPOR PANDA"
+   ],
+   "tools": [
+    "TOOL-artex"
+   ],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "CrowdStrike publishes its research tying ARTEX to the intrusions; SentinelOne's overview repeats it.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "scale": {
+    "min": 200,
+    "max": null,
+    "claims": [
+     "#C1"
+    ]
+   },
+   "summary": "CrowdStrike reports that VAPOR PANDA, which it describes as China-nexus, used ARTEX against more than 200 organizations in at least 14 countries over 11 days from October 17, 2026, with post-exploitation confirmed at nine. BleepingComputer reports about 200 organizations hit in automated attacks.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "BleepingComputer",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports that Chinese hackers used ARTEX in automated attacks against about 200 organizations.",
+     "sources": [
+      "SRC-a8bf784c90"
+     ],
+     "date": "2026-11-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "SentinelOne",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "SentinelOne documents eleven days of ARTEX-enabled intrusions against government ministries and telecom, pharmaceutical, semiconductor, defense, nuclear and financial targets.",
+     "sources": [
+      "SRC-27106b68b0"
+     ],
+     "date": "2026-11-13"
+    },
+    {
+     "id": "C3",
+     "speaker": "CrowdStrike Counter Adversary Operations",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "CrowdStrike reports that VAPOR PANDA, an adversary it describes as China-nexus, began using ARTEX on October 17, 2026 against more than 200 organizations in at least 14 countries over an 11-day window, with post-exploitation activity confirmed at nine.",
+     "sources": [
+      "SRC-24c51dd9f7"
+     ],
+     "date": "2026-10-29"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "members": []
+  }
+ ]
+}
