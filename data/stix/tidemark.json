@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--874d0074-00dc-5116-bc5c-1542db8db92e",
+ "id": "bundle--5ce591ee-fe0b-5564-80ef-68a0aaf41855",
  "objects": [
   {
    "type": "identity",
@@ -151,6 +151,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--18c80e7a-56c0-513c-b556-4cba333cc517",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Department of Home Affairs (Australia)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -862,6 +878,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--f1381ca0-dad4-5cd5-aef4-a527b7cd91a3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Legal Aid NSW",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--c5403c0f-fa2d-5d53-b8c8-33ededc9446c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1022,6 +1054,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--64e2c29c-1259-50e7-92e9-5eb429c283de",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "NSW Police Force",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--a08a177a-0084-5108-bbdd-6444ab26f36b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1031,6 +1079,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--0de40707-f7e3-5a22-a5e9-ca05e8b86fd4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Origin Energy Limited",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1198,6 +1262,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--f77a71b9-231d-5734-b931-36ce802c5f00",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Reykjavík City",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--02ceea9b-2a0a-5142-91b6-0f522001095c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1287,6 +1367,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--f30488c5-417f-5e33-b604-658b75a67df3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "TAFE NSW",
+   "identity_class": "organization",
+   "sectors": [
+    "education_research"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5309,6 +5405,108 @@
   },
   {
    "type": "incident",
+   "id": "incident--b8a99d33-3e06-58ba-b818-991110aec56b",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Cyberattack takes Reykjavík City digital service systems offline for several days",
+   "description": "Reykjavík City says a cyberattack on November 25, 2026 led it to disconnect multiple digital service systems; most were expected back from November 27, nearly all were running by December 2, and it found no evidence that sensitive data was stolen.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261125-reykjavik-city",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261125-reykjavik-city"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--069d0c5f-62d8-53bc-9b23-dfe6d857a59f",
+   "spec_version": "2.1",
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Reykjavík City (asserts)",
+   "content": "Reykjavík City said on November 25, 2026 that a cyberattack hit several of its computer systems that day and that it temporarily disconnected multiple digital service systems, working with the CERT-IS response team and the security firm Syndis.",
+   "authors": [
+    "Reykjavík City"
+   ],
+   "object_refs": [
+    "incident--b8a99d33-3e06-58ba-b818-991110aec56b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--89f13abe-4c0a-5b88-9ed7-57f000dbaa49",
+   "spec_version": "2.1",
+   "created": "2026-11-27T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Reykjavík City (asserts)",
+   "content": "Reykjavík City said on November 27 that it expected most service systems back online that day and over the weekend, with the rest possibly back early the following week, and that it was resetting all passwords and access keys in the affected systems while it established how the attackers got in and what data they may have reached.",
+   "authors": [
+    "Reykjavík City"
+   ],
+   "object_refs": [
+    "incident--b8a99d33-3e06-58ba-b818-991110aec56b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--728cd27d-f2ed-5202-9e44-0e03e8b3165d",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Reykjavík City (asserts)",
+   "content": "Reykjavík City said on December 2 that nearly all service systems were back in operation and that its analysis had found no evidence of sensitive data being stolen or leaked in the attack.",
+   "authors": [
+    "Reykjavík City"
+   ],
+   "object_refs": [
+    "incident--b8a99d33-3e06-58ba-b818-991110aec56b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4ad930a8-fa6d-56e9-b3ea-3a82bbfc0660",
+   "spec_version": "2.1",
+   "created": "2026-11-26T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Icelandic Civil Protection and CERT-IS (asserts)",
+   "content": "mbl.is reports that Iceland's civil protection department and CERT-IS activated the response plan for critical information infrastructure at uncertainty level on November 25, 2026 because of increased use of AI in cyberattacks.",
+   "authors": [
+    "Icelandic Civil Protection and CERT-IS"
+   ],
+   "object_refs": [
+    "incident--b8a99d33-3e06-58ba-b818-991110aec56b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--a8018d68-ca1f-5529-8fec-03b0ba38479c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -8575,6 +8773,128 @@
   },
   {
    "type": "incident",
+   "id": "incident--1f949a02-abd6-54db-89dc-3cac235f09e0",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "NSW Police suspends online portals after a breach at a third-party service provider",
+   "description": "NSW Police says a service provider reachable through its website was breached, with about seven documents taken, and it suspended its Community Portal and Gunsafe Portal as a precaution.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261213-nsw-police-force",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261213-nsw-police-force"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "data_breach",
+    "supply_chain",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--59b317ae-efd8-53d1-ba34-60b4eb7f7697",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "NSW Police Force (asserts)",
+   "content": "A NSW Police spokesperson said cyber detectives were alerted on Sunday, December 13, 2026 to an alleged breach of a service provider accessible through the NSW Police Force website and that the data access relates to insurance matters, as AAP reports.",
+   "authors": [
+    "NSW Police Force"
+   ],
+   "object_refs": [
+    "incident--1f949a02-abd6-54db-89dc-3cac235f09e0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b49b8c0b-47df-588e-a4ff-8d49f3b19e93",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Matt Craft (asserts)",
+   "content": "Detective Superintendent Matt Craft said about seven documents were exfiltrated, that the numbers are very small and that there is no evidence of access to the COPS database, as Information Age reports.",
+   "authors": [
+    "Matt Craft"
+   ],
+   "object_refs": [
+    "incident--1f949a02-abd6-54db-89dc-3cac235f09e0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7077887d-3ac1-5760-88b8-b1805210553d",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "NSW Police Force (asserts)",
+   "content": "NSW Police said it suspended the NSW Police Force Community Portal and the Gunsafe Portal as a precautionary security measure, and Matt Craft said some online policing services would see a small interruption, as Information Age reports.",
+   "authors": [
+    "NSW Police Force"
+   ],
+   "object_refs": [
+    "incident--1f949a02-abd6-54db-89dc-3cac235f09e0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--22037941-66ae-5656-b1a2-035ab1f6bdd8",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Information Age (ACS) (asserts)",
+   "content": "Information Age reports, citing its sources, that the portal suspension affected police check applications, subpoena processing, certain licence payments and sexual assault reporting options, among other services.",
+   "authors": [
+    "Information Age (ACS)"
+   ],
+   "object_refs": [
+    "incident--1f949a02-abd6-54db-89dc-3cac235f09e0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7201d182-16c5-52d0-af31-e3ab741ddfc4",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Matt Craft (asserts)",
+   "content": "Detective Superintendent Matt Craft, commander of the NSW Police Cybercrime Squad, said AI is putting attack technology once held by a few into the hands of many less capable criminals, as Information Age reports in its account of the NSW breaches of December 2026.",
+   "authors": [
+    "Matt Craft"
+   ],
+   "object_refs": [
+    "incident--1f949a02-abd6-54db-89dc-3cac235f09e0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--b856f860-6767-5d93-bc38-90cd2e80f100",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -9770,6 +10090,108 @@
   },
   {
    "type": "incident",
+   "id": "incident--2476ecc3-cc8b-585c-8d7c-19b14d368d15",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Legal Aid NSW reports unauthorised access to documents after a voice phishing call",
+   "description": "Legal Aid NSW says a staff member answered a voice phishing call from someone posing as an IT help desk, leading to unauthorised access to documents on its computers; NSW Police's Cybercrime Squad is investigating and the state government calls it a major incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261215-legal-aid-nsw",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261215-legal-aid-nsw"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--645166d5-b05b-5abf-99af-d8516e7f581c",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Legal Aid NSW (asserts)",
+   "content": "Legal Aid NSW chief executive Monique Hitter said a staff member responded to a voice phishing call from someone impersonating an ICT help desk, leading to unauthorised access to documents on Legal Aid NSW computers, that the breach was shut down once identified and that there were no system outages, as Information Age reports.",
+   "authors": [
+    "Legal Aid NSW"
+   ],
+   "object_refs": [
+    "incident--2476ecc3-cc8b-585c-8d7c-19b14d368d15"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6deac9df-54e4-5e12-8085-94e2338c3f07",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "NSW Police Force (asserts)",
+   "content": "A NSW Police spokesperson said the state Cybercrime Squad is investigating an alleged data breach at Legal Aid NSW and working with Legal Aid NSW and Cyber Security NSW, as AAP reports.",
+   "authors": [
+    "NSW Police Force"
+   ],
+   "object_refs": [
+    "incident--2476ecc3-cc8b-585c-8d7c-19b14d368d15"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3dab2f6b-1494-55a4-8eea-9ba28fb57da6",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "NSW Government (asserts)",
+   "content": "A NSW Government spokesperson described the Legal Aid NSW breach as a major incident under investigation by the NSW Police Cyber Crime Squad, as Information Age reports.",
+   "authors": [
+    "NSW Government"
+   ],
+   "object_refs": [
+    "incident--2476ecc3-cc8b-585c-8d7c-19b14d368d15"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4bebe635-ac9e-5ae1-af99-762c9b2175c3",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Matt Craft (asserts)",
+   "content": "Detective Superintendent Matt Craft, commander of the NSW Police Cybercrime Squad, said AI is putting attack technology once held by a few into the hands of many less capable criminals, as Information Age reports in its account of the NSW breaches of December 2026.",
+   "authors": [
+    "Matt Craft"
+   ],
+   "object_refs": [
+    "incident--2476ecc3-cc8b-585c-8d7c-19b14d368d15"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--74330d2e-cdd1-53bc-b485-5c0ba93a63bb",
    "spec_version": "2.1",
    "created": "2026-12-18T00:00:00.000Z",
@@ -9847,6 +10269,89 @@
    ],
    "object_refs": [
     "incident--74330d2e-cdd1-53bc-b485-5c0ba93a63bb"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--278ab1cc-3686-5c20-b3d1-5020d1ba7520",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "TAFE NSW reports unauthorised access to student and staff details in an internal IT system",
+   "description": "TAFE NSW says an internal IT system was accessed without authorisation and some students' and staff members' email addresses and user IDs were affected; Information Age reports about 1,600 people were affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261215-tafe-nsw",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261215-tafe-nsw"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--171fa35b-89c2-572b-a6db-d40dca610b62",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "TAFE NSW (asserts)",
+   "content": "A TAFE NSW spokesperson said an internal IT system was accessed without authorisation, that some students' and staff members' email addresses and user IDs were affected, and that TAFE notified the NSW Privacy Commissioner and affected people, as Information Age reports.",
+   "authors": [
+    "TAFE NSW"
+   ],
+   "object_refs": [
+    "incident--278ab1cc-3686-5c20-b3d1-5020d1ba7520"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--242f2570-f257-510c-b1c0-6aa4eed43e42",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Information Age (ACS) (asserts)",
+   "content": "Information Age reports that TAFE and Tertiary Education Minister Steve Whan reportedly confirmed about 1,600 people were affected and that none of the accessed data appeared to have been downloaded.",
+   "authors": [
+    "Information Age (ACS)"
+   ],
+   "object_refs": [
+    "incident--278ab1cc-3686-5c20-b3d1-5020d1ba7520"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--40e1feca-03c3-5be5-9f91-3f04fa2233af",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "AAP (asserts)",
+   "content": "AAP reports that TAFE NSW disclosed unauthorised access to student and staff information.",
+   "authors": [
+    "AAP"
+   ],
+   "object_refs": [
+    "incident--278ab1cc-3686-5c20-b3d1-5020d1ba7520"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -10025,6 +10530,70 @@
    ],
    "object_refs": [
     "incident--fe6efd8b-0bb2-5a97-9485-56863ff30391"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--e05775e8-6638-5865-b5f8-e123be40e6f3",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Origin Energy reports unauthorised access to its online customer portal",
+   "description": "Origin Energy said in an ASX release on December 16, 2026 that security testing found unauthorised access to its online customer portal, with names, addresses and telephone numbers believed accessed and the number of customers still under investigation.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261216-origin-energy",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261216-origin-energy"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2335282a-e133-5464-b03b-f68d00d201ac",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Origin Energy (asserts)",
+   "content": "Origin Energy said in an ASX release on December 16, 2026 that ongoing security testing identified unauthorised access to its online customer portal, that names, addresses and telephone numbers are believed to have been accessed, and that the number of customers affected is still under investigation.",
+   "authors": [
+    "Origin Energy"
+   ],
+   "object_refs": [
+    "incident--e05775e8-6638-5865-b5f8-e123be40e6f3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b74d0911-1e22-513c-933e-66258c3bd116",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Origin Energy (asserts)",
+   "content": "Origin Energy said the incident is not related to the 1Bill cyber security incident it announced on December 14, 2026, that it has secured the system, and that customers can continue to transact as normal.",
+   "authors": [
+    "Origin Energy"
+   ],
+   "object_refs": [
+    "incident--e05775e8-6638-5865-b5f8-e123be40e6f3"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -10380,6 +10949,89 @@
    ],
    "object_refs": [
     "incident--2bb01904-ed5e-580c-9bc6-8478042a2dcd"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--0041c89b-a247-57d8-a5ef-681a8a6439fe",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Australia's Home Affairs Department takes online services offline after a cyber incident",
+   "description": "Australia's Department of Home Affairs said on December 20, 2026 that it is responding to a cyber incident affecting a limited number of non-core online services and has taken some online forms and portals offline while it investigates.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261220-australia-department-of-home-affairs",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261220-australia-department-of-home-affairs"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3dbd5297-9f96-57d3-9599-5e3aba726150",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Department of Home Affairs (Australia) (asserts)",
+   "content": "The Department of Home Affairs says in a notice on its website that it is responding to a cyber incident affecting a limited number of non-core online services and has taken some online forms and portals offline as a precaution while investigations continue, with alternative arrangements where possible, as SBS News and ABC News report.",
+   "authors": [
+    "Department of Home Affairs (Australia)"
+   ],
+   "object_refs": [
+    "incident--0041c89b-a247-57d8-a5ef-681a8a6439fe"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c7a5a994-7be6-5377-bb1d-559f30b3ad1d",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Department of Home Affairs (Australia) (asserts)",
+   "content": "The Department of Home Affairs says the incident involves a public-facing system that supports a discrete business function outside its core operational systems and that it identified and contained the incident through its own monitoring, as Euronews reports.",
+   "authors": [
+    "Department of Home Affairs (Australia)"
+   ],
+   "object_refs": [
+    "incident--0041c89b-a247-57d8-a5ef-681a8a6439fe"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--28992a74-0714-53d3-baa6-b1a37e75fa5d",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-20T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Clare O'Neil (asserts)",
+   "content": "Federal Housing Minister Clare O'Neil, a former home affairs minister, said the recent attacks on Australian organisations are enabled by large step changes in the capacity of AI to push cybercrime, without speaking directly about the Home Affairs incident, as ABC News reports.",
+   "authors": [
+    "Clare O'Neil"
+   ],
+   "object_refs": [
+    "incident--0041c89b-a247-57d8-a5ef-681a8a6439fe"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -11409,6 +12061,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--11a45898-d8bf-590e-af39-3b13ba678bf8",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b8a99d33-3e06-58ba-b818-991110aec56b",
+   "target_ref": "identity--f77a71b9-231d-5734-b931-36ce802c5f00",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--98eff468-6b70-5d3c-a257-9cc2dfd1c395",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -12095,6 +12761,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--4d599636-4ddd-5192-b610-ff9628f6284e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--1f949a02-abd6-54db-89dc-3cac235f09e0",
+   "target_ref": "identity--64e2c29c-1259-50e7-92e9-5eb429c283de",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--3dd70354-5975-5148-9b6c-4da526fb56f1",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -12431,6 +13111,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--fe1aaf1a-cd28-564b-9e9a-117060ba9339",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--2476ecc3-cc8b-585c-8d7c-19b14d368d15",
+   "target_ref": "identity--f1381ca0-dad4-5cd5-aef4-a527b7cd91a3",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--84f7474f-b635-55c4-9efa-5b605fab70c8",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -12439,6 +13133,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--74330d2e-cdd1-53bc-b485-5c0ba93a63bb",
    "target_ref": "identity--271a78d3-bb79-562b-a9d4-19418c80d3da",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--823cc3ff-1aee-5a52-8c2b-19c47416555b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--278ab1cc-3686-5c20-b3d1-5020d1ba7520",
+   "target_ref": "identity--f30488c5-417f-5e33-b604-658b75a67df3",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -12487,6 +13195,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--0d8c0307-ab7d-5945-815c-f721d57c5db0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--e05775e8-6638-5865-b5f8-e123be40e6f3",
+   "target_ref": "identity--0de40707-f7e3-5a22-a5e9-ca05e8b86fd4",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--b01980d7-8568-5b44-9780-c39e8ff1a9cf",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -12509,6 +13231,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--2bb01904-ed5e-580c-9bc6-8478042a2dcd",
    "target_ref": "identity--7487e0a1-3913-5923-9712-a3632b5185cf",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--ca0fd532-6dfe-5be1-8eba-516bd42b32ba",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--0041c89b-a247-57d8-a5ef-681a8a6439fe",
+   "target_ref": "identity--18c80e7a-56c0-513c-b556-4cba333cc517",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

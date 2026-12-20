@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-19T19:28:53Z",
-  "data_cutoff": "2026-12-19",
+  "generated": "2026-12-20T13:47:33Z",
+  "data_cutoff": "2026-12-20",
   "counts": {
-   "events": 96,
+   "events": 102,
    "campaigns": 13,
-   "entities": 98,
+   "entities": 104,
    "tools": 3,
    "vulnerabilities": 5,
    "observed": 3,
-   "sources": 243
+   "sources": 252
   }
  },
  "sources": [
@@ -657,6 +657,19 @@
    "via": null
   },
   {
+   "id": "SRC-2d38379924",
+   "url": "https://www.sbs.com.au/news/article/nsw-justice-system-hit-with-spate-of-cyber-attacks/a7txodj3r",
+   "title": "NSW justice system hit by cyber attacks",
+   "publisher": "AAP (via SBS News)",
+   "author": null,
+   "published": "2026-12-15",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-20",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-2da206b020",
    "url": "https://timesofsandiego.com/crime/2026/12/14/san-diego-superior-court-one-of-dozens-public-agencies-hacked-in-cyberattack",
    "title": "San Diego Superior Court one of dozens of public agencies hacked in cyberattack",
@@ -800,6 +813,19 @@
    "via": null
   },
   {
+   "id": "SRC-33eb1103a8",
+   "url": "https://reykjavik.is/en/news/2026/data-safe-and-services-are-returning-normal",
+   "title": "Data is safe and services are returning to normal",
+   "publisher": "Reykjavík City",
+   "author": null,
+   "published": "2026-12-02",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-20",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-352d9a93c7",
    "url": "https://cowboystatedaily.com/2026/09/30/hilltop-bank-customers-report-unexpected-charges-after-cyber-breach/",
    "title": "Hilltop Bank Customers Report Unexpected Charges After Cyber Breach",
@@ -939,6 +965,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-40653d7d94",
+   "url": "https://reykjavik.is/en/news/2026/cyberattack-reykjavik-citys-computer-systems-disrupts-services",
+   "title": "Cyberattack on Reykjavík City's computer systems disrupts services",
+   "publisher": "Reykjavík City",
+   "author": null,
+   "published": "2026-11-25",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-20",
    "machine_written": false,
    "via": null
   },
@@ -1281,6 +1320,19 @@
    "via": null
   },
   {
+   "id": "SRC-5a822a9fdf",
+   "url": "https://euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
+   "title": "Australia's home affairs department hit by cyberattack",
+   "publisher": "Euronews",
+   "author": "Nathan Rennolds",
+   "published": "2026-12-20",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-20",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-5cbb12b663",
    "url": "https://www.moneyvox.fr/impot/actualites/111696/nouvelle-cyberattaque-contre-bercy-apres-la-mise-en-demeure-de-la-dgfip-ce-que-l-on-sait",
    "title": "Nouvelle cyberattaque contre Bercy après la mise en demeure de la DGFiP : ce que l'on sait",
@@ -1450,6 +1502,19 @@
    "via": null
   },
   {
+   "id": "SRC-6a318f460d",
+   "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+   "title": "Australia's Department of Home Affairs hit by cyber attack affecting online services",
+   "publisher": "ABC News (Australia)",
+   "author": "Rachel Carbonell and Andrea Jonson",
+   "published": "2026-12-20",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-20",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-6a37715b5d",
    "url": "https://cyble.com/blog/crafty-falcon-ai-assisted-financial-threat-actor",
    "title": "CERT-In's CRAFTY FALCON Advisory: AI Is the Accelerant, Your Payment APIs Are the Target",
@@ -1472,6 +1537,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6c69222959",
+   "url": "https://reykjavik.is/en/news/2026/most-reykjavik-city-digital-service-systems-expected-back-online-today-and-over-weekend",
+   "title": "Most Reykjavík City digital service systems expected back online today and over the weekend",
+   "publisher": "Reykjavík City",
+   "author": null,
+   "published": "2026-11-27",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-20",
    "machine_written": false,
    "via": null
   },
@@ -1615,6 +1693,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-76b0ef5e8a",
+   "url": "https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef",
+   "title": "Home Affairs takes some online services offline after 'cyber incident'",
+   "publisher": "SBS News",
+   "author": "Miles Proust",
+   "published": "2026-12-20",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-20",
    "machine_written": false,
    "via": null
   },
@@ -2057,6 +2148,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-99534e2789",
+   "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x5sg0mn48qj.pdf",
+   "title": "Origin investigating cyber security incident",
+   "publisher": "Origin Energy",
+   "author": null,
+   "published": "2026-12-16",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-20",
    "machine_written": false,
    "via": null
   },
@@ -2967,6 +3071,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-eda8035b46",
+   "url": "https://ia.acs.org.au/article/2026/latest-breaches--nsw-police--legal-aid--tafe--origin-energy.html",
+   "title": "Latest breaches: NSW Police, Legal Aid, TAFE, Origin Energy",
+   "publisher": "Information Age (ACS)",
+   "author": "Leonard Bernardone",
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-20",
    "machine_written": false,
    "via": null
   },

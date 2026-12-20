@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-19T19:29:03Z",
-  "data_cutoff": "2026-12-19",
+  "generated": "2026-12-20T13:47:35Z",
+  "data_cutoff": "2026-12-20",
   "counts": {
-   "events": 96,
+   "events": 102,
    "campaigns": 13,
-   "entities": 98,
+   "entities": 104,
    "tools": 3,
    "vulnerabilities": 5,
    "observed": 3,
-   "sources": 243
+   "sources": 252
   }
  },
  "events": [
@@ -5479,6 +5479,166 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261125-pacific-blue-cross"
   },
   {
+   "id": "EV-20261125-reykjavik-city",
+   "title": "Cyberattack takes Reykjavík City digital service systems offline for several days",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-reykjavik-city",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Reykjavík City",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "local"
+    }
+   ],
+   "countries": [
+    "IS"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-11-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "multiple city digital service systems"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Icelandic civil protection and CERT-IS tie the November 25 attacks on Icelandic organizations to increased AI use; nothing specific to Reykjavík City is reported.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Reykjavík City says a cyberattack on November 25, 2026 led it to disconnect multiple digital service systems; most were expected back from November 27, nearly all were running by December 2, and it found no evidence that sensitive data was stolen.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Reykjavík City",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Reykjavík City said on November 25, 2026 that a cyberattack hit several of its computer systems that day and that it temporarily disconnected multiple digital service systems, working with the CERT-IS response team and the security firm Syndis.",
+     "sources": [
+      "SRC-40653d7d94"
+     ],
+     "date": "2026-11-25"
+    },
+    {
+     "id": "C2",
+     "speaker": "Reykjavík City",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Reykjavík City said on November 27 that it expected most service systems back online that day and over the weekend, with the rest possibly back early the following week, and that it was resetting all passwords and access keys in the affected systems while it established how the attackers got in and what data they may have reached.",
+     "sources": [
+      "SRC-6c69222959"
+     ],
+     "date": "2026-11-27"
+    },
+    {
+     "id": "C3",
+     "speaker": "Reykjavík City",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Reykjavík City said on December 2 that nearly all service systems were back in operation and that its analysis had found no evidence of sensitive data being stolen or leaked in the attack.",
+     "sources": [
+      "SRC-33eb1103a8"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C4",
+     "speaker": "Icelandic Civil Protection and CERT-IS",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "mbl.is reports that Iceland's civil protection department and CERT-IS activated the response plan for critical information infrastructure at uncertainty level on November 25, 2026 because of increased use of AI in cyberattacks.",
+     "sources": [
+      "SRC-2e582bbe49"
+     ],
+     "date": "2026-11-26"
+    }
+   ],
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261125-reykjavik-city"
+  },
+  {
    "id": "EV-20261126-uk-department-for-work-and-pensions",
    "title": "UK Department for Work and Pensions takes most online services offline",
    "status": "published",
@@ -10775,6 +10935,169 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261213-cyber-folks"
   },
   {
+   "id": "EV-20261213-nsw-police-force",
+   "title": "NSW Police suspends online portals after a breach at a third-party service provider",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "supply_chain",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-nsw-police-force",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "NSW Police Force",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-15",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "NSW Police Force Community Portal",
+     "Gunsafe Portal"
+    ],
+    "data_types": [
+     "documents relating to insurance matters"
+    ]
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "NSW Police's cybercrime commander ties the current run of attacks to AI lowering the barrier for attackers; no AI use is reported for this event.",
+    "claims": [
+     "#C5"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "NSW Police says a service provider reachable through its website was breached, with about seven documents taken, and it suspended its Community Portal and Gunsafe Portal as a precaution.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "NSW Police Force",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "A NSW Police spokesperson said cyber detectives were alerted on Sunday, December 13, 2026 to an alleged breach of a service provider accessible through the NSW Police Force website and that the data access relates to insurance matters, as AAP reports.",
+     "sources": [
+      "SRC-2d38379924"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C2",
+     "speaker": "Matt Craft",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Detective Superintendent Matt Craft said about seven documents were exfiltrated, that the numbers are very small and that there is no evidence of access to the COPS database, as Information Age reports.",
+     "sources": [
+      "SRC-eda8035b46"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C3",
+     "speaker": "NSW Police Force",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "NSW Police said it suspended the NSW Police Force Community Portal and the Gunsafe Portal as a precautionary security measure, and Matt Craft said some online policing services would see a small interruption, as Information Age reports.",
+     "sources": [
+      "SRC-eda8035b46"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C4",
+     "speaker": "Information Age (ACS)",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Information Age reports, citing its sources, that the portal suspension affected police check applications, subpoena processing, certain licence payments and sexual assault reporting options, among other services.",
+     "sources": [
+      "SRC-eda8035b46"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C5",
+     "speaker": "Matt Craft",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Detective Superintendent Matt Craft, commander of the NSW Police Cybercrime Squad, said AI is putting attack technology once held by a few into the hands of many less capable criminals, as Information Age reports in its account of the NSW breaches of December 2026.",
+     "sources": [
+      "SRC-eda8035b46"
+     ],
+     "date": "2026-12-16"
+    }
+   ],
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261213-nsw-police-force"
+  },
+  {
    "id": "EV-20261213-omaha-douglas-county",
    "title": "Omaha and Douglas County, Nebraska, lose phones and networks in cyberattack",
    "status": "published",
@@ -12253,6 +12576,147 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261215-alwaysdata"
   },
   {
+   "id": "EV-20261215-legal-aid-nsw",
+   "title": "Legal Aid NSW reports unauthorised access to documents after a voice phishing call",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-legal-aid-nsw",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Legal Aid NSW",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-15",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "documents on staff computers (contents not stated)"
+    ]
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "NSW Police's cybercrime commander ties the current run of attacks to AI lowering the barrier for attackers; no AI use is reported for this event.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Legal Aid NSW says a staff member answered a voice phishing call from someone posing as an IT help desk, leading to unauthorised access to documents on its computers; NSW Police's Cybercrime Squad is investigating and the state government calls it a major incident.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Legal Aid NSW",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Legal Aid NSW chief executive Monique Hitter said a staff member responded to a voice phishing call from someone impersonating an ICT help desk, leading to unauthorised access to documents on Legal Aid NSW computers, that the breach was shut down once identified and that there were no system outages, as Information Age reports.",
+     "sources": [
+      "SRC-eda8035b46"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "NSW Police Force",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "A NSW Police spokesperson said the state Cybercrime Squad is investigating an alleged data breach at Legal Aid NSW and working with Legal Aid NSW and Cyber Security NSW, as AAP reports.",
+     "sources": [
+      "SRC-2d38379924"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C3",
+     "speaker": "NSW Government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "A NSW Government spokesperson described the Legal Aid NSW breach as a major incident under investigation by the NSW Police Cyber Crime Squad, as Information Age reports.",
+     "sources": [
+      "SRC-eda8035b46"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C4",
+     "speaker": "Matt Craft",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Detective Superintendent Matt Craft, commander of the NSW Police Cybercrime Squad, said AI is putting attack technology once held by a few into the hands of many less capable criminals, as Information Age reports in its account of the NSW breaches of December 2026.",
+     "sources": [
+      "SRC-eda8035b46"
+     ],
+     "date": "2026-12-16"
+    }
+   ],
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261215-legal-aid-nsw"
+  },
+  {
    "id": "EV-20261215-psg-financial-services",
    "title": "PSG Financial Services suspends websites after unauthorized access to client data",
    "status": "published",
@@ -12382,6 +12846,139 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261215-psg-financial-services"
+  },
+  {
+   "id": "EV-20261215-tafe-nsw",
+   "title": "TAFE NSW reports unauthorised access to student and staff details in an internal IT system",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-tafe-nsw",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "TAFE NSW",
+     "kind": "government",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-15",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "people_affected": {
+     "value": 1600,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "email addresses",
+     "user IDs"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "TAFE NSW says an internal IT system was accessed without authorisation and some students' and staff members' email addresses and user IDs were affected; Information Age reports about 1,600 people were affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "TAFE NSW",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "A TAFE NSW spokesperson said an internal IT system was accessed without authorisation, that some students' and staff members' email addresses and user IDs were affected, and that TAFE notified the NSW Privacy Commissioner and affected people, as Information Age reports.",
+     "sources": [
+      "SRC-eda8035b46"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "Information Age (ACS)",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Information Age reports that TAFE and Tertiary Education Minister Steve Whan reportedly confirmed about 1,600 people were affected and that none of the accessed data appeared to have been downloaded.",
+     "sources": [
+      "SRC-eda8035b46"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C3",
+     "speaker": "AAP",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "AAP reports that TAFE NSW disclosed unauthorised access to student and staff information.",
+     "sources": [
+      "SRC-2d38379924"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261215-tafe-nsw"
   },
   {
    "id": "EV-20261215-trend-micro",
@@ -12592,6 +13189,125 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261215-trend-micro"
+  },
+  {
+   "id": "EV-20261216-origin-energy",
+   "title": "Origin Energy reports unauthorised access to its online customer portal",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-origin-energy",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Origin Energy Limited",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "online customer portal"
+    ],
+    "data_types": [
+     "names",
+     "addresses",
+     "telephone numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. Origin names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Origin Energy said in an ASX release on December 16, 2026 that security testing found unauthorised access to its online customer portal, with names, addresses and telephone numbers believed accessed and the number of customers still under investigation.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Origin Energy",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Origin Energy said in an ASX release on December 16, 2026 that ongoing security testing identified unauthorised access to its online customer portal, that names, addresses and telephone numbers are believed to have been accessed, and that the number of customers affected is still under investigation.",
+     "sources": [
+      "SRC-99534e2789"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "Origin Energy",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Origin Energy said the incident is not related to the 1Bill cyber security incident it announced on December 14, 2026, that it has secured the system, and that customers can continue to transact as normal.",
+     "sources": [
+      "SRC-99534e2789"
+     ],
+     "date": "2026-12-16"
+    }
+   ],
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261216-origin-energy"
   },
   {
    "id": "EV-20261217-orlen",
@@ -12970,6 +13686,137 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261217-us-department-of-state"
+  },
+  {
+   "id": "EV-20261220-australia-department-of-home-affairs",
+   "title": "Australia's Home Affairs Department takes online services offline after a cyber incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-australia-department-of-home-affairs",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Department of Home Affairs (Australia)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "some online forms and portals (not named)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Clare O'Neil ties the wider run of attacks on Australian organisations to AI; nothing specific to this event is reported, and the department names no attacker or method.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Australia's Department of Home Affairs said on December 20, 2026 that it is responding to a cyber incident affecting a limited number of non-core online services and has taken some online forms and portals offline while it investigates.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Department of Home Affairs (Australia)",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Department of Home Affairs says in a notice on its website that it is responding to a cyber incident affecting a limited number of non-core online services and has taken some online forms and portals offline as a precaution while investigations continue, with alternative arrangements where possible, as SBS News and ABC News report.",
+     "sources": [
+      "SRC-76b0ef5e8a",
+      "SRC-6a318f460d"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "C2",
+     "speaker": "Department of Home Affairs (Australia)",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Department of Home Affairs says the incident involves a public-facing system that supports a discrete business function outside its core operational systems and that it identified and contained the incident through its own monitoring, as Euronews reports.",
+     "sources": [
+      "SRC-5a822a9fdf"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "C3",
+     "speaker": "Clare O'Neil",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Federal Housing Minister Clare O'Neil, a former home affairs minister, said the recent attacks on Australian organisations are enabled by large step changes in the capacity of AI to push cybercrime, without speaking directly about the Home Affairs incident, as ABC News reports.",
+     "sources": [
+      "SRC-6a318f460d"
+     ],
+     "date": "2026-12-20"
+    }
+   ],
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261220-australia-department-of-home-affairs"
   }
  ]
 }
