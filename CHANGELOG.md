@@ -2,6 +2,16 @@
 
 ## 2026-12-21
 
+- Added: EV-20260409-zephyr-energy, Zephyr Energy reports a contractor payment of about £0.7 million diverted at a US unit
+- Added: EV-20260508-rentguarantor, RentGuarantor reports a hosted server breached through an exploited cPanel flaw
+- Added: EV-20260512-hon-hai-precision-industry, Hon Hai (Foxconn) confirms a cyberattack on some North American factories
+- Added: EV-20260601-unnamed-uk-energy-sector-organization, UK attributes a June attack on its energy sector to Russia's FSB Centre 16
+- Added: EV-20261006-asos, ASOS says customer data was accessed after an employee's credentials were obtained
+- Added: EV-20261123-next-plc, Next reports unauthorized access to company data held by an online supplier
+- Added: EV-20261202-hon-hai-precision-industry, Hon Hai (Foxconn) confirms a cyberattack on group systems after a data theft claim
+
+## 2026-12-21
+
 - Added: EV-20260720-craneware, Craneware reports theft of employee, customer and partner data from its systems
 - Added: EV-20260803-accesso, accesso Technology reports temporary unauthorized access to part of its systems
 - Added: EV-20260825-manchester-airports-group, Manchester Airports Group says data of about 8.7 million customers was accessed

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T17:48:35Z",
+  "generated": "2026-12-21T18:09:04Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 172,
+   "events": 179,
    "campaigns": 13,
-   "entities": 175,
+   "entities": 181,
    "tools": 3,
-   "vulnerabilities": 6,
+   "vulnerabilities": 7,
    "observed": 3,
-   "sources": 410
+   "sources": 426
   }
  },
  "events": [
@@ -785,6 +785,107 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260401-drift-protocol"
   },
   {
+   "id": "EV-20260409-zephyr-energy",
+   "title": "Zephyr Energy reports a contractor payment of about £0.7 million diverted at a US unit",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-zephyr-energy",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Zephyr Energy plc",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-04-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The company names no method or tool.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Zephyr Energy, an oil and gas company listed in London, said in a regulatory announcement on April 9, 2026 that one of its US subsidiaries was targeted in a cybersecurity incident in which a single payment to a contractor was diverted and about £0.7 million went to a third-party account. It said the incident was contained.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Zephyr Energy",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Zephyr Energy said in an RNS announcement on April 9, 2026 that one of its US subsidiaries had been targeted in a cybersecurity incident involving the diversion of a single payment to a contractor, that about £0.7 million was transferred to a third-party account, that it had notified law enforcement and was working with banks to recover the funds, that a cybersecurity consultant had assessed its systems and the incident was contained, and that operations were continuing as normal.",
+     "sources": [
+      "SRC-47e049387d"
+     ],
+     "date": "2026-04-09"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260409-zephyr-energy"
+  },
+  {
    "id": "EV-20260415-grinex",
    "title": "Sanctioned exchange Grinex suspends operations after a theft of more than 1 billion rubles",
    "status": "published",
@@ -1525,6 +1626,259 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260505-als-limited"
   },
   {
+   "id": "EV-20260508-rentguarantor",
+   "title": "RentGuarantor reports a hosted server breached through an exploited cPanel flaw",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-rentguarantor-holdings",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "RentGuarantor Holdings PLC",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-05-08",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "customer information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [
+     "CVE-2026-41940"
+    ],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The company ties its incident to an actively exploited cPanel flaw; no source says the flaw was found or exploited with AI.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "RentGuarantor, a UK rent guarantee provider listed in London, said in a regulatory announcement on May 8, 2026 that one of its servers, hosted by a third-party provider, was compromised in a global incident it linked to an actively exploited cPanel flaw. It said the data related to customer information and advised customers to change passwords.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "RentGuarantor",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "RentGuarantor said in an RNS announcement on May 8, 2026 that it had been subject to a global information systems security incident, which it linked to a Malwarebytes report on an actively exploited cPanel flaw, that one of its servers hosted by a third-party provider had been compromised, that it believed the compromised data related to customer information, that operations and bank accounts were unaffected, that it had closed the vulnerability and advised customers to change their passwords, and that it had reported the incident to the Information Commissioner's Office.",
+     "sources": [
+      "SRC-cb95e97881"
+     ],
+     "date": "2026-05-08"
+    },
+    {
+     "id": "C2",
+     "speaker": "Malwarebytes",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Malwarebytes reported on May 1, 2026 that CVE-2026-41940, an authentication bypass in cPanel and WHM that gives administrative access without credentials, was patched on April 28, 2026, that hosting providers had seen exploit attempts going back to late February, and that CISA had added the flaw to its Known Exploited Vulnerabilities catalog.",
+     "sources": [
+      "SRC-2252d764e7"
+     ],
+     "date": "2026-05-01"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260508-rentguarantor"
+  },
+  {
+   "id": "EV-20260512-hon-hai-precision-industry",
+   "title": "Hon Hai (Foxconn) confirms a cyberattack on some North American factories",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "extortion"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-hon-hai-precision-industry",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Hon Hai Precision Industry (Foxconn)",
+     "kind": "company",
+     "sector_group": "manufacturing_industrial",
+     "sector_name": "Manufacturing and industrial",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-05-01",
+     "precision": "month",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-05-12",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "factory production"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Hon Hai names no attacker or method; the Nitrogen group's claim mentions none.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Hon Hai Precision Industry, known as Foxconn, said in a regulatory announcement on May 12, 2026 that some of its North American factories had suffered a cyberattack and were returning to normal production. The Nitrogen ransomware group claims to have stolen 8 TB of data; SecurityWeek reports Foxconn did not confirm any theft.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Hon Hai Precision Industry",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Hon Hai Precision Industry said in an RNS announcement on May 12, 2026 that some of Foxconn's factories in North America had recently suffered a cyberattack, that its cybersecurity team activated its response mechanism and took measures to keep production and delivery going, and that the affected factories were returning to normal production.",
+     "sources": [
+      "SRC-a397865452"
+     ],
+     "date": "2026-05-12"
+    },
+    {
+     "id": "C2",
+     "speaker": "Nitrogen ransomware group",
+     "speaker_type": "claimant",
+     "stance": "asserts",
+     "statement": "The Nitrogen ransomware group claims to have stolen 8 TB of data, more than 11 million files, from Foxconn, including documents tied to named customers, as reported by SecurityWeek, which says Foxconn did not confirm any data theft.",
+     "sources": [
+      "SRC-d41aa00b71"
+     ],
+     "date": "2026-05-13"
+    },
+    {
+     "id": "C3",
+     "speaker": "AppleInsider",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "AppleInsider reports that Foxconn confirmed its plant in Mount Pleasant, Wisconsin was affected, and that the Wisconsin outlet TMJ4 reported a network outage there in early May that interrupted production for about a week.",
+     "sources": [
+      "SRC-85bc9713a7"
+     ],
+     "date": "2026-05-12"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "manufacturing_industrial"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260512-hon-hai-precision-industry"
+  },
+  {
    "id": "EV-20260515-thorchain",
    "title": "THORChain halts trading after about $10.7 million is taken from one of its vaults",
    "status": "published",
@@ -2038,6 +2392,145 @@
     "retail_consumer"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260527-superfortune"
+  },
+  {
+   "id": "EV-20260601-unnamed-uk-energy-sector-organization",
+   "title": "UK attributes a June attack on its energy sector to Russia's FSB Centre 16",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-unnamed-uk-energy-sector-organization",
+     "role": "victim",
+     "identification": "unnamed_source",
+     "name": "Unnamed UK energy sector organization",
+     "kind": "other",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-06-01",
+     "precision": "month",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The UK government's statement describes no method or tool.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "The UK government said on December 14, 2026 that Russia's FSB Centre 16 almost certainly carried out a cyber-attack on a target in Britain's energy sector in June, with limited impact and no threat to supply. It sanctioned the unit. The target is not named. The Kremlin called the allegations groundless.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "UK Prime Minister's Office",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The UK Prime Minister's Office said on December 14, 2026 that FSB Centre 16, part of Russia's domestic intelligence service, \"almost certainly\" carried out an offensive cyber-attack on a target in Britain's energy sector in June 2026, the first known attack of its kind by the Russian state against the UK, and that the impact was limited and never threatened the country's energy supply. The statement does not name the target.",
+     "sources": [
+      "SRC-216dccb057"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "UK Prime Minister's Office",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The UK Prime Minister's Office said it had sanctioned FSB Centre 16 under the Cyber (Sanctions) (EU Exit) Regulations 2020, that the attribution rests on a UK intelligence community assessment made with Polish allies, and that the same unit ran the December 2025 operation against Poland's energy grid, which the UK and the EU attributed in July 2026.",
+     "sources": [
+      "SRC-216dccb057"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C3",
+     "speaker": "UK Prime Minister's Office",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The UK Prime Minister's Office said that after the attack the Department for Energy Security and Net Zero, the National Cyber Security Centre and Ofgem briefed energy sector chief executives on the action needed to protect their systems.",
+     "sources": [
+      "SRC-216dccb057"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C4",
+     "speaker": "The Kremlin",
+     "speaker_type": "government",
+     "stance": "denies",
+     "statement": "The Kremlin said the UK's allegations were groundless, as reported by Al Jazeera.",
+     "sources": [
+      "SRC-f03533ea6e"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260601-unnamed-uk-energy-sector-organization"
   },
   {
    "id": "EV-20260607-syscoin-bridge",
@@ -2901,6 +3394,7 @@
      "stance": "asserts",
      "statement": "Craneware said in an RNS announcement on July 20, 2026 that it had identified unauthorized access to a subset of its data environment, that a percentage of employee data and a subset of customer and partner records were accessed and exfiltrated along with a significant volume of file names, that much of the data was non-sensitive or already public, that the incident was contained with no disruption to customer services, and that it had notified the UK Information Commissioner's Office and the US Federal Bureau of Investigation.",
      "sources": [
+      "SRC-a9a68aa179",
       "SRC-e3cfa909b9"
      ],
      "date": "2026-07-20"
@@ -3555,6 +4049,7 @@
      "stance": "asserts",
      "statement": "accesso Technology Group said in an RNS announcement on August 3, 2026 that it had identified an IT security incident involving temporary unauthorized access to a limited part of its systems, that the area accessed held internal information about the group's own business operations, that the access was contained with no downtime or major disruption to customer services, that it was communicating with customers and had notified the relevant authorities, and that the board assessed the risk of financial exposure as low.",
      "sources": [
+      "SRC-e2c83defd6",
       "SRC-b41f7d6389"
      ],
      "date": "2026-08-03"
@@ -4902,6 +5397,155 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261002-ofx-group"
+  },
+  {
+   "id": "EV-20261006-asos",
+   "title": "ASOS says customer data was accessed after an employee's credentials were obtained",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-asos",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "ASOS plc",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-10-06",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-06",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "customer notifications and marketing platforms"
+    ],
+    "data_types": [
+     "names",
+     "contact details"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. ASOS describes impersonation of a trusted contact to obtain an employee's credentials and names no tool.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C4"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "ASOS said in a regulatory announcement on October 6, 2026 that an unauthorized notification had been sent to its customers and that names and contact details may have been accessed through third-party platforms. It later said an employee's credentials were obtained by impersonation, and estimated the trading impact at about 2 to 4% of group gross merchandise value.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "ASOS",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "ASOS said in an RNS announcement on October 6, 2026 that an unauthorized notification had been sent to its customers at about 10am that day, that it was investigating unauthorized activity involving third-party platforms it uses to communicate with customers and had restricted access to them, that basic personal information including names and contact details may have been accessed, that it did not believe payment card information or account passwords were affected, and that its website and app were operating normally.",
+     "sources": [
+      "SRC-610071b979"
+     ],
+     "date": "2026-10-06"
+    },
+    {
+     "id": "C2",
+     "speaker": "ASOS",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "ASOS said in a customer update, as reported by BleepingComputer on October 8, 2026, that an unauthorized party got into an employee account by impersonating a trusted contact to obtain login credentials and used them to reach information on third-party platforms, including names, contact details and some non-personal account information.",
+     "sources": [
+      "SRC-9d4eb2dc07"
+     ],
+     "date": "2026-10-08"
+    },
+    {
+     "id": "C3",
+     "speaker": "Xuanye Group",
+     "speaker_type": "claimant",
+     "stance": "asserts",
+     "statement": "A group calling itself Xuanye Group claimed responsibility and said it had taken customer data but no payment information, as reported by BleepingComputer, which says ASOS had given no count of customers affected.",
+     "sources": [
+      "SRC-9d4eb2dc07"
+     ],
+     "date": "2026-10-08"
+    },
+    {
+     "id": "C4",
+     "speaker": "ASOS",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "ASOS said in its final results on November 5, 2026 that its investigation had concluded and found the unauthorized party accessed some basic customer data, that it paused certain marketing and customer-relationship activity for two days as a precaution, and that the resulting disruption to trading since October 6 was estimated at about 2 to 4% of group gross merchandise value.",
+     "sources": [
+      "SRC-12a5dc42c8"
+     ],
+     "date": "2026-11-05"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261006-asos"
   },
   {
    "id": "EV-20261008-omni-insurance",
@@ -10259,6 +10903,110 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261123-interac"
   },
   {
+   "id": "EV-20261123-next-plc",
+   "title": "Next reports unauthorized access to company data held by an online supplier",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "supply_chain",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-next-plc",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Next plc",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "non-personal company data"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Next names no attacker, supplier or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Next said in a regulatory announcement on November 23, 2026 that one of its third-party online suppliers had experienced a cyber incident that gave unauthorized access to certain data relating to Next, which it described as benign. It said current evidence indicated no customer personal data was compromised and that its own systems were not affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Next",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Next said in an RNS announcement on November 23, 2026 that one of its third-party online suppliers had experienced a cyber incident resulting in unauthorized access to certain data relating to Next, which it described as benign, that current evidence indicated no customer personal data had been compromised and the data could not be used for fraud against customers or the company, that its own systems had not been compromised, and that it was working with the supplier, law enforcement and regulators.",
+     "sources": [
+      "SRC-2c8bbaefcd"
+     ],
+     "date": "2026-11-23"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261123-next-plc"
+  },
+  {
    "id": "EV-20261123-us-department-of-state",
    "title": "State Department shuts down an embassy payment system after a breach",
    "status": "published",
@@ -13921,6 +14669,131 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261202-employees-retirement-system-of-texas"
+  },
+  {
+   "id": "EV-20261202-hon-hai-precision-industry",
+   "title": "Hon Hai (Foxconn) confirms a cyberattack on group systems after a data theft claim",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-hon-hai-precision-industry",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Hon Hai Precision Industry (Foxconn)",
+     "kind": "company",
+     "sector_group": "manufacturing_industrial",
+     "sector_name": "Manufacturing and industrial",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-02",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Hon Hai names no method; WhiteArmor's claim, as reported, mentions none.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Hon Hai Precision Industry, known as Foxconn, said in a regulatory announcement on December 2, 2026 that some group information systems had been subjected to a cyberattack and that a group called White Armor claimed to hold 55 GB of data. It said servers were secured and operations were normal. BleepingComputer reports a US$15 million demand.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Hon Hai Precision Industry",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Hon Hai Precision Industry said in an RNS announcement on December 2, 2026 that certain information systems of the group had been subjected to a cyberattack, that White Armor claimed on the dark web to have obtained 55 GB of sensitive data, that its team had secured the compromised servers and patched the relevant vulnerabilities, and that operations remained normal with no material impact on its finances or business.",
+     "sources": [
+      "SRC-fc4b80a693"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "Foxconn",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Foxconn told BleepingComputer that its servers were compromised, that data related to the group had appeared on the dark web, and that it had detected no malicious encryption of its systems.",
+     "sources": [
+      "SRC-478f9d8298"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C3",
+     "speaker": "WhiteArmor",
+     "speaker_type": "claimant",
+     "stance": "asserts",
+     "statement": "WhiteArmor claims, in a leak-site post of November 29, 2026 reported by BleepingComputer, to have stolen 55 GB of data in 30,120 files, including employee and recruitment records and supplier information, and demands US$15 million in Bitcoin with a threat to publish on December 19. BleepingComputer reports that Foxconn did not confirm the types or volume of data.",
+     "sources": [
+      "SRC-478f9d8298"
+     ],
+     "date": "2026-12-02"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "manufacturing_industrial"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261202-hon-hai-precision-industry"
   },
   {
    "id": "EV-20261202-principal-financial-group",

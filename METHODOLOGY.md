@@ -20,6 +20,7 @@ Lane B thresholds (any one is enough):
 - A national, state or provincial government body as victim.
 - A named victim of exploitation of a vulnerability in CISA's Known Exploited Vulnerabilities catalog.
 - A reported financial loss from theft or fraud of US$10 million or more, as stated by the victim, a regulator, a filing or a named investigator.
+- An attack on critical infrastructure that a national government formally attributes to a state or a named actor, in an official statement, a sanctions designation, an indictment or a joint advisory. The victim may be unnamed: the record then names the country and sector (entity `Unnamed <country> <sector> organization`, identification `unnamed_source`). The attributed actor is named only in a claim credited to the government that made the attribution; a denial by the accused party is a claim with stance `denies`.
 
 Lane B exists so that AI-linked activity can be compared against a baseline. Without it, trend lines measure reporting habits, not attacks.
 

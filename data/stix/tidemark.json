@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--dc54266f-4173-5aa4-898a-e6f5039fae84",
+ "id": "bundle--a4fc9531-6dc3-546f-9f1a-c6964817d0cd",
  "objects": [
   {
    "type": "identity",
@@ -231,6 +231,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--6f53361b-6812-5174-8231-a24fd4477ce7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "ASOS plc",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1198,6 +1214,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--a818cdd6-1a9c-554f-899d-8de7d81ba172",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Hon Hai Precision Industry (Foxconn)",
+   "identity_class": "organization",
+   "sectors": [
+    "manufacturing_industrial"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--6b123db0-982f-5cd8-92af-871e1df3ea38",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1710,6 +1742,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--bff0cf4a-281c-5111-a507-babaf597da99",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Next plc",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--77249729-69ee-5f63-8c6d-8636b37901c0",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2039,6 +2087,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--24ecf696-188b-55ab-a6cb-e602c8141467",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "RentGuarantor Holdings PLC",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2574,6 +2638,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--e47b78ea-6235-5136-a50c-c89cd035500d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Unnamed UK energy sector organization",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--0b5023df-a0a7-56d1-97f3-5d8c41252457",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2813,6 +2893,22 @@
    ]
   },
   {
+   "type": "identity",
+   "id": "identity--0141640f-4680-513b-8ea9-18c6b2c2aab2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Zephyr Energy plc",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
    "type": "tool",
    "id": "tool--e53a1762-696e-5fe1-9767-1d63052e2d17",
    "spec_version": "2.1",
@@ -2872,6 +2968,25 @@
     {
      "source_name": "cve",
      "external_id": "CVE-2026-142748"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--0ecd9123-9a7a-5ef3-82fb-3fb295565f23",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "CVE-2026-41940",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "cPanel (WebPros) cPanel & WHM, including DNSOnly and WP Squared. AI-assisted discovery: unknown.",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-41940"
     }
    ]
   },
@@ -3712,6 +3827,50 @@
   },
   {
    "type": "incident",
+   "id": "incident--fc6eb002-b981-541d-8387-481c709edbf9",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Zephyr Energy reports a contractor payment of about £0.7 million diverted at a US unit",
+   "description": "Zephyr Energy, an oil and gas company listed in London, said in a regulatory announcement on April 9, 2026 that one of its US subsidiaries was targeted in a cybersecurity incident in which a single payment to a contractor was diverted and about £0.7 million went to a third-party account. It said the incident was contained.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260409-zephyr-energy",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260409-zephyr-energy"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d89e068c-6b21-52ba-84a6-0e6b3a4322c5",
+   "spec_version": "2.1",
+   "created": "2026-04-09T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Zephyr Energy (asserts)",
+   "content": "Zephyr Energy said in an RNS announcement on April 9, 2026 that one of its US subsidiaries had been targeted in a cybersecurity incident involving the diversion of a single payment to a contractor, that about £0.7 million was transferred to a third-party account, that it had notified law enforcement and was working with banks to recover the funds, that a cybersecurity consultant had assessed its systems and the incident was contained, and that operations were continuing as normal.",
+   "authors": [
+    "Zephyr Energy"
+   ],
+   "object_refs": [
+    "incident--fc6eb002-b981-541d-8387-481c709edbf9"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--c68a41b9-6698-5d5a-a0ee-def21253d7cc",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -4134,6 +4293,154 @@
   },
   {
    "type": "incident",
+   "id": "incident--911eeaaf-6994-565b-8856-01326f1a07bc",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "RentGuarantor reports a hosted server breached through an exploited cPanel flaw",
+   "description": "RentGuarantor, a UK rent guarantee provider listed in London, said in a regulatory announcement on May 8, 2026 that one of its servers, hosted by a third-party provider, was compromised in a global incident it linked to an actively exploited cPanel flaw. It said the data related to customer information and advised customers to change passwords.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260508-rentguarantor",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260508-rentguarantor"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--67ac24b1-6755-57b2-b69b-a96eb58a3291",
+   "spec_version": "2.1",
+   "created": "2026-05-08T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "RentGuarantor (asserts)",
+   "content": "RentGuarantor said in an RNS announcement on May 8, 2026 that it had been subject to a global information systems security incident, which it linked to a Malwarebytes report on an actively exploited cPanel flaw, that one of its servers hosted by a third-party provider had been compromised, that it believed the compromised data related to customer information, that operations and bank accounts were unaffected, that it had closed the vulnerability and advised customers to change their passwords, and that it had reported the incident to the Information Commissioner's Office.",
+   "authors": [
+    "RentGuarantor"
+   ],
+   "object_refs": [
+    "incident--911eeaaf-6994-565b-8856-01326f1a07bc"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6cfaa769-72a0-5e04-a5cf-feb6364e0aec",
+   "spec_version": "2.1",
+   "created": "2026-05-01T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Malwarebytes (asserts)",
+   "content": "Malwarebytes reported on May 1, 2026 that CVE-2026-41940, an authentication bypass in cPanel and WHM that gives administrative access without credentials, was patched on April 28, 2026, that hosting providers had seen exploit attempts going back to late February, and that CISA had added the flaw to its Known Exploited Vulnerabilities catalog.",
+   "authors": [
+    "Malwarebytes"
+   ],
+   "object_refs": [
+    "incident--911eeaaf-6994-565b-8856-01326f1a07bc"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--71dda75b-78b6-5748-affc-efa8c6d9689a",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Hon Hai (Foxconn) confirms a cyberattack on some North American factories",
+   "description": "Hon Hai Precision Industry, known as Foxconn, said in a regulatory announcement on May 12, 2026 that some of its North American factories had suffered a cyberattack and were returning to normal production. The Nitrogen ransomware group claims to have stolen 8 TB of data; SecurityWeek reports Foxconn did not confirm any theft.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260512-hon-hai-precision-industry",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260512-hon-hai-precision-industry"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage",
+    "extortion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--397b35e8-b8df-5c6e-94ce-764a555ffa5d",
+   "spec_version": "2.1",
+   "created": "2026-05-12T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hon Hai Precision Industry (asserts)",
+   "content": "Hon Hai Precision Industry said in an RNS announcement on May 12, 2026 that some of Foxconn's factories in North America had recently suffered a cyberattack, that its cybersecurity team activated its response mechanism and took measures to keep production and delivery going, and that the affected factories were returning to normal production.",
+   "authors": [
+    "Hon Hai Precision Industry"
+   ],
+   "object_refs": [
+    "incident--71dda75b-78b6-5748-affc-efa8c6d9689a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--09900026-b9b5-5591-90ea-9d01a57b0909",
+   "spec_version": "2.1",
+   "created": "2026-05-13T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nitrogen ransomware group (asserts)",
+   "content": "The Nitrogen ransomware group claims to have stolen 8 TB of data, more than 11 million files, from Foxconn, including documents tied to named customers, as reported by SecurityWeek, which says Foxconn did not confirm any data theft.",
+   "authors": [
+    "Nitrogen ransomware group"
+   ],
+   "object_refs": [
+    "incident--71dda75b-78b6-5748-affc-efa8c6d9689a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--27c46165-8a5a-5b60-b1af-6fada0d4ba90",
+   "spec_version": "2.1",
+   "created": "2026-05-12T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "AppleInsider (asserts)",
+   "content": "AppleInsider reports that Foxconn confirmed its plant in Mount Pleasant, Wisconsin was affected, and that the Wisconsin outlet TMJ4 reported a network outage there in early May that interrupted production for about a week.",
+   "authors": [
+    "AppleInsider"
+   ],
+   "object_refs": [
+    "incident--71dda75b-78b6-5748-affc-efa8c6d9689a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--c8cbcca7-7a55-5c58-a38b-708d4941124f",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -4440,6 +4747,107 @@
    ],
    "object_refs": [
     "incident--77cb6dfe-bfbd-5a9d-addc-a2a8e5ea7d39"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--e38b6a7d-fdb5-5197-85de-dacadfd6accb",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "UK attributes a June attack on its energy sector to Russia's FSB Centre 16",
+   "description": "The UK government said on December 14, 2026 that Russia's FSB Centre 16 almost certainly carried out a cyber-attack on a target in Britain's energy sector in June, with limited impact and no threat to supply. It sanctioned the unit. The target is not named. The Kremlin called the allegations groundless.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260601-unnamed-uk-energy-sector-organization",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260601-unnamed-uk-energy-sector-organization"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d02488ed-c0b4-54e9-b5c2-0d021786b191",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "UK Prime Minister's Office (asserts)",
+   "content": "The UK Prime Minister's Office said on December 14, 2026 that FSB Centre 16, part of Russia's domestic intelligence service, \"almost certainly\" carried out an offensive cyber-attack on a target in Britain's energy sector in June 2026, the first known attack of its kind by the Russian state against the UK, and that the impact was limited and never threatened the country's energy supply. The statement does not name the target.",
+   "authors": [
+    "UK Prime Minister's Office"
+   ],
+   "object_refs": [
+    "incident--e38b6a7d-fdb5-5197-85de-dacadfd6accb"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--09fe0864-c2cc-5292-897f-4d8f29d6f159",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "UK Prime Minister's Office (asserts)",
+   "content": "The UK Prime Minister's Office said it had sanctioned FSB Centre 16 under the Cyber (Sanctions) (EU Exit) Regulations 2020, that the attribution rests on a UK intelligence community assessment made with Polish allies, and that the same unit ran the December 2025 operation against Poland's energy grid, which the UK and the EU attributed in July 2026.",
+   "authors": [
+    "UK Prime Minister's Office"
+   ],
+   "object_refs": [
+    "incident--e38b6a7d-fdb5-5197-85de-dacadfd6accb"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d27e47be-9f41-56d4-a161-816eb151736a",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "UK Prime Minister's Office (asserts)",
+   "content": "The UK Prime Minister's Office said that after the attack the Department for Energy Security and Net Zero, the National Cyber Security Centre and Ofgem briefed energy sector chief executives on the action needed to protect their systems.",
+   "authors": [
+    "UK Prime Minister's Office"
+   ],
+   "object_refs": [
+    "incident--e38b6a7d-fdb5-5197-85de-dacadfd6accb"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9418ec44-98cb-592f-91d1-f775906b66d0",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Kremlin (denies)",
+   "content": "The Kremlin said the UK's allegations were groundless, as reported by Al Jazeera.",
+   "authors": [
+    "The Kremlin"
+   ],
+   "object_refs": [
+    "incident--e38b6a7d-fdb5-5197-85de-dacadfd6accb"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -6130,6 +6538,108 @@
    ],
    "object_refs": [
     "incident--498160c7-ea62-5d1c-a2de-31ffac109eeb"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--6b9ce8b9-3abb-5e7f-821d-b4f0ce141793",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "ASOS says customer data was accessed after an employee's credentials were obtained",
+   "description": "ASOS said in a regulatory announcement on October 6, 2026 that an unauthorized notification had been sent to its customers and that names and contact details may have been accessed through third-party platforms. It later said an employee's credentials were obtained by impersonation, and estimated the trading impact at about 2 to 4% of group gross merchandise value.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261006-asos",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261006-asos"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--87d1add6-9be9-5363-a6be-20833e183120",
+   "spec_version": "2.1",
+   "created": "2026-10-06T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "ASOS (asserts)",
+   "content": "ASOS said in an RNS announcement on October 6, 2026 that an unauthorized notification had been sent to its customers at about 10am that day, that it was investigating unauthorized activity involving third-party platforms it uses to communicate with customers and had restricted access to them, that basic personal information including names and contact details may have been accessed, that it did not believe payment card information or account passwords were affected, and that its website and app were operating normally.",
+   "authors": [
+    "ASOS"
+   ],
+   "object_refs": [
+    "incident--6b9ce8b9-3abb-5e7f-821d-b4f0ce141793"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--42dd6e9b-50ae-5b73-84ea-29251ecd41eb",
+   "spec_version": "2.1",
+   "created": "2026-10-08T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "ASOS (asserts)",
+   "content": "ASOS said in a customer update, as reported by BleepingComputer on October 8, 2026, that an unauthorized party got into an employee account by impersonating a trusted contact to obtain login credentials and used them to reach information on third-party platforms, including names, contact details and some non-personal account information.",
+   "authors": [
+    "ASOS"
+   ],
+   "object_refs": [
+    "incident--6b9ce8b9-3abb-5e7f-821d-b4f0ce141793"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8382b987-4bb0-5b9c-9973-c5562a2bc85a",
+   "spec_version": "2.1",
+   "created": "2026-10-08T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Xuanye Group (asserts)",
+   "content": "A group calling itself Xuanye Group claimed responsibility and said it had taken customer data but no payment information, as reported by BleepingComputer, which says ASOS had given no count of customers affected.",
+   "authors": [
+    "Xuanye Group"
+   ],
+   "object_refs": [
+    "incident--6b9ce8b9-3abb-5e7f-821d-b4f0ce141793"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4512437c-a565-5bc2-a5b0-d1124766ab9e",
+   "spec_version": "2.1",
+   "created": "2026-11-05T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "ASOS (asserts)",
+   "content": "ASOS said in its final results on November 5, 2026 that its investigation had concluded and found the unauthorized party accessed some basic customer data, that it paused certain marketing and customer-relationship activity for two days as a precaution, and that the resulting disruption to trading since October 6 was estimated at about 2 to 4% of group gross merchandise value.",
+   "authors": [
+    "ASOS"
+   ],
+   "object_refs": [
+    "incident--6b9ce8b9-3abb-5e7f-821d-b4f0ce141793"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9408,6 +9918,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--97a63b49-9bd9-5d42-80ad-8e735b5fc4ac",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Next reports unauthorized access to company data held by an online supplier",
+   "description": "Next said in a regulatory announcement on November 23, 2026 that one of its third-party online suppliers had experienced a cyber incident that gave unauthorized access to certain data relating to Next, which it described as benign. It said current evidence indicated no customer personal data was compromised and that its own systems were not affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261123-next-plc",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261123-next-plc"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "supply_chain",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cb38a45e-d33c-528f-8b1d-6a6c34328c68",
+   "spec_version": "2.1",
+   "created": "2026-11-23T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Next (asserts)",
+   "content": "Next said in an RNS announcement on November 23, 2026 that one of its third-party online suppliers had experienced a cyber incident resulting in unauthorized access to certain data relating to Next, which it described as benign, that current evidence indicated no customer personal data had been compromised and the data could not be used for fraud against customers or the company, that its own systems had not been compromised, and that it was working with the supplier, law enforcement and regulators.",
+   "authors": [
+    "Next"
+   ],
+   "object_refs": [
+    "incident--97a63b49-9bd9-5d42-80ad-8e735b5fc4ac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--053bd54a-7916-5821-8b20-398038eb4a3d",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -11630,6 +12185,90 @@
    ],
    "object_refs": [
     "incident--e5debb15-aa5b-5de5-bc02-c146f26c108b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--ca9f5ef0-0468-5ee0-8861-23b202621185",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Hon Hai (Foxconn) confirms a cyberattack on group systems after a data theft claim",
+   "description": "Hon Hai Precision Industry, known as Foxconn, said in a regulatory announcement on December 2, 2026 that some group information systems had been subjected to a cyberattack and that a group called White Armor claimed to hold 55 GB of data. It said servers were secured and operations were normal. BleepingComputer reports a US$15 million demand.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261202-hon-hai-precision-industry",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261202-hon-hai-precision-industry"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5a2635c9-9b4b-5d2f-9bd1-0d9c53097996",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hon Hai Precision Industry (asserts)",
+   "content": "Hon Hai Precision Industry said in an RNS announcement on December 2, 2026 that certain information systems of the group had been subjected to a cyberattack, that White Armor claimed on the dark web to have obtained 55 GB of sensitive data, that its team had secured the compromised servers and patched the relevant vulnerabilities, and that operations remained normal with no material impact on its finances or business.",
+   "authors": [
+    "Hon Hai Precision Industry"
+   ],
+   "object_refs": [
+    "incident--ca9f5ef0-0468-5ee0-8861-23b202621185"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3c9127be-43af-50ad-8366-d8aa58f1fbda",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Foxconn (asserts)",
+   "content": "Foxconn told BleepingComputer that its servers were compromised, that data related to the group had appeared on the dark web, and that it had detected no malicious encryption of its systems.",
+   "authors": [
+    "Foxconn"
+   ],
+   "object_refs": [
+    "incident--ca9f5ef0-0468-5ee0-8861-23b202621185"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0c054d01-eae2-5395-bcda-fa9a0d06e015",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "WhiteArmor (asserts)",
+   "content": "WhiteArmor claims, in a leak-site post of November 29, 2026 reported by BleepingComputer, to have stolen 55 GB of data in 30,120 files, including employee and recruitment records and supplier information, and demands US$15 million in Bitcoin with a threat to publish on December 19. BleepingComputer reports that Foxconn did not confirm the types or volume of data.",
+   "authors": [
+    "WhiteArmor"
+   ],
+   "object_refs": [
+    "incident--ca9f5ef0-0468-5ee0-8861-23b202621185"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17959,6 +18598,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--e43718d8-7da5-5f01-b6c4-48adf2d7c646",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--fc6eb002-b981-541d-8387-481c709edbf9",
+   "target_ref": "identity--0141640f-4680-513b-8ea9-18c6b2c2aab2",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--62a38c2b-bb36-5988-ac64-e8eb57d9fb45",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -18043,6 +18696,48 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--184e5985-5bbd-5307-b278-0c0723d752f2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--911eeaaf-6994-565b-8856-01326f1a07bc",
+   "target_ref": "identity--24ecf696-188b-55ab-a6cb-e602c8141467",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--986eb24a-13fe-5e00-9ec3-e6636942a7b1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--911eeaaf-6994-565b-8856-01326f1a07bc",
+   "target_ref": "vulnerability--0ecd9123-9a7a-5ef3-82fb-3fb295565f23",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--53deb556-38e5-5a61-aeac-9238c7228a75",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--71dda75b-78b6-5748-affc-efa8c6d9689a",
+   "target_ref": "identity--a818cdd6-1a9c-554f-899d-8de7d81ba172",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--19126301-e362-51b5-a52d-636b4de0f28b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -18093,6 +18788,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--77cb6dfe-bfbd-5a9d-addc-a2a8e5ea7d39",
    "target_ref": "identity--fe2fa784-35da-5222-a160-6264f4086e35",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--81abe4e4-8ae5-5f6f-bdc5-a2446d007ca0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--e38b6a7d-fdb5-5197-85de-dacadfd6accb",
+   "target_ref": "identity--e47b78ea-6235-5136-a50c-c89cd035500d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -18457,6 +19166,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--498160c7-ea62-5d1c-a2de-31ffac109eeb",
    "target_ref": "identity--8598a74d-d5a9-507d-8ecf-f1c94cce5478",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--5cb11095-5fe9-574c-b033-684fe1db1510",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--6b9ce8b9-3abb-5e7f-821d-b4f0ce141793",
+   "target_ref": "identity--6f53361b-6812-5174-8231-a24fd4477ce7",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -19135,6 +19858,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--a84ddaad-5013-5788-8836-047eb04c0455",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--97a63b49-9bd9-5d42-80ad-8e735b5fc4ac",
+   "target_ref": "identity--bff0cf4a-281c-5111-a507-babaf597da99",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--2c1b749e-dd48-523b-add2-9e2ad6ce9d8f",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -19563,6 +20300,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--e5debb15-aa5b-5de5-bc02-c146f26c108b",
    "target_ref": "identity--9c22f892-a13b-5845-b2fd-33187e0ef083",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--92da039f-692d-5f23-aba5-e71b908457b4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ca9f5ef0-0468-5ee0-8861-23b202621185",
+   "target_ref": "identity--a818cdd6-1a9c-554f-899d-8de7d81ba172",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

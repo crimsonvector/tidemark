@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T17:48:32Z",
+  "generated": "2026-12-21T18:09:01Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 172,
+   "events": 179,
    "campaigns": 13,
-   "entities": 175,
+   "entities": 181,
    "tools": 3,
-   "vulnerabilities": 6,
+   "vulnerabilities": 7,
    "observed": 3,
-   "sources": 410
+   "sources": 426
   }
  },
  "sources": [
@@ -358,6 +358,19 @@
    "via": null
   },
   {
+   "id": "SRC-12a5dc42c8",
+   "url": "https://data.fca.org.uk/artefacts/NSM/RNS/768cf9fe-d04e-4044-9d85-cbbaf735c4d1.html",
+   "title": "Final results for the 52 weeks to 30 August 2026",
+   "publisher": "ASOS plc (RNS announcement)",
+   "author": null,
+   "published": "2026-11-05",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-13067933f5",
    "url": "https://altcoinbuzz.io/chainflip-xmr1-and-fluidkey-hit-in-a-week-of-crypto-exploits",
    "title": "Chainflip, XMR1 and Fluidkey hit in a week of crypto exploits",
@@ -605,6 +618,19 @@
    "via": null
   },
   {
+   "id": "SRC-216dccb057",
+   "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+   "title": "UK sanctions Russian spies behind cyber-attack on Britain",
+   "publisher": "UK Prime Minister's Office",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-21da05f47d",
    "url": "https://meduza.io/en/news/2026/12/17/poland-s-largest-energy-company-hit-by-major-cyberattack-from-the-east-forcing-closure-of-all-its-gas-stations-in-lithuania",
    "title": "Poland's largest energy company hit by major cyberattack 'from the east,' forcing closure of all its gas stations in Lithuania",
@@ -627,6 +653,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2252d764e7",
+   "url": "https://www.malwarebytes.com/blog/news/2026/05/actively-exploited-cpanel-bug-exposes-millions-of-websites-to-takeover",
+   "title": "Actively exploited cPanel bug exposes millions of websites to takeover",
+   "publisher": "Malwarebytes",
+   "author": "Pieter Arntz",
+   "published": "2026-05-01",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -926,6 +965,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2c8bbaefcd",
+   "url": "https://data.fca.org.uk/artefacts/NSM/RNS/1afd11fd-7de0-4627-9d55-9b67f54d5e43.html",
+   "title": "Third-Party Data Incident",
+   "publisher": "Next plc (RNS announcement)",
+   "author": null,
+   "published": "2026-11-23",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -1684,6 +1736,32 @@
    "via": null
   },
   {
+   "id": "SRC-478f9d8298",
+   "url": "https://bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million",
+   "title": "Foxconn confirms security breach after hackers demand $15 million",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-12-02",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-47e049387d",
+   "url": "https://data.fca.org.uk/artefacts/NSM/RNS/7a1bddd4-4ebc-40c3-9d32-841ebf646163.html",
+   "title": "Cybersecurity incident",
+   "publisher": "Zephyr Energy plc (RNS announcement)",
+   "author": null,
+   "published": "2026-04-09",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-48200f6b75",
    "url": "https://meduza.io/news/2026/11/06/hakery-unichtozhili-vsyu-oblachnuyu-infrastrukturu-provaydera-beget",
    "title": "Хакеры уничтожили всю облачную инфраструктуру провайдера Beget",
@@ -2223,6 +2301,19 @@
    "publisher": "BSP Financial Group (ASX and PNGX announcement)",
    "author": null,
    "published": "2026-06-18",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-610071b979",
+   "url": "https://data.fca.org.uk/artefacts/NSM/RNS/c42b67da-bd66-41aa-ad32-13bcaf5c943f.html",
+   "title": "Update regarding cyber incident",
+   "publisher": "ASOS plc (RNS announcement)",
+   "author": null,
+   "published": "2026-10-06",
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
@@ -3049,6 +3140,19 @@
    "via": null
   },
   {
+   "id": "SRC-85bc9713a7",
+   "url": "https://appleinsider.com/articles/26/05/12/hackers-attack-foxconn-again-apple-doesnt-appear-to-be-at-risk",
+   "title": "Hackers attack Foxconn again, Apple doesn't appear to be at risk",
+   "publisher": "AppleInsider",
+   "author": "Marko Zivkovic",
+   "published": "2026-05-12",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-8607611418",
    "url": "https://www.onamae.com/news/article/11584",
    "title": "【重要】[お名前.com デスクトップクラウド]第三者による不正アクセスに関するお詫びとお知らせ(2026年10月21日 4:00時点)",
@@ -3543,6 +3647,19 @@
    "via": null
   },
   {
+   "id": "SRC-9d4eb2dc07",
+   "url": "https://www.bleepingcomputer.com/news/security/asos-links-data-breach-to-social-engineering-attack-credential-theft/amp/",
+   "title": "ASOS links data breach to social engineering attack, credential theft",
+   "publisher": "BleepingComputer",
+   "author": "Bill Toulas",
+   "published": "2026-10-08",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-9d995ed0ed",
    "url": "https://bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox",
    "title": "Runaway AI hacking agent behind WorkOS breach after escaping sandbox",
@@ -3667,6 +3784,19 @@
    "author": null,
    "published": "2026-04-17",
    "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a397865452",
+   "url": "https://data.fca.org.uk/artefacts/NSM/RNS/4065031a-73d1-4254-9602-0d98dc8fd6d3.html",
+   "title": "Cyberattack on Certain North American Operations",
+   "publisher": "Hon Hai Precision Industry (RNS announcement)",
+   "author": null,
+   "published": "2026-05-12",
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,
@@ -3799,6 +3929,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a9a68aa179",
+   "url": "https://data.fca.org.uk/artefacts/NSM/RNS/841c31c2-3fc1-4e71-bfec-e4d327d9b1b9.html",
+   "title": "Notice of Cyber Security Incident",
+   "publisher": "Craneware plc (RNS announcement)",
+   "author": null,
+   "published": "2026-07-20",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -4453,6 +4596,19 @@
    "via": null
   },
   {
+   "id": "SRC-cb95e97881",
+   "url": "https://data.fca.org.uk/artefacts/NSM/RNS/985be60a-0456-4f38-975a-2af9bf2da2af.html",
+   "title": "Notification of Data Security Incident",
+   "publisher": "RentGuarantor Holdings PLC (RNS announcement)",
+   "author": null,
+   "published": "2026-05-08",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-cdf217170c",
    "url": "https://www.democrata.es/en/economy/cyberattack-on-spanish-banking-a-leak-at-redsys-compromises-data-from-up-to-three-million-bank-cards/",
    "title": "Cyberattack on Spanish banking: a leak at Redsys compromises data from up to three million bank cards",
@@ -4563,6 +4719,19 @@
    "publisher": "crypto.news",
    "author": "Andrew Folkler",
    "published": "2026-09-04",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-d41aa00b71",
+   "url": "https://www.securityweek.com/foxconn-confirms-north-american-factories-hit-by-cyberattack/amp/",
+   "title": "Foxconn Confirms North American Factories Hit by Cyberattack",
+   "publisher": "SecurityWeek",
+   "author": "Eduard Kovacs",
+   "published": "2026-05-13",
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
@@ -4800,6 +4969,19 @@
    "tier": "A",
    "language": "ja",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e2c83defd6",
+   "url": "https://data.fca.org.uk/artefacts/NSM/RNS/52063fd8-2352-4286-903e-395aea7272ab.html",
+   "title": "Notice of IT Security Incident",
+   "publisher": "accesso Technology Group plc (RNS announcement)",
+   "author": null,
+   "published": "2026-08-03",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -5116,6 +5298,19 @@
    "via": null
   },
   {
+   "id": "SRC-f03533ea6e",
+   "url": "https://aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector",
+   "title": "UK accuses Russia of cyberattack on energy sector this summer",
+   "publisher": "Al Jazeera",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-f0758c2493",
    "url": "https://birminghamfreepress.com/2026/12/07/retirement-systems-of-alabama-stops-cyberattack-restores-member-website/",
    "title": "Retirement Systems of Alabama Stops Cyberattack, Restores Member Website",
@@ -5268,6 +5463,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-fc4b80a693",
+   "url": "https://data.fca.org.uk/artefacts/NSM/RNS/8ed86e96-a89f-4b34-964d-752804637d58.html",
+   "title": "Statement on Cyberattack on Certain Group Systems",
+   "publisher": "Hon Hai Precision Industry (RNS announcement)",
+   "author": null,
+   "published": "2026-12-02",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
