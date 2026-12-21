@@ -2,6 +2,13 @@
 
 ## 2026-12-21
 
+- Added: EV-20260720-craneware, Craneware reports theft of employee, customer and partner data from its systems
+- Added: EV-20260803-accesso, accesso Technology reports temporary unauthorized access to part of its systems
+- Added: EV-20260825-manchester-airports-group, Manchester Airports Group says data of about 8.7 million customers was accessed
+- Added: EV-20261209-uk-atomic-energy-authority, UK Atomic Energy Authority closes some Microsoft services after a cyber incident
+
+## 2026-12-21
+
 - Added: EV-20260427-generation-life, Generation Life reports unauthorized access to part of its network through a supplier
 - Added: EV-20260430-sundoctors, SunDoctors notifies about 280,000 people after a breach at an external IT provider
 - Added: EV-20260505-als-limited, ALS reports unauthorized access to IT systems that disrupted parts of its operations

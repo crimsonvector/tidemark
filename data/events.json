@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T17:40:05Z",
+  "generated": "2026-12-21T17:48:35Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 168,
+   "events": 172,
    "campaigns": 13,
-   "entities": 171,
+   "entities": 175,
    "tools": 3,
    "vulnerabilities": 6,
    "observed": 3,
-   "sources": 403
+   "sources": 410
   }
  },
  "events": [
@@ -2809,6 +2809,112 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260715-ostium"
   },
   {
+   "id": "EV-20260720-craneware",
+   "title": "Craneware reports theft of employee, customer and partner data from its systems",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-craneware",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Craneware plc",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-07-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "employee data",
+     "customer and partner records",
+     "file names"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Craneware names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Craneware, a healthcare software company listed in London, said in a regulatory announcement on July 20, 2026 that an intruder accessed a subset of its data environment and took some employee data, a subset of customer and partner records and a significant volume of file names. It said the incident was contained and customer services were not disrupted.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Craneware",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Craneware said in an RNS announcement on July 20, 2026 that it had identified unauthorized access to a subset of its data environment, that a percentage of employee data and a subset of customer and partner records were accessed and exfiltrated along with a significant volume of file names, that much of the data was non-sensitive or already public, that the incident was contained with no disruption to customer services, and that it had notified the UK Information Commissioner's Office and the US Federal Bureau of Investigation.",
+     "sources": [
+      "SRC-e3cfa909b9"
+     ],
+     "date": "2026-07-20"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260720-craneware"
+  },
+  {
    "id": "EV-20260720-wanchain",
    "title": "Wanchain's Cardano to BNB Chain bridge drained of 515 million NIGHT tokens",
    "status": "published",
@@ -3360,6 +3466,109 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260730-coinkite-coldcard"
   },
   {
+   "id": "EV-20260803-accesso",
+   "title": "accesso Technology reports temporary unauthorized access to part of its systems",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-accesso-technology-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "accesso Technology Group plc",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-08-03",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "internal business information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. accesso names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "accesso Technology Group, a ticketing and leisure software company listed in London, said in a regulatory announcement on August 3, 2026 that it had identified temporary unauthorized access to a limited part of its systems holding internal business information. It said the access was contained, with no downtime, and that it had notified the authorities and customers.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "accesso Technology Group",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "accesso Technology Group said in an RNS announcement on August 3, 2026 that it had identified an IT security incident involving temporary unauthorized access to a limited part of its systems, that the area accessed held internal information about the group's own business operations, that the access was contained with no downtime or major disruption to customer services, that it was communicating with customers and had notified the relevant authorities, and that the board assessed the risk of financial exposure as low.",
+     "sources": [
+      "SRC-b41f7d6389"
+     ],
+     "date": "2026-08-03"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260803-accesso"
+  },
+  {
    "id": "EV-20260813-nick-scali",
    "title": "Nick Scali takes systems offline while it investigates a security incident",
    "status": "published",
@@ -3463,6 +3672,149 @@
     "retail_consumer"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260813-nick-scali"
+  },
+  {
+   "id": "EV-20260825-manchester-airports-group",
+   "title": "Manchester Airports Group says data of about 8.7 million customers was accessed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-manchester-airports-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Manchester Airports Group",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-08-25",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-08-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 8700000,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "email addresses",
+     "phone numbers",
+     "vehicle registrations",
+     "postcodes"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The group names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Manchester Airports Group, which runs Manchester, London Stansted and East Midlands airports, confirmed on August 27, 2026 that an unauthorized party obtained customer data from car park, lounge and Fast Track bookings and airport Wi-Fi sign-ups. ITPro reports about 8.7 million customers were affected. LBC reports a ransom was demanded and not paid.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Manchester Airports Group",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Manchester Airports Group confirmed on August 27, 2026 a cyber security incident in which customer data from car park, lounge and Fast Track bookings and on-site Wi-Fi at Manchester, London Stansted and East Midlands airports was obtained, including email addresses, phone numbers, vehicle registrations and postcodes but no banking or payment details, affecting about 8.7 million customers, and said airport operations were unaffected, as reported by ITPro.",
+     "sources": [
+      "SRC-404c80e7eb"
+     ],
+     "date": "2026-08-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "Computing",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Computing reports that the group was alerted to the incident on a Tuesday, that the attack is understood to have taken place several days earlier, and that the group said it immediately contained the risk and informed the relevant authorities.",
+     "sources": [
+      "SRC-0661790c02"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "LBC",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "LBC reports that the attackers demanded a ransom from Manchester Airports Group, which was not paid, and that the group says passenger safety was not compromised.",
+     "sources": [
+      "SRC-2756980a33"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260825-manchester-airports-group"
   },
   {
    "id": "EV-20260830-tectonic",
@@ -13993,6 +14345,17 @@
       "SRC-72a744c984"
      ],
      "date": "2026-12-11"
+    },
+    {
+     "id": "C5",
+     "speaker": "Computing",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Computing reports that about 100 Virgin Atlantic customers were also affected through APEXX, with no payment information compromised, and that Sophos suggested a run of UK retail incidents in the same week may stem from a shared supplier.",
+     "sources": [
+      "SRC-063a3e019d"
+     ],
+     "date": "2026-12-21"
     }
    ],
    "first_seen": "2026-12-21",
@@ -16723,6 +17086,154 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261209-queensland-department-of-justice"
+  },
+  {
+   "id": "EV-20261209-uk-atomic-energy-authority",
+   "title": "UK Atomic Energy Authority closes some Microsoft services after a cyber incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-uk-atomic-energy-authority",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "UK Atomic Energy Authority",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-09",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Microsoft email and Teams for staff"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The authority names no attacker or method, and no source links the incident to an AI-discovered flaw.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "The UK Atomic Energy Authority, the government's fusion research agency, said on December 10, 2026 that it had closed some Microsoft services as a precaution after a cyber security incident and that its sites remained safe. On December 12 it said the incident was contained and a phased recovery was under way. Computing reports staff lost email and Teams.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "UK Atomic Energy Authority",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "A UK Atomic Energy Authority spokesperson said on December 10, 2026 that, following a cyber security incident, the authority had closed some of its Microsoft services as a precautionary measure, that all operational sites and activity remained safe and secure, and that it was working with the National Cyber Security Centre and external experts, as reported by Help Net Security.",
+     "sources": [
+      "SRC-e34b5d44f3"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C2",
+     "speaker": "UK Atomic Energy Authority",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The UK Atomic Energy Authority said on December 12, 2026 that the incident was contained and that recovery was under way in a phased return to normal operations, as reported by Help Net Security and Computing.",
+     "sources": [
+      "SRC-e34b5d44f3",
+      "SRC-063a3e019d"
+     ],
+     "date": "2026-12-12"
+    },
+    {
+     "id": "C3",
+     "speaker": "Computing",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Computing reports that the authority detected suspicious activity on Wednesday, December 9, and that staff could not use Microsoft email or Teams while access was restricted.",
+     "sources": [
+      "SRC-063a3e019d"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C4",
+     "speaker": "Help Net Security",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Help Net Security reports that the National Cyber Security Centre urged UK organizations to act on the actively exploited flaw CVE-2026-142748 a day before the authority confirmed its incident, and that the authority has not said whether the two are connected.",
+     "sources": [
+      "SRC-e34b5d44f3"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261209-uk-atomic-energy-authority"
   },
   {
    "id": "EV-20261210-australia-attorney-generals-department",

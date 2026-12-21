@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--5dad176c-9095-50f7-986b-cc703ee08a1a",
+ "id": "bundle--dc54266f-4173-5aa4-898a-e6f5039fae84",
  "objects": [
   {
    "type": "identity",
@@ -55,6 +55,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--ae178990-ddca-5e22-a3f6-6083e2d988a1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "accesso Technology Group plc",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -660,6 +676,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "ConnectWise",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--12392643-51f3-5934-a6cd-e40deff31f87",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Craneware plc",
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
@@ -1511,6 +1543,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--328f49de-bbe3-5cd7-9742-3bd07fd8645e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Manchester Airports Group",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2455,6 +2503,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--4eda22d9-f996-52dd-969a-4443324ae680",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "UK Atomic Energy Authority",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -4860,6 +4924,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--2efc4356-3b3d-5e74-adff-622d3c92afd5",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Craneware reports theft of employee, customer and partner data from its systems",
+   "description": "Craneware, a healthcare software company listed in London, said in a regulatory announcement on July 20, 2026 that an intruder accessed a subset of its data environment and took some employee data, a subset of customer and partner records and a significant volume of file names. It said the incident was contained and customer services were not disrupted.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260720-craneware",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260720-craneware"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--879266a0-9386-5f1a-96d8-6a74c4fc0e89",
+   "spec_version": "2.1",
+   "created": "2026-07-20T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Craneware (asserts)",
+   "content": "Craneware said in an RNS announcement on July 20, 2026 that it had identified unauthorized access to a subset of its data environment, that a percentage of employee data and a subset of customer and partner records were accessed and exfiltrated along with a significant volume of file names, that much of the data was non-sensitive or already public, that the incident was contained with no disruption to customer services, and that it had notified the UK Information Commissioner's Office and the US Federal Bureau of Investigation.",
+   "authors": [
+    "Craneware"
+   ],
+   "object_refs": [
+    "incident--2efc4356-3b3d-5e74-adff-622d3c92afd5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--063884f7-32bb-5664-a680-e1b8ac0b9cc3",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -5210,6 +5319,50 @@
   },
   {
    "type": "incident",
+   "id": "incident--dc182d78-fb0e-50de-9370-60c48b2a81b0",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "accesso Technology reports temporary unauthorized access to part of its systems",
+   "description": "accesso Technology Group, a ticketing and leisure software company listed in London, said in a regulatory announcement on August 3, 2026 that it had identified temporary unauthorized access to a limited part of its systems holding internal business information. It said the access was contained, with no downtime, and that it had notified the authorities and customers.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260803-accesso",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260803-accesso"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d26d39df-2dc2-5676-926a-dd5602b9f636",
+   "spec_version": "2.1",
+   "created": "2026-08-03T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "accesso Technology Group (asserts)",
+   "content": "accesso Technology Group said in an RNS announcement on August 3, 2026 that it had identified an IT security incident involving temporary unauthorized access to a limited part of its systems, that the area accessed held internal information about the group's own business operations, that the access was contained with no downtime or major disruption to customer services, that it was communicating with customers and had notified the relevant authorities, and that the board assessed the risk of financial exposure as low.",
+   "authors": [
+    "accesso Technology Group"
+   ],
+   "object_refs": [
+    "incident--dc182d78-fb0e-50de-9370-60c48b2a81b0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--69b0e94d-49ae-5602-8983-3a08daadc113",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -5248,6 +5401,90 @@
    ],
    "object_refs": [
     "incident--69b0e94d-49ae-5602-8983-3a08daadc113"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--25be107e-bd9c-5474-8a8e-d32ba2215622",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Manchester Airports Group says data of about 8.7 million customers was accessed",
+   "description": "Manchester Airports Group, which runs Manchester, London Stansted and East Midlands airports, confirmed on August 27, 2026 that an unauthorized party obtained customer data from car park, lounge and Fast Track bookings and airport Wi-Fi sign-ups. ITPro reports about 8.7 million customers were affected. LBC reports a ransom was demanded and not paid.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260825-manchester-airports-group",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260825-manchester-airports-group"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9520b92c-7ee7-5bc8-9384-68f1b37b87ae",
+   "spec_version": "2.1",
+   "created": "2026-08-27T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Manchester Airports Group (asserts)",
+   "content": "Manchester Airports Group confirmed on August 27, 2026 a cyber security incident in which customer data from car park, lounge and Fast Track bookings and on-site Wi-Fi at Manchester, London Stansted and East Midlands airports was obtained, including email addresses, phone numbers, vehicle registrations and postcodes but no banking or payment details, affecting about 8.7 million customers, and said airport operations were unaffected, as reported by ITPro.",
+   "authors": [
+    "Manchester Airports Group"
+   ],
+   "object_refs": [
+    "incident--25be107e-bd9c-5474-8a8e-d32ba2215622"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4abb47d6-5ddc-5c15-a5c0-61de3b2dcc03",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Computing (asserts)",
+   "content": "Computing reports that the group was alerted to the incident on a Tuesday, that the attack is understood to have taken place several days earlier, and that the group said it immediately contained the risk and informed the relevant authorities.",
+   "authors": [
+    "Computing"
+   ],
+   "object_refs": [
+    "incident--25be107e-bd9c-5474-8a8e-d32ba2215622"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a20c2965-fcc3-5e63-8d6d-8201e352f734",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "LBC (asserts)",
+   "content": "LBC reports that the attackers demanded a ransom from Manchester Airports Group, which was not paid, and that the group says passenger safety was not compromised.",
+   "authors": [
+    "LBC"
+   ],
+   "object_refs": [
+    "incident--25be107e-bd9c-5474-8a8e-d32ba2215622"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -11648,6 +11885,25 @@
    ]
   },
   {
+   "type": "note",
+   "id": "note--8e3723ee-c29b-5485-a46c-0cd704e99b2b",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Computing (asserts)",
+   "content": "Computing reports that about 100 Virgin Atlantic customers were also affected through APEXX, with no payment information compromised, and that Sophos suggested a run of UK retail incidents in the same week may stem from a shared supplier.",
+   "authors": [
+    "Computing"
+   ],
+   "object_refs": [
+    "incident--d3788808-8f09-56af-a971-6528acc61e49"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
    "type": "incident",
    "id": "incident--f22e5ea2-a31b-5fdc-8c2b-4bf0f8b3c329",
    "spec_version": "2.1",
@@ -13252,6 +13508,108 @@
    ],
    "object_refs": [
     "incident--500ee2e6-f95f-5b17-8914-38e9c1e7d30d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--b8a1ef87-04f9-5862-a42f-2204017d4346",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "UK Atomic Energy Authority closes some Microsoft services after a cyber incident",
+   "description": "The UK Atomic Energy Authority, the government's fusion research agency, said on December 10, 2026 that it had closed some Microsoft services as a precaution after a cyber security incident and that its sites remained safe. On December 12 it said the incident was contained and a phased recovery was under way. Computing reports staff lost email and Teams.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261209-uk-atomic-energy-authority",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261209-uk-atomic-energy-authority"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--63a90ced-cced-55d6-859c-5159e8b9fb2a",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "UK Atomic Energy Authority (asserts)",
+   "content": "A UK Atomic Energy Authority spokesperson said on December 10, 2026 that, following a cyber security incident, the authority had closed some of its Microsoft services as a precautionary measure, that all operational sites and activity remained safe and secure, and that it was working with the National Cyber Security Centre and external experts, as reported by Help Net Security.",
+   "authors": [
+    "UK Atomic Energy Authority"
+   ],
+   "object_refs": [
+    "incident--b8a1ef87-04f9-5862-a42f-2204017d4346"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--245fb186-48e5-5908-a2d0-e6373e5a095a",
+   "spec_version": "2.1",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "UK Atomic Energy Authority (asserts)",
+   "content": "The UK Atomic Energy Authority said on December 12, 2026 that the incident was contained and that recovery was under way in a phased return to normal operations, as reported by Help Net Security and Computing.",
+   "authors": [
+    "UK Atomic Energy Authority"
+   ],
+   "object_refs": [
+    "incident--b8a1ef87-04f9-5862-a42f-2204017d4346"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--027a13af-70f4-51cf-b8ca-ba446f86598e",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Computing (asserts)",
+   "content": "Computing reports that the authority detected suspicious activity on Wednesday, December 9, and that staff could not use Microsoft email or Teams while access was restricted.",
+   "authors": [
+    "Computing"
+   ],
+   "object_refs": [
+    "incident--b8a1ef87-04f9-5862-a42f-2204017d4346"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cd622224-ce02-56e9-93da-525aaa33d7b1",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Help Net Security (asserts)",
+   "content": "Help Net Security reports that the National Cyber Security Centre urged UK organizations to act on the actively exploited flaw CVE-2026-142748 a day before the authority confirmed its incident, and that the authority has not said whether the two are connected.",
+   "authors": [
+    "Help Net Security"
+   ],
+   "object_refs": [
+    "incident--b8a1ef87-04f9-5862-a42f-2204017d4346"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17825,6 +18183,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--2876039e-7742-5d72-b8d0-6f47e2065908",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--2efc4356-3b3d-5e74-adff-622d3c92afd5",
+   "target_ref": "identity--12392643-51f3-5934-a6cd-e40deff31f87",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--71c10f44-c70a-570e-b6c6-d78e3914a6ed",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -17881,6 +18253,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--62a74028-a0d2-5789-8e2a-53d8245943a3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--dc182d78-fb0e-50de-9370-60c48b2a81b0",
+   "target_ref": "identity--ae178990-ddca-5e22-a3f6-6083e2d988a1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--4ce64ecd-f641-5b9c-83d0-0685021967e3",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -17889,6 +18275,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--69b0e94d-49ae-5602-8983-3a08daadc113",
    "target_ref": "identity--77249729-69ee-5f63-8c6d-8636b37901c0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--e36c2195-53d3-5229-9934-c138cd8ec945",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--25be107e-bd9c-5474-8a8e-d32ba2215622",
+   "target_ref": "identity--328f49de-bbe3-5cd7-9742-3bd07fd8645e",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -19583,6 +19983,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--500ee2e6-f95f-5b17-8914-38e9c1e7d30d",
    "target_ref": "identity--46d7e422-acbf-5285-92a1-5ffe760ad5c5",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--6ca374ab-2249-5168-855b-700ffedb5982",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b8a1ef87-04f9-5862-a42f-2204017d4346",
+   "target_ref": "identity--4eda22d9-f996-52dd-969a-4443324ae680",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

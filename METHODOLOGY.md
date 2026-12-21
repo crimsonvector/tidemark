@@ -76,6 +76,8 @@ Two separate axes. Strength says how well the link is supported. Role says what 
 
 L3 and above need a tool, framework, model or AI method named for this event. AI evidence that describes a whole operation or a victim list, with nothing specific to one victim, gives that victim L1 until a source ties it to a tool.
 
+AI involvement means AI on the attacker's side: the attacker used AI to find, plan, automate or carry out the activity, or exploited a flaw reported as AI-discovered. An AI system that belongs to the victim and is abused, reached or moved through by the attacker is an access path, not an AI link. It is recorded in a claim and in the rationale, and it does not raise the level unless a source also states that the attacker used AI. A defender's use of AI is recorded in `defender_use` and never raises the level.
+
 Modifiers: `disputed` (a credible party contests the link) and `retracted` (the originating party withdraws it). The level never rises on volume of repetition: ten articles repeating one L3 claim remain L3.
 
 ### 4.2 Role (any that apply)

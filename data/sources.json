@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T17:40:02Z",
+  "generated": "2026-12-21T17:48:32Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 168,
+   "events": 172,
    "campaigns": 13,
-   "entities": 171,
+   "entities": 175,
    "tools": 3,
    "vulnerabilities": 6,
    "observed": 3,
-   "sources": 403
+   "sources": 410
   }
  },
  "sources": [
@@ -120,6 +120,32 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-063a3e019d",
+   "url": "https://www.computing.co.uk/news/2026/security/cyber-incident-spree-uk-airlines-retailers-nuclear-ahency",
+   "title": "Cyber incident spree hits UK airlines, retailers and nuclear fusion agency",
+   "publisher": "Computing",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0661790c02",
+   "url": "https://www.computing.co.uk/news/2026/security/8-7-million-customer-records-breached-in-uk-airport-cyberattack",
+   "title": "8.7 million customer records breached in UK airport cyberattack",
+   "publisher": "Computing",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -718,6 +744,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2756980a33",
+   "url": "https://www.lbc.co.uk/article/who-hit-by-cyber-attack-uk-5HjdpSd_2/",
+   "title": "What has been hit by a cyber attack? From Welsh police to major UK airports",
+   "publisher": "LBC",
+   "author": "William Mata",
+   "published": "2026-12-14",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -1443,6 +1482,19 @@
    "publisher": "Cyber Daily",
    "author": "Jake Nelson",
    "published": "2026-12-18",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-404c80e7eb",
+   "url": "https://www.itpro.com/security/cyber-attacks/manchester-airports-group-attack-everything-we-know-so-far-as-8-7-million-customers-impacted-in-breach",
+   "title": "Manchester Airports Group attack: Everything we know so far as 8.7 million customers impacted in breach",
+   "publisher": "ITPro",
+   "author": "Emma Woollacott",
+   "published": "2026-08-28",
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
@@ -3946,6 +3998,19 @@
    "via": null
   },
   {
+   "id": "SRC-b41f7d6389",
+   "url": "https://shareprices.com/rns/notice-of-it-security-incident-7oqrxy0ncigl3rb/",
+   "title": "Notice of IT Security Incident",
+   "publisher": "accesso Technology Group plc (RNS announcement)",
+   "author": null,
+   "published": "2026-08-03",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-b6daadfcca",
    "url": "https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm",
    "title": "MetLife, Inc., Form 8-K, Item 8.01 (event of Nov 18, filed Dec 15)",
@@ -4739,6 +4804,19 @@
    "via": null
   },
   {
+   "id": "SRC-e34b5d44f3",
+   "url": "https://helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services",
+   "title": "Cyber incident disrupts Microsoft services at UK's nuclear fusion research agency",
+   "publisher": "Help Net Security",
+   "author": "Sinisa Markovic",
+   "published": "2026-12-14",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-e3569e0999",
    "url": "https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/",
    "title": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes",
@@ -4748,6 +4826,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e3cfa909b9",
+   "url": "https://pdf.dfcfw.com/pdf/H22_AN202607201827138334_1.pdf",
+   "title": "Notice of Cyber Security Incident",
+   "publisher": "Craneware plc (RNS announcement)",
+   "author": null,
+   "published": "2026-07-20",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
