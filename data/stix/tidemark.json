@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--1fbc9bd2-cfb2-569d-8323-107996df087e",
+ "id": "bundle--d4f562f3-05db-5e19-b72e-d786e0f28dce",
  "objects": [
   {
    "type": "identity",
@@ -6052,8 +6052,8 @@
     }
    ],
    "labels": [
-    "ai-link-l2",
-    "lane-A",
+    "ai-link-l0",
+    "lane-B",
     "intrusion",
     "fraud"
    ]

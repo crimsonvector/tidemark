@@ -6,7 +6,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T13:31:01Z",
+  "generated": "2026-12-21T13:55:30Z",
   "data_cutoff": "2026-12-21",
   "counts": {
    "events": 149,
@@ -5268,7 +5268,7 @@
    "id": "EV-20261029-binance",
    "title": "Binance loses about $6.3 billion from hot wallets in the largest recorded crypto theft",
    "status": "published",
-   "lane": "A",
+   "lane": "B",
    "event_types": [
     "intrusion",
     "fraud"
@@ -5314,19 +5314,15 @@
     "data_types": []
    },
    "ai_link": {
-    "level": 2,
+    "level": 0,
     "modifiers": [],
-    "roles": [
-     "operations"
-    ],
+    "roles": [],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "Binance, the victim, says the attackers reached other engineers' devices through an internal AI tool, which it does not name. The tool was Binance's own, abused for lateral movement; no offensive AI framework or model is reported.",
-    "claims": [
-     "#C5"
-    ],
-    "level_name": "Asserted",
+    "rationale": "No offensive use of AI is reported. Binance says the attackers moved between engineers' devices through an internal AI tool of its own, which it does not name; the tool was an access path, not an attacker capability.",
+    "claims": [],
+    "level_name": "None",
     "tool_names": []
    },
    "campaigns": [],
