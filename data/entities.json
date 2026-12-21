@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T12:53:57Z",
+  "generated": "2026-12-21T13:30:58Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 135,
+   "events": 149,
    "campaigns": 13,
-   "entities": 137,
+   "entities": 151,
    "tools": 3,
    "vulnerabilities": 6,
    "observed": 3,
-   "sources": 339
+   "sources": 369
   }
  },
  "entities": [
@@ -571,6 +571,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-drift-protocol",
+   "name": "Drift Protocol",
+   "aliases": [
+    "Drift"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "ZZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-easyequities",
    "name": "EasyEquities (Purple Group)",
    "aliases": [],
@@ -772,6 +786,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-grinex",
+   "name": "Grinex",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": "52",
+   "country": "KG",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-hanwha-life-insurance",
    "name": "Hanwha Life Insurance",
    "aliases": [],
@@ -855,6 +881,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-humanity-protocol",
+   "name": "Humanity Protocol",
+   "aliases": [
+    "Humanity"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": "51",
+   "country": "ZZ",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-infomaniak",
    "name": "Infomaniak Network SA",
    "aliases": [
@@ -908,6 +948,21 @@
    "country": "DE",
    "public_company": true,
    "ticker": "IOS"
+  },
+  {
+   "id": "ORG-kelpdao",
+   "name": "KelpDAO",
+   "aliases": [
+    "Kelp DAO",
+    "rsETH"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "ZZ",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-kentucky-state-government",
@@ -1415,6 +1470,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-resolv-labs",
+   "name": "Resolv Labs",
+   "aliases": [
+    "Resolv",
+    "USR"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": "52",
+   "country": "ZZ",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-retirement-systems-of-alabama",
    "name": "Retirement Systems of Alabama",
    "aliases": [
@@ -1440,6 +1510,20 @@
    "sector_group": "government",
    "naics": null,
    "country": "IS",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-rhea-finance",
+   "name": "Rhea Finance",
+   "aliases": [
+    "Rhea Lend"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "ZZ",
    "public_company": null,
    "ticker": null
   },
@@ -1549,6 +1633,62 @@
    "ticker": null
   },
   {
+   "id": "ORG-step-finance",
+   "name": "Step Finance",
+   "aliases": [
+    "Step"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": "52",
+   "country": "ZZ",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-superfortune",
+   "name": "SUPERFORTUNE AI",
+   "aliases": [
+    "SUPERFORTUNE",
+    "GUA"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": "51",
+   "country": "ZZ",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-swapnet",
+   "name": "SwapNet",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": "52",
+   "country": "ZZ",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-syscoin",
+   "name": "Syscoin",
+   "aliases": [
+    "Syscoin Bridge",
+    "SYS"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "ZZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-tafe-nsw",
    "name": "TAFE NSW",
    "aliases": [],
@@ -1616,6 +1756,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-thorchain",
+   "name": "THORChain",
+   "aliases": [
+    "RUNE"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "ZZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-transnet",
    "name": "Transnet",
    "aliases": [],
@@ -1653,6 +1807,21 @@
    "naics": "52",
    "country": "SG",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-truebit",
+   "name": "Truebit",
+   "aliases": [
+    "Truebit Protocol",
+    "TRU"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "ZZ",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -1807,6 +1976,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-verus",
+   "name": "Verus",
+   "aliases": [
+    "Verus Protocol",
+    "VerusCoin"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "ZZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-vimo",
    "name": "Vimo Inc.",
    "aliases": [
@@ -1867,6 +2051,20 @@
    "sector_group": "technology_telecom",
    "naics": null,
    "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-yieldblox",
+   "name": "YieldBlox",
+   "aliases": [
+    "YieldBlox DAO"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "ZZ",
    "public_company": null,
    "ticker": null
   }

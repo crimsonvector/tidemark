@@ -2,6 +2,23 @@
 
 ## 2026-12-21
 
+- Added: EV-20260108-truebit, Truebit loses about $26.4 million through a flaw in an old smart contract
+- Added: EV-20260126-swapnet, Liquidity provider SwapNet loses about $13.3 million in a smart contract exploit
+- Added: EV-20260131-step-finance, Step Finance treasury and fee wallets drained of about $29 million
+- Added: EV-20260221-yieldblox, Stellar lender YieldBlox loses about $10 million to price manipulation
+- Added: EV-20260322-resolv-labs, Attacker with Resolv's cloud signing key mints 80 million USR and takes about $25 million
+- Added: EV-20260401-drift-protocol, Drift Protocol drained of about $285 million after its signers are socially engineered
+- Added: EV-20260415-grinex, Sanctioned exchange Grinex suspends operations after a theft of more than 1 billion rubles
+- Added: EV-20260416-rhea-finance, Rhea Finance loses about $18.4 million through a flaw in its slippage protection
+- Added: EV-20260418-kelpdao, KelpDAO loses about $292 million when a forged cross-chain message releases 116,500 rsETH
+- Added: EV-20260515-thorchain, THORChain halts trading after about $10.7 million is taken from one of its vaults
+- Added: EV-20260518-verus-ethereum-bridge, Forged transfer message drains $11.58 million from the Verus-Ethereum bridge
+- Added: EV-20260527-superfortune, SUPERFORTUNE loses about 15 million GUA tokens in a tampered multisig transfer
+- Added: EV-20260607-syscoin-bridge, Syscoin Bridge flaw lets an attacker mint billions of unbacked SYS tokens
+- Added: EV-20260609-humanity-protocol, Humanity Protocol loses $31 million to $36 million after a private key is compromised
+
+## 2026-12-21
+
 - Added: EV-20260706-bonkdao, BonkDAO treasury drained of about $20 million through a malicious governance proposal
 - Added: EV-20260709-afx-trade, AFX Trade loses $24.15 million after a developer is tricked into running malicious code
 - Added: EV-20260715-ostium, Perpetuals exchange Ostium loses $18 million to $24 million through forged oracle reports
