@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--8ccd7044-a942-5c33-8bff-a76017b7538d",
+ "id": "bundle--b19a9c51-d6ac-5bc9-8224-b69e3911ff20",
  "objects": [
   {
    "type": "identity",
@@ -718,6 +718,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--41418979-e53a-5435-93ec-d88aa3fb31d7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Columbus McKinnon",
+   "identity_class": "organization",
+   "sectors": [
+    "manufacturing_industrial"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--4f76cd76-77f6-51f7-9581-5eee900d7e80",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -894,6 +910,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--a30c91d9-7635-5d61-9f8b-62162c63d7f1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Elmet Group",
+   "identity_class": "organization",
+   "sectors": [
+    "manufacturing_industrial"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--9c22f892-a13b-5845-b2fd-33187e0ef083",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -903,6 +935,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--1530b009-b167-56aa-9120-5b0bc1d33b17",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Erie Indemnity",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1822,6 +1870,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--20b2b5b8-2f99-5008-b1da-8b1a124b931e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Myriad Genetics",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--c82e27c9-8449-53b3-96f8-8f47cd1d45b6",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2190,6 +2254,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--bb08e695-1b08-5ecc-9ea7-f5f4242e4afd",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "RadNet",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--1008a163-5b11-51f1-9f23-7969f3ceb0b4",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2359,6 +2439,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--baf81ab1-d3a1-5200-b23c-4fcbec1e77a1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "SBC Medical Group Holdings",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2967,6 +3063,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--95ef070f-96f2-5d25-8215-afc4bb82fd7a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Voya Financial",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3728,6 +3840,50 @@
    ],
    "object_refs": [
     "incident--ea051dc8-7add-59bb-85a8-4386d02105bb"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--b130182b-027b-567c-980a-e59888ff643a",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Elmet Group reports a system outage caused by a cybersecurity incident",
+   "description": "Elmet Group said in financial statements filed with a Form 8-K on November 24, 2026 that it had a system outage on February 7, 2026 caused by a cybersecurity incident, which disrupted some services of its microwave products division and corporate functions. It said it did not expect a material effect.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260207-elmet-group",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260207-elmet-group"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--914c107e-833c-5103-954d-277d205cdc42",
+   "spec_version": "2.1",
+   "created": "2026-11-24T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Elmet Group (asserts)",
+   "content": "Elmet Group said in consolidated financial statements filed as an exhibit to a Form 8-K on November 24, 2026 that on February 7, 2026 it experienced a system outage caused by a cybersecurity incident, which disrupted certain services of its Engineered Microwave Products segment and its Corporate and Other segment, that it activated an incident response team of internal staff and outside specialists, and that it did not expect a material impact on its business or results.",
+   "authors": [
+    "Elmet Group"
+   ],
+   "object_refs": [
+    "incident--b130182b-027b-567c-980a-e59888ff643a"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -6740,6 +6896,72 @@
   },
   {
    "type": "incident",
+   "id": "incident--7c0395d6-d30e-52a1-a757-ad62644e109e",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "RadNet reports three cybersecurity incidents at its DeepHealth unit since October",
+   "description": "RadNet said in a Form 8-K filed on December 11, 2026 that its DeepHealth unit had three incidents: in October a flaw in older eRAD software exposed one customer's data, in November an integration server was involved, and in December cloud services were taken offline, interrupting some customers and RadNet centers. It reported possible exposure of patient data in two.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261001-radnet",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261001-radnet"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b5b8a2d6-9046-59b3-8fc2-853a56b15af6",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "RadNet (asserts)",
+   "content": "RadNet said in a Form 8-K filed on December 11, 2026 that in October 2026 incidents at a customer of its DeepHealth subsidiary exploited a vulnerability in older versions of eRAD software to reach that customer's data, that in November an incident involved a third-party integration server used for eRAD data exchange, and that in December an incident in DeepHealth's cloud environment led it to isolate environments and take some services offline, interrupting a limited set of customers and some RadNet centers. It reported potential exposure of patient data in the first two.",
+   "authors": [
+    "RadNet"
+   ],
+   "object_refs": [
+    "incident--7c0395d6-d30e-52a1-a757-ad62644e109e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--63915013-2f06-524c-86aa-4036ead3c475",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "RadNet (asserts)",
+   "content": "RadNet said in the same filing that, like many other US healthcare companies, it is \"experiencing a recent increase in AI-driven attempted cybersecurity intrusions\". The filing does not say that the incidents it reports were AI-driven.",
+   "authors": [
+    "RadNet"
+   ],
+   "object_refs": [
+    "incident--7c0395d6-d30e-52a1-a757-ad62644e109e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--c160776c-35d0-54c3-9c33-043a1fdc0fbe",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -7897,13 +8119,13 @@
    "id": "incident--a07941eb-3e91-5908-89fc-e4b40a0832f6",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
    "name": "GlobeTopper takes its gift card platform offline after attackers redeem cards",
-   "description": "Help Net Security reports that attackers accessed GlobeTopper client API credentials and redeemed about US$70,000 in gift cards, and that the company told the SEC it faces up to US$2.5 million in lost revenue after taking its platform offline.",
+   "description": "iQSTEL said in a Form 8-K filed on November 20, 2026 that its subsidiary GlobeTopper identified unauthorized access on October 22, took its gift card platform offline the next day and resumed operations from November 1. It said business customers' API credentials were obtained, about US$70,000 in gift cards were redeemed, with up to US$2.5 million in revenue not generated.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -7924,7 +8146,7 @@
    "id": "note--a463d380-dbb9-5103-85f4-080b5137edad",
    "spec_version": "2.1",
    "created": "2026-11-24T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Help Net Security (asserts)",
    "content": "Help Net Security reports that attackers accessed GlobeTopper client API credentials and redeemed about US$70,000 in gift cards, and that the company told the SEC it faces up to US$2.5 million in lost revenue after taking its platform offline.",
@@ -7943,10 +8165,29 @@
    "id": "note--0aaf4052-cc4a-57f8-b517-9c7212af108b",
    "spec_version": "2.1",
    "created": "2026-11-20T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "iQSTEL (asserts)",
    "content": "iQSTEL says in an SEC filing, as BleepingComputer reports, that GlobeTopper detected the intrusion on October 22, took its platform and affected servers offline on October 23, and that the attacker obtained some business customers' API credentials and redeemed about $70,000 in gift cards.",
+   "authors": [
+    "iQSTEL"
+   ],
+   "object_refs": [
+    "incident--a07941eb-3e91-5908-89fc-e4b40a0832f6"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--270d959b-82e5-5d45-ab1e-c73aa9a91b11",
+   "spec_version": "2.1",
+   "created": "2026-11-20T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "iQSTEL (asserts)",
+   "content": "iQSTEL said in a Form 8-K filed on November 20, 2026 that its 51%-owned subsidiary GlobeTopper identified unauthorized access to systems supporting its platform on October 22, 2026, took the platform offline on October 23, deployed a rebuilt platform on October 31 and resumed operations in stages from November 1. It said the party obtained API credentials and integration keys of certain business customers, that gift cards with a face value of about US$70,000 were redeemed without authorization, and that revenue not generated during the interruption could reach about US$2.5 million.",
    "authors": [
     "iQSTEL"
    ],
@@ -8155,6 +8396,51 @@
    ],
    "object_refs": [
     "incident--13829b86-7bc4-5084-8b93-6b1c0485be50"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--df3d736a-191f-5b92-9cc4-212df7418690",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Voya Financial reports unauthorized access to two portals exposing advisors' data",
+   "description": "Voya Financial said in a Form 8-K filed on December 21, 2026 that it identified unauthorized access to two online portals on October 29 and that personal information of a significant number of financial advisors was obtained. It said the incident was contained, customer funds stayed secure and operations were not disrupted. It is notifying those affected and state authorities.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261029-voya-financial",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261029-voya-financial"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--724c3ed6-d57d-5df8-a221-2f70bbc835fa",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Voya Financial (asserts)",
+   "content": "Voya Financial said in a Form 8-K filed on December 21, 2026 that on October 29, 2026 it identified a cybersecurity incident involving unauthorized access to two online portals, that the incident was contained, that customer funds remained secure and operations were not disrupted, that its investigation had identified a significant number of financial advisors whose personal information was obtained, and that it was notifying those individuals and relevant state authorities and offering credit monitoring.",
+   "authors": [
+    "Voya Financial"
+   ],
+   "object_refs": [
+    "incident--df3d736a-191f-5b92-9cc4-212df7418690"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8726,6 +9012,52 @@
    ],
    "object_refs": [
     "incident--844cd3f4-6055-5044-8c23-cd3dba82462a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--edb00158-9b2e-5f94-8b43-7915304d8e36",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Myriad Genetics suspends testing operations after unauthorized network access",
+   "description": "Myriad Genetics said in a Form 8-K filed on November 5, 2026 that it detected unauthorized access in its network on November 2 and temporarily suspended its testing operations and order management systems. It said most systems had returned to normal and that it was assessing whether patient records were accessed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261102-myriad-genetics",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261102-myriad-genetics"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8141c28a-f2c4-54d2-88b4-9703a3bcd099",
+   "spec_version": "2.1",
+   "created": "2026-11-05T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Myriad Genetics (asserts)",
+   "content": "Myriad Genetics said in a Form 8-K filed on November 5, 2026 that it detected unauthorized access within its network on November 2, 2026, that it temporarily suspended its testing operations and order management systems and reset certain credentials, that the scope remained under investigation, including whether patient records were accessed, that most systems had returned to normal operations, and that it did not expect a material adverse effect.",
+   "authors": [
+    "Myriad Genetics"
+   ],
+   "object_refs": [
+    "incident--edb00158-9b2e-5f94-8b43-7915304d8e36"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9597,6 +9929,70 @@
    ],
    "object_refs": [
     "incident--864181f6-6b02-5363-a258-60b14344dd7b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--552332c6-4894-5606-b35a-36525dbe275e",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "SBC Medical Group reports theft of data on 1.6 million clinic customers in Japan",
+   "description": "SBC Medical Group Holdings said in a release dated November 18, 2026, filed with a Form 8-K, that an unauthorized party took customer information from website databases run by its Japanese subsidiary on November 16. The largest category covers 1,624,000 people and includes passwords. A separate incident at a reservation service used by 56 of its clinics exposed 12,641 reservations.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261116-sbc-medical-group-holdings",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261116-sbc-medical-group-holdings"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7b6fd5ba-fe70-5bcd-98fa-35bbc42ef28b",
+   "spec_version": "2.1",
+   "created": "2026-11-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "SBC Medical Group Holdings (asserts)",
+   "content": "SBC Medical Group Holdings said in a release dated November 18, 2026, filed with a Form 8-K, that on November 16 an unauthorized third party accessed and extracted customer information from databases in a website system run by its Japanese subsidiary: basic personal information on 1,624,000 people (names, contact details, dates of birth, passwords and patient card numbers, in whole or part), reservation requests on 255,416, website inquiries on 217,769, and smaller sets with treatment descriptions and reviews. It reported this to Japan's Personal Information Protection Commission that day.",
+   "authors": [
+    "SBC Medical Group Holdings"
+   ],
+   "object_refs": [
+    "incident--552332c6-4894-5606-b35a-36525dbe275e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--57a0f450-7056-5077-9be4-ec67d8c02d30",
+   "spec_version": "2.1",
+   "created": "2026-11-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "SBC Medical Group Holdings (asserts)",
+   "content": "SBC Medical Group Holdings said in the same release that about 20,000 employee account records with IDs and passwords were obtained, that employment records of 459 employees, including bank account information, were affected, and that it was notified on November 16 of unauthorized access to clinic administrator accounts on Tribeau, a reservation service used by 56 clinics it supports, where the operator identified reservation information on 12,641 people. It said it had not confirmed any acquisition of electronic medical records or any misuse.",
+   "authors": [
+    "SBC Medical Group Holdings"
+   ],
+   "object_refs": [
+    "incident--552332c6-4894-5606-b35a-36525dbe275e"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -13216,6 +13612,51 @@
    ],
    "object_refs": [
     "incident--d3788808-8f09-56af-a971-6528acc61e49"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--e9c83a9d-4ce0-548b-b239-e052960b1427",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Columbus McKinnon reports theft of confidential files by an unauthorized third party",
+   "description": "Columbus McKinnon said in a Form 8-K filed on December 10, 2026 that it detected access to some of its information systems by an unauthorized third party on December 3, and that files with commercially sensitive and confidential information were taken. It said operations and order fulfilment were not affected and that it had notified law enforcement.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261203-columbus-mckinnon",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261203-columbus-mckinnon"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0044c2f1-91e7-5785-8e2f-af5c436a1eeb",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Columbus McKinnon (asserts)",
+   "content": "Columbus McKinnon said in a Form 8-K filed on December 10, 2026 that it detected suspicious activity involving access to certain information systems by an unauthorized third party on December 3, 2026, that the party accessed and exfiltrated files containing commercially sensitive and confidential information, including files in its collaborative environment, that it had notified law enforcement and its insurers, and that the incident had not affected regular operations or its ability to fulfil orders.",
+   "authors": [
+    "Columbus McKinnon"
+   ],
+   "object_refs": [
+    "incident--e9c83a9d-4ce0-548b-b239-e052960b1427"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -18123,6 +18564,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--c7f503ff-d139-5136-b073-b3c92a2439e8",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Erie Indemnity reports theft of policy and claims information from its network",
+   "description": "Erie Indemnity said in a Form 8-K filed on December 21, 2026 that it recently learned of unauthorized activity in its network and believes a third-party threat actor took information, some of it possibly private or confidential, about Erie Insurance Exchange policies and claims. It reported only minor interruptions from protective measures and said its investigation continues.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261216-erie-indemnity",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261216-erie-indemnity"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--836bf52b-87cf-5a8c-a8d8-d006f7ae6008",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Erie Indemnity (asserts)",
+   "content": "Erie Indemnity said in a Form 8-K filed on December 21, 2026, with December 16 as the date of the earliest event reported, that it recently learned of unauthorized activity involving its network and data, that it believes an unauthorized third-party threat actor accessed and exfiltrated information, including some that may be private or confidential, related to insurance policies and claims of Erie Insurance Exchange and its subsidiaries, that it had engaged law enforcement, and that it had seen only minor interruptions from protective measures.",
+   "authors": [
+    "Erie Indemnity"
+   ],
+   "object_refs": [
+    "incident--c7f503ff-d139-5136-b073-b3c92a2439e8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--3ffcda51-848c-5805-bfc9-351495ba5ada",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -19646,6 +20132,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--7d4a76e1-5283-5643-95db-9ffec19e6742",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b130182b-027b-567c-980a-e59888ff643a",
+   "target_ref": "identity--a30c91d9-7635-5d61-9f8b-62162c63d7f1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--500882dd-c0c2-5835-aa74-8b2a6decaaf3",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -20234,6 +20734,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--7a7b3637-7de4-5674-9bd3-354e79f57b35",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--7c0395d6-d30e-52a1-a757-ad62644e109e",
+   "target_ref": "identity--bb08e695-1b08-5ecc-9ea7-f5f4242e4afd",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--1e7b0f9d-fd57-5074-a0ec-5c40b6acf574",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -20570,6 +21084,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--dc6c7952-c83f-500b-aec8-6802f4502d22",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--df3d736a-191f-5b92-9cc4-212df7418690",
+   "target_ref": "identity--95ef070f-96f2-5d25-8215-afc4bb82fd7a",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--2fc5165f-9ee0-5051-ab8e-73deae852900",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -20690,6 +21218,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--844cd3f4-6055-5044-8c23-cd3dba82462a",
    "target_ref": "identity--8f0bd2c8-d649-56e5-86f9-26b6ffe1fed9",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--7f830478-da7e-5171-89bf-d206663b8c92",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--edb00158-9b2e-5f94-8b43-7915304d8e36",
+   "target_ref": "identity--20b2b5b8-2f99-5008-b1da-8b1a124b931e",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -20872,6 +21414,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--864181f6-6b02-5363-a258-60b14344dd7b",
    "target_ref": "identity--4ac2d73d-4016-5af9-890c-392678fed749",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--16bed7ea-3102-5068-9630-d2ae4ab1b0b2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--552332c6-4894-5606-b35a-36525dbe275e",
+   "target_ref": "identity--baf81ab1-d3a1-5200-b23c-4fcbec1e77a1",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -21572,6 +22128,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--d3788808-8f09-56af-a971-6528acc61e49",
    "target_ref": "identity--6a7d98e5-0b20-5ff4-b74c-fdef9decb54b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--b2ee655d-8921-50f8-8d7a-c62b2d44fda3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--e9c83a9d-4ce0-548b-b239-e052960b1427",
+   "target_ref": "identity--41418979-e53a-5435-93ec-d88aa3fb31d7",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -22678,6 +23248,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--fe6efd8b-0bb2-5a97-9485-56863ff30391",
    "target_ref": "campaign--2becb1ea-6076-52aa-a34f-18e6e57a0e8e",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--756aec2b-229e-5871-a0d6-8fb9d129d6e8",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--c7f503ff-d139-5136-b073-b3c92a2439e8",
+   "target_ref": "identity--1530b009-b167-56aa-9120-5b0bc1d33b17",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

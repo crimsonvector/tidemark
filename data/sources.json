@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T21:16:28Z",
+  "generated": "2026-12-21T21:21:33Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 189,
+   "events": 196,
    "campaigns": 13,
-   "entities": 192,
+   "entities": 199,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 452
+   "sources": 460
   }
  },
  "sources": [
@@ -293,6 +293,19 @@
    "via": null
   },
   {
+   "id": "SRC-0d377f5293",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527702/000166357726000359/iqst8k112026.htm",
+   "title": "iQSTEL Inc, Form 8-K, Item 8.01 (filed Nov 20, 2026)",
+   "publisher": "iQSTEL (SEC EDGAR)",
+   "author": null,
+   "published": "2026-11-20",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-0ea96affd3",
    "url": "https://www.eldiario.es/1_d1835b",
    "title": "Un ciberataque ralentiza los sistemas de la Organización Nacional de Trasplantes",
@@ -484,6 +497,19 @@
    "tier": "C",
    "language": "pt",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-16b394090a",
+   "url": "https://www.sec.gov/Archives/edgar/data/899923/000162828026070659/mygn-20261102.htm",
+   "title": "Myriad Genetics, Inc., Form 8-K, Item 8.01 (filed Nov 5, 2026)",
+   "publisher": "Myriad Genetics (SEC EDGAR)",
+   "author": null,
+   "published": "2026-11-05",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -1446,6 +1472,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-37768e0c1f",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/voya-20261221.htm",
+   "title": "Voya Financial, Inc., Form 8-K, Item 8.01 (filed Dec 21, 2026)",
+   "publisher": "Voya Financial (SEC EDGAR)",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -3179,6 +3218,19 @@
    "via": null
   },
   {
+   "id": "SRC-801e01e0dd",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930313/000149315226053135/ex99-1.htm",
+   "title": "SBC Medical Group Holdings Inc, Form 8-K, Exhibit 99.1 (filed Nov 19, 2026)",
+   "publisher": "SBC Medical Group Holdings (SEC EDGAR)",
+   "author": null,
+   "published": "2026-11-19",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-80c4142cd3",
    "url": "https://dysruptionhub.com/incidents/",
    "title": "Cyber Incident Registry (copy retrieved Dec 7)",
@@ -3777,6 +3829,19 @@
    "via": null
   },
   {
+   "id": "SRC-9a383862af",
+   "url": "https://www.sec.gov/Archives/edgar/data/1005229/000100522926000075/cmco-20261210.htm",
+   "title": "Columbus McKinnon Corporation, Form 8-K, Item 8.01 (filed Dec 10, 2026)",
+   "publisher": "Columbus McKinnon (SEC EDGAR)",
+   "author": null,
+   "published": "2026-12-10",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-9bd59a26ed",
    "url": "https://autopay.pl/baza-wiedzy/aktualnosci/informacja-autopay-s-a-dotyczaca-zdarzenia-zwiazanego-z-bezpieczenstwem-danych",
    "title": "Informacja Autopay S.A. dotycząca zdarzenia związanego z bezpieczeństwem danych [aktualizacja]",
@@ -4215,6 +4280,19 @@
    "tier": "C",
    "language": "pt",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-acf1270dae",
+   "url": "https://www.sec.gov/Archives/edgar/data/790526/000168316826009451/radnet_8k.htm",
+   "title": "RadNet, Inc., Form 8-K, Item 8.01 (filed Dec 11, 2026)",
+   "publisher": "RadNet (SEC EDGAR)",
+   "author": null,
+   "published": "2026-12-11",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -5142,6 +5220,19 @@
    "via": null
   },
   {
+   "id": "SRC-db168fda77",
+   "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123746/ea031320701ex99-1.htm",
+   "title": "Elmet Group Co., Form 8-K, Exhibit 99.1 (filed Nov 24, 2026)",
+   "publisher": "Elmet Group (SEC EDGAR)",
+   "author": null,
+   "published": "2026-11-24",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-dbf4266744",
    "url": "https://bleepingcomputer.com/news/security/coldcard-wallet-rng-flaw-likely-linked-to-88-million-bitcoin-theft",
    "title": "COLDCARD wallet RNG flaw likely linked to $88 million Bitcoin theft",
@@ -5383,6 +5474,19 @@
    "author": "Brian Danga",
    "published": "2026-03-02",
    "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e621dfeb4f",
+   "url": "https://www.sec.gov/Archives/edgar/data/922621/000162828026080658/erie-20261216.htm",
+   "title": "Erie Indemnity Company, Form 8-K, Item 8.01 (filed Dec 21, 2026)",
+   "publisher": "Erie Indemnity (SEC EDGAR)",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,

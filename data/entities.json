@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T21:16:28Z",
+  "generated": "2026-12-21T21:21:33Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 189,
+   "events": 196,
    "campaigns": 13,
-   "entities": 192,
+   "entities": 199,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 452
+   "sources": 460
   }
  },
  "entities": [
@@ -625,6 +625,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-columbus-mckinnon",
+   "name": "Columbus McKinnon",
+   "aliases": [
+    "Columbus McKinnon Corporation"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "manufacturing_industrial",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "CMCO"
+  },
+  {
    "id": "ORG-connectwise",
    "name": "ConnectWise",
    "aliases": [],
@@ -772,6 +786,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-elmet-group",
+   "name": "Elmet Group",
+   "aliases": [
+    "Elmet Group Co.",
+    "Microwave Techniques"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "manufacturing_industrial",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "ELMT"
+  },
+  {
    "id": "ORG-employees-retirement-system-of-texas",
    "name": "Employees Retirement System of Texas",
    "aliases": [
@@ -784,6 +813,22 @@
    "country": "US",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-erie-indemnity",
+   "name": "Erie Indemnity",
+   "aliases": [
+    "Erie Indemnity Company",
+    "Erie Insurance",
+    "Erie Insurance Exchange"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "ERIE"
   },
   {
    "id": "ORG-european-commission",
@@ -1581,6 +1626,20 @@
    "ticker": "MUV2"
   },
   {
+   "id": "ORG-myriad-genetics",
+   "name": "Myriad Genetics",
+   "aliases": [
+    "Myriad Genetics, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "MYGN"
+  },
+  {
    "id": "ORG-national-australia-bank",
    "name": "National Australia Bank",
    "aliases": [
@@ -1900,6 +1959,22 @@
    "ticker": "NYSE: DGX"
   },
   {
+   "id": "ORG-radnet",
+   "name": "RadNet",
+   "aliases": [
+    "RadNet, Inc.",
+    "DeepHealth",
+    "eRAD"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "RDNT"
+  },
+  {
    "id": "ORG-redsys",
    "name": "Redsys",
    "aliases": [],
@@ -2053,6 +2128,22 @@
    "country": "US",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-sbc-medical-group-holdings",
+   "name": "SBC Medical Group Holdings",
+   "aliases": [
+    "SBC Medical Group",
+    "SBC Medical Group, Ltd.",
+    "Shonan Beauty Clinic"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "SBC"
   },
   {
    "id": "ORG-shinhan-bank",
@@ -2570,6 +2661,21 @@
    "country": "US",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-voya-financial",
+   "name": "Voya Financial",
+   "aliases": [
+    "Voya Financial, Inc.",
+    "Voya"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "VOYA"
   },
   {
    "id": "ORG-wagyu",

@@ -2,6 +2,17 @@
 
 ## 2026-12-21
 
+- Added: EV-20260207-elmet-group, Elmet Group reports a system outage caused by a cybersecurity incident
+- Added: EV-20261001-radnet, RadNet reports three cybersecurity incidents at its DeepHealth unit since October
+- Added: EV-20261029-voya-financial, Voya Financial reports unauthorized access to two portals exposing advisors' data
+- Added: EV-20261102-myriad-genetics, Myriad Genetics suspends testing operations after unauthorized network access
+- Added: EV-20261116-sbc-medical-group-holdings, SBC Medical Group reports theft of data on 1.6 million clinic customers in Japan
+- Added: EV-20261203-columbus-mckinnon, Columbus McKinnon reports theft of confidential files by an unauthorized third party
+- Added: EV-20261216-erie-indemnity, Erie Indemnity reports theft of policy and claims information from its network
+- Updated: EV-20261022-globetopper, GlobeTopper takes its gift card platform offline after attackers redeem cards
+
+## 2026-12-21
+
 - Added: EV-20261001-wellington-it, Breach at supplier Wellington IT exposes payee data at more than 40 Irish credit unions
 - Added: EV-20261217-ivanti, Ivanti suspends its cloud ITSM service after attackers reach customer credentials
 
