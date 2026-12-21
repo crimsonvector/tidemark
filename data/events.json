@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T18:09:04Z",
+  "generated": "2026-12-21T19:49:57Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 179,
+   "events": 180,
    "campaigns": 13,
-   "entities": 181,
+   "entities": 182,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 426
+   "sources": 433
   }
  },
  "events": [
@@ -8224,10 +8224,33 @@
       "SRC-2dc6fd31ae"
      ],
      "date": "2026-11-06"
+    },
+    {
+     "id": "C3",
+     "speaker": "Paris public prosecutor's office",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Paris public prosecutor's office confirmed that investigators are assessing potential losses of EUR 220 million, a figure that may be revised, and that nine people were placed under formal investigation in Paris on December 18, 2026, five of them held in pretrial detention, as reported by Beinsure on December 21, 2026.",
+     "sources": [
+      "SRC-08b3d6dd92"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C4",
+     "speaker": "Anneli Tuominen, ECB Supervisory Board",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Anneli Tuominen, a member of the ECB's Supervisory Board, called the attack on Crédit Mutuel Arkéa one of the worst in recent times in an interview conducted on December 14 and published by the ECB on December 21, 2026. The loss figure of EUR 118 million was put to her by the interviewers and she did not confirm it.",
+     "sources": [
+      "SRC-6d3c83faee"
+     ],
+     "date": "2026-12-14"
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
    "sector_groups": [
     "finance_insurance"
    ],
@@ -23993,6 +24016,207 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-australia-department-of-home-affairs"
+  },
+  {
+   "id": "EV-20261220-caixa-geral-de-depositos",
+   "title": "Caixa Geral de Depósitos suspends its website and app after a cyberattack",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-caixa-geral-de-depositos",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Caixa Geral de Depósitos",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "PT"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "website",
+     "mobile app and online banking (Caixadirecta)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The Bank of Portugal's governor, asked about this attack, tied the current wave of attacks to artificial intelligence, and an ECB supervisor says the latest attacks on banks use AI. Neither says AI was used against this bank, which names no attacker, tool or method.",
+    "claims": [
+     "#C5",
+     "#C6"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C7"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Caixa Geral de Depósitos, Portugal's state-owned bank, said it was the target of a cyberattack on December 20, 2026 and suspended access to its website and app as a precaution. It said it found no sign that customer data or accounts were compromised. The National Cybersecurity Centre expected access to return progressively by December 23. Cards and ATMs kept working.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Caixa Geral de Depósitos",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Caixa Geral de Depósitos said in a statement on December 21, 2026, reported by Lusa and Reuters, that it was the target of a cyberattack on Sunday, December 20, detected by its internal security systems, that it activated its contingency and security plans at once and informed the competent authorities, that it suspended access to its website and app as a precaution until security conditions were met, that it had found no sign that customer data or accounts were compromised, and that debit and credit cards worked normally.",
+     "sources": [
+      "SRC-486fcbae8e",
+      "SRC-666bca44c5"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Centro Nacional de Cibersegurança",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Portugal's National Cybersecurity Centre said on December 21, 2026 that it was notified of the incident on December 20, that access to the website and app, shut off as a precaution, was expected to be restored progressively over the following two days, that the bank was working with CERT.PT, that there was so far no sign that customer data or accounts were compromised, and that Multibanco operations and MB WAY remained available, as reported by RTP and Jornal Económico.",
+     "sources": [
+      "SRC-63eb605b1d",
+      "SRC-c09ecc3535"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "Observador",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Observador reports, citing sources it does not name, that an improper login to the bank's systems was detected on Sunday morning, that the mainframe shows no sign of impact, that customer data may have been viewed with no evidence that it was extracted, and that online banking and the app were very unlikely to return before Wednesday, December 23.",
+     "sources": [
+      "SRC-8fb7fa545c"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C4",
+     "speaker": "Reuters",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Reuters reported on December 21, 2026 that the bank joined a growing list of companies and public bodies across Europe that had recently suffered similar \"AI-powered attacks\", a description Reuters gives in its own voice. The report cites no party saying AI was used against Caixa Geral de Depósitos and names no attacker.",
+     "sources": [
+      "SRC-666bca44c5"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C5",
+     "speaker": "Álvaro Santos Pereira, Governor of the Bank of Portugal",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Bank of Portugal Governor Álvaro Santos Pereira, asked about the attack at a press conference on December 21, 2026, said the supervisor had been informed and described attacks driven by artificial intelligence as a situation without precedent, without saying AI was used against the bank, as reported by Observador. Reuters reports that he urged banks to invest more in cybersecurity and did not comment directly on the attack.",
+     "sources": [
+      "SRC-8fb7fa545c",
+      "SRC-486fcbae8e",
+      "SRC-666bca44c5"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C6",
+     "speaker": "Anneli Tuominen, ECB Supervisory Board",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Anneli Tuominen, a member of the ECB's Supervisory Board, said in an interview conducted on December 14 and published by the ECB on December 21, 2026 that cyber incidents reported to the ECB by banks doubled in 2026, from 45 to 90, with a spike in the second half of the year, and that the latest attacks combine cyber expertise, AI and crypto-assets. The interview predates this attack and does not mention the bank.",
+     "sources": [
+      "SRC-6d3c83faee"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C7",
+     "speaker": "Cidadãos pela Cibersegurança",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "The citizens' group Cidadãos pela Cibersegurança says 2.5 million customers are affected, as reported by Jornal Económico, which reports that customers had trouble reaching the site and app over the weekend, especially on Sunday.",
+     "sources": [
+      "SRC-c09ecc3535"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261220-caixa-geral-de-depositos"
   }
  ]
 }

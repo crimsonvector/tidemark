@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--a4fc9531-6dc3-546f-9f1a-c6964817d0cd",
+ "id": "bundle--a2d408ea-2282-55fd-bc1d-9307944a5d01",
  "objects": [
   {
    "type": "identity",
@@ -567,6 +567,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--8ce0635e-d58c-500c-acef-e405bcfd7472",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Caixa Geral de Depósitos",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8180,7 +8196,7 @@
    "id": "incident--b4e2ff26-997a-50b8-8cbc-05f35aefcbf5",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8206,7 +8222,7 @@
    "id": "note--6989b00e-acfa-5967-ab72-56f38b0c99ea",
    "spec_version": "2.1",
    "created": "2026-11-04T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Crédit Mutuel Arkéa (asserts)",
    "content": "Crédit Mutuel Arkéa says it was the victim of an attack that allowed fraudulent operations, that the incident is under control and that it poses no threat to its solvency.",
@@ -8225,12 +8241,50 @@
    "id": "note--6dfc438e-116e-55b2-aa18-659d23dd0247",
    "spec_version": "2.1",
    "created": "2026-11-06T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Boursorama (asserts)",
    "content": "Boursorama reports that Crédit Mutuel Arkéa has recovered part of the more than EUR 100 million taken.",
    "authors": [
     "Boursorama"
+   ],
+   "object_refs": [
+    "incident--b4e2ff26-997a-50b8-8cbc-05f35aefcbf5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9e807f0c-6518-5bff-99af-7c637cb92730",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Paris public prosecutor's office (asserts)",
+   "content": "The Paris public prosecutor's office confirmed that investigators are assessing potential losses of EUR 220 million, a figure that may be revised, and that nine people were placed under formal investigation in Paris on December 18, 2026, five of them held in pretrial detention, as reported by Beinsure on December 21, 2026.",
+   "authors": [
+    "Paris public prosecutor's office"
+   ],
+   "object_refs": [
+    "incident--b4e2ff26-997a-50b8-8cbc-05f35aefcbf5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--96e7d925-39f5-5c8e-9ba1-9d0ac14547d4",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anneli Tuominen, ECB Supervisory Board (asserts)",
+   "content": "Anneli Tuominen, a member of the ECB's Supervisory Board, called the attack on Crédit Mutuel Arkéa one of the worst in recent times in an interview conducted on December 14 and published by the ECB on December 21, 2026. The loss figure of EUR 118 million was put to her by the interviewers and she did not confirm it.",
+   "authors": [
+    "Anneli Tuominen, ECB Supervisory Board"
    ],
    "object_refs": [
     "incident--b4e2ff26-997a-50b8-8cbc-05f35aefcbf5"
@@ -18233,6 +18287,166 @@
    ]
   },
   {
+   "type": "incident",
+   "id": "incident--f63947b9-2da6-579d-b18c-6dc2cabe94ac",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Caixa Geral de Depósitos suspends its website and app after a cyberattack",
+   "description": "Caixa Geral de Depósitos, Portugal's state-owned bank, said it was the target of a cyberattack on December 20, 2026 and suspended access to its website and app as a precaution. It said it found no sign that customer data or accounts were compromised. The National Cybersecurity Centre expected access to return progressively by December 23. Cards and ATMs kept working.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261220-caixa-geral-de-depositos",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261220-caixa-geral-de-depositos"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "intrusion",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7bdcee47-bd1e-55b5-8a79-9138a8619414",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Caixa Geral de Depósitos (asserts)",
+   "content": "Caixa Geral de Depósitos said in a statement on December 21, 2026, reported by Lusa and Reuters, that it was the target of a cyberattack on Sunday, December 20, detected by its internal security systems, that it activated its contingency and security plans at once and informed the competent authorities, that it suspended access to its website and app as a precaution until security conditions were met, that it had found no sign that customer data or accounts were compromised, and that debit and credit cards worked normally.",
+   "authors": [
+    "Caixa Geral de Depósitos"
+   ],
+   "object_refs": [
+    "incident--f63947b9-2da6-579d-b18c-6dc2cabe94ac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--09c79cd9-d9e5-55cf-9325-9576f55453d4",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Centro Nacional de Cibersegurança (asserts)",
+   "content": "Portugal's National Cybersecurity Centre said on December 21, 2026 that it was notified of the incident on December 20, that access to the website and app, shut off as a precaution, was expected to be restored progressively over the following two days, that the bank was working with CERT.PT, that there was so far no sign that customer data or accounts were compromised, and that Multibanco operations and MB WAY remained available, as reported by RTP and Jornal Económico.",
+   "authors": [
+    "Centro Nacional de Cibersegurança"
+   ],
+   "object_refs": [
+    "incident--f63947b9-2da6-579d-b18c-6dc2cabe94ac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--483da498-5678-5f57-9a72-c1436b139828",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Observador (asserts)",
+   "content": "Observador reports, citing sources it does not name, that an improper login to the bank's systems was detected on Sunday morning, that the mainframe shows no sign of impact, that customer data may have been viewed with no evidence that it was extracted, and that online banking and the app were very unlikely to return before Wednesday, December 23.",
+   "authors": [
+    "Observador"
+   ],
+   "object_refs": [
+    "incident--f63947b9-2da6-579d-b18c-6dc2cabe94ac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c0a13193-cb20-52c4-907d-04d9bd7ea5a7",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Reuters (asserts)",
+   "content": "Reuters reported on December 21, 2026 that the bank joined a growing list of companies and public bodies across Europe that had recently suffered similar \"AI-powered attacks\", a description Reuters gives in its own voice. The report cites no party saying AI was used against Caixa Geral de Depósitos and names no attacker.",
+   "authors": [
+    "Reuters"
+   ],
+   "object_refs": [
+    "incident--f63947b9-2da6-579d-b18c-6dc2cabe94ac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--53135869-eb42-5521-8a81-68564d33b010",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Álvaro Santos Pereira, Governor of the Bank of Portugal (asserts)",
+   "content": "Bank of Portugal Governor Álvaro Santos Pereira, asked about the attack at a press conference on December 21, 2026, said the supervisor had been informed and described attacks driven by artificial intelligence as a situation without precedent, without saying AI was used against the bank, as reported by Observador. Reuters reports that he urged banks to invest more in cybersecurity and did not comment directly on the attack.",
+   "authors": [
+    "Álvaro Santos Pereira, Governor of the Bank of Portugal"
+   ],
+   "object_refs": [
+    "incident--f63947b9-2da6-579d-b18c-6dc2cabe94ac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c98e25e3-559b-57cf-b3c6-1279d9af7de0",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anneli Tuominen, ECB Supervisory Board (asserts)",
+   "content": "Anneli Tuominen, a member of the ECB's Supervisory Board, said in an interview conducted on December 14 and published by the ECB on December 21, 2026 that cyber incidents reported to the ECB by banks doubled in 2026, from 45 to 90, with a spike in the second half of the year, and that the latest attacks combine cyber expertise, AI and crypto-assets. The interview predates this attack and does not mention the bank.",
+   "authors": [
+    "Anneli Tuominen, ECB Supervisory Board"
+   ],
+   "object_refs": [
+    "incident--f63947b9-2da6-579d-b18c-6dc2cabe94ac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--086b9b23-cd4a-5837-92bf-783e18457ed3",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Cidadãos pela Cibersegurança (asserts)",
+   "content": "The citizens' group Cidadãos pela Cibersegurança says 2.5 million customers are affected, as reported by Jornal Económico, which reports that customers had trouble reaching the site and app over the weekend, especially on Sunday.",
+   "authors": [
+    "Cidadãos pela Cibersegurança"
+   ],
+   "object_refs": [
+    "incident--f63947b9-2da6-579d-b18c-6dc2cabe94ac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
    "type": "relationship",
    "id": "relationship--95d1acb8-cbab-5d18-baae-7fd2efab1a7e",
    "spec_version": "2.1",
@@ -21588,6 +21802,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--0041c89b-a247-57d8-a5ef-681a8a6439fe",
    "target_ref": "identity--18c80e7a-56c0-513c-b556-4cba333cc517",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--ee529d83-9445-59e2-b44d-14a4f78b9d04",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--f63947b9-2da6-579d-b18c-6dc2cabe94ac",
+   "target_ref": "identity--8ce0635e-d58c-500c-acef-e405bcfd7472",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

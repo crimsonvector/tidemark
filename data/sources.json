@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T18:09:01Z",
+  "generated": "2026-12-21T19:49:53Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 179,
+   "events": 180,
    "campaigns": 13,
-   "entities": 181,
+   "entities": 182,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 426
+   "sources": 433
   }
  },
  "sources": [
@@ -224,6 +224,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-08b3d6dd92",
+   "url": "https://beinsure.com/news/credit-mutuel-arkea-cyberattack-losses-could-reach-e220-mn-as-probe-expands/",
+   "title": "Crédit Mutuel Arkéa cyberattack losses could reach €220 mn as probe expands",
+   "publisher": "Beinsure",
+   "author": "Peter Sonner",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -1775,6 +1788,19 @@
    "via": null
   },
   {
+   "id": "SRC-486fcbae8e",
+   "url": "https://observador.pt/2026/12/21/caixa-geral-de-depositos-alvo-de-ciberataque-banco-suspende-site-e-aplicacao/",
+   "title": "Caixa Geral de Depósitos alvo de ciberataque. Governador do Banco de Portugal fala em \"ataques sem precedentes\"",
+   "publisher": "Lusa (via Observador)",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "pt",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4b117cffb9",
    "url": "https://dysruptionhub.com/texas-ers-member-portal-cyber-incident/",
    "title": "Employees Retirement System of Texas shuts portal after cyber incident",
@@ -2347,6 +2373,19 @@
    "via": null
   },
   {
+   "id": "SRC-63eb605b1d",
+   "url": "https://rtp.pt/noticias/pais/ciberataque-a-caixa-geral-de-depositos-servicos-digitais-deverao-ser-restabelecidos-ate-quarta-feira_n1787138",
+   "title": "Ciberataque à Caixa Geral de Depósitos. Serviços digitais deverão ser restabelecidos até quarta-feira",
+   "publisher": "RTP",
+   "author": "Andreia Martins",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "pt",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-641ea6a1ee",
    "url": "https://fortune.com/2026/12/17/vc-well-funded-fintech-firms-company-ending-hacks/",
    "title": "VC warns two well-funded fintech firms have suffered 'company-ending hacks'",
@@ -2408,6 +2447,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-666bca44c5",
+   "url": "https://kelo.com/2026/12/21/portugals-caixa-geral-de-depositos-targeted-by-cyberattack/",
+   "title": "Portugal's Caixa Geral de Depositos targeted by cyberattack",
+   "publisher": "Reuters (via KELO)",
+   "author": "Sergio Goncalves",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -2590,6 +2642,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-20",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6d3c83faee",
+   "url": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
+   "title": "Interview with Handelsblatt",
+   "publisher": "European Central Bank",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -3461,6 +3526,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-8fb7fa545c",
+   "url": "https://observador.pt/especiais/dados-podem-ter-sido-expostos-mas-nucleo-informatico-do-banco-nao-foi-afetado-o-que-se-sabe-sobre-o-ciberataque-a-caixa/",
+   "title": "Dados podem ter sido expostos mas \"núcleo\" informático do banco não foi afetado. O que se sabe sobre o ciberataque à Caixa",
+   "publisher": "Observador",
+   "author": "Edgar Caetano",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "pt",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -4370,6 +4448,19 @@
    "published": "2026-04-18",
    "tier": "C",
    "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c09ecc3535",
+   "url": "https://jornaleconomico.sapo.pt/noticias/caixa-alvo-de-ciberataque-servicos-devem-regressar-dentro-de-dois-dias",
+   "title": "Caixa alvo de ciberataque. Serviços devem regressar em dois dias",
+   "publisher": "Jornal Económico",
+   "author": "Filipe Gil",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "pt",
    "accessed": "2026-12-21",
    "machine_written": false,
    "via": null

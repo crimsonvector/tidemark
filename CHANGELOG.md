@@ -2,6 +2,11 @@
 
 ## 2026-12-21
 
+- Added: EV-20261220-caixa-geral-de-depositos, Caixa Geral de Depósitos suspends its website and app after a cyberattack
+- Updated: EV-20261104-credit-mutuel-arkea, Crédit Mutuel Arkéa reports fraudulent operations of more than EUR 100 million
+
+## 2026-12-21
+
 - Added: EV-20260409-zephyr-energy, Zephyr Energy reports a contractor payment of about £0.7 million diverted at a US unit
 - Added: EV-20260508-rentguarantor, RentGuarantor reports a hosted server breached through an exploited cPanel flaw
 - Added: EV-20260512-hon-hai-precision-industry, Hon Hai (Foxconn) confirms a cyberattack on some North American factories
