@@ -6,19 +6,282 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T12:44:02Z",
+  "generated": "2026-12-21T12:54:00Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 123,
+   "events": 135,
    "campaigns": 13,
-   "entities": 124,
+   "entities": 137,
    "tools": 3,
    "vulnerabilities": 6,
    "observed": 3,
-   "sources": 305
+   "sources": 339
   }
  },
  "events": [
+  {
+   "id": "EV-20260706-bonkdao",
+   "title": "BonkDAO treasury drained of about $20 million through a malicious governance proposal",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-bonkdao",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "BonkDAO",
+     "kind": "other",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-06-30",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-07-06",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The attacker bought voting power to pass a governance proposal.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "BonkDAO says a malicious governance proposal drained its Solana treasury on July 6, 2026, and that it is working with law enforcement, exchanges and the Solana Foundation. QuillAudits puts the loss at $21.2 million; Halborn says the attacker spent about $4.4 million buying the votes to pass the proposal submitted on June 30.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "BonkDAO",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Block reports BonkDAO said an attacker pushed through a malicious governance proposal that drained its treasury on July 6, 2026, and that it is working with exchanges, bridges and the Solana Foundation.",
+     "sources": [
+      "SRC-2b9b279ad9"
+     ],
+     "date": "2026-07-06"
+    },
+    {
+     "id": "C2",
+     "speaker": "QuillAudits",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "QuillAudits says the BonkDAO governance takeover cost $21.2 million, with one wallet casting 99.87% of the yes vote when voting closed on July 6.",
+     "sources": [
+      "SRC-42f8667e3a"
+     ],
+     "date": "2026-07-14"
+    },
+    {
+     "id": "C3",
+     "speaker": "Halborn",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Halborn says the attack began with a governance proposal submitted on June 30 and that the attacker spent about $4.4 million buying the votes to move about $20 million in tokens.",
+     "sources": [
+      "SRC-0b91bc85f8"
+     ],
+     "date": "2026-07-10"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260706-bonkdao"
+  },
+  {
+   "id": "EV-20260709-afx-trade",
+   "title": "AFX Trade loses $24.15 million after a developer is tricked into running malicious code",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-afx-trade",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "AFX Trade",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-07-09",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-07-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "AFX USDC bridge (suspended)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. AFX describes a developer tricked through Telegram into running malicious code.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "AFX Trade, a perpetuals exchange on Arbitrum, lost about $24.15 million in USDC from a bridge it operates on July 22, 2026. AFX's post-mortem, as summarized by BlockSec, says the attack began on July 9 when a developer was tricked through Telegram into downloading a project containing malicious code.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Blockaid",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Decrypt reports Blockaid said AFX Trade, a perpetuals exchange on Arbitrum that settles in USDC, was drained of $24.15 million in an exploit of a bridge the protocol operates.",
+     "sources": [
+      "SRC-7980450cad"
+     ],
+     "date": "2026-07-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "AFX Trade",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BlockSec reports AFX's post-mortem says the attack began on July 9, when a developer was tricked through Telegram into downloading a project with malicious code, and that the compromise enabled valid bridge validator signatures.",
+     "sources": [
+      "SRC-038088fe97"
+     ],
+     "date": "2026-07-31"
+    },
+    {
+     "id": "C3",
+     "speaker": "AFX Trade",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "ForkLog reports AFX Trade suspended its bridge on July 23 after 24.15 million USDC was withdrawn.",
+     "sources": [
+      "SRC-a1310f83b5"
+     ],
+     "date": "2026-07-27"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260709-afx-trade"
+  },
   {
    "id": "EV-20260711-trustage",
    "title": "TruStage shuts down its network after a cybersecurity incident",
@@ -143,6 +406,410 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260711-trustage"
   },
   {
+   "id": "EV-20260715-ostium",
+   "title": "Perpetuals exchange Ostium loses $18 million to $24 million through forged oracle reports",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-ostium",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Ostium",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-07-15",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-07-15",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Ostium trading (paused)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Researchers describe compromised oracle signer credentials.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Ostium, a perpetuals exchange on Arbitrum, paused trading on July 15, 2026 after an attacker drained its OLP vault. Blockaid says forged oracle reports took about $18 million in USDC; CertiK put it at about $22 million and Galaxy Research at $24 million, saying the attacker held legitimate signer and forwarder credentials.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Blockaid",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "The Block reports Blockaid said an attacker used forged oracle reports to drain about $18 million in USDC from Ostium's OLP vault on Arbitrum, and that Ostium paused trading.",
+     "sources": [
+      "SRC-7a8c7652f9"
+     ],
+     "date": "2026-07-15"
+    },
+    {
+     "id": "C2",
+     "speaker": "Ostium",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Cointelegraph reports Ostium halted trading and advised users to revoke contract approvals, while Blockaid estimated losses at $18 million and CertiK at about $22 million.",
+     "sources": [
+      "SRC-18b02d2936"
+     ],
+     "date": "2026-07-15"
+    },
+    {
+     "id": "C3",
+     "speaker": "Galaxy Research",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Galaxy Research says $24 million left Ostium's OLP vault in eight transactions, and that the exploit worked because the attacker obtained legitimate credentials for the signer and forwarder roles, not through a contract flaw.",
+     "sources": [
+      "SRC-c34d971ee1"
+     ],
+     "date": "2026-07-20"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260715-ostium"
+  },
+  {
+   "id": "EV-20260720-wanchain",
+   "title": "Wanchain's Cardano to BNB Chain bridge drained of 515 million NIGHT tokens",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "fraud",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-wanchain",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Wanchain",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-07-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-07-21",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Wanchain Cardano to BNB Chain bridge (disabled)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Analysts describe a signature reuse flaw in the bridge's message format.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Wanchain confirmed an exploit of its Cardano to BNB Chain bridge and disabled it; an attacker withdrew about 515 million NIGHT tokens in four transactions on July 20, 2026. Estimates run from about $9 million to $13 million; PeckShield counts about $13 million.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "The Crypto Times",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Crypto Times reports an attacker withdrew about 515.2 million NIGHT tokens from the bridge's Cardano-side treasury in four transactions between 14:46 and 14:55 UTC on July 20, 2026, by reusing a valid signature, worth $9 million to $13 million depending on valuation time.",
+     "sources": [
+      "SRC-9c2e4840de"
+     ],
+     "date": "2026-07-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "Wanchain",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Traders Union reports the Wanchain team confirmed the exploit and temporarily disabled the bridge, and the Midnight Foundation said its mainnet and validators were not affected.",
+     "sources": [
+      "SRC-51d0b340dd"
+     ],
+     "date": "2026-07-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "PeckShield",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "ChainCatcher reports PeckShield's July tally lists Wanchain at about $13 million.",
+     "sources": [
+      "SRC-b0c75ed107"
+     ],
+     "date": "2026-08-01"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260720-wanchain"
+  },
+  {
+   "id": "EV-20260724-triple-a",
+   "title": "Singapore payments firm Triple-A loses about $11.8 million from its treasury wallets",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-triple-a",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Triple-A Technologies",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "SG"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-07-24",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "detected": {
+     "date": "2026-07-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-07-27",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Triple-A, a Singapore stablecoin payments company licensed by the Monetary Authority of Singapore, says it found unauthorized access to wallets holding its own digital assets on July 25, 2026, and that client funds were not affected. Scorechain traces about $11.8 million moved across seven blockchains.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Triple-A",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Fintech News Singapore reports Triple-A said in an official statement that it identified unauthorized access on July 25 to certain wallets holding the company's own digital assets, and that client funds and payment operations were not affected.",
+     "sources": [
+      "SRC-cf9cc8f343"
+     ],
+     "date": "2026-07-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "Scorechain",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Scorechain says the breach drained roughly $11.8 million from Triple-A's own treasury over a weekend and moved it across seven blockchains, with no merchant losing funds.",
+     "sources": [
+      "SRC-d92769c53d"
+     ],
+     "date": "2026-07-28"
+    },
+    {
+     "id": "C3",
+     "speaker": "PeckShield",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "ForkLog reports Triple-A's hot wallets were hacked on July 24, that PeckShield put losses at $9.7 million and researcher Specter later at $11.8 million, and that Singapore Police are involved.",
+     "sources": [
+      "SRC-a1310f83b5"
+     ],
+     "date": "2026-07-27"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260724-triple-a"
+  },
+  {
    "id": "EV-20260730-coinkite-coldcard",
    "title": "About $116 million in bitcoin drained from Coldcard wallets through a firmware flaw",
    "status": "published",
@@ -221,7 +888,7 @@
      "claims": []
     },
     "consequence": {
-     "score": 3,
+     "score": 2,
      "claims": [
       "#C2"
      ]
@@ -271,6 +938,280 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260730-coinkite-coldcard"
+  },
+  {
+   "id": "EV-20260830-tectonic",
+   "title": "Price manipulation drains Cronos lender Tectonic; Cronos halts and rolls back its chain",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "fraud",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-tectonic",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Tectonic",
+     "kind": "other",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-08-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-08-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "restored": {
+     "date": "2026-08-30",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Cronos blockchain (halted, rolled back and restarted August 30)",
+     "Tectonic lending markets"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The attacker inflated the price of a thinly traded collateral token.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "An attacker pumped the price of Tectonic's thinly traded TONIC token and borrowed against it on August 30, 2026, taking an estimated $75 million, by TRM Labs' count, from the largest lender on Cronos. Cronos halted block production, rolled the chain back to before the exploit and restarted it; about $6 million to $8 million bridged out survived the rollback.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "TRM Labs",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "TRM Labs says an attacker borrowed an estimated $75 million from Tectonic on August 30, 2026 against collateral with almost no market, that one on-chain analysis puts it at $119.5 million, and that Cronos confirmed the exploit and halted block production within minutes.",
+     "sources": [
+      "SRC-3bb453cf7a"
+     ],
+     "date": "2026-09-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "Cronos",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports Cronos said the chain state was restored to before the Tectonic exploit and that the network resumed producing blocks at 23:49 UTC on August 30, calling it a validator-consensus emergency action.",
+     "sources": [
+      "SRC-55a46d144e"
+     ],
+     "date": "2026-08-31"
+    },
+    {
+     "id": "C3",
+     "speaker": "Bitquery",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Cointelegraph reports Bitquery estimated $120.4 million moved from nine Tectonic markets and that the rollback erased most exploit transactions, leaving $8.3 million on Ethereum.",
+     "sources": [
+      "SRC-1cb5719fa7"
+     ],
+     "date": "2026-08-31"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260830-tectonic"
+  },
+  {
+   "id": "EV-20260906-liquid-network",
+   "title": "Liquid Network federation wallet drained of about 4,000 bitcoin; most returned",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "fraud",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-liquid-network",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Liquid Network",
+     "kind": "other",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-09-06",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-09-06",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Liquid Network transactions (paused)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. TRM Labs describes a software flaw that let attackers mint unbacked L-BTC.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Liquid Network, Blockstream's Bitcoin sidechain, says purported white-hat hackers withdrew about 4,000 bitcoin, worth about $320 million, from its federation wallet on September 6, 2026, and paused the network. TRM Labs says they minted unbacked L-BTC and redeemed it; about 3,400 BTC came back on September 7, and about 598 BTC were kept.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "TRM Labs",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "TRM Labs says attackers minted about 4,000 L-BTC with no backing at 13:53 UTC on September 6, 2026, requested a withdrawal through SideSwap by 14:06, took $319 million in bitcoin, and returned about 3,400 BTC on September 7.",
+     "sources": [
+      "SRC-578bf73479"
+     ],
+     "date": "2026-09-09"
+    },
+    {
+     "id": "C2",
+     "speaker": "Liquid Network",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Block reports Liquid said purported white-hat hackers withdrew about 4,000 bitcoin, worth about $320 million, from its federation wallet, and that the sidechain paused network activity while Blockstream tried to contact them.",
+     "sources": [
+      "SRC-fcef6875be"
+     ],
+     "date": "2026-09-06"
+    },
+    {
+     "id": "C3",
+     "speaker": "Liquid Network",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Gizmodo reports the attackers returned 3,400 bitcoin to the Liquid federation and kept 598.5 bitcoin, worth about $47 million.",
+     "sources": [
+      "SRC-00b1868742"
+     ],
+     "date": "2026-09-08"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260906-liquid-network"
   },
   {
    "id": "EV-20260909-hilltop-national-bank",
@@ -792,7 +1733,7 @@
      "claims": []
     },
     "consequence": {
-     "score": 3,
+     "score": 2,
      "claims": [
       "#C2"
      ]
@@ -1101,6 +2042,156 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261008-omni-insurance"
+  },
+  {
+   "id": "EV-20261009-cryptobilis-ledger",
+   "title": "Tampered Ledger wallets sold by reseller CryptoBilis drained of about $93 million",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "supply_chain",
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-cryptobilis",
+     "role": "victim",
+     "identification": "named_by_third_party",
+     "name": "CryptoBilis",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-ledger",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Ledger SAS",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "researcher_report",
+   "impact": {
+    "people_affected": {
+     "value": 1486,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Ledger confirms a hardware implant in devices sold through one reseller.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Ledger says hardware wallets sold through Southeast Asian reseller CryptoBilis carried a hardware implant, and it halted sales through the reseller. Draining began on October 9, 2026; Bitquery counted $93.2 million taken from 315 wallets, and Arkham later traced $95.35 million across 1,486 addresses.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Ledger",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Crypto Times reports Ledger confirmed a hardware implant in devices linked to reseller CryptoBilis, and that coordinated wallet draining began on October 9.",
+     "sources": [
+      "SRC-657e41d8df"
+     ],
+     "date": "2026-10-12"
+    },
+    {
+     "id": "C2",
+     "speaker": "Bitquery",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "ForkLog reports Bitquery counted $93.2 million withdrawn from 315 wallets across six blockchains, believed to belong to Ledger users who bought devices from CryptoBilis, with about $70.5 million on TRON.",
+     "sources": [
+      "SRC-aeea092225"
+     ],
+     "date": "2026-10-11"
+    },
+    {
+     "id": "C3",
+     "speaker": "Arkham Intelligence",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "crypto.news reports Arkham Intelligence traced $95.35 million in thefts involving 1,486 addresses, that Bitquery's October 16 estimate was $102 million, and that Ledger has not confirmed a total.",
+     "sources": [
+      "SRC-94961e0bf8"
+     ],
+     "date": "2026-10-18"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "retail_consumer",
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261009-cryptobilis-ledger"
   },
   {
    "id": "EV-20261012-quest-diagnostics",
@@ -2435,7 +3526,7 @@
      "claims": []
     },
     "consequence": {
-     "score": 3,
+     "score": 2,
      "claims": [
       "#C1"
      ]
@@ -3129,6 +4220,140 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261102-beget"
+  },
+  {
+   "id": "EV-20261102-mercado-bitcoin",
+   "title": "Brazil's Mercado Bitcoin loses $36 million to $49 million from hot wallets",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "fraud",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-mercado-bitcoin",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Mercado Bitcoin",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "BR"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-02",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-02",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Mercado Bitcoin deposits, withdrawals and trading (suspended)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Security firms describe ordinary signed transfers, not a contract exploit.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Mercado Bitcoin, Brazil's largest crypto exchange, confirmed a security incident on November 2, 2026 that emptied hot wallets and deposit addresses, and suspended deposits and withdrawals. The exchange puts the loss at about $36 million to $38 million; Bitquery and Chainalysis count $48.6 million to $49 million, with more than $15 million frozen.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Mercado Bitcoin",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Block reports Mercado Bitcoin confirmed on November 2, 2026 a security incident involving about $46.3 million in assets by Arkham's count, paused deposits and withdrawals, and that Tether froze more than 4.5 million USDT linked to the attacker.",
+     "sources": [
+      "SRC-4b73b0fd15"
+     ],
+     "date": "2026-11-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "Mercado Bitcoin",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Cointelegraph reports Mercado Bitcoin said the breach would have no financial impact on customers, that analysts estimated more than $49 million drained, and that security firms saw standard transfers rather than a contract exploit.",
+     "sources": [
+      "SRC-67fe83c5c2"
+     ],
+     "date": "2026-11-02"
+    },
+    {
+     "id": "C3",
+     "speaker": "Bitquery",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "ForkLog reports Bitquery counted $48.6 million sent to the hacker's addresses across 11 blockchains against the exchange's own estimate of $36.3 million, that Chainalysis counted $49 million across 17 blockchains, and that more than $15 million has been frozen.",
+     "sources": [
+      "SRC-9f7cf41963"
+     ],
+     "date": "2026-11-05"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261102-mercado-bitcoin"
   },
   {
    "id": "EV-20261102-ms-ad-insurance-group",
@@ -4237,6 +5462,128 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261115-agco"
   },
   {
+   "id": "EV-20261116-lighter",
+   "title": "About $10.4 million in USDC taken from Lighter after a trader API key leak",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-lighter",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Lighter",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-16",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Lighter withdrawals (suspended)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Perpetuals exchange Lighter says about $10.4 million in USDC left it on the morning of November 16, 2026, and that its contracts were not compromised. It suspended withdrawals after a trader's API keys leaked; researchers' estimates of up to $15.5 million are unconfirmed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Lighter",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Altcoin Buzz reports Lighter says about $10.4 million in USDC left it on the morning of November 16, 2026, that its contracts were not compromised, and that researchers' higher estimate of up to $15.5 million is unconfirmed.",
+     "sources": [
+      "SRC-13067933f5"
+     ],
+     "date": "2026-11-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "ChainCatcher",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "ChainCatcher reports Lighter suspended withdrawals on November 16 because traders' API keys had leaked, and that on-chain analysts pointed to one trading firm's account as the affected one.",
+     "sources": [
+      "SRC-9db8a9af52"
+     ],
+     "date": "2026-11-29"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261116-lighter"
+  },
+  {
    "id": "EV-20261118-allstate",
    "title": "Allstate takes applications offline after attacks beginning November 18",
    "status": "published",
@@ -5105,6 +6452,270 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261120-bell-financial-group"
+  },
+  {
+   "id": "EV-20261120-wagyu",
+   "title": "Stolen deployer key lets attacker sell $13.5 million of Wagyu's wrapped Monero token",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-wagyu",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Wagyu",
+     "kind": "other",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-20",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this theft.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Wagyu's operator says the deployer key for its wrapped Monero token XMR1 was stolen through a breach of its hosting provider. On November 20, 2026 about 5.2 million XMR1 left the deployer account and were sold on Hyperliquid for about $13.5 million, Bitquery says, crashing the token 99.8%. The operator pledged refunds.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Wagyu",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Grafa reports Wagyu's spokesperson PerpetualCow blamed a hosting-provider breach for the theft of the XMR1 deployer key, saying the key sat on an old server he had deleted whose files were still kept.",
+     "sources": [
+      "SRC-30f57431ba"
+     ],
+     "date": "2026-11-20"
+    },
+    {
+     "id": "C2",
+     "speaker": "Bitquery",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Coinpaper reports Bitquery said about 5.2 million XMR1 tokens moved from the deployer account and were sold for about $13.5 million on November 20, and that the token fell 99.8%.",
+     "sources": [
+      "SRC-5843ca5650"
+     ],
+     "date": "2026-11-20"
+    },
+    {
+     "id": "C3",
+     "speaker": "Wagyu",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Crowdfund Insider reports the operator pledged to reimburse affected parties personally and to relaunch the service later, and that on-chain data alone cannot confirm the key was stolen.",
+     "sources": [
+      "SRC-73e2961da8"
+     ],
+     "date": "2026-11-21"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261120-wagyu"
+  },
+  {
+   "id": "EV-20261121-chainflip",
+   "title": "Chainflip loses about $12.6 million from its Bitcoin and Ethereum vaults",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-chainflip",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Chainflip Labs",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Chainflip swaps, deposits and withdrawals (paused)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Security firms describe a valid signature from the protocol's aggregate signing key.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Chainflip Labs says an attacker withdrew 122.86 BTC, 520.22 ETH, about 3.25 million USDC and 758,141 USDT from its vaults on November 21, 2026, about $12.6 million. Security firms say the withdrawals carried a valid signature from the protocol's aggregate signing key; Chainflip paused the network, patched validators and rotated keys.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Chainflip Labs",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "ForkLog reports Chainflip Labs said the attacker withdrew 122.86 BTC, 520.22 ETH, 3.25 million USDC and 758,141 USDT on November 21, 2026, and offered a 10% bounty for the return of the funds.",
+     "sources": [
+      "SRC-5462b5ac32"
+     ],
+     "date": "2026-11-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "The Block",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Block reports security firms said the first withdrawal, about $4.86 million from the Ethereum vault, carried a valid signature from Chainflip's aggregate signing key, suggesting a compromise of the signing system.",
+     "sources": [
+      "SRC-b965b47ea4"
+     ],
+     "date": "2026-11-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "Chainflip Labs",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Crypto Economy reports Chainflip confirmed about $12.6 million stolen from its Bitcoin and Ethereum vaults, paused swaps, deposits and withdrawals, and completed patching and a second key rotation by November 23 while working with law enforcement.",
+     "sources": [
+      "SRC-e7603f2e8e"
+     ],
+     "date": "2026-11-24"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261121-chainflip"
   },
   {
    "id": "EV-20261123-interac",

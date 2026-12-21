@@ -2,6 +2,21 @@
 
 ## 2026-12-21
 
+- Added: EV-20260706-bonkdao, BonkDAO treasury drained of about $20 million through a malicious governance proposal
+- Added: EV-20260709-afx-trade, AFX Trade loses $24.15 million after a developer is tricked into running malicious code
+- Added: EV-20260715-ostium, Perpetuals exchange Ostium loses $18 million to $24 million through forged oracle reports
+- Added: EV-20260720-wanchain, Wanchain's Cardano to BNB Chain bridge drained of 515 million NIGHT tokens
+- Added: EV-20260724-triple-a, Singapore payments firm Triple-A loses about $11.8 million from its treasury wallets
+- Added: EV-20260830-tectonic, Price manipulation drains Cronos lender Tectonic; Cronos halts and rolls back its chain
+- Added: EV-20260906-liquid-network, Liquid Network federation wallet drained of about 4,000 bitcoin; most returned
+- Added: EV-20261009-cryptobilis-ledger, Tampered Ledger wallets sold by reseller CryptoBilis drained of about $93 million
+- Added: EV-20261102-mercado-bitcoin, Brazil's Mercado Bitcoin loses $36 million to $49 million from hot wallets
+- Added: EV-20261116-lighter, About $10.4 million in USDC taken from Lighter after a trader API key leak
+- Added: EV-20261120-wagyu, Stolen deployer key lets attacker sell $13.5 million of Wagyu's wrapped Monero token
+- Added: EV-20261121-chainflip, Chainflip loses about $12.6 million from its Bitcoin and Ethereum vaults
+
+## 2026-12-21
+
 - Added: EV-20260730-coinkite-coldcard, About $116 million in bitcoin drained from Coldcard wallets through a firmware flaw
 - Added: EV-20260924-bitget, Bitget loses $387.5 million from hot wallets via a zero-day in security appliances
 - Added: EV-20261029-binance, Binance loses about $6.3 billion from hot wallets in the largest recorded crypto theft

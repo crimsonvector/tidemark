@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--c08982c6-63a2-54b9-9e0f-22c0e31d8c24",
+ "id": "bundle--1ccc91c0-695d-51f2-9154-141c692c04ca",
  "objects": [
   {
    "type": "identity",
@@ -71,6 +71,22 @@
    "identity_class": "organization",
    "sectors": [
     "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--1bb979ac-8b55-5011-8a35-795a18deb0d8",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "AFX Trade",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -382,6 +398,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--e2da3818-f769-5676-9c17-44ec09997fdf",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "BonkDAO",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--948637f9-b2c8-598b-8e6d-753c1ae9f41f",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -404,6 +436,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Caixa Vida e Previdência (Caixa Seguridade)",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--0ff44d03-4af2-5b4a-9eb0-ff9965247199",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Chainflip Labs",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -519,6 +567,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--423313b3-32ae-5b3d-9e0b-95e24594fc94",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "CryptoBilis",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1086,6 +1150,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--1887ed40-f5cc-58a2-98f2-50de2e99a452",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Ledger SAS",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--f1381ca0-dad4-5cd5-aef4-a527b7cd91a3",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1111,6 +1191,38 @@
    "identity_class": "organization",
    "sectors": [
     "manufacturing_industrial"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--4ac2d73d-4016-5af9-890c-392678fed749",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Lighter",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--6386b48d-466b-5b88-a07c-5cf1ac22791b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Liquid Network",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1159,6 +1271,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--b1304bd2-3d73-56fc-b444-5f7bdaa98ab1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Mercado Bitcoin",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1380,6 +1508,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Osaic Wealth",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--fcb266fd-f0e0-5ce9-9eb3-7d83a988f584",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Ostium",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -1694,6 +1838,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--0602e579-e72a-51af-bfcf-0264bab616d9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Tectonic",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--6cc892a2-10c9-546d-9ff0-b9ef1e470644",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1767,6 +1927,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--ad993a40-df26-5f95-8667-1b98cc7777c2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Triple-A Technologies",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1956,6 +2132,38 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Vimo Inc.",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--f53c5519-00a6-519d-92dd-6b4d8252cdb0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Wagyu",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--8a369d82-c487-5fbd-a533-5b4a741a3c07",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Wanchain",
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
@@ -2438,6 +2646,171 @@
   },
   {
    "type": "incident",
+   "id": "incident--a365c730-e267-5fa1-8a69-2065d54db715",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "BonkDAO treasury drained of about $20 million through a malicious governance proposal",
+   "description": "BonkDAO says a malicious governance proposal drained its Solana treasury on July 6, 2026, and that it is working with law enforcement, exchanges and the Solana Foundation. QuillAudits puts the loss at $21.2 million; Halborn says the attacker spent about $4.4 million buying the votes to pass the proposal submitted on June 30.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260706-bonkdao",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260706-bonkdao"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5066e17c-25df-5323-848e-ab7d0f858f57",
+   "spec_version": "2.1",
+   "created": "2026-07-06T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BonkDAO (asserts)",
+   "content": "The Block reports BonkDAO said an attacker pushed through a malicious governance proposal that drained its treasury on July 6, 2026, and that it is working with exchanges, bridges and the Solana Foundation.",
+   "authors": [
+    "BonkDAO"
+   ],
+   "object_refs": [
+    "incident--a365c730-e267-5fa1-8a69-2065d54db715"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1177b256-7b62-552b-b2a3-34d18cebffdc",
+   "spec_version": "2.1",
+   "created": "2026-07-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "QuillAudits (asserts)",
+   "content": "QuillAudits says the BonkDAO governance takeover cost $21.2 million, with one wallet casting 99.87% of the yes vote when voting closed on July 6.",
+   "authors": [
+    "QuillAudits"
+   ],
+   "object_refs": [
+    "incident--a365c730-e267-5fa1-8a69-2065d54db715"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5234ef94-80b8-5eb5-81f3-514e49bc51c9",
+   "spec_version": "2.1",
+   "created": "2026-07-10T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Halborn (asserts)",
+   "content": "Halborn says the attack began with a governance proposal submitted on June 30 and that the attacker spent about $4.4 million buying the votes to move about $20 million in tokens.",
+   "authors": [
+    "Halborn"
+   ],
+   "object_refs": [
+    "incident--a365c730-e267-5fa1-8a69-2065d54db715"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--446f2784-5c6a-5529-a93d-98441b973aec",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "AFX Trade loses $24.15 million after a developer is tricked into running malicious code",
+   "description": "AFX Trade, a perpetuals exchange on Arbitrum, lost about $24.15 million in USDC from a bridge it operates on July 22, 2026. AFX's post-mortem, as summarized by BlockSec, says the attack began on July 9 when a developer was tricked through Telegram into downloading a project containing malicious code.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260709-afx-trade",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260709-afx-trade"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a66a1f8e-6333-56ce-9313-b8329e15d4a9",
+   "spec_version": "2.1",
+   "created": "2026-07-22T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Blockaid (asserts)",
+   "content": "Decrypt reports Blockaid said AFX Trade, a perpetuals exchange on Arbitrum that settles in USDC, was drained of $24.15 million in an exploit of a bridge the protocol operates.",
+   "authors": [
+    "Blockaid"
+   ],
+   "object_refs": [
+    "incident--446f2784-5c6a-5529-a93d-98441b973aec"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cc29718d-5c18-5f64-85a4-7a8ce95418e8",
+   "spec_version": "2.1",
+   "created": "2026-07-31T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "AFX Trade (asserts)",
+   "content": "BlockSec reports AFX's post-mortem says the attack began on July 9, when a developer was tricked through Telegram into downloading a project with malicious code, and that the compromise enabled valid bridge validator signatures.",
+   "authors": [
+    "AFX Trade"
+   ],
+   "object_refs": [
+    "incident--446f2784-5c6a-5529-a93d-98441b973aec"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9c8199fb-e6bc-5ce9-9f55-5c9695a883c4",
+   "spec_version": "2.1",
+   "created": "2026-07-27T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "AFX Trade (asserts)",
+   "content": "ForkLog reports AFX Trade suspended its bridge on July 23 after 24.15 million USDC was withdrawn.",
+   "authors": [
+    "AFX Trade"
+   ],
+   "object_refs": [
+    "incident--446f2784-5c6a-5529-a93d-98441b973aec"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--963ff541-c143-51a4-bdab-434cf0f629e0",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2521,6 +2894,255 @@
   },
   {
    "type": "incident",
+   "id": "incident--e03caa5a-d5fc-5550-a4ec-6367d72a2d00",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Perpetuals exchange Ostium loses $18 million to $24 million through forged oracle reports",
+   "description": "Ostium, a perpetuals exchange on Arbitrum, paused trading on July 15, 2026 after an attacker drained its OLP vault. Blockaid says forged oracle reports took about $18 million in USDC; CertiK put it at about $22 million and Galaxy Research at $24 million, saying the attacker held legitimate signer and forwarder credentials.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260715-ostium",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260715-ostium"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c589739e-17f0-5669-86d5-03df403353ea",
+   "spec_version": "2.1",
+   "created": "2026-07-15T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Blockaid (asserts)",
+   "content": "The Block reports Blockaid said an attacker used forged oracle reports to drain about $18 million in USDC from Ostium's OLP vault on Arbitrum, and that Ostium paused trading.",
+   "authors": [
+    "Blockaid"
+   ],
+   "object_refs": [
+    "incident--e03caa5a-d5fc-5550-a4ec-6367d72a2d00"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--46ab0a1e-f810-5c90-bb89-cd5043cfe47b",
+   "spec_version": "2.1",
+   "created": "2026-07-15T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ostium (asserts)",
+   "content": "Cointelegraph reports Ostium halted trading and advised users to revoke contract approvals, while Blockaid estimated losses at $18 million and CertiK at about $22 million.",
+   "authors": [
+    "Ostium"
+   ],
+   "object_refs": [
+    "incident--e03caa5a-d5fc-5550-a4ec-6367d72a2d00"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--201f84a3-f1f3-5a0e-8b6c-166d944e7339",
+   "spec_version": "2.1",
+   "created": "2026-07-20T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Galaxy Research (asserts)",
+   "content": "Galaxy Research says $24 million left Ostium's OLP vault in eight transactions, and that the exploit worked because the attacker obtained legitimate credentials for the signer and forwarder roles, not through a contract flaw.",
+   "authors": [
+    "Galaxy Research"
+   ],
+   "object_refs": [
+    "incident--e03caa5a-d5fc-5550-a4ec-6367d72a2d00"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--063884f7-32bb-5664-a680-e1b8ac0b9cc3",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Wanchain's Cardano to BNB Chain bridge drained of 515 million NIGHT tokens",
+   "description": "Wanchain confirmed an exploit of its Cardano to BNB Chain bridge and disabled it; an attacker withdrew about 515 million NIGHT tokens in four transactions on July 20, 2026. Estimates run from about $9 million to $13 million; PeckShield counts about $13 million.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260720-wanchain",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260720-wanchain"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "fraud",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a64c9010-bff3-54fd-b250-b66a7a49ded1",
+   "spec_version": "2.1",
+   "created": "2026-07-24T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Crypto Times (asserts)",
+   "content": "The Crypto Times reports an attacker withdrew about 515.2 million NIGHT tokens from the bridge's Cardano-side treasury in four transactions between 14:46 and 14:55 UTC on July 20, 2026, by reusing a valid signature, worth $9 million to $13 million depending on valuation time.",
+   "authors": [
+    "The Crypto Times"
+   ],
+   "object_refs": [
+    "incident--063884f7-32bb-5664-a680-e1b8ac0b9cc3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ea789e3a-5415-59b7-974a-e070f733ccba",
+   "spec_version": "2.1",
+   "created": "2026-07-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Wanchain (asserts)",
+   "content": "Traders Union reports the Wanchain team confirmed the exploit and temporarily disabled the bridge, and the Midnight Foundation said its mainnet and validators were not affected.",
+   "authors": [
+    "Wanchain"
+   ],
+   "object_refs": [
+    "incident--063884f7-32bb-5664-a680-e1b8ac0b9cc3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--03242096-d808-5508-9c02-a7fd7078b218",
+   "spec_version": "2.1",
+   "created": "2026-08-01T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "PeckShield (asserts)",
+   "content": "ChainCatcher reports PeckShield's July tally lists Wanchain at about $13 million.",
+   "authors": [
+    "PeckShield"
+   ],
+   "object_refs": [
+    "incident--063884f7-32bb-5664-a680-e1b8ac0b9cc3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--cf3c2250-b132-50a6-b103-4ccc9fc67152",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Singapore payments firm Triple-A loses about $11.8 million from its treasury wallets",
+   "description": "Triple-A, a Singapore stablecoin payments company licensed by the Monetary Authority of Singapore, says it found unauthorized access to wallets holding its own digital assets on July 25, 2026, and that client funds were not affected. Scorechain traces about $11.8 million moved across seven blockchains.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260724-triple-a",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260724-triple-a"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3e441e54-ed7a-5312-876b-e921fcc320af",
+   "spec_version": "2.1",
+   "created": "2026-07-27T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Triple-A (asserts)",
+   "content": "Fintech News Singapore reports Triple-A said in an official statement that it identified unauthorized access on July 25 to certain wallets holding the company's own digital assets, and that client funds and payment operations were not affected.",
+   "authors": [
+    "Triple-A"
+   ],
+   "object_refs": [
+    "incident--cf3c2250-b132-50a6-b103-4ccc9fc67152"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f2a626c5-6a3a-50fc-8e0e-f25275cc4f37",
+   "spec_version": "2.1",
+   "created": "2026-07-28T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Scorechain (asserts)",
+   "content": "Scorechain says the breach drained roughly $11.8 million from Triple-A's own treasury over a weekend and moved it across seven blockchains, with no merchant losing funds.",
+   "authors": [
+    "Scorechain"
+   ],
+   "object_refs": [
+    "incident--cf3c2250-b132-50a6-b103-4ccc9fc67152"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--77ee355d-788b-5ab5-a75f-d52f6914c81c",
+   "spec_version": "2.1",
+   "created": "2026-07-27T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "PeckShield (asserts)",
+   "content": "ForkLog reports Triple-A's hot wallets were hacked on July 24, that PeckShield put losses at $9.7 million and researcher Specter later at $11.8 million, and that Singapore Police are involved.",
+   "authors": [
+    "PeckShield"
+   ],
+   "object_refs": [
+    "incident--cf3c2250-b132-50a6-b103-4ccc9fc67152"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--6ba945c4-7789-5262-8591-18fef9b84522",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -2596,6 +3218,172 @@
    ],
    "object_refs": [
     "incident--6ba945c4-7789-5262-8591-18fef9b84522"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--12d5a14b-20c2-5853-8ad4-ffea09f61bca",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Price manipulation drains Cronos lender Tectonic; Cronos halts and rolls back its chain",
+   "description": "An attacker pumped the price of Tectonic's thinly traded TONIC token and borrowed against it on August 30, 2026, taking an estimated $75 million, by TRM Labs' count, from the largest lender on Cronos. Cronos halted block production, rolled the chain back to before the exploit and restarted it; about $6 million to $8 million bridged out survived the rollback.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260830-tectonic",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260830-tectonic"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "fraud",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c1410831-ffc3-508b-ae3c-813e925f9a2f",
+   "spec_version": "2.1",
+   "created": "2026-09-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "TRM Labs (asserts)",
+   "content": "TRM Labs says an attacker borrowed an estimated $75 million from Tectonic on August 30, 2026 against collateral with almost no market, that one on-chain analysis puts it at $119.5 million, and that Cronos confirmed the exploit and halted block production within minutes.",
+   "authors": [
+    "TRM Labs"
+   ],
+   "object_refs": [
+    "incident--12d5a14b-20c2-5853-8ad4-ffea09f61bca"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3324ec28-3a97-5ca2-a5a9-f14e6d94e85d",
+   "spec_version": "2.1",
+   "created": "2026-08-31T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Cronos (asserts)",
+   "content": "BleepingComputer reports Cronos said the chain state was restored to before the Tectonic exploit and that the network resumed producing blocks at 23:49 UTC on August 30, calling it a validator-consensus emergency action.",
+   "authors": [
+    "Cronos"
+   ],
+   "object_refs": [
+    "incident--12d5a14b-20c2-5853-8ad4-ffea09f61bca"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d87f2f18-e634-51af-995b-71b596507c7e",
+   "spec_version": "2.1",
+   "created": "2026-08-31T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bitquery (asserts)",
+   "content": "Cointelegraph reports Bitquery estimated $120.4 million moved from nine Tectonic markets and that the rollback erased most exploit transactions, leaving $8.3 million on Ethereum.",
+   "authors": [
+    "Bitquery"
+   ],
+   "object_refs": [
+    "incident--12d5a14b-20c2-5853-8ad4-ffea09f61bca"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--0df3b3d4-92e3-562c-bc06-af0ee6866663",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Liquid Network federation wallet drained of about 4,000 bitcoin; most returned",
+   "description": "Liquid Network, Blockstream's Bitcoin sidechain, says purported white-hat hackers withdrew about 4,000 bitcoin, worth about $320 million, from its federation wallet on September 6, 2026, and paused the network. TRM Labs says they minted unbacked L-BTC and redeemed it; about 3,400 BTC came back on September 7, and about 598 BTC were kept.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260906-liquid-network",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260906-liquid-network"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "fraud",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--21e5efea-802d-5978-b114-843d2f90cce2",
+   "spec_version": "2.1",
+   "created": "2026-09-09T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "TRM Labs (asserts)",
+   "content": "TRM Labs says attackers minted about 4,000 L-BTC with no backing at 13:53 UTC on September 6, 2026, requested a withdrawal through SideSwap by 14:06, took $319 million in bitcoin, and returned about 3,400 BTC on September 7.",
+   "authors": [
+    "TRM Labs"
+   ],
+   "object_refs": [
+    "incident--0df3b3d4-92e3-562c-bc06-af0ee6866663"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e025a47c-4f0d-5988-9f8e-8d2b2faadcb7",
+   "spec_version": "2.1",
+   "created": "2026-09-06T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Liquid Network (asserts)",
+   "content": "The Block reports Liquid said purported white-hat hackers withdrew about 4,000 bitcoin, worth about $320 million, from its federation wallet, and that the sidechain paused network activity while Blockstream tried to contact them.",
+   "authors": [
+    "Liquid Network"
+   ],
+   "object_refs": [
+    "incident--0df3b3d4-92e3-562c-bc06-af0ee6866663"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ab4c7411-e20c-5355-9665-00fd0e1a0381",
+   "spec_version": "2.1",
+   "created": "2026-09-08T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Liquid Network (asserts)",
+   "content": "Gizmodo reports the attackers returned 3,400 bitcoin to the Liquid federation and kept 598.5 bitcoin, worth about $47 million.",
+   "authors": [
+    "Liquid Network"
+   ],
+   "object_refs": [
+    "incident--0df3b3d4-92e3-562c-bc06-af0ee6866663"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3093,6 +3881,89 @@
    ],
    "object_refs": [
     "incident--1c7fa0f8-b01c-591f-96ff-b745fabbd283"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--afe055ab-9fac-56bd-8fe8-ec17f64580b8",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Tampered Ledger wallets sold by reseller CryptoBilis drained of about $93 million",
+   "description": "Ledger says hardware wallets sold through Southeast Asian reseller CryptoBilis carried a hardware implant, and it halted sales through the reseller. Draining began on October 9, 2026; Bitquery counted $93.2 million taken from 315 wallets, and Arkham later traced $95.35 million across 1,486 addresses.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261009-cryptobilis-ledger",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261009-cryptobilis-ledger"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "supply_chain",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f59b8f38-053e-53b7-a1f5-09132ffc8fbe",
+   "spec_version": "2.1",
+   "created": "2026-10-12T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ledger (asserts)",
+   "content": "The Crypto Times reports Ledger confirmed a hardware implant in devices linked to reseller CryptoBilis, and that coordinated wallet draining began on October 9.",
+   "authors": [
+    "Ledger"
+   ],
+   "object_refs": [
+    "incident--afe055ab-9fac-56bd-8fe8-ec17f64580b8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b66e0535-d834-5f7d-aa7f-babab30d594a",
+   "spec_version": "2.1",
+   "created": "2026-10-11T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bitquery (asserts)",
+   "content": "ForkLog reports Bitquery counted $93.2 million withdrawn from 315 wallets across six blockchains, believed to belong to Ledger users who bought devices from CryptoBilis, with about $70.5 million on TRON.",
+   "authors": [
+    "Bitquery"
+   ],
+   "object_refs": [
+    "incident--afe055ab-9fac-56bd-8fe8-ec17f64580b8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3f208456-7717-5d91-87b0-d3779184b9bc",
+   "spec_version": "2.1",
+   "created": "2026-10-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Arkham Intelligence (asserts)",
+   "content": "crypto.news reports Arkham Intelligence traced $95.35 million in thefts involving 1,486 addresses, that Bitquery's October 16 estimate was $102 million, and that Ledger has not confirmed a total.",
+   "authors": [
+    "Arkham Intelligence"
+   ],
+   "object_refs": [
+    "incident--afe055ab-9fac-56bd-8fe8-ec17f64580b8"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -4278,6 +5149,90 @@
   },
   {
    "type": "incident",
+   "id": "incident--6a8ed61e-799d-56d6-b9c6-f942152ad62b",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Brazil's Mercado Bitcoin loses $36 million to $49 million from hot wallets",
+   "description": "Mercado Bitcoin, Brazil's largest crypto exchange, confirmed a security incident on November 2, 2026 that emptied hot wallets and deposit addresses, and suspended deposits and withdrawals. The exchange puts the loss at about $36 million to $38 million; Bitquery and Chainalysis count $48.6 million to $49 million, with more than $15 million frozen.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261102-mercado-bitcoin",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261102-mercado-bitcoin"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "fraud",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6ed6f568-e244-5ca2-ab57-244eea02900a",
+   "spec_version": "2.1",
+   "created": "2026-11-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Mercado Bitcoin (asserts)",
+   "content": "The Block reports Mercado Bitcoin confirmed on November 2, 2026 a security incident involving about $46.3 million in assets by Arkham's count, paused deposits and withdrawals, and that Tether froze more than 4.5 million USDT linked to the attacker.",
+   "authors": [
+    "Mercado Bitcoin"
+   ],
+   "object_refs": [
+    "incident--6a8ed61e-799d-56d6-b9c6-f942152ad62b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0fe8fb6e-cffa-538f-b990-599264dc140f",
+   "spec_version": "2.1",
+   "created": "2026-11-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Mercado Bitcoin (asserts)",
+   "content": "Cointelegraph reports Mercado Bitcoin said the breach would have no financial impact on customers, that analysts estimated more than $49 million drained, and that security firms saw standard transfers rather than a contract exploit.",
+   "authors": [
+    "Mercado Bitcoin"
+   ],
+   "object_refs": [
+    "incident--6a8ed61e-799d-56d6-b9c6-f942152ad62b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9fbe3745-7863-5a04-9f5e-3daf5f149b7c",
+   "spec_version": "2.1",
+   "created": "2026-11-05T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bitquery (asserts)",
+   "content": "ForkLog reports Bitquery counted $48.6 million sent to the hacker's addresses across 11 blockchains against the exchange's own estimate of $36.3 million, that Chainalysis counted $49 million across 17 blockchains, and that more than $15 million has been frozen.",
+   "authors": [
+    "Bitquery"
+   ],
+   "object_refs": [
+    "incident--6a8ed61e-799d-56d6-b9c6-f942152ad62b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--844cd3f4-6055-5044-8c23-cd3dba82462a",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4928,6 +5883,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--864181f6-6b02-5363-a258-60b14344dd7b",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "About $10.4 million in USDC taken from Lighter after a trader API key leak",
+   "description": "Perpetuals exchange Lighter says about $10.4 million in USDC left it on the morning of November 16, 2026, and that its contracts were not compromised. It suspended withdrawals after a trader's API keys leaked; researchers' estimates of up to $15.5 million are unconfirmed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261116-lighter",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261116-lighter"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b10230c4-4088-59f1-927a-7d0935c2c52b",
+   "spec_version": "2.1",
+   "created": "2026-11-24T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Lighter (asserts)",
+   "content": "Altcoin Buzz reports Lighter says about $10.4 million in USDC left it on the morning of November 16, 2026, that its contracts were not compromised, and that researchers' higher estimate of up to $15.5 million is unconfirmed.",
+   "authors": [
+    "Lighter"
+   ],
+   "object_refs": [
+    "incident--864181f6-6b02-5363-a258-60b14344dd7b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9a6c5ea5-6489-5934-a79d-58a149d0bfba",
+   "spec_version": "2.1",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "ChainCatcher (asserts)",
+   "content": "ChainCatcher reports Lighter suspended withdrawals on November 16 because traders' API keys had leaked, and that on-chain analysts pointed to one trading firm's account as the affected one.",
+   "authors": [
+    "ChainCatcher"
+   ],
+   "object_refs": [
+    "incident--864181f6-6b02-5363-a258-60b14344dd7b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--d764aa9b-d628-522f-96ee-09c67b108371",
    "spec_version": "2.1",
    "created": "2026-11-25T00:00:00.000Z",
@@ -5535,6 +6554,172 @@
    ],
    "object_refs": [
     "incident--8dad5dad-1a27-51bf-b895-ebda8aaeb8d0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--2b0a51a3-7962-58a0-a764-a0975b7a6160",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Stolen deployer key lets attacker sell $13.5 million of Wagyu's wrapped Monero token",
+   "description": "Wagyu's operator says the deployer key for its wrapped Monero token XMR1 was stolen through a breach of its hosting provider. On November 20, 2026 about 5.2 million XMR1 left the deployer account and were sold on Hyperliquid for about $13.5 million, Bitquery says, crashing the token 99.8%. The operator pledged refunds.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261120-wagyu",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261120-wagyu"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--bc4cff21-78a5-55f6-86ba-f0ac0af37bb7",
+   "spec_version": "2.1",
+   "created": "2026-11-20T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Wagyu (asserts)",
+   "content": "Grafa reports Wagyu's spokesperson PerpetualCow blamed a hosting-provider breach for the theft of the XMR1 deployer key, saying the key sat on an old server he had deleted whose files were still kept.",
+   "authors": [
+    "Wagyu"
+   ],
+   "object_refs": [
+    "incident--2b0a51a3-7962-58a0-a764-a0975b7a6160"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--447c2f24-06d6-519f-b5d8-59e11a3b9bdf",
+   "spec_version": "2.1",
+   "created": "2026-11-20T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bitquery (asserts)",
+   "content": "Coinpaper reports Bitquery said about 5.2 million XMR1 tokens moved from the deployer account and were sold for about $13.5 million on November 20, and that the token fell 99.8%.",
+   "authors": [
+    "Bitquery"
+   ],
+   "object_refs": [
+    "incident--2b0a51a3-7962-58a0-a764-a0975b7a6160"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d0c9cf39-5ed7-5994-ac1c-0655ee96e84f",
+   "spec_version": "2.1",
+   "created": "2026-11-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Wagyu (asserts)",
+   "content": "Crowdfund Insider reports the operator pledged to reimburse affected parties personally and to relaunch the service later, and that on-chain data alone cannot confirm the key was stolen.",
+   "authors": [
+    "Wagyu"
+   ],
+   "object_refs": [
+    "incident--2b0a51a3-7962-58a0-a764-a0975b7a6160"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--e38641ca-a735-54bc-b578-fcfb827e0529",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Chainflip loses about $12.6 million from its Bitcoin and Ethereum vaults",
+   "description": "Chainflip Labs says an attacker withdrew 122.86 BTC, 520.22 ETH, about 3.25 million USDC and 758,141 USDT from its vaults on November 21, 2026, about $12.6 million. Security firms say the withdrawals carried a valid signature from the protocol's aggregate signing key; Chainflip paused the network, patched validators and rotated keys.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261121-chainflip",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261121-chainflip"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ffe9e8be-7dd0-52a4-b67c-03854054a447",
+   "spec_version": "2.1",
+   "created": "2026-11-22T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Chainflip Labs (asserts)",
+   "content": "ForkLog reports Chainflip Labs said the attacker withdrew 122.86 BTC, 520.22 ETH, 3.25 million USDC and 758,141 USDT on November 21, 2026, and offered a 10% bounty for the return of the funds.",
+   "authors": [
+    "Chainflip Labs"
+   ],
+   "object_refs": [
+    "incident--e38641ca-a735-54bc-b578-fcfb827e0529"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3fbe3b28-71cb-555e-bf44-b6da86f9bc07",
+   "spec_version": "2.1",
+   "created": "2026-11-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Block (asserts)",
+   "content": "The Block reports security firms said the first withdrawal, about $4.86 million from the Ethereum vault, carried a valid signature from Chainflip's aggregate signing key, suggesting a compromise of the signing system.",
+   "authors": [
+    "The Block"
+   ],
+   "object_refs": [
+    "incident--e38641ca-a735-54bc-b578-fcfb827e0529"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8a3c182a-db78-599e-8fe7-6aaccc8d5bbd",
+   "spec_version": "2.1",
+   "created": "2026-11-24T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Chainflip Labs (asserts)",
+   "content": "Crypto Economy reports Chainflip confirmed about $12.6 million stolen from its Bitcoin and Ethereum vaults, paused swaps, deposits and withdrawals, and completed patching and a second key rotation by November 23 while working with law enforcement.",
+   "authors": [
+    "Chainflip Labs"
+   ],
+   "object_refs": [
+    "incident--e38641ca-a735-54bc-b578-fcfb827e0529"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -13320,6 +14505,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--2477e307-3a99-54ba-b165-e1cc4a54eff9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a365c730-e267-5fa1-8a69-2065d54db715",
+   "target_ref": "identity--e2da3818-f769-5676-9c17-44ec09997fdf",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--262e3f07-ea0a-55e5-832b-b1d80049cc07",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--446f2784-5c6a-5529-a93d-98441b973aec",
+   "target_ref": "identity--1bb979ac-8b55-5011-8a35-795a18deb0d8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--5e2b4863-b6ea-5591-b5d0-2cd80f245f7b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -13334,6 +14547,48 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--6b2a98aa-ed16-5426-8fd9-3474f6c213e9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--e03caa5a-d5fc-5550-a4ec-6367d72a2d00",
+   "target_ref": "identity--fcb266fd-f0e0-5ce9-9eb3-7d83a988f584",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--71c10f44-c70a-570e-b6c6-d78e3914a6ed",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--063884f7-32bb-5664-a680-e1b8ac0b9cc3",
+   "target_ref": "identity--8a369d82-c487-5fbd-a533-5b4a741a3c07",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--538ee04f-6080-5cab-bd17-de3c0cf29482",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--cf3c2250-b132-50a6-b103-4ccc9fc67152",
+   "target_ref": "identity--ad993a40-df26-5f95-8667-1b98cc7777c2",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--ba10039f-3159-5975-b4e5-4dc1a240fc88",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -13342,6 +14597,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--6ba945c4-7789-5262-8591-18fef9b84522",
    "target_ref": "identity--399f7eb5-df82-5248-b476-d64fc045334a",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d838b70f-0520-52ba-90e2-be0415b0aec1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--12d5a14b-20c2-5853-8ad4-ffea09f61bca",
+   "target_ref": "identity--0602e579-e72a-51af-bfcf-0264bab616d9",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--7a41eca0-c924-5323-ba41-d12840e40a2a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--0df3b3d4-92e3-562c-bc06-af0ee6866663",
+   "target_ref": "identity--6386b48d-466b-5b88-a07c-5cf1ac22791b",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -13482,6 +14765,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--1c7fa0f8-b01c-591f-96ff-b745fabbd283",
    "target_ref": "identity--a08a177a-0084-5108-bbdd-6444ab26f36b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d36ccf48-6e12-5d26-8fae-7d7e03e93c48",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--afe055ab-9fac-56bd-8fe8-ec17f64580b8",
+   "target_ref": "identity--423313b3-32ae-5b3d-9e0b-95e24594fc94",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--fc06e972-8f75-5d0b-b29c-f5e47b0a1f18",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--afe055ab-9fac-56bd-8fe8-ec17f64580b8",
+   "target_ref": "identity--1887ed40-f5cc-58a2-98f2-50de2e99a452",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -13754,6 +15065,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--aa4affba-9920-5dd0-9690-436a72602a66",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--6a8ed61e-799d-56d6-b9c6-f942152ad62b",
+   "target_ref": "identity--b1304bd2-3d73-56fc-b444-5f7bdaa98ab1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--007f8d80-9621-507d-a9dc-9f257b5cb163",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -13908,6 +15233,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--fca46b4d-8a79-59d9-9525-5612e831c742",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--864181f6-6b02-5363-a258-60b14344dd7b",
+   "target_ref": "identity--4ac2d73d-4016-5af9-890c-392678fed749",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--6c99eb41-bd32-50c6-b0da-710090e16d8c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -14000,6 +15339,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--8dad5dad-1a27-51bf-b895-ebda8aaeb8d0",
    "target_ref": "identity--70608cdd-19da-5db3-b36c-30c9d2893f60",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--dcc40197-263f-5a7e-aa87-7071dbabe59c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--2b0a51a3-7962-58a0-a764-a0975b7a6160",
+   "target_ref": "identity--f53c5519-00a6-519d-92dd-6b4d8252cdb0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--a761a7b3-e5f5-523e-9aa7-66933784c2b2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--e38641ca-a735-54bc-b578-fcfb827e0529",
+   "target_ref": "identity--0ff44d03-4af2-5b4a-9eb0-ff9965247199",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
