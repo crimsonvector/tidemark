@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--ae2d2785-1f28-5fdc-93db-56583a15d43a",
+ "id": "bundle--8ccd7044-a942-5c33-8bff-a76017b7538d",
  "objects": [
   {
    "type": "identity",
@@ -1380,6 +1380,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "IONOS Group SE",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--692c39ad-0b2b-5ca4-9b96-75a956262cb7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Ivanti",
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
@@ -2980,6 +2996,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Wanchain",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--fedeb3c9-6903-50bd-a48d-2b4b585e517c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Wellington IT",
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
@@ -6765,6 +6797,128 @@
    ],
    "object_refs": [
     "incident--c160776c-35d0-54c3-9c33-043a1fdc0fbe"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--5c8651c8-8789-5708-a400-05003f0ca4de",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Breach at supplier Wellington IT exposes payee data at more than 40 Irish credit unions",
+   "description": "Ireland's Data Protection Commission said it received more than 40 breach notifications from credit unions that used Belfast-based Wellington IT, after an attack in early October 2026. Minister of State Robert Troy said only payee details saved in the supplier's mobile banking apps were affected. Credit unions were told on November 16. No count of members is stated.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261001-wellington-it",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261001-wellington-it"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fdd3036d-3e74-50ed-a967-cc69f873acb2",
+   "spec_version": "2.1",
+   "created": "2026-11-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Data Protection Commission (Ireland) (asserts)",
+   "content": "Ireland's Data Protection Commission told Recorded Future News that it had received more than 40 breach notifications from credit unions that used Wellington IT, a Belfast-based company, as a data processor.",
+   "authors": [
+    "Data Protection Commission (Ireland)"
+   ],
+   "object_refs": [
+    "incident--5c8651c8-8789-5708-a400-05003f0ca4de"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--373dda66-92a8-58cc-9369-60400a6cefd9",
+   "spec_version": "2.1",
+   "created": "2026-11-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Robert Troy, Minister of State (Ireland) (asserts)",
+   "content": "Minister of State Robert Troy said that only payee details stored by members using credit union mobile banking apps run by Wellington IT were affected, that there was no evidence members' funds were accessed or that fraud had occurred, and that the delay in notification was \"simply not acceptable\", as reported by The Record.",
+   "authors": [
+    "Robert Troy, Minister of State (Ireland)"
+   ],
+   "object_refs": [
+    "incident--5c8651c8-8789-5708-a400-05003f0ca4de"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--11736a2f-f1cb-54d3-9f1b-93ce94eb95b5",
+   "spec_version": "2.1",
+   "created": "2026-11-20T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Wellington IT (asserts)",
+   "content": "Wellington IT chief executive Colin Mitchell said the company notified customers as soon as it confirmed the potential risk to customer data and is working with the Data Protection Commission, the National Cyber Security Centre and the Garda National Cyber Crime Bureau, as reported by The Record.",
+   "authors": [
+    "Wellington IT"
+   ],
+   "object_refs": [
+    "incident--5c8651c8-8789-5708-a400-05003f0ca4de"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--900c01c9-e363-5335-8ebb-17a915a2bd48",
+   "spec_version": "2.1",
+   "created": "2026-11-20T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Irish League of Credit Unions (asserts)",
+   "content": "Irish League of Credit Unions chief executive David Malone said Wellington IT closed the vulnerability on October 6, 2026 and that its initial investigation did not find a data protection breach; The Record reports the attack happened in early October and credit unions were not notified until November 16.",
+   "authors": [
+    "Irish League of Credit Unions"
+   ],
+   "object_refs": [
+    "incident--5c8651c8-8789-5708-a400-05003f0ca4de"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--932e5117-dcd6-5c6f-b1f1-6300c69b3cf6",
+   "spec_version": "2.1",
+   "created": "2026-11-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BleepingComputer (asserts)",
+   "content": "BleepingComputer reported on November 18, 2026 that Wellington IT's services are used by about 50 credit unions, including 43 in Ireland, and that the total number of affected people was unknown.",
+   "authors": [
+    "BleepingComputer"
+   ],
+   "object_refs": [
+    "incident--5c8651c8-8789-5708-a400-05003f0ca4de"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -18162,6 +18316,129 @@
   },
   {
    "type": "incident",
+   "id": "incident--7465a785-27f8-59e7-9d7a-b4e3a0454164",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Ivanti suspends its cloud ITSM service after attackers reach customer credentials",
+   "description": "Ivanti suspended all of its cloud IT service management environments after attackers reached a database of credentials that customers had shared with the service. Its advisory says the first activity was on December 17, 2026, that harvested credentials were used on a limited number of customers' environments, and that the attack was automated and came from AI tooling, including ARTEX.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261217-ivanti",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261217-ivanti"
+    }
+   ],
+   "labels": [
+    "ai-link-l5",
+    "lane-A",
+    "intrusion",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a47b1b6f-4d33-5b78-be45-f4c5963f6d1a",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ivanti (asserts)",
+   "content": "Ivanti said in a customer advisory, as reported by The Hacker News on December 21, 2026, that attackers reached a database of integration credentials that customers had shared with its cloud-hosted IT service management platform, that the first suspicious activity dates to December 17, that it suspended the service (announced on its status page at 03:22 UTC on December 20) with no restoration estimate, that it does not currently believe a zero-day was involved, and that only a handful of customers may be affected.",
+   "authors": [
+    "Ivanti"
+   ],
+   "object_refs": [
+    "incident--7465a785-27f8-59e7-9d7a-b4e3a0454164"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f447b258-94f9-52a2-9dd4-19d811a789cc",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ivanti (asserts)",
+   "content": "Ivanti's customer advisory attributes the activity to automated, AI-driven tools, including at least one tool called ARTEX, as reported by The Hacker News, which notes that the advisory publishes no evidence for the attribution.",
+   "authors": [
+    "Ivanti"
+   ],
+   "object_refs": [
+    "incident--7465a785-27f8-59e7-9d7a-b4e3a0454164"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--eac98609-52f7-5831-b965-0e123543b6e0",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nomios (asserts)",
+   "content": "Nomios said in a security operations advisory, as reported by The Hacker News, that it first detected misuse at about 01:38 UTC on Sunday, December 20: sign-ins with application credentials against Microsoft Entra applications tied to Ivanti integrations, including customers' Microsoft 365, with successful sign-ins followed by Microsoft Graph requests for directory data.",
+   "authors": [
+    "Nomios"
+   ],
+   "object_refs": [
+    "incident--7465a785-27f8-59e7-9d7a-b4e3a0454164"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2b98ae0a-44e8-5120-94ce-2ce318eb7a09",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ivanti (asserts)",
+   "content": "Ivanti said in a security advisory created on December 21, 2026 that it suspended all of its ITSM cloud environments to contain a security incident, that the first activity was recorded on December 17 in one environment and reached others from December 20, that a database storing credentials shared with the service was accessed, that harvested credentials were used on a limited number of customers' environments, that it knows of a handful of customers whose data may be affected, that it does not believe a zero-day is involved, and that it has no estimated time for restoration.",
+   "authors": [
+    "Ivanti"
+   ],
+   "object_refs": [
+    "incident--7465a785-27f8-59e7-9d7a-b4e3a0454164"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--acb8c454-e66b-5a3e-acc3-a12f4b0adc8a",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ivanti (asserts)",
+   "content": "Ivanti said in the same advisory that the incident was \"an automated attack originating from AI tooling, including at least ARTEX\" that abused legitimate functionality, and that the nature of the attack by ARTEX ruled out switching customers to its disaster recovery infrastructure. The advisory gives no technical evidence for the attribution.",
+   "authors": [
+    "Ivanti"
+   ],
+   "object_refs": [
+    "incident--7465a785-27f8-59e7-9d7a-b4e3a0454164"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--e67297b6-689b-5b8a-83f1-abc0e4980c1b",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -19993,6 +20270,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--c160776c-35d0-54c3-9c33-043a1fdc0fbe",
    "target_ref": "campaign--62b3ad4e-1eb4-5534-b5ac-1157089a478d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--61723384-499f-5830-9aa8-a52b91adad65",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--5c8651c8-8789-5708-a400-05003f0ca4de",
+   "target_ref": "identity--fedeb3c9-6903-50bd-a48d-2b4b585e517c",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -22429,6 +22720,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--e05775e8-6638-5865-b5f8-e123be40e6f3",
    "target_ref": "identity--0de40707-f7e3-5a22-a5e9-ca05e8b86fd4",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--29695fdb-dffe-5149-a0d8-bbdddea4d5ea",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--7465a785-27f8-59e7-9d7a-b4e3a0454164",
+   "target_ref": "identity--692c39ad-0b2b-5ca4-9b96-75a956262cb7",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--406e583d-1900-58c4-8ed4-abba4cc49cf2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--7465a785-27f8-59e7-9d7a-b4e3a0454164",
+   "target_ref": "tool--e53a1762-696e-5fe1-9767-1d63052e2d17",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

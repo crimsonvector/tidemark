@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T20:14:00Z",
+  "generated": "2026-12-21T21:16:31Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 187,
+   "events": 189,
    "campaigns": 13,
-   "entities": 190,
+   "entities": 192,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 448
+   "sources": 452
   }
  },
  "events": [
@@ -5552,6 +5552,165 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261001-shinhan-bank"
+  },
+  {
+   "id": "EV-20261001-wellington-it",
+   "title": "Breach at supplier Wellington IT exposes payee data at more than 40 Irish credit unions",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-wellington-it",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Wellington IT",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "IE",
+    "GB"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-01",
+     "precision": "month",
+     "claims": [
+      "#C4"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-16",
+     "precision": "day",
+     "claims": [
+      "#C4"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "saved payee details"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The sources read name no attacker, tool or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Ireland's Data Protection Commission said it received more than 40 breach notifications from credit unions that used Belfast-based Wellington IT, after an attack in early October 2026. Minister of State Robert Troy said only payee details saved in the supplier's mobile banking apps were affected. Credit unions were told on November 16. No count of members is stated.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Data Protection Commission (Ireland)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Ireland's Data Protection Commission told Recorded Future News that it had received more than 40 breach notifications from credit unions that used Wellington IT, a Belfast-based company, as a data processor.",
+     "sources": [
+      "SRC-c21f2f095f"
+     ],
+     "date": "2026-11-19"
+    },
+    {
+     "id": "C2",
+     "speaker": "Robert Troy, Minister of State (Ireland)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Minister of State Robert Troy said that only payee details stored by members using credit union mobile banking apps run by Wellington IT were affected, that there was no evidence members' funds were accessed or that fraud had occurred, and that the delay in notification was \"simply not acceptable\", as reported by The Record.",
+     "sources": [
+      "SRC-c21f2f095f"
+     ],
+     "date": "2026-11-18"
+    },
+    {
+     "id": "C3",
+     "speaker": "Wellington IT",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Wellington IT chief executive Colin Mitchell said the company notified customers as soon as it confirmed the potential risk to customer data and is working with the Data Protection Commission, the National Cyber Security Centre and the Garda National Cyber Crime Bureau, as reported by The Record.",
+     "sources": [
+      "SRC-c21f2f095f"
+     ],
+     "date": "2026-11-20"
+    },
+    {
+     "id": "C4",
+     "speaker": "Irish League of Credit Unions",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Irish League of Credit Unions chief executive David Malone said Wellington IT closed the vulnerability on October 6, 2026 and that its initial investigation did not find a data protection breach; The Record reports the attack happened in early October and credit unions were not notified until November 16.",
+     "sources": [
+      "SRC-c21f2f095f"
+     ],
+     "date": "2026-11-20"
+    },
+    {
+     "id": "C5",
+     "speaker": "BleepingComputer",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "BleepingComputer reported on November 18, 2026 that Wellington IT's services are used by about 50 credit unions, including 43 in Ireland, and that the total number of affected people was unknown.",
+     "sources": [
+      "SRC-abe9285790"
+     ],
+     "date": "2026-11-18"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261001-wellington-it"
   },
   {
    "id": "EV-20261002-ofx-group",
@@ -23985,6 +24144,182 @@
     "energy_utilities_transport"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261216-origin-energy"
+  },
+  {
+   "id": "EV-20261217-ivanti",
+   "title": "Ivanti suspends its cloud ITSM service after attackers reach customer credentials",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-ivanti",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Ivanti",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "cloud-hosted IT service management (all environments)"
+    ],
+    "data_types": [
+     "integration credentials (application secrets, API keys, service-account credentials)"
+    ]
+   },
+   "ai_link": {
+    "level": 5,
+    "modifiers": [],
+    "roles": [
+     "operations",
+     "scale_automation"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Ivanti's own advisory says the incident was an automated attack originating from AI tooling, including at least ARTEX, that abused legitimate functionality. The advisory gives no technical evidence for the attribution.",
+    "claims": [
+     "#C5",
+     "#C2"
+    ],
+    "level_name": "Confirmed",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C4"
+     ]
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C4"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C4"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C4"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C4",
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Ivanti suspended all of its cloud IT service management environments after attackers reached a database of credentials that customers had shared with the service. Its advisory says the first activity was on December 17, 2026, that harvested credentials were used on a limited number of customers' environments, and that the attack was automated and came from AI tooling, including ARTEX.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Ivanti",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Ivanti said in a customer advisory, as reported by The Hacker News on December 21, 2026, that attackers reached a database of integration credentials that customers had shared with its cloud-hosted IT service management platform, that the first suspicious activity dates to December 17, that it suspended the service (announced on its status page at 03:22 UTC on December 20) with no restoration estimate, that it does not currently believe a zero-day was involved, and that only a handful of customers may be affected.",
+     "sources": [
+      "SRC-dfc95b7439"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Ivanti",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Ivanti's customer advisory attributes the activity to automated, AI-driven tools, including at least one tool called ARTEX, as reported by The Hacker News, which notes that the advisory publishes no evidence for the attribution.",
+     "sources": [
+      "SRC-dfc95b7439"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "Nomios",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Nomios said in a security operations advisory, as reported by The Hacker News, that it first detected misuse at about 01:38 UTC on Sunday, December 20: sign-ins with application credentials against Microsoft Entra applications tied to Ivanti integrations, including customers' Microsoft 365, with successful sign-ins followed by Microsoft Graph requests for directory data.",
+     "sources": [
+      "SRC-dfc95b7439"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C4",
+     "speaker": "Ivanti",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Ivanti said in a security advisory created on December 21, 2026 that it suspended all of its ITSM cloud environments to contain a security incident, that the first activity was recorded on December 17 in one environment and reached others from December 20, that a database storing credentials shared with the service was accessed, that harvested credentials were used on a limited number of customers' environments, that it knows of a handful of customers whose data may be affected, that it does not believe a zero-day is involved, and that it has no estimated time for restoration.",
+     "sources": [
+      "SRC-b0940befd3"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C5",
+     "speaker": "Ivanti",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Ivanti said in the same advisory that the incident was \"an automated attack originating from AI tooling, including at least ARTEX\" that abused legitimate functionality, and that the nature of the attack by ARTEX ruled out switching customers to its disaster recovery infrastructure. The advisory gives no technical evidence for the attribution.",
+     "sources": [
+      "SRC-b0940befd3"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261217-ivanti"
   },
   {
    "id": "EV-20261217-klevo-fly-wallet",

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T20:13:57Z",
+  "generated": "2026-12-21T21:16:28Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 187,
+   "events": 189,
    "campaigns": 13,
-   "entities": 190,
+   "entities": 192,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 448
+   "sources": 452
   }
  },
  "sources": [
@@ -4193,6 +4193,19 @@
    "via": null
   },
   {
+   "id": "SRC-abe9285790",
+   "url": "https://www.bleepingcomputer.com/news/security/data-breach-impacts-40-irish-credit-unions-in-reported-it-provider-hack/",
+   "title": "Data breach impacts 40 Irish credit unions in reported IT provider hack",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-11-18",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ace9b07793",
    "url": "https://tecnoblog.net/noticias/alerta-vazamento-na-caixa-expoe-dados-de-76-milhoes-de-clientes/",
    "title": "Alerta: vazamento na Caixa expoe dados de 7,6 milhoes de clientes",
@@ -4291,6 +4304,19 @@
    "author": null,
    "published": "2026-05-15",
    "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-b0940befd3",
+   "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US",
+   "title": "Ivanti IT Service Management Security Incident",
+   "publisher": "Ivanti",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,
@@ -4591,6 +4617,19 @@
    "published": "2026-12-21",
    "tier": "C",
    "language": "pt",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c21f2f095f",
+   "url": "https://therecord.media/dozens-of-credit-unions-hit-by-supplier-breach",
+   "title": "Dozens of credit unions hit by supplier breach",
+   "publisher": "The Record",
+   "author": "Alexander Martin",
+   "published": "2026-11-20",
+   "tier": "C",
+   "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
@@ -5177,6 +5216,19 @@
    "tier": "C",
    "language": "ko",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-dfc95b7439",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "publisher": "The Hacker News",
+   "author": "Swati Khandelwal",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },

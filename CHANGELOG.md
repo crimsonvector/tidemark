@@ -2,6 +2,11 @@
 
 ## 2026-12-21
 
+- Added: EV-20261001-wellington-it, Breach at supplier Wellington IT exposes payee data at more than 40 Irish credit unions
+- Added: EV-20261217-ivanti, Ivanti suspends its cloud ITSM service after attackers reach customer credentials
+
+## 2026-12-21
+
 - Added: EV-20260828-park-dental-partners, Park Dental Partners reports theft of patient data after unauthorized network access
 - Added: EV-20260918-herring-bank, Herring Bank notifies 422,332 people after unauthorized activity on a computer system
 - Added: EV-20261014-iwaicosmo-securities, IwaiCosmo Securities reports unauthorized trades and a client data leak via a supplier
