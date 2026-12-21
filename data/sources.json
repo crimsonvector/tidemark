@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-20T13:47:33Z",
+  "generated": "2026-12-21T12:10:05Z",
   "data_cutoff": "2026-12-20",
   "counts": {
-   "events": 102,
+   "events": 103,
    "campaigns": 13,
-   "entities": 104,
+   "entities": 105,
    "tools": 3,
    "vulnerabilities": 5,
    "observed": 3,
-   "sources": 252
+   "sources": 254
   }
  },
  "sources": [
@@ -1433,6 +1433,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-18",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-65ac9f85b1",
+   "url": "https://www.khan.co.kr/en/article/202612202130007/",
+   "title": "Data of more than 80,000 people exposed at Human Resources Development Service of Korea, which 'administers national qualification exams'",
+   "publisher": "The Kyunghyang Shinmun",
+   "author": "Kim Nam-Hee",
+   "published": "2026-12-20",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-19",
    "machine_written": false,
    "via": null
   },
@@ -3109,6 +3122,19 @@
    "published": "2026-11-09",
    "tier": "C",
    "language": "ja",
+   "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-ef9c5088a0",
+   "url": "https://en.sedaily.com/society/2026/12/20/hackers-breach-korea-hrd-service-ncs-site-exposing-80000",
+   "title": "Hackers Breach Korea HRD Service NCS Site, Exposing 80,000 Users",
+   "publisher": "Seoul Economic Daily",
+   "author": "Kim Eun-bi",
+   "published": "2026-12-20",
+   "tier": "B",
+   "language": "en",
    "accessed": "2026-12-19",
    "machine_written": false,
    "via": null

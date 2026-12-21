@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-21
+
+- Added: EV-20261218-hrd-korea, HRD Korea reports exposure of 80,839 users' data from its NCS and Skills Bank websites
+
 ## 2026-12-20
 
 - Added: EV-20261125-reykjavik-city, Cyberattack takes Reykjavík City digital service systems offline for several days

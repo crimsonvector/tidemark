@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--5ce591ee-fe0b-5564-80ef-68a0aaf41855",
+ "id": "bundle--d97018a5-d925-55ea-b020-f9afcf93cec6",
  "objects": [
   {
    "type": "identity",
@@ -775,6 +775,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--d44a2379-8a46-5a77-a40c-ce6ce53b31f2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Human Resources Development Service of Korea",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -10956,6 +10972,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--c90b92d2-59f3-5a33-bcfb-4b6eafbbbf08",
+   "spec_version": "2.1",
+   "created": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-19T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "HRD Korea reports exposure of 80,839 users' data from its NCS and Skills Bank websites",
+   "description": "The Human Resources Development Service of Korea, an agency under the Ministry of Employment and Labor, says an outside party reached personal data of 80,839 users of its NCS and Skills Bank websites, detected on December 18, 2026. It says up to nine contact and profile fields were exposed per user and no resident registration numbers.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261218-hrd-korea",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261218-hrd-korea"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--78f6d264-4480-5db1-bc67-2019dc89277b",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-19T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Human Resources Development Service of Korea (asserts)",
+   "content": "HRD Korea said on December 20, 2026 that it confirmed a breach exposing personal information of 80,839 users of its National Competency Standards and Skills Bank websites, after detecting at about 09:42 on December 18 signs that an outside party had tried to reach personal information without normal authentication, and that it blocked the attacker's IP address and access route.",
+   "authors": [
+    "Human Resources Development Service of Korea"
+   ],
+   "object_refs": [
+    "incident--c90b92d2-59f3-5a33-bcfb-4b6eafbbbf08"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--04d2d757-9fc7-52b1-bd8b-2e49e093c778",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-19T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Human Resources Development Service of Korea (asserts)",
+   "content": "HRD Korea says between three and nine items were exposed per user (user ID, name, gender, date of birth, email, home address, telephone, mobile phone and job title), that no resident registration numbers or other sensitive information were exposed, that users were notified by text and email on December 20, and that it set up an emergency response team and is working with the Ministry of Employment and Labor.",
+   "authors": [
+    "Human Resources Development Service of Korea"
+   ],
+   "object_refs": [
+    "incident--c90b92d2-59f3-5a33-bcfb-4b6eafbbbf08"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4ed67bb8-48f7-5477-9e03-7f4cf918f5da",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-19T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Human Resources Development Service of Korea (asserts)",
+   "content": "HRD Korea president Lee Byung-hoon says the agency apologizes for failing to protect users' personal information.",
+   "authors": [
+    "Human Resources Development Service of Korea"
+   ],
+   "object_refs": [
+    "incident--c90b92d2-59f3-5a33-bcfb-4b6eafbbbf08"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--0041c89b-a247-57d8-a5ef-681a8a6439fe",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
@@ -13231,6 +13330,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--2bb01904-ed5e-580c-9bc6-8478042a2dcd",
    "target_ref": "identity--7487e0a1-3913-5923-9712-a3632b5185cf",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--7ae69de4-8876-52b1-95e7-aad17a24de91",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--c90b92d2-59f3-5a33-bcfb-4b6eafbbbf08",
+   "target_ref": "identity--d44a2379-8a46-5a77-a40c-ce6ce53b31f2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
