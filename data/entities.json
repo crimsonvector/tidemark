@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T19:49:53Z",
+  "generated": "2026-12-21T20:13:57Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 180,
+   "events": 187,
    "campaigns": 13,
-   "entities": 182,
+   "entities": 190,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 433
+   "sources": 448
   }
  },
  "entities": [
@@ -472,6 +472,20 @@
    "naics": null,
    "country": "ZZ",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-bred-banque-populaire",
+   "name": "BRED Banque Populaire",
+   "aliases": [
+    "BRED"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "FR",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -1044,6 +1058,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-herring-bank",
+   "name": "Herring Bank",
+   "aliases": [
+    "Herring Bancorp"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-hilltop-national-bank",
    "name": "Hilltop National Bank",
    "aliases": [
@@ -1170,6 +1198,22 @@
    "country": "DE",
    "public_company": true,
    "ticker": "IOS"
+  },
+  {
+   "id": "ORG-iwaicosmo-securities",
+   "name": "IwaiCosmo Securities",
+   "aliases": [
+    "Iwai Cosmo Securities",
+    "Iwai Cosmo Holdings",
+    "岩井コスモ証券"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": true,
+   "ticker": "8707"
   },
   {
    "id": "ORG-jet2",
@@ -1300,6 +1344,21 @@
    "country": "KR",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-lcnb",
+   "name": "LCNB Corp.",
+   "aliases": [
+    "LCNB National Bank",
+    "LCNB"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "LCNB"
   },
   {
    "id": "ORG-ledger",
@@ -1506,6 +1565,20 @@
    "country": "DE",
    "public_company": true,
    "ticker": "MUV2"
+  },
+  {
+   "id": "ORG-national-australia-bank",
+   "name": "National Australia Bank",
+   "aliases": [
+    "NAB"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "NAB"
   },
   {
    "id": "ORG-nevada-health-link",
@@ -1716,6 +1789,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-park-dental-partners",
+   "name": "Park Dental Partners",
+   "aliases": [
+    "Park Dental"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "PARK"
+  },
+  {
    "id": "ORG-peninsula-energy",
    "name": "Peninsula Energy",
    "aliases": [
@@ -1880,6 +1967,21 @@
    "country": "US",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-revolve-group",
+   "name": "Revolve Group",
+   "aliases": [
+    "Revolve",
+    "REVOLVE"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "RVLV"
   },
   {
    "id": "ORG-reykjavik-city",
@@ -2165,6 +2267,20 @@
    "country": "ZZ",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-tradeworks",
+   "name": "TradeWorks",
+   "aliases": [
+    "トレードワークス"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
+   "public_company": true,
+   "ticker": "3997"
   },
   {
    "id": "ORG-transnet",

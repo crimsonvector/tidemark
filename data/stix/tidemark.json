@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--a2d408ea-2282-55fd-bc1d-9307944a5d01",
+ "id": "bundle--ae2d2785-1f28-5fdc-93db-56583a15d43a",
  "objects": [
   {
    "type": "identity",
@@ -532,6 +532,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "BonkDAO",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--5c37fe02-be7c-58e8-84d7-dc39bc3b8dbf",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "BRED Banque Populaire",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -1214,6 +1230,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--c3a60d3c-5501-5707-b5f1-804c8ed3fe14",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Herring Bank",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--88f7942b-2d22-5c02-8617-2f57478a0995",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1358,6 +1390,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--9d057424-bfde-516d-b1dc-f1ffc0a7895c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "IwaiCosmo Securities",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--6a7d98e5-0b20-5ff4-b74c-fdef9decb54b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1495,6 +1543,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--c739030e-82d2-5f77-9109-817dcacf4ade",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "LCNB Corp.",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1732,6 +1796,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Munich Re Group",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--c82e27c9-8449-53b3-96f8-8f47cd1d45b6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "National Australia Bank",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -1982,6 +2062,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--137c240f-66ef-50ce-ad28-aaa804375201",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Park Dental Partners",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--eeec14ff-fb85-53f7-8e8d-31efb71c37a4",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2167,6 +2263,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--e1693086-a351-5c6f-a3a9-d58693884abb",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Revolve Group",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2503,6 +2615,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--c0ff4683-ad0c-5d60-9c1f-f2fed0fb772c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "TradeWorks",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5916,6 +6044,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--a62383c4-0b91-5590-b0e1-fb99ed7b09e7",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Park Dental Partners reports theft of patient data after unauthorized network access",
+   "description": "Park Dental Partners said in a Form 8-K filed on October 13, 2026 that it identified unauthorized access to its computer network on August 28 and that data, including patients' protected health information, was taken. It said it is completing notifications and faces four proposed class actions in Minnesota state court.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260828-park-dental-partners",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260828-park-dental-partners"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--484a1ddc-3595-5dd2-b6f6-4e1c3ccee7d5",
+   "spec_version": "2.1",
+   "created": "2026-10-13T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Park Dental Partners (asserts)",
+   "content": "Park Dental Partners said in a Form 8-K filed on October 13, 2026 that it identified unauthorized access to its computer network on August 28, 2026, that its investigation determined data was subject to unauthorized acquisition, that it had identified affected patients whose protected health information was involved and was completing notifications, that it had notified law enforcement, and that four proposed class actions had been filed in Minnesota state court.",
+   "authors": [
+    "Park Dental Partners"
+   ],
+   "object_refs": [
+    "incident--a62383c4-0b91-5590-b0e1-fb99ed7b09e7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--12d5a14b-20c2-5853-8ad4-ffea09f61bca",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -6221,6 +6394,89 @@
    ],
    "object_refs": [
     "incident--e8dee5b8-334b-5e18-a814-2c3a05dc80b0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--550f5cb1-99ad-5bbf-b82b-b772cffbe189",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Herring Bank notifies 422,332 people after unauthorized activity on a computer system",
+   "description": "Herring Bank, a community bank in Texas, Oklahoma and Colorado, said in a notice dated November 18, 2026 that it identified unusual activity on one of its computer systems on September 18. It reported at least 306,043 affected Texas residents to the state's attorney general. American Banker reports that it notified 422,332 people in total.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260918-herring-bank",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260918-herring-bank"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e903935b-e307-55a5-a6ee-e4d111ebc012",
+   "spec_version": "2.1",
+   "created": "2026-11-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Herring Bank (asserts)",
+   "content": "Herring Bank said in a notice dated November 18, 2026 that on September 18, 2026 it identified unusual activity involving one of its computer systems.",
+   "authors": [
+    "Herring Bank"
+   ],
+   "object_refs": [
+    "incident--550f5cb1-99ad-5bbf-b82b-b772cffbe189"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--01c644ed-c649-5fe9-830a-ab0131825bfd",
+   "spec_version": "2.1",
+   "created": "2026-11-24T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Herring Bank (asserts)",
+   "content": "Herring Bank reported to the Texas Attorney General on November 24, 2026 that at least 306,043 Texas residents were affected, and its notice says the information that may have been accessed included names, addresses, Social Security numbers, driver's license or state identification numbers, passport numbers and financial account information, as reported by ClaimDepot.",
+   "authors": [
+    "Herring Bank"
+   ],
+   "object_refs": [
+    "incident--550f5cb1-99ad-5bbf-b82b-b772cffbe189"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--25a37583-e6e9-5d1c-ac38-af258f703323",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "American Banker (asserts)",
+   "content": "American Banker reports that Herring Bank notified 422,332 people, about 22 times its roughly 19,000 deposit accounts.",
+   "authors": [
+    "American Banker"
+   ],
+   "object_refs": [
+    "incident--550f5cb1-99ad-5bbf-b82b-b772cffbe189"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -6924,6 +7180,91 @@
    ],
    "object_refs": [
     "incident--4c7d755d-5f8b-5096-8392-b6f78bbe7599"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--01b36b8e-0486-5359-ae00-df261fa25837",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "IwaiCosmo Securities reports unauthorized trades and a client data leak via a supplier",
+   "description": "IwaiCosmo Securities said unauthorized access to systems run by its supplier TradeWorks, detected on October 14, 2026, leaked the names and email addresses of 4,975 customers and led to orders customers did not intend in seven accounts, five of which were executed. It said the trades were reversed at no cost to customers.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261014-iwaicosmo-securities",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261014-iwaicosmo-securities"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "fraud",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--22909589-b386-5d27-9287-0db4cbf6fdc2",
+   "spec_version": "2.1",
+   "created": "2026-10-20T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "IwaiCosmo Securities (asserts)",
+   "content": "IwaiCosmo Securities said on October 20, 2026, in a follow-up to its October 16 notice, that unauthorized access to systems of TradeWorks, which operates and maintains its internet trading system, was detected on October 14, that the names, email addresses and other details of 4,975 customers leaked, that an attack on the trade management system placed unintended orders in seven accounts, five of which were executed, and that it had restored the accounts with no cost to customers, as reported by Impress Watch.",
+   "authors": [
+    "IwaiCosmo Securities"
+   ],
+   "object_refs": [
+    "incident--01b36b8e-0486-5359-ae00-df261fa25837"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fe8c59a0-62cb-55e1-9ae9-3fd6abd432e2",
+   "spec_version": "2.1",
+   "created": "2026-10-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Kyodo News (asserts)",
+   "content": "Kyodo News reported on October 21, 2026, as its own assessment, that AI may have been used to probe for weaknesses; it reports that IwaiCosmo described a brute-force style attack by a malicious third party, that TradeWorks said it could not conclude AI was used, and that the government asked for an analysis of the cause.",
+   "authors": [
+    "Kyodo News"
+   ],
+   "object_refs": [
+    "incident--01b36b8e-0486-5359-ae00-df261fa25837"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7ce0d40e-6561-54bd-bbc0-fa2c8e40d0b7",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Rocket Boys (asserts)",
+   "content": "Rocket Boys reports that Iwai Cosmo Holdings and TradeWorks each made a timely disclosure on October 16, 2026, and that TradeWorks gave the cause as a configuration flaw in a management function of its system that a third party exploited.",
+   "authors": [
+    "Rocket Boys"
+   ],
+   "object_refs": [
+    "incident--01b36b8e-0486-5359-ae00-df261fa25837"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7724,6 +8065,51 @@
    ],
    "object_refs": [
     "incident--ef79b6e2-9ab9-5ebb-98b2-6a48383355d2"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--c3690e24-61e2-50ef-a4bd-bd7ac600f532",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Revolve Group reports unauthorized access that may have exposed saved payment card data",
+   "description": "Revolve Group said in a Form 8-K filed on October 30, 2026 that it had become aware of unauthorized access to some of its systems and that an unauthorized actor may have obtained, through automated means, names, contact details and payment card numbers and expiry dates of customers who saved payment information. It reported no operational disruption.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261030-revolve-group",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261030-revolve-group"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--19bfde44-7f42-56e6-b765-98b4a9029bba",
+   "spec_version": "2.1",
+   "created": "2026-10-30T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Revolve Group (asserts)",
+   "content": "Revolve Group said in a Form 8-K filed on October 30, 2026 that it recently became aware of unauthorized access to certain of its systems, that it had remediated the activity and notified federal law enforcement, that an unauthorized actor may have obtained, through automated means, the name, contact information, payment card number and expiration date of certain customers who saved payment information on its e-commerce platform, and that the incident caused no operational disruption.",
+   "authors": [
+    "Revolve Group"
+   ],
+   "object_refs": [
+    "incident--c3690e24-61e2-50ef-a4bd-bd7ac600f532"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -11916,6 +12302,91 @@
   },
   {
    "type": "incident",
+   "id": "incident--92671586-78b1-58ed-bd57-e1c14f582f13",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "BRED Banque Populaire suspends online banking after an attack that leaked client data",
+   "description": "BRED Banque Populaire, a French cooperative bank, said on December 2, 2026 that an attack the day before had caused a data leak affecting fewer than 3% of its customers, and suspended its online banking portal and mobile app as a precaution. It said on December 3 that access had reopened. Identity data and some IBANs were exposed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261201-bred-banque-populaire",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261201-bred-banque-populaire"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f9ac2671-b367-5902-9331-0c658c393a57",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BRED Banque Populaire (asserts)",
+   "content": "BRED Banque Populaire said on December 2, 2026 that it had been the target the day before of an attack that caused a data leak, that it had suspended access to its online banking portal and mobile app as a precaution, and that no fraudulent operation had been identified; it told AFP that the theft concerned fewer than 3% of its customers, as reported by Tout sur mes finances.",
+   "authors": [
+    "BRED Banque Populaire"
+   ],
+   "object_refs": [
+    "incident--92671586-78b1-58ed-bd57-e1c14f582f13"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--73effb98-ef17-5433-a8d0-0cabb0df3574",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Tout sur mes finances (asserts)",
+   "content": "Tout sur mes finances reports that the bank has 1.7 million customers, which puts the share stated by the bank at fewer than about 51,000 people.",
+   "authors": [
+    "Tout sur mes finances"
+   ],
+   "object_refs": [
+    "incident--92671586-78b1-58ed-bd57-e1c14f582f13"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--556cee8e-254f-54b5-9bd3-8c6ec6af39ea",
+   "spec_version": "2.1",
+   "created": "2026-12-03T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BRED Banque Populaire (asserts)",
+   "content": "BRED Banque Populaire said on December 3, 2026 that customers could again reach its online banking portal and mobile app, as reported by eSecurity Planet; its customer notice says the exposed information was personal identity data and, for some customers, their IBAN, as reported by Clubic.",
+   "authors": [
+    "BRED Banque Populaire"
+   ],
+   "object_refs": [
+    "incident--92671586-78b1-58ed-bd57-e1c14f582f13"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--29ef2bcb-b613-5b04-a59a-eaa782b6192e",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -12655,6 +13126,51 @@
    ],
    "object_refs": [
     "incident--f22e5ea2-a31b-5fdc-8c2b-4bf0f8b3c329"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--8c9c86a3-ab4e-5e49-a1ce-e3d5acbf8214",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "LCNB reports unauthorized access to a bank employee's computer through social engineering",
+   "description": "LCNB Corp. said in a Form 8-K dated December 10, 2026 that on or around December 3 a threat actor used social engineering to get into an LCNB National Bank employee's company computer and accessed a number of files, including certain non-public information. It said it disabled the employee's account and is investigating.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261203-lcnb",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261203-lcnb"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9f7d6403-2b10-5707-8a0e-4f39a84b3774",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "LCNB Corp. (asserts)",
+   "content": "LCNB Corp. said in a Form 8-K dated December 10, 2026 that on or around December 3 a threat actor used social engineering to gain unauthorized access to an LCNB National Bank employee's company-issued computer and accessed a number of files, that it identified the activity and activated its incident response plan on December 4, that the actor gained access to certain non-public information and tried to continue a credential harvesting scheme, and that it disabled the employee's account and is investigating with cybersecurity experts.",
+   "authors": [
+    "LCNB Corp."
+   ],
+   "object_refs": [
+    "incident--8c9c86a3-ab4e-5e49-a1ce-e3d5acbf8214"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14137,6 +14653,89 @@
    ],
    "object_refs": [
     "incident--d5f248a5-2a56-5752-ab9b-70629b85f6f3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--258393d2-9d09-5377-adb9-d8efb4fe0796",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "NAB internet and app banking disrupted for hours by a denial-of-service attack",
+   "description": "National Australia Bank said its internet and app banking were disrupted from about 4:45pm AEDT on December 9, 2026 by a distributed denial-of-service attack, and that services were restored that night. It said there was no evidence that customer accounts or data were compromised. Cyber Daily reports customers nationwide were affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261209-national-australia-bank",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261209-national-australia-bank"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "ddos",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3d5d0adc-fd1b-58bc-ac70-159c6701961e",
+   "spec_version": "2.1",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "National Australia Bank (asserts)",
+   "content": "National Australia Bank said in a statement late on December 9, 2026 that customers experienced disruption to internet and app banking from about 4:45pm AEDT that day, that the outage was caused by a distributed denial-of-service attack, that services had been restored, and that there was no evidence customer accounts or data were compromised, as reported by AAP.",
+   "authors": [
+    "National Australia Bank"
+   ],
+   "object_refs": [
+    "incident--258393d2-9d09-5377-adb9-d8efb4fe0796"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b495a854-2d1a-55e5-96f2-508b3d1d8f36",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Information Age (asserts)",
+   "content": "Information Age reports that online banking services were progressively restored on Wednesday night, and that the bank's annual general meeting on Thursday morning took place a few hours after services were restored.",
+   "authors": [
+    "Information Age"
+   ],
+   "object_refs": [
+    "incident--258393d2-9d09-5377-adb9-d8efb4fe0796"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fa293ab8-fae7-5c4a-82ab-95e1a343e5c6",
+   "spec_version": "2.1",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Cyber Daily (asserts)",
+   "content": "Cyber Daily reported on December 9, 2026 that customers nationwide had trouble connecting to internet banking and the app, and that the bank confirmed a distributed denial-of-service attack and said it was not an attempt to steal data.",
+   "authors": [
+    "Cyber Daily"
+   ],
+   "object_refs": [
+    "incident--258393d2-9d09-5377-adb9-d8efb4fe0796"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -19218,6 +19817,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--7bfc0d3f-52c6-55db-b46c-d000b5d78602",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a62383c4-0b91-5590-b0e1-fb99ed7b09e7",
+   "target_ref": "identity--137c240f-66ef-50ce-ad28-aaa804375201",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--d838b70f-0520-52ba-90e2-be0415b0aec1",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -19282,6 +19895,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--e8dee5b8-334b-5e18-a814-2c3a05dc80b0",
    "target_ref": "vulnerability--d437514a-5c39-5548-8d3c-e98731512ba3",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d4c3b220-438d-5f14-9511-2c2e046613b8",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--550f5cb1-99ad-5bbf-b82b-b772cffbe189",
+   "target_ref": "identity--c3a60d3c-5501-5707-b5f1-804c8ed3fe14",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -19450,6 +20077,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--4c7d755d-5f8b-5096-8392-b6f78bbe7599",
    "target_ref": "identity--6d6c356e-9208-5558-893e-73f1ce96bc5b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--6a59c8ec-b6a2-5055-a356-a577dd41e634",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--01b36b8e-0486-5359-ae00-df261fa25837",
+   "target_ref": "identity--9d057424-bfde-516d-b1dc-f1ffc0a7895c",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--a3d569f5-c6fc-5290-8e01-bddd5bc63b78",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--01b36b8e-0486-5359-ae00-df261fa25837",
+   "target_ref": "identity--c0ff4683-ad0c-5d60-9c1f-f2fed0fb772c",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -19632,6 +20287,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--ef79b6e2-9ab9-5ebb-98b2-6a48383355d2",
    "target_ref": "identity--16a7b0ac-2822-5a7e-a661-2b8340a3ee69",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--7891cd4b-8b35-597f-8fd2-7dddfc89f740",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--c3690e24-61e2-50ef-a4bd-bd7ac600f532",
+   "target_ref": "identity--e1693086-a351-5c6f-a3a9-d58693884abb",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -20464,6 +21133,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--5519faf4-2317-548e-b167-c6dc0791772c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--92671586-78b1-58ed-bd57-e1c14f582f13",
+   "target_ref": "identity--5c37fe02-be7c-58e8-84d7-dc39bc3b8dbf",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--a7cfa6a5-a340-540c-954d-dac0985f6326",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -20612,6 +21295,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--f22e5ea2-a31b-5fdc-8c2b-4bf0f8b3c329",
    "target_ref": "identity--5ed3024a-4901-5c19-9098-0c01ff75f878",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--bf8ea0fa-b3da-5383-a95b-017580780329",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--8c9c86a3-ab4e-5e49-a1ce-e3d5acbf8214",
+   "target_ref": "identity--c739030e-82d2-5f77-9109-817dcacf4ade",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -20934,6 +21631,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--d5f248a5-2a56-5752-ab9b-70629b85f6f3",
    "target_ref": "identity--a6ca913c-4ba7-5a2f-92ea-c2dbd2000409",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--7b75abd9-c723-5683-a34f-5322e5d610da",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--258393d2-9d09-5377-adb9-d8efb4fe0796",
+   "target_ref": "identity--c82e27c9-8449-53b3-96f8-8f47cd1d45b6",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

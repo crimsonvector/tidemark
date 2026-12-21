@@ -2,6 +2,16 @@
 
 ## 2026-12-21
 
+- Added: EV-20260828-park-dental-partners, Park Dental Partners reports theft of patient data after unauthorized network access
+- Added: EV-20260918-herring-bank, Herring Bank notifies 422,332 people after unauthorized activity on a computer system
+- Added: EV-20261014-iwaicosmo-securities, IwaiCosmo Securities reports unauthorized trades and a client data leak via a supplier
+- Added: EV-20261030-revolve-group, Revolve Group reports unauthorized access that may have exposed saved payment card data
+- Added: EV-20261201-bred-banque-populaire, BRED Banque Populaire suspends online banking after an attack that leaked client data
+- Added: EV-20261203-lcnb, LCNB reports unauthorized access to a bank employee's computer through social engineering
+- Added: EV-20261209-national-australia-bank, NAB internet and app banking disrupted for hours by a denial-of-service attack
+
+## 2026-12-21
+
 - Added: EV-20261220-caixa-geral-de-depositos, Caixa Geral de Depósitos suspends its website and app after a cyberattack
 - Updated: EV-20261104-credit-mutuel-arkea, Crédit Mutuel Arkéa reports fraudulent operations of more than EUR 100 million
 

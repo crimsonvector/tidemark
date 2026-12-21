@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T19:49:53Z",
+  "generated": "2026-12-21T20:13:57Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 180,
+   "events": 187,
    "campaigns": 13,
-   "entities": 182,
+   "entities": 190,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 433
+   "sources": 448
   }
  },
  "sources": [
@@ -566,6 +566,19 @@
    "via": null
   },
   {
+   "id": "SRC-19c6a8326f",
+   "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926115541/park-20261007x8k.htm",
+   "title": "Park Dental Partners, Inc., Form 8-K, Item 1.05 (filed Oct 13, 2026)",
+   "publisher": "Park Dental Partners (SEC EDGAR)",
+   "author": null,
+   "published": "2026-10-13",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-19cfe3bbae",
    "url": "https://breachnews.com/cyber-attacks/orlen-cyberattack-plock-refinery-gas-trading/",
    "title": "Orlen Confirms Cyberattack That Cut Płock Refinery Off From IT Systems and Halted Gas Trading",
@@ -575,6 +588,32 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-1ad7353ff5",
+   "url": "https://americanbanker.com/news/texas-bank-breached-months-after-it-consent-orders-lifted",
+   "title": "Texas bank breached months after IT consent orders lifted",
+   "publisher": "American Banker",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-1bf9282a3b",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001074902/000143774926039360/lcnb20261209_8k.htm",
+   "title": "LCNB Corp., Form 8-K, Item 8.01 (dated Dec 10, 2026)",
+   "publisher": "LCNB Corp. (SEC EDGAR)",
+   "author": null,
+   "published": "2026-12-10",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -692,6 +731,19 @@
    "tier": "C",
    "language": "es",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-249e92c458",
+   "url": "https://ia.acs.org.au/article/2026/nab-defends-offshoring-it-roles-after-major-outage.html",
+   "title": "NAB defends offshoring IT roles after major outage",
+   "publisher": "Information Age (ACS)",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -1853,6 +1905,19 @@
    "via": null
   },
   {
+   "id": "SRC-4deb5e3c22",
+   "url": "https://www.claimdepot.com/data-breach/herring-bank-2026-11",
+   "title": "Herring Bank Data Breach Impacts +306K Individuals: SSNs Exposed",
+   "publisher": "ClaimDepot",
+   "author": null,
+   "published": "2026-11-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4ed4dab01b",
    "url": "https://www.yahoo.com/news/us/articles/no-date-dwp-back-online-152659617.html",
    "title": "No date for when DWP will be back online, government admits (The Independent)",
@@ -2919,6 +2984,19 @@
    "via": null
   },
   {
+   "id": "SRC-7956892780",
+   "url": "https://www.classaction.org/media/herring-bank-data-breach-web-notice-2026.pdf",
+   "title": "Notice of Data Security Incident",
+   "publisher": "Herring Bank (website notice, copy at ClassAction.org)",
+   "author": null,
+   "published": "2026-11-18",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-7980450cad",
    "url": "https://decrypt.co/374133",
    "title": "Arbitrum Perp DEX AFX Trade Drained of $24M, Offers Hacker 30% to Return It",
@@ -3045,6 +3123,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-7d90666945",
+   "url": "https://www.sec.gov/Archives/edgar/data/1746618/000119312526439022/rvlv-20261029.htm",
+   "title": "Revolve Group, Inc., Form 8-K, Item 8.01 (filed Oct 30, 2026)",
+   "publisher": "Revolve Group (SEC EDGAR)",
+   "author": null,
+   "published": "2026-10-30",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -3474,6 +3565,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-8d754f653d",
+   "url": "https://clubic.com/actualite-642439-identite-et-iban-de-clients-voles-lors-d-une-cyberattaque-contre-la-bred.html",
+   "title": "Identité et IBAN de clients volés lors d'une cyberattaque contre la BRED",
+   "publisher": "Clubic",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -3946,6 +4050,19 @@
    "via": null
   },
   {
+   "id": "SRC-a73944eaf1",
+   "url": "https://www.cyberdaily.au/digital-transformation/14563-nab-confirms-online-services-down-nationwide",
+   "title": "NAB confirms online services down nationwide",
+   "publisher": "Cyber Daily",
+   "author": "Daniel Croft",
+   "published": "2026-12-09",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-a8629318d5",
    "url": "https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
@@ -4232,6 +4349,19 @@
    "via": null
   },
   {
+   "id": "SRC-b6cf99c337",
+   "url": "https://rocket-boys.co.jp/?p=43986",
+   "title": "岩井コスモ証券、顧客4,611人の個人情報漏えい-委託先 トレードワークスへの不正アクセスによるサイバー攻撃で",
+   "publisher": "Rocket Boys",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-b6daadfcca",
    "url": "https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm",
    "title": "MetLife, Inc., Form 8-K, Item 8.01 (event of Nov 18, filed Dec 15)",
@@ -4505,6 +4635,19 @@
    "via": null
   },
   {
+   "id": "SRC-c37ee8c840",
+   "url": "https://www.toutsurmesfinances.com/actualites/a/bred-banque-populaire-les-comptes-en-ligne-inaccessibles-apres-une-fuite-de-donnees",
+   "title": "BRED Banque Populaire : les comptes en ligne inaccessibles après une fuite de données",
+   "publisher": "Tout sur mes finances",
+   "author": null,
+   "published": "2026-12-02",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-c3b0c20203",
    "url": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf",
    "title": "社内データ分析用システムへの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
@@ -4735,6 +4878,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-d0082b22d7",
+   "url": "https://www.kanaloco.jp/news/economy/article-1314215.html",
+   "title": "岩井コスモ証券にAI攻撃か",
+   "publisher": "Kyodo News (via Kanagawa Shimbun)",
+   "author": null,
+   "published": "2026-10-21",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -5181,6 +5337,19 @@
    "via": null
   },
   {
+   "id": "SRC-e6f0577140",
+   "url": "https://www.watch.impress.co.jp/docs/news/2149866.html",
+   "title": "岩井コスモ証券、不正アクセスで意図せぬ売買注文 対策は完了",
+   "publisher": "Impress Watch",
+   "author": null,
+   "published": "2026-10-21",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-e7603f2e8e",
    "url": "https://crypto-economy.com/hacker-steals-12-6m-from-chainflip-vaults-through-network-exploit/",
    "title": "Hacker Steals $12.6M From Chainflip Vaults Through Network Exploit",
@@ -5268,6 +5437,19 @@
    "tier": "C",
    "language": "de",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-ebcea36006",
+   "url": "https://www.esecurityplanet.com/fr/threats/la-banque-francaise-bred-a-suspendu-ses-services-bancaires-en-ligne-apres-une-cyberattaque/",
+   "title": "La banque française BRED a suspendu ses services bancaires en ligne après une cyberattaque",
+   "publisher": "eSecurity Planet",
+   "author": "Michelle Lojo",
+   "published": "2026-12-04",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -5463,6 +5645,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f4a7a32c9d",
+   "url": "https://sbs.com.au/news/article/nab-customers-experiencing-outage/35hhtyot2",
+   "title": "NAB internet and web services restored after cyber attack, bank says",
+   "publisher": "AAP (via SBS News)",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T19:49:57Z",
+  "generated": "2026-12-21T20:14:00Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 180,
+   "events": 187,
    "campaigns": 13,
-   "entities": 182,
+   "entities": 190,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 433
+   "sources": 448
   }
  },
  "events": [
@@ -4312,6 +4312,117 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260825-manchester-airports-group"
   },
   {
+   "id": "EV-20260828-park-dental-partners",
+   "title": "Park Dental Partners reports theft of patient data after unauthorized network access",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-park-dental-partners",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Park Dental Partners",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-08-28",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The filing names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Park Dental Partners said in a Form 8-K filed on October 13, 2026 that it identified unauthorized access to its computer network on August 28 and that data, including patients' protected health information, was taken. It said it is completing notifications and faces four proposed class actions in Minnesota state court.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Park Dental Partners",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Park Dental Partners said in a Form 8-K filed on October 13, 2026 that it identified unauthorized access to its computer network on August 28, 2026, that its investigation determined data was subject to unauthorized acquisition, that it had identified affected patients whose protected health information was involved and was completing notifications, that it had notified law enforcement, and that four proposed class actions had been filed in Minnesota state court.",
+     "sources": [
+      "SRC-19c6a8326f"
+     ],
+     "date": "2026-10-13"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260828-park-dental-partners"
+  },
+  {
    "id": "EV-20260830-tectonic",
    "title": "Price manipulation drains Cronos lender Tectonic; Cronos halts and rolls back its chain",
    "status": "published",
@@ -4837,6 +4948,153 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260916-hostinger-brazil-server"
+  },
+  {
+   "id": "EV-20260918-herring-bank",
+   "title": "Herring Bank notifies 422,332 people after unauthorized activity on a computer system",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-herring-bank",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Herring Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-09-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "people_affected": {
+     "value": 422332,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "names",
+     "addresses",
+     "Social Security numbers",
+     "driver's license or state ID numbers",
+     "passport numbers",
+     "financial account information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The bank names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2",
+      "#C3"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Herring Bank, a community bank in Texas, Oklahoma and Colorado, said in a notice dated November 18, 2026 that it identified unusual activity on one of its computer systems on September 18. It reported at least 306,043 affected Texas residents to the state's attorney general. American Banker reports that it notified 422,332 people in total.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Herring Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Herring Bank said in a notice dated November 18, 2026 that on September 18, 2026 it identified unusual activity involving one of its computer systems.",
+     "sources": [
+      "SRC-7956892780"
+     ],
+     "date": "2026-11-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "Herring Bank",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Herring Bank reported to the Texas Attorney General on November 24, 2026 that at least 306,043 Texas residents were affected, and its notice says the information that may have been accessed included names, addresses, Social Security numbers, driver's license or state identification numbers, passport numbers and financial account information, as reported by ClaimDepot.",
+     "sources": [
+      "SRC-4deb5e3c22"
+     ],
+     "date": "2026-11-24"
+    },
+    {
+     "id": "C3",
+     "speaker": "American Banker",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "American Banker reports that Herring Bank notified 422,332 people, about 22 times its roughly 19,000 deposit accounts.",
+     "sources": [
+      "SRC-1ad7353ff5"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260918-herring-bank"
   },
   {
    "id": "EV-20260921-deloitte-us",
@@ -5998,6 +6256,170 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261012-quest-diagnostics"
+  },
+  {
+   "id": "EV-20261014-iwaicosmo-securities",
+   "title": "IwaiCosmo Securities reports unauthorized trades and a client data leak via a supplier",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "fraud",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-iwaicosmo-securities",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "IwaiCosmo Securities",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-tradeworks",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "TradeWorks",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-10-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "people_affected": {
+     "value": 4975,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "internet trading system"
+    ],
+    "data_types": [
+     "names",
+     "email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Kyodo News raises possible AI use as its own assessment. The company describes a brute-force style attack and its supplier says AI use cannot be concluded. No party states that AI was used.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "IwaiCosmo Securities said unauthorized access to systems run by its supplier TradeWorks, detected on October 14, 2026, leaked the names and email addresses of 4,975 customers and led to orders customers did not intend in seven accounts, five of which were executed. It said the trades were reversed at no cost to customers.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "IwaiCosmo Securities",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "IwaiCosmo Securities said on October 20, 2026, in a follow-up to its October 16 notice, that unauthorized access to systems of TradeWorks, which operates and maintains its internet trading system, was detected on October 14, that the names, email addresses and other details of 4,975 customers leaked, that an attack on the trade management system placed unintended orders in seven accounts, five of which were executed, and that it had restored the accounts with no cost to customers, as reported by Impress Watch.",
+     "sources": [
+      "SRC-e6f0577140"
+     ],
+     "date": "2026-10-20"
+    },
+    {
+     "id": "C2",
+     "speaker": "Kyodo News",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Kyodo News reported on October 21, 2026, as its own assessment, that AI may have been used to probe for weaknesses; it reports that IwaiCosmo described a brute-force style attack by a malicious third party, that TradeWorks said it could not conclude AI was used, and that the government asked for an analysis of the cause.",
+     "sources": [
+      "SRC-d0082b22d7"
+     ],
+     "date": "2026-10-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "Rocket Boys",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Rocket Boys reports that Iwai Cosmo Holdings and TradeWorks each made a timely disclosure on October 16, 2026, and that TradeWorks gave the cause as a configuration flaw in a management function of its system that a third party exploited.",
+     "sources": [
+      "SRC-b6cf99c337"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance",
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261014-iwaicosmo-securities"
   },
   {
    "id": "EV-20261017-bullhorn",
@@ -7346,6 +7768,114 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261030-abrigo"
+  },
+  {
+   "id": "EV-20261030-revolve-group",
+   "title": "Revolve Group reports unauthorized access that may have exposed saved payment card data",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-revolve-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Revolve Group",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-10-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "contact information",
+     "payment card numbers and expiration dates"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The filing says the data may have been obtained through automated means and names no tool.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Revolve Group said in a Form 8-K filed on October 30, 2026 that it had become aware of unauthorized access to some of its systems and that an unauthorized actor may have obtained, through automated means, names, contact details and payment card numbers and expiry dates of customers who saved payment information. It reported no operational disruption.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Revolve Group",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Revolve Group said in a Form 8-K filed on October 30, 2026 that it recently became aware of unauthorized access to certain of its systems, that it had remediated the activity and notified federal law enforcement, that an unauthorized actor may have obtained, through automated means, the name, contact information, payment card number and expiration date of certain customers who saved payment information on its e-commerce platform, and that the incident caused no operational disruption.",
+     "sources": [
+      "SRC-7d90666945"
+     ],
+     "date": "2026-10-30"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261030-revolve-group"
   },
   {
    "id": "EV-20261030-sony-life-insurance",
@@ -14183,6 +14713,161 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261201-austria-dsn"
   },
   {
+   "id": "EV-20261201-bred-banque-populaire",
+   "title": "BRED Banque Populaire suspends online banking after an attack that leaked client data",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-bred-banque-populaire",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "BRED Banque Populaire",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-01",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-01",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-02",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "online banking portal",
+     "mobile app"
+    ],
+    "data_types": [
+     "identity data",
+     "IBANs"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The bank names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "BRED Banque Populaire, a French cooperative bank, said on December 2, 2026 that an attack the day before had caused a data leak affecting fewer than 3% of its customers, and suspended its online banking portal and mobile app as a precaution. It said on December 3 that access had reopened. Identity data and some IBANs were exposed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "BRED Banque Populaire",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BRED Banque Populaire said on December 2, 2026 that it had been the target the day before of an attack that caused a data leak, that it had suspended access to its online banking portal and mobile app as a precaution, and that no fraudulent operation had been identified; it told AFP that the theft concerned fewer than 3% of its customers, as reported by Tout sur mes finances.",
+     "sources": [
+      "SRC-c37ee8c840"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "Tout sur mes finances",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Tout sur mes finances reports that the bank has 1.7 million customers, which puts the share stated by the bank at fewer than about 51,000 people.",
+     "sources": [
+      "SRC-c37ee8c840"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C3",
+     "speaker": "BRED Banque Populaire",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BRED Banque Populaire said on December 3, 2026 that customers could again reach its online banking portal and mobile app, as reported by eSecurity Planet; its customer notice says the exposed information was personal identity data and, for some customers, their IBAN, as reported by Clubic.",
+     "sources": [
+      "SRC-ebcea36006",
+      "SRC-8d754f653d"
+     ],
+     "date": "2026-12-03"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261201-bred-banque-populaire"
+  },
+  {
    "id": "EV-20261201-fukoku-mutual-life",
    "title": "Fukoku Mutual Life reports a leak of customer data from its customer web portal",
    "status": "published",
@@ -15374,6 +16059,122 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261203-kontist"
+  },
+  {
+   "id": "EV-20261203-lcnb",
+   "title": "LCNB reports unauthorized access to a bank employee's computer through social engineering",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-lcnb",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "LCNB Corp.",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-03",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-04",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "non-public information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The filing describes social engineering and names no tool.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "LCNB Corp. said in a Form 8-K dated December 10, 2026 that on or around December 3 a threat actor used social engineering to get into an LCNB National Bank employee's company computer and accessed a number of files, including certain non-public information. It said it disabled the employee's account and is investigating.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "LCNB Corp.",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "LCNB Corp. said in a Form 8-K dated December 10, 2026 that on or around December 3 a threat actor used social engineering to gain unauthorized access to an LCNB National Bank employee's company-issued computer and accessed a number of files, that it identified the activity and activated its incident response plan on December 4, that the actor gained access to certain non-public information and tried to continue a credential harvesting scheme, and that it disabled the employee's account and is investigating with cybersecurity experts.",
+     "sources": [
+      "SRC-1bf9282a3b"
+     ],
+     "date": "2026-12-10"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261203-lcnb"
   },
   {
    "id": "EV-20261203-nrg-energy",
@@ -17862,6 +18663,148 @@
     "retail_consumer"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261209-mcphersons"
+  },
+  {
+   "id": "EV-20261209-national-australia-bank",
+   "title": "NAB internet and app banking disrupted for hours by a denial-of-service attack",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "ddos",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-national-australia-bank",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "National Australia Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "internet banking",
+     "mobile app"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The bank describes a distributed denial-of-service attack and names no attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "National Australia Bank said its internet and app banking were disrupted from about 4:45pm AEDT on December 9, 2026 by a distributed denial-of-service attack, and that services were restored that night. It said there was no evidence that customer accounts or data were compromised. Cyber Daily reports customers nationwide were affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "National Australia Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "National Australia Bank said in a statement late on December 9, 2026 that customers experienced disruption to internet and app banking from about 4:45pm AEDT that day, that the outage was caused by a distributed denial-of-service attack, that services had been restored, and that there was no evidence customer accounts or data were compromised, as reported by AAP.",
+     "sources": [
+      "SRC-f4a7a32c9d"
+     ],
+     "date": "2026-12-09"
+    },
+    {
+     "id": "C2",
+     "speaker": "Information Age",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Information Age reports that online banking services were progressively restored on Wednesday night, and that the bank's annual general meeting on Thursday morning took place a few hours after services were restored.",
+     "sources": [
+      "SRC-249e92c458"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "Cyber Daily",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Cyber Daily reported on December 9, 2026 that customers nationwide had trouble connecting to internet banking and the app, and that the bank confirmed a distributed denial-of-service attack and said it was not an attempt to steal data.",
+     "sources": [
+      "SRC-a73944eaf1"
+     ],
+     "date": "2026-12-09"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261209-national-australia-bank"
   },
   {
    "id": "EV-20261209-queensland-department-of-justice",
@@ -24102,7 +25045,7 @@
      ]
     },
     "reach": {
-     "score": 3,
+     "score": 2,
      "claims": [
       "#C1",
       "#C7"
