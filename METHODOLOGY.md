@@ -42,6 +42,8 @@ Out of scope: incidents with no public report; private disclosures; material fro
 
 An event lists each campaign it belongs to together with the claim that ties it there (`campaigns: [{campaign, claims}]`). A victim joins an operator campaign only when a source ties it to that operator; exploiting the same flaw is wave membership, not operator membership.
 
+An event's `countries` lists the ISO 3166-1 alpha-2 codes of where its victims are based; `ZZ` means no cited source states the country.
+
 One YAML file per record under `data/<type>/`, named by ID. Plain files keep each change reviewable in git history, editable by hand and diffable day to day.
 
 ## 3. Claims and attribution

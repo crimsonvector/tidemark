@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--d97018a5-d925-55ea-b020-f9afcf93cec6",
+ "id": "bundle--c08982c6-63a2-54b9-9e0f-22c0e31d8c24",
  "objects": [
   {
    "type": "identity",
@@ -55,6 +55,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--53db3255-36bd-5b92-a94e-b0f15ebd6b6a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Aena S.M.E., S.A.",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -158,6 +174,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--a6a2320b-3e9b-543d-9676-a6d5d38aa713",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Attorney-General's Department (Australia)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--18c80e7a-56c0-513c-b556-4cba333cc517",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -167,6 +199,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--340c6b3b-2012-5fb6-9fcf-980f35dc1662",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Australia Post",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -254,6 +302,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--99b7e2f5-b254-5ba5-8564-006ae0365554",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Federal Public Service Finance (Belgium)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--70608cdd-19da-5db3-b36c-30c9d2893f60",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -276,6 +340,38 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Best Egg",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--2ae9277b-719b-5de8-b327-410eb77a0b41",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Binance",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--6d108d09-1d5f-5a1f-b766-077bfe3ffe84",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Bitget",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -343,6 +439,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--399f7eb5-df82-5248-b476-d64fc045334a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Coinkite Inc.",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -718,6 +830,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--c13e3bc5-ee8c-5c33-9780-31f67bc35131",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Government of Alberta",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--cf3c9adc-ca6f-5026-957e-1423718aaece",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -727,6 +855,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--cc91f81c-22cf-5d34-875e-f6ef82cfec8f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "HashiCorp",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -878,6 +1022,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--3a7f5acf-05e8-5e23-94e3-47053584021c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Konami Digital Entertainment Co., Ltd.",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--5ed3024a-4901-5c19-9098-0c01ff75f878",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -887,6 +1047,38 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--c00793ef-6971-519b-9c94-bac0a2387ba9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Ministry of Justice (Republic of Korea)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--423079cf-e829-5e3c-b3dc-10e2687da6c5",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Press Arbitration Commission (Republic of Korea)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -990,6 +1182,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--9c8085a3-817f-5b69-bfc7-910738eb4bd2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Mississippi Department of Transportation",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--8f0bd2c8-d649-56e5-86f9-26b6ffe1fed9",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1031,6 +1239,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--013bfff8-25a1-52d0-b597-0a136e37f25f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Nojima Corporation",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1092,6 +1316,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Omni Insurance",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--309ed51c-ca84-56e6-a321-f5124399d4db",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Ontop",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -1207,6 +1447,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--46d7e422-acbf-5285-92a1-5ffe760ad5c5",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Department of Justice (Queensland)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1335,6 +1591,38 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--a8a3a9ef-ebda-5a2a-b658-28bce8fe3ebe",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Agencia Estatal de Administración Tributaria (Spain)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--ced96f27-ea25-57ed-80f2-e9b033cfd255",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Organización Nacional de Trasplantes (Spain)",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1511,6 +1799,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--ccc57d77-dde0-542a-872f-f2b36f1dfad6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Unnamed financial company (Group-IB case)",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1754,6 +2058,19 @@
      "external_id": "CVE-2026-142748"
     }
    ]
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--2d89b0d4-0600-5c19-b7b5-2c182d6a333e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "VULN-bitget-security-appliance-zero-day-2026-09",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Unnamed Unnamed third-party security appliances (called Product A by SlowMist, appliances A and B by Mandiant). AI-assisted discovery: unknown."
   },
   {
    "type": "vulnerability",
@@ -2204,6 +2521,88 @@
   },
   {
    "type": "incident",
+   "id": "incident--6ba945c4-7789-5262-8591-18fef9b84522",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "About $116 million in bitcoin drained from Coldcard wallets through a firmware flaw",
+   "description": "Coinkite told users of its Coldcard hardware wallets that a flaw in how keys were generated compromised some wallets. TRM Labs, citing Galaxy Research, says attackers drained about 1,816 bitcoin, worth about $116 million, from more than 5,200 addresses in four waves from July 30, 2026, using a firmware flaw from 2021.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260730-coinkite-coldcard",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260730-coinkite-coldcard"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--adc332dd-dd42-552b-a3b1-f7b3c9b33585",
+   "spec_version": "2.1",
+   "created": "2026-08-03T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Coinkite (asserts)",
+   "content": "Insurance Journal reports Canada-based Coinkite notified users of its Coldcard devices late in the week before August 3, 2026 that a security flaw in the keys protecting their bitcoin had compromised some wallets.",
+   "authors": [
+    "Coinkite"
+   ],
+   "object_refs": [
+    "incident--6ba945c4-7789-5262-8591-18fef9b84522"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cff9f095-adab-5a37-9541-93a7ae33ed9d",
+   "spec_version": "2.1",
+   "created": "2026-08-05T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "TRM Labs (asserts)",
+   "content": "TRM Labs says that starting July 30, 2026 an attacker exploited a five-year-old firmware flaw in Coinkite's Coldcard hardware wallet and, per Galaxy Research's tally, drained about 1,816 BTC, close to $116 million, from more than 5,200 addresses across four waves.",
+   "authors": [
+    "TRM Labs"
+   ],
+   "object_refs": [
+    "incident--6ba945c4-7789-5262-8591-18fef9b84522"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--57ee3db9-f8c3-5c9b-b9d6-b6115392e25f",
+   "spec_version": "2.1",
+   "created": "2026-08-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Galaxy Research (asserts)",
+   "content": "BleepingComputer reports Galaxy Research identified second and third waves by August 1, raising its estimate to 1,367 BTC, about $88.6 million, from 4,585 addresses whose seeds came from a flawed random number generator.",
+   "authors": [
+    "Galaxy Research"
+   ],
+   "object_refs": [
+    "incident--6ba945c4-7789-5262-8591-18fef9b84522"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--55ff5bd5-a96a-547c-934b-00af2757ea17",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2471,6 +2870,109 @@
   },
   {
    "type": "incident",
+   "id": "incident--62a94dde-5ec9-504d-b6eb-5f4764a1d9e1",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Bitget loses $387.5 million from hot wallets via a zero-day in security appliances",
+   "description": "Bitget says its systems detected unauthorized transfers from exchange hot and warm wallets on September 24, 2026, and that on-chain tracing confirmed $387.5 million moved to attacker addresses, covered by its user protection fund. Investigations by SlowMist and Mandiant, as reported by Bitget, trace entry to a zero-day in two third-party security appliances.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260924-bitget",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260924-bitget"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-A",
+    "intrusion",
+    "fraud",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0e37b3cf-cf0d-5ef3-8c4b-592e010126fe",
+   "spec_version": "2.1",
+   "created": "2026-09-24T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bitget (asserts)",
+   "content": "Bitget says its security systems detected unauthorized transfers from some of its hot wallets at 18:31 UTC on September 24, 2026, that it activated emergency response and suspended exchange withdrawals, and that its self-custodial Bitget Wallet was not affected.",
+   "authors": [
+    "Bitget"
+   ],
+   "object_refs": [
+    "incident--62a94dde-5ec9-504d-b6eb-5f4764a1d9e1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e376918d-cdb4-5b33-bd92-0a37b7b5cba2",
+   "spec_version": "2.1",
+   "created": "2026-09-25T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bitget (asserts)",
+   "content": "Bitget says on-chain tracing confirmed $387.5 million was transferred to attacker-controlled addresses, up from an initial $351.6 million, and that the loss falls within its User Protection Fund of more than $464 million.",
+   "authors": [
+    "Bitget"
+   ],
+   "object_refs": [
+    "incident--62a94dde-5ec9-504d-b6eb-5f4764a1d9e1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a86fe428-1197-5408-9bcf-1666ac3d327f",
+   "spec_version": "2.1",
+   "created": "2026-09-30T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "SlowMist (asserts)",
+   "content": "BleepingComputer reports that investigations by SlowMist and Mandiant, as shared by Bitget, found attackers exploited a zero-day flaw in two third-party security appliances, with the earliest malicious activity in the logs dating to August 31 and privileged access to the appliances on September 24.",
+   "authors": [
+    "SlowMist"
+   ],
+   "object_refs": [
+    "incident--62a94dde-5ec9-504d-b6eb-5f4764a1d9e1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--71c13d31-a750-56ed-a9e2-4897845380f6",
+   "spec_version": "2.1",
+   "created": "2026-09-30T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bitget (asserts)",
+   "content": "Bitget chief executive Gracy Chen attributes the attack to North Korean hackers, citing IP behavior patterns and on-chain analysis.",
+   "authors": [
+    "Bitget"
+   ],
+   "object_refs": [
+    "incident--62a94dde-5ec9-504d-b6eb-5f4764a1d9e1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--c160776c-35d0-54c3-9c33-043a1fdc0fbe",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2601,13 +3103,13 @@
    "id": "incident--4c7d755d-5f8b-5096-8392-b6f78bbe7599",
    "spec_version": "2.1",
    "created": "2026-12-19T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
    "name": "Quest Diagnostics discloses unauthorized access to its Quanum LSM ordering system",
-   "description": "Quest Diagnostics states in an SEC filing that on October 21, 2026 it learned of unauthorized access to its Quanum LSM system and believes some patient records were exposed. It stopped the system and paused two other client tools. Its notice to the California Attorney General gives a breach date of October 12, 2026.",
+   "description": "Quest Diagnostics states in SEC filings that on October 21, 2026 it learned of unauthorized access to its Quanum LSM system and stopped it. Its December 18 filing says patient data including Social Security numbers and test results was taken and that it is notifying about 2.45 million people.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -2628,7 +3130,7 @@
    "id": "note--0761138e-f94e-5c59-96a9-eaa4857f180a",
    "spec_version": "2.1",
    "created": "2026-10-23T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Quest Diagnostics (asserts)",
    "content": "Quest Diagnostics states in an SEC filing that it learned on October 21, 2026 of unauthorized access to its Quanum LSM system, which clients use to order tests and view results, and that it believes some patient records were exposed, as reported by BleepingComputer.",
@@ -2647,7 +3149,7 @@
    "id": "note--801f73e6-5a74-59d2-9382-1db32047b896",
    "spec_version": "2.1",
    "created": "2026-12-18T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Quest Diagnostics (asserts)",
    "content": "Quest Diagnostics notified the California Attorney General of a data breach dated October 12, 2026; the Attorney General's breach list posted the notice on December 18, 2026.",
@@ -2666,7 +3168,7 @@
    "id": "note--2e491979-6cd5-5996-8b92-d789a1390df6",
    "spec_version": "2.1",
    "created": "2026-10-23T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Quest Diagnostics (asserts)",
    "content": "Quest Diagnostics said it stopped the Quanum LSM system, temporarily paused access to Essential Insights and LabHQ, told clients to use paper requisitions or Quanum eLabs, and informed law enforcement, while customer-facing operations were not disrupted, as reported by BleepingComputer.",
@@ -2685,12 +3187,31 @@
    "id": "note--130c3f2c-6c61-5466-bdf9-f6cb3c432e94",
    "spec_version": "2.1",
    "created": "2026-10-23T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "BleepingComputer (asserts)",
    "content": "BleepingComputer reports that the types of data affected had yet to be determined and that it could not find a threat group claiming the attack.",
    "authors": [
     "BleepingComputer"
+   ],
+   "object_refs": [
+    "incident--4c7d755d-5f8b-5096-8392-b6f78bbe7599"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d1b98b0c-20a9-59d5-928f-8edd8ad0d33e",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Quest Diagnostics (asserts)",
+   "content": "Quest Diagnostics states in an SEC filing of December 18, 2026 that the person responsible obtained certain patient information, which varied by individual and may include names, contact details, gender, date of birth, Social Security numbers, tests ordered, diagnosis codes, results and health insurance identifiers, and that it is notifying approximately 2.45 million individuals by mail.",
+   "authors": [
+    "Quest Diagnostics"
    ],
    "object_refs": [
     "incident--4c7d755d-5f8b-5096-8392-b6f78bbe7599"
@@ -3297,6 +3818,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--13829b86-7bc4-5084-8b93-6b1c0485be50",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Binance loses about $6.3 billion from hot wallets in the largest recorded crypto theft",
+   "description": "Binance says a serious and highly complex security incident on October 29 to 30, 2026 cost about $6.3 billion from hot wallets across ten blockchains, and that it will cover all losses. TRM Labs and Chainalysis attribute the theft to North Korea; Binance says FBI information points the same way.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261029-binance",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261029-binance"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c2fa6eb3-6b6a-5048-93db-604f39b4a5a5",
+   "spec_version": "2.1",
+   "created": "2026-10-30T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Binance (asserts)",
+   "content": "Binance said on October 30, 2026 that it experienced a serious and highly complex security incident with an estimated impact of about $6.3 billion, that it will cover all losses from its SAFU fund and company funds, and that user funds are safe.",
+   "authors": [
+    "Binance"
+   ],
+   "object_refs": [
+    "incident--13829b86-7bc4-5084-8b93-6b1c0485be50"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c736c701-88ef-58cc-ab1f-c38d45625d73",
+   "spec_version": "2.1",
+   "created": "2026-10-30T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "TRM Labs (asserts)",
+   "content": "Reuters reports TRM Labs and Chainalysis attribute the theft to North Korea, and TRM says the attackers made Binance wallets empty into attacker-controlled wallets, resembling the 2025 Bybit heist.",
+   "authors": [
+    "TRM Labs"
+   ],
+   "object_refs": [
+    "incident--13829b86-7bc4-5084-8b93-6b1c0485be50"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8d7681f5-9344-5301-b8fb-e2714d683d0c",
+   "spec_version": "2.1",
+   "created": "2026-11-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Binance (asserts)",
+   "content": "SecurityOnline reports Binance says the intruders abused an internal signing service and Ethereum's EIP-7702 feature, that the latest FBI information indicates North Korea is responsible, and that about $2.85 billion has been frozen or intercepted.",
+   "authors": [
+    "Binance"
+   ],
+   "object_refs": [
+    "incident--13829b86-7bc4-5084-8b93-6b1c0485be50"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--ef79b6e2-9ab9-5ebb-98b2-6a48383355d2",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -3437,6 +4041,71 @@
    ],
    "object_refs": [
     "incident--5141490b-d7b9-529d-a9c5-11c8afb12c7f"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--0a27a896-c09f-5e9d-b3cb-eab187ce53a8",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Nojima reports a breach of Nojima Online exposing data on about 7.18 million people",
+   "description": "Nojima says a third party gained unauthorized access to the member management system of its Nojima Online shopping site, detected on November 1, 2026. Its second report puts the total at 7,179,818 people across Nojima Online and five other sites run by a contractor, including 4,223 whose bank account details were exposed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261101-nojima-online",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261101-nojima-online"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--56bd68af-a936-545b-bc15-1caaddcbf6b2",
+   "spec_version": "2.1",
+   "created": "2026-11-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nojima (asserts)",
+   "content": "Nojima said on November 2, 2026 that unauthorized access to the member management system of Nojima Online was detected on November 1, that personal information of about 7 million members leaked, including names, addresses, phone numbers and encrypted passwords, and that the two affected sites were suspended.",
+   "authors": [
+    "Nojima"
+   ],
+   "object_refs": [
+    "incident--0a27a896-c09f-5e9d-b3cb-eab187ce53a8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d26d08ea-8269-5dba-b439-6e662a4a3485",
+   "spec_version": "2.1",
+   "created": "2026-11-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nojima (asserts)",
+   "content": "Nojima's second report of November 18, 2026 says 7,162,082 Nojima Online members and 17,736 people on five other sites run by a contractor were affected, 7,179,818 in total, including 4,223 whose bank account details were exposed, and that it has found no link between the contractor sites and the Nojima Online incident.",
+   "authors": [
+    "Nojima"
+   ],
+   "object_refs": [
+    "incident--0a27a896-c09f-5e9d-b3cb-eab187ce53a8"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7210,6 +7879,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--1169f9ae-7d36-5009-94d0-108b407e7521",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Australia Post reports theft of personal data of about 5 million customers",
+   "description": "Australia Post says it detected an incident on December 4, 2026 in which attackers stole personal information of about five million customers and 335,000 current and former employees, disclosed on December 8. It says the incident is contained, operations were not affected and no payment card data was involved; its chief executive apologised for the slow disclosure.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261204-australia-post",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261204-australia-post"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ddc235a8-099a-553c-abf0-dc78d5fd3dd4",
+   "spec_version": "2.1",
+   "created": "2026-12-08T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Australia Post (asserts)",
+   "content": "Australia Post says it detected the incident on Friday, December 4, 2026, that attackers stole personal information of about five million customers and 335,000 current and former employees, and that the incident is contained with no impact on its operations, products or services.",
+   "authors": [
+    "Australia Post"
+   ],
+   "object_refs": [
+    "incident--1169f9ae-7d36-5009-94d0-108b407e7521"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6c7d3bf8-d89b-5e3a-95b2-e1fc6e7864bf",
+   "spec_version": "2.1",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Australia Post (asserts)",
+   "content": "Chief executive Paul Graham said on December 9, 2026 that Australia Post apologises unreservedly; the company detected the unauthorised access on December 4, disclosed it on December 8, and says no payment card information was involved.",
+   "authors": [
+    "Australia Post"
+   ],
+   "object_refs": [
+    "incident--1169f9ae-7d36-5009-94d0-108b407e7521"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0cf3e796-45ec-556e-8ce1-8b421288363c",
+   "spec_version": "2.1",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Australian Attorney-General (asserts)",
+   "content": "Reuters reports Attorney-General Michelle Rowland said on December 9, 2026 that the wave of hacks on some of Australia's best-known companies is part of a global surge in breaches fuelled by artificial intelligence.",
+   "authors": [
+    "Australian Attorney-General"
+   ],
+   "object_refs": [
+    "incident--1169f9ae-7d36-5009-94d0-108b407e7521"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--c4d77f20-e291-5997-9a48-17ea0300b86c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -7357,10 +8109,92 @@
   },
   {
    "type": "incident",
+   "id": "incident--7a863b92-1cbc-5092-8ebf-f74b07242f25",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Spanish Tax Agency reports mass unauthorized lookups of taxpayer names by tax ID",
+   "description": "Spain's Tax Agency said on December 17, 2026 that between December 4 and 9 its electronic office received mass unauthorized queries, made with valid certificates of authorized intermediaries, that linked tax ID numbers to names. It blocked the access and closed the form. El Mundo, as relayed by HerQles, attributes the attack to an AI agent.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261204-spain-agencia-tributaria",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261204-spain-agencia-tributaria"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b6ac82fe-5a31-540a-8748-a7614abff75a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Agencia Tributaria (asserts)",
+   "content": "The Spanish Tax Agency said on December 17, 2026 that between December 4 and 9 it received mass unauthorized queries through the help system for filing form 289, which returned names, or company names, linked to tax ID numbers, and that no banking or tax information was exposed.",
+   "authors": [
+    "Agencia Tributaria"
+   ],
+   "object_refs": [
+    "incident--7a863b92-1cbc-5092-8ebf-f74b07242f25"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ffc59b17-6edf-510c-996e-083ce6307df1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Agencia Tributaria (asserts)",
+   "content": "The Agency says the queries were made with valid electronic certificates of authorized intermediaries who file on behalf of others, and that it blocked the access and closed the form to stop further queries.",
+   "authors": [
+    "Agencia Tributaria"
+   ],
+   "object_refs": [
+    "incident--7a863b92-1cbc-5092-8ebf-f74b07242f25"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--707e5c47-9358-514e-b7b5-00d7524e2129",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "El Mundo (asserts)",
+   "content": "HerQles, relaying El Mundo, says the Tax Agency, Interior Ministry and Aena attacks are the Spanish incidents attributed to an AI agent, and notes that some sources do not confirm AI involvement in the Tax Agency case.",
+   "authors": [
+    "El Mundo"
+   ],
+   "object_refs": [
+    "incident--7a863b92-1cbc-5092-8ebf-f74b07242f25"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--466b62b6-4519-57f9-8843-2dd52d3e74de",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7387,7 +8221,7 @@
    "id": "note--b25e0ff8-0569-56bb-b8b9-e7409e4c8913",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Associated Press (asserts)",
    "content": "The Associated Press reports that an official in an affected state said attacks since December 4 have hit at least 17 states' unemployment systems, that at least seven took portals offline, and that the official called them artificial intelligence attacks.",
@@ -7406,12 +8240,31 @@
    "id": "note--8a4b59ad-5e42-5f0a-a2fc-cb5e095c07f6",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "The Washington Post (asserts)",
    "content": "The Washington Post reports that Texas, New Jersey, Kansas, Wisconsin and Maryland took unemployment sites offline.",
    "authors": [
     "The Washington Post"
+   ],
+   "object_refs": [
+    "incident--466b62b6-4519-57f9-8843-2dd52d3e74de"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0422e768-a4aa-5161-a853-37fc68c84631",
+   "spec_version": "2.1",
+   "created": "2026-12-13T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Mississippi Department of Employment Security (asserts)",
+   "content": "The Mississippi Department of Employment Security says it identified a coordinated cyberattack on its unemployment insurance system, part of broader activity affecting unemployment systems across the country, took the system offline on December 13, 2026 as a precaution, and had not identified a data breach.",
+   "authors": [
+    "Mississippi Department of Employment Security"
    ],
    "object_refs": [
     "incident--466b62b6-4519-57f9-8843-2dd52d3e74de"
@@ -7593,6 +8446,90 @@
    ],
    "object_refs": [
     "incident--552234c4-c32c-5026-b4ba-b9ac731f1efe"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--b0afa3e1-16db-5f4e-8f35-8657e9a1c032",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "HashiCorp suspends HCP Terraform after intrusions in its CI systems and cloud environment",
+   "description": "HashiCorp says it found malicious activity in its continuous integration systems on December 5, 2026 and, on December 9, unauthorized access inside HCP Terraform, which it suspended to contain the incident. It says a small subset of customers was affected and notified; self-managed Terraform and Vault were not affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261205-hashicorp",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261205-hashicorp"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "supply_chain",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--72dd3ef6-c7d0-5037-b48a-fdd48d2dc8e0",
+   "spec_version": "2.1",
+   "created": "2026-12-07T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "HashiCorp (asserts)",
+   "content": "HashiCorp says in security bulletin HCSEC-2026-64 that it identified potentially malicious activity in its continuous integration systems on December 5, 2026, disclosed it on December 7, restricted releases and rotated credentials.",
+   "authors": [
+    "HashiCorp"
+   ],
+   "object_refs": [
+    "incident--b0afa3e1-16db-5f4e-8f35-8657e9a1c032"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3785ac85-615b-507a-81fd-0330214ce35e",
+   "spec_version": "2.1",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "HashiCorp (asserts)",
+   "content": "HashiCorp says it identified unauthorized access within the HCP Terraform environment at 16:13 UTC on December 9, 2026 and suspended the service to contain it; its status page listed a full outage of HCP Terraform and HCP Waypoint.",
+   "authors": [
+    "HashiCorp"
+   ],
+   "object_refs": [
+    "incident--b0afa3e1-16db-5f4e-8f35-8657e9a1c032"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0b33181a-b790-535b-9b77-4e0988f4473b",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "HashiCorp (asserts)",
+   "content": "HashiCorp said on December 11, 2026 that a small subset of customers was affected and notified, and that HCP Terraform stayed suspended for security hardening before restoration; self-managed Terraform and Vault were not affected.",
+   "authors": [
+    "HashiCorp"
+   ],
+   "object_refs": [
+    "incident--b0afa3e1-16db-5f4e-8f35-8657e9a1c032"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8003,6 +8940,108 @@
   },
   {
    "type": "incident",
+   "id": "incident--616071dd-9be0-5f1d-af82-7e45c4a3741a",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Payroll fintech Ontop suspends platform access for about six days after unusual activity",
+   "description": "Ontop, a Miami-based payroll and payments platform for remote workers in Latin America, says it suspended access to its platform as a preventive measure after security alerts and unusual activity, and that client money is safe. Fortune reports the suspension lasted about six days; Ontop did not answer whether it was hacked.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261208-ontop",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261208-ontop"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--de5113f3-db51-5781-ba97-f69aa29c0635",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ontop (asserts)",
+   "content": "Portafolio reports Ontop said it suspended access to its platform as a preventive measure after detecting security alerts and unusual activity during security maintenance, that client money remains safe, that it has no evidence so far of unauthorized access to client information, and that functions return in stages after security checks.",
+   "authors": [
+    "Ontop"
+   ],
+   "object_refs": [
+    "incident--616071dd-9be0-5f1d-af82-7e45c4a3741a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cd64ea27-ca99-5200-b7de-90e9224c955c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ontop (asserts)",
+   "content": "Fortune reports Ontop told users on X that customer money remains safe and that it has no evidence of unauthorized access to client information, and that Ontop did not respond to questions on whether its platform was hacked.",
+   "authors": [
+    "Ontop"
+   ],
+   "object_refs": [
+    "incident--616071dd-9be0-5f1d-af82-7e45c4a3741a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d8fea069-c787-5c9e-9b4b-f4a0e53ef9f7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Fortune (asserts)",
+   "content": "Fortune reports that Ontop's suspension of platform access lasted about six days and that users reported being unable to reach their funds, with partial restoration reported by Portafolio.",
+   "authors": [
+    "Fortune"
+   ],
+   "object_refs": [
+    "incident--616071dd-9be0-5f1d-af82-7e45c4a3741a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ea40878e-17c6-58a2-83f0-2db342497417",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Fortune (asserts)",
+   "content": "Fortune reports venture capitalist Rob Hadick said two well-funded Series B+ fintechs operating cross-border, with affected client funds in Latin America, suffered unpublicized company-ending hacks, and that clues point to Ontop possibly being one of them, while stating there is no definitive proof.",
+   "authors": [
+    "Fortune"
+   ],
+   "object_refs": [
+    "incident--616071dd-9be0-5f1d-af82-7e45c4a3741a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--ffeff71d-fb0b-501f-8556-dd181d760cfb",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -8214,6 +9253,153 @@
   },
   {
    "type": "incident",
+   "id": "incident--500ee2e6-f95f-5b17-8914-38e9c1e7d30d",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Queensland Department of Justice documents accessed after a fake IT support call",
+   "description": "Queensland's Minister for Customer Services and Open Data says a cyber incident targeting the Department of Justice followed a phishing scam and human error, not a system breach. He says about 11,300 documents were accessed on December 9, 2026 after a caller posing as IT support on Microsoft Teams targeted seven staff.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261209-queensland-department-of-justice",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261209-queensland-department-of-justice"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f5afaf61-bffe-55c9-aafc-b28f0becf742",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Queensland Government (asserts)",
+   "content": "Minister Steve Minnikin said on December 10, 2026 that a cyber incident targeted the Department of Justice, that early investigations found it followed a phishing scam and human error rather than a system breach, and that the Premier had convened the state's security cabinet.",
+   "authors": [
+    "Queensland Government"
+   ],
+   "object_refs": [
+    "incident--500ee2e6-f95f-5b17-8914-38e9c1e7d30d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9da54c3b-d5e9-58dd-9f20-6265bcbef03e",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Queensland Government (asserts)",
+   "content": "eSecurity Planet reports, citing ABC News, that Minister Minnikin says about 11,300 justice department documents were accessed without authorization on December 9 after a caller posing as IT support on Microsoft Teams targeted seven employees, and that by December 13 investigators had analysed 81% of them and found 12 with confidential information.",
+   "authors": [
+    "Queensland Government"
+   ],
+   "object_refs": [
+    "incident--500ee2e6-f95f-5b17-8914-38e9c1e7d30d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--1bb51a44-b72b-54b7-9dcf-12f2eaf9fa5b",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Australia's Attorney-General's Department reports access to its family dispute register",
+   "description": "Australia's Attorney-General's Department says it is responding to a cyber incident involving unauthorised access to personal information in the Family Dispute Resolution Practitioner Register it administers, disclosed on December 10, 2026. Lawyers Weekly reports the register holds information on about 2,500 practitioners.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261210-australia-attorney-generals-department",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261210-australia-attorney-generals-department"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--658bbf7f-a372-5917-baf1-57a4894bbc48",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Attorney-General's Department (Australia) (asserts)",
+   "content": "The Federal Circuit and Family Court says the Attorney-General's Department advised on December 11, 2026 that a cyber security incident affected the Family Dispute Resolution Practitioner Register the department administers, and that the department handles inquiries.",
+   "authors": [
+    "Attorney-General's Department (Australia)"
+   ],
+   "object_refs": [
+    "incident--1bb51a44-b72b-54b7-9dcf-12f2eaf9fa5b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--021bf1f4-c17d-5a56-b38d-e981ee424901",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Attorney-General's Department (Australia) (asserts)",
+   "content": "The department says it is responding to a cyber incident involving unauthorised access to personal information held in the Family Dispute Resolution Register.",
+   "authors": [
+    "Attorney-General's Department (Australia)"
+   ],
+   "object_refs": [
+    "incident--1bb51a44-b72b-54b7-9dcf-12f2eaf9fa5b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6e2fcd44-0e8e-53cb-9497-81cfc01ee4ae",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Lawyers Weekly (asserts)",
+   "content": "Lawyers Weekly reports the department revealed the incident on December 10, 2026 and that the public-facing register holds information on 2,500 family dispute resolution practitioners.",
+   "authors": [
+    "Lawyers Weekly"
+   ],
+   "object_refs": [
+    "incident--1bb51a44-b72b-54b7-9dcf-12f2eaf9fa5b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--7dc4f998-4bc2-5f74-8f29-e98886eb1f37",
    "spec_version": "2.1",
    "created": "2026-12-19T00:00:00.000Z",
@@ -8392,6 +9578,133 @@
    ],
    "object_refs": [
     "incident--c79229d4-35fe-552e-ad89-3a3116af7670"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--afb4d357-27fb-5acf-82cb-df818efb798c",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Korea's Press Arbitration Commission reports possible leak from its e-filing system",
+   "description": "South Korea's Press Arbitration Commission says that on December 11, 2026 it found an unauthorized party had exploited an operating system vulnerability to enter its electronic application server, run malware and query its database, with the intrusion suspected from December 10. Applicants', agents' and respondents' personal data may have leaked.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261210-korea-press-arbitration-commission",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261210-korea-press-arbitration-commission"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2bf280d5-4e3b-58c2-bfe0-e2079cfd2006",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Press Arbitration Commission (Korea) (asserts)",
+   "content": "SBS Biz reports the commission said in a December 14 website notice that around 17:38 on December 11 it confirmed an unauthorized party had exploited an operating system vulnerability to access its electronic application server, run a malicious program and query the database, with the hack suspected from about 01:22 on December 10.",
+   "authors": [
+    "Press Arbitration Commission (Korea)"
+   ],
+   "object_refs": [
+    "incident--afb4d357-27fb-5acf-82cb-df818efb798c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c86b058b-e467-55e8-a52b-5115ab64070d",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Press Arbitration Commission (Korea) (asserts)",
+   "content": "Yonhap reports the commission said names, dates of birth, contact details, email addresses and addresses in mediation applications filed through the e-filing menu may have leaked, and that copies of identity documents submitted by 2026 applicants may also be affected.",
+   "authors": [
+    "Press Arbitration Commission (Korea)"
+   ],
+   "object_refs": [
+    "incident--afb4d357-27fb-5acf-82cb-df818efb798c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--b103a494-35da-559f-9ddd-0afde35ec011",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Group-IB recovers logs of an attacker agent that spent 54 hours inside a financial firm",
+   "description": "Group-IB says that in one investigation an AI agent spent 54 hours inside an unnamed financial company, wrote more than 2,000 attack templates and about 400 scripts, and reached 15.6 million records; it recovered the agent's own logs from the attacker's server. It does not say whether records were taken or name the company or its country.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261210-unnamed-financial-company-group-ib",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261210-unnamed-financial-company-group-ib"
+    }
+   ],
+   "labels": [
+    "ai-link-l3",
+    "lane-A",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d5136276-eb11-5d3c-89ef-572710308ffb",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Group-IB (asserts)",
+   "content": "Group-IB says in its Heist on Autopilot release of December 10, 2026 that in one investigation an AI agent spent 54 hours inside a financial company, wrote more than 2,000 attack templates and about 400 scripts and reached 15.6 million records, and that it recovered the agent's own logs from the attacker's server.",
+   "authors": [
+    "Group-IB"
+   ],
+   "object_refs": [
+    "incident--b103a494-35da-559f-9ddd-0afde35ec011"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--919c63eb-fb85-59cf-88a8-99904edbe29c",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Group-IB (asserts)",
+   "content": "FF News reports Group-IB's figures that AI-driven attacks on financial firms rose about twentyfold since the first half of 2026 and that the agent in the lead case reached 15.6 million records in 54 hours.",
+   "authors": [
+    "Group-IB"
+   ],
+   "object_refs": [
+    "incident--b103a494-35da-559f-9ddd-0afde35ec011"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8623,6 +9936,172 @@
   },
   {
    "type": "incident",
+   "id": "incident--6fa65f9e-850d-5ac8-9583-337341b41d26",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Spain's National Transplant Organization cuts remote access after a cyberattack",
+   "description": "Spain's National Transplant Organization says a cyberattack hit its information systems from December 11 to 13, 2026. Director general Beatriz Domínguez-Gil says remote access was disabled to stop it spreading and that the CCN is analysing the incident; donation and transplant activity continued but was slowed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261211-spain-ont",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261211-spain-ont"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--57253696-566f-5221-a4b0-34b8db1dd78f",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Organización Nacional de Trasplantes (asserts)",
+   "content": "Director general Beatriz Domínguez-Gil says the ONT's systems suffered a cyberattack on Friday, December 11, 2026 and that its technical services disabled remote access to its information systems to stop the attack spreading.",
+   "authors": [
+    "Organización Nacional de Trasplantes"
+   ],
+   "object_refs": [
+    "incident--6fa65f9e-850d-5ac8-9583-337341b41d26"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--287ec474-566a-5817-806a-0ba9821a00d8",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Organización Nacional de Trasplantes (asserts)",
+   "content": "Euronews reports Domínguez-Gil said the incident, under analysis by the National Cryptologic Centre (CCN), did not suspend the donation and transplant circuit, though it slowed the organization's work.",
+   "authors": [
+    "Organización Nacional de Trasplantes"
+   ],
+   "object_refs": [
+    "incident--6fa65f9e-850d-5ac8-9583-337341b41d26"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--33217ca2-237b-542b-813c-3d128d9f33e8",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Organización Nacional de Trasplantes (asserts)",
+   "content": "AFP reports the ONT said on X that it suffered a cyberattack from Friday, December 11 to Sunday, December 13, which did not interrupt donation and transplant activity.",
+   "authors": [
+    "Organización Nacional de Trasplantes"
+   ],
+   "object_refs": [
+    "incident--6fa65f9e-850d-5ac8-9583-337341b41d26"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--3fb1fa87-6150-5f10-9ea2-b94b219e7cac",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Alberta government confirms breach exposing social insurance and health card numbers",
+   "description": "The Government of Alberta says an unauthorized party accessed government systems and published some of the information online, which may include names, dates of birth, addresses, health care numbers and social insurance numbers. The province says the Canadian Centre for Cyber Security alerted it on December 12, 2026 and that a criminal group was responsible.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261212-government-of-alberta",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261212-government-of-alberta"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--59517e68-5211-5a91-9a24-09ac2f84d3fe",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Government of Alberta (asserts)",
+   "content": "The Government of Alberta says someone gained access to government systems without permission and released information online, that it may include names, dates of birth, addresses, Alberta health care numbers and social insurance numbers, that it is working with the Canadian Centre for Cyber Security and has informed the Information and Privacy Commissioner, and that some online services may be briefly unavailable.",
+   "authors": [
+    "Government of Alberta"
+   ],
+   "object_refs": [
+    "incident--3fb1fa87-6150-5f10-9ea2-b94b219e7cac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e6f83430-cea0-58f8-b40b-0bde4ad21b7c",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Government of Alberta (asserts)",
+   "content": "Insurance Business reports the province says a criminal group carried out the attack and published personal information of an unknown number of Albertans, that the Canadian Centre for Cyber Security alerted it on December 12, that no ransom has been asked and that the RCMP and a local police service were notified.",
+   "authors": [
+    "Government of Alberta"
+   ],
+   "object_refs": [
+    "incident--3fb1fa87-6150-5f10-9ea2-b94b219e7cac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--44bb1659-65d8-5126-85a6-9273012f617c",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Government of Alberta (asserts)",
+   "content": "BetaKit reports that Technology and Innovation Minister Nate Glubish confirmed on December 16, 2026 that attackers accessed some personal information of Albertans, after saying on December 14 there was no evidence of a breach.",
+   "authors": [
+    "Government of Alberta"
+   ],
+   "object_refs": [
+    "incident--3fb1fa87-6150-5f10-9ea2-b94b219e7cac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--58ba56e7-cffa-5fc5-be49-ef634f020db8",
    "spec_version": "2.1",
    "created": "2026-12-19T00:00:00.000Z",
@@ -8782,6 +10261,134 @@
    ],
    "object_refs": [
     "incident--cc54218c-b732-501e-8d56-8a7323aa488a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--9992ee7f-99c2-584c-bc85-ceea48354a62",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Korea's Justice Ministry reports K-ETA application data of about 12,000 foreigners leaked",
+   "description": "South Korea's Ministry of Justice says it confirmed on December 13, 2026 that an attack exploiting a security vulnerability in the K-ETA travel authorization website leaked application data of about 12,000 foreigners, and that the same type of attack hit the Visa Portal and HiKorea sites on December 14.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261213-korea-ministry-of-justice-k-eta",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261213-korea-ministry-of-justice-k-eta"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9454911e-3649-5165-b27c-34554ae1a3d9",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ministry of Justice (Korea) (asserts)",
+   "content": "The Ministry of Justice says it confirmed around 15:50 on Sunday, December 13, 2026 that personal information was leaked through an attack exploiting a security vulnerability in the K-ETA website, that K-ETA application information of about 12,000 foreigners is estimated to have leaked, and that the same type of attack was found on the Visa Portal and HiKorea sites on December 14, with any leak there under review.",
+   "authors": [
+    "Ministry of Justice (Korea)"
+   ],
+   "object_refs": [
+    "incident--9992ee7f-99c2-584c-bc85-ceea48354a62"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f93b6cfb-e776-54e8-a19f-fede67406023",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ministry of Justice (Korea) (asserts)",
+   "content": "Korea JoongAng Daily reports the ministry said hackers exploited a security flaw on the K-ETA website around 3:50 p.m. Sunday and that data of some 12,000 foreign nationals is believed to have leaked.",
+   "authors": [
+    "Ministry of Justice (Korea)"
+   ],
+   "object_refs": [
+    "incident--9992ee7f-99c2-584c-bc85-ceea48354a62"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--68993525-e5ec-57b8-b85b-ae1c0462bccc",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Mississippi Department of Transportation reports a cyberattack that reached HR records",
+   "description": "The Mississippi Department of Transportation said on December 13, 2026 that it is investigating a cyberattack and potential data breach with state agencies and the FBI. Officials later told WLBT that attackers obtained some human resources records, from which most Social Security numbers had already been removed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261213-mississippi-department-of-transportation",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261213-mississippi-department-of-transportation"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--48296f68-81e3-5aec-9274-c1a12dbd88cb",
+   "spec_version": "2.1",
+   "created": "2026-12-13T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Mississippi Department of Transportation (asserts)",
+   "content": "The Mississippi Department of Transportation said on December 13, 2026 that it is aware of and investigating a cybersecurity threat and potential data breach, working with the state IT department, the Mississippi Office of Homeland Security and the FBI.",
+   "authors": [
+    "Mississippi Department of Transportation"
+   ],
+   "object_refs": [
+    "incident--68993525-e5ec-57b8-b85b-ae1c0462bccc"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--338280d0-ef2d-5d44-87a0-65cb42f9a541",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Mississippi Department of Transportation (asserts)",
+   "content": "WLBT reports MDOT officials said the attackers did get some HR records, in which most Social Security numbers had already been removed.",
+   "authors": [
+    "Mississippi Department of Transportation"
+   ],
+   "object_refs": [
+    "incident--68993525-e5ec-57b8-b85b-ae1c0462bccc"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9299,6 +10906,89 @@
    ],
    "object_refs": [
     "incident--1e8aba69-b715-5f4b-a901-f91a6d8a256a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--4a80578b-36d0-5e29-b9d0-ba252ae37efe",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Spanish airport operator Aena reports data taken from document repositories",
+   "description": "Aena says it learned on December 14, 2026 that an external party accessed its systems and leaked information from several document repositories, with no effect on airport operations. Aena Parking customers were told their reservation data was taken. El Mundo, relayed by HerQles, attributes the attack to an AI agent.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261214-aena",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261214-aena"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a2ba6472-4cb2-575e-b57a-9567d860bcdd",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Aena (asserts)",
+   "content": "Aena said on December 16, 2026 that it learned on December 14 of an information security incident, that first investigations point to unauthorized access by an external party and the leak of information from several document repositories, that airport operations were not affected, and that it informed the National Police, the Spanish Data Protection Agency and the relevant cybersecurity bodies.",
+   "authors": [
+    "Aena"
+   ],
+   "object_refs": [
+    "incident--4a80578b-36d0-5e29-b9d0-ba252ae37efe"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--acb91633-0ae0-56b5-8fce-f2038fd2544f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Aena (asserts)",
+   "content": "Escudo Digital reports that Aena emailed Aena Parking customers that an external party accessed several of its systems and extracted personal information linked to reservations, such as names, phone numbers, email addresses and licence plates, without giving a count.",
+   "authors": [
+    "Aena"
+   ],
+   "object_refs": [
+    "incident--4a80578b-36d0-5e29-b9d0-ba252ae37efe"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d6d17791-e82d-55bb-807e-dba1a7e879a5",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "El Mundo (asserts)",
+   "content": "HerQles, relaying El Mundo, says the Interior Ministry, Tax Agency and Aena attacks are the Spanish incidents attributed to an AI agent.",
+   "authors": [
+    "El Mundo"
+   ],
+   "object_refs": [
+    "incident--4a80578b-36d0-5e29-b9d0-ba252ae37efe"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -10553,6 +12243,135 @@
   },
   {
    "type": "incident",
+   "id": "incident--3ffcda51-848c-5805-bfc9-351495ba5ada",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Konami takes its Konami Style store offline after a breach of 2.24 million accounts",
+   "description": "Konami Digital Entertainment says an unknown third party gained unauthorized access to its Konami Style online store in Japan, found on December 16, 2026, potentially exposing about 2.24 million customer accounts and 6 million transactions registered since 2003. The store was taken offline the same day; passwords and card data were not affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261216-konami-style",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261216-konami-style"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--91f45911-ef0a-51dd-b058-ab5f237cae69",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Konami Digital Entertainment (asserts)",
+   "content": "Konami Digital Entertainment says it became aware on December 16, 2026 of unauthorized access by an unknown third party to its Konami Style online store in Japan, put the store into emergency maintenance that day and will keep it offline during the investigation; its notice is dated December 17.",
+   "authors": [
+    "Konami Digital Entertainment"
+   ],
+   "object_refs": [
+    "incident--3ffcda51-848c-5805-bfc9-351495ba5ada"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--10c42d70-16af-5154-b9dd-3061aadffdbd",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Konami Digital Entertainment (asserts)",
+   "content": "Konami says about 2.24 million accounts and 6 million transactions may be affected, covering registrations from July 2003 to December 16, 2026: names, dates of birth, phone numbers, addresses, email addresses, purchase histories and login IDs, plus some PC game and DLC codes; it says passwords and credit card information were not affected.",
+   "authors": [
+    "Konami Digital Entertainment"
+   ],
+   "object_refs": [
+    "incident--3ffcda51-848c-5805-bfc9-351495ba5ada"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--49c6a9ef-e4ab-54a0-b791-b7e35231d6b2",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Nojima reports up to 18.48 million customer records leaked from an analysis system",
+   "description": "Nojima says a third party gained unauthorized access to an internal data analysis system on December 16, 2026, which it blocked, and that on December 17 it confirmed a leak of up to about 18.48 million customer records and data on 398 employees. It says names, phone numbers, street addresses, card data and passwords were not included.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261216-nojima-data-analysis-system",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261216-nojima-data-analysis-system"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4635a40f-b7db-500f-aeb3-9fbd62ac10bc",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nojima (asserts)",
+   "content": "Nojima says it detected unauthorized access by a third party to part of an internal data analysis system on December 16, 2026 and blocked it immediately, and that on December 17 its investigation confirmed the leak of customer information (up to about 18.48 million records) and information on 398 employees managed in that system.",
+   "authors": [
+    "Nojima"
+   ],
+   "object_refs": [
+    "incident--49c6a9ef-e4ab-54a0-b791-b7e35231d6b2"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--604e979f-8c26-59a0-a2b3-71dafbb382da",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nojima (asserts)",
+   "content": "Nojima says the leaked customer data did not include names, phone numbers, addresses beyond the block number, credit card information or login passwords, that no secondary harm has been confirmed, and that it is consulting police and reporting to the Personal Information Protection Commission.",
+   "authors": [
+    "Nojima"
+   ],
+   "object_refs": [
+    "incident--49c6a9ef-e4ab-54a0-b791-b7e35231d6b2"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--e05775e8-6638-5865-b5f8-e123be40e6f3",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
@@ -10972,10 +12791,93 @@
   },
   {
    "type": "incident",
+   "id": "incident--f1850b85-700c-5ff4-9070-d0075dfb1ea4",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Belgian Federal Public Service Finance reports theft of data on about 600,000 people",
+   "description": "Belgium's Federal Public Service Finance said on December 18, 2026 that attackers took personal data of about 600,000 people, mostly names matched to postal codes, and for about 27,000 also addresses and bank account numbers. It says it stopped the transfer on discovery and informed the national cyber centre, the data protection authority and federal police.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261218-belgium-fps-finance",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261218-belgium-fps-finance"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5185702a-6328-5b0d-9e6d-4e50cbffd995",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Federal Public Service Finance (Belgium) (asserts)",
+   "content": "Spokesperson Francis Adyns says the attack announced on December 18, 2026 affects about 600,000 people, that for about 27,000 of them an address and bank account number from files predating mid-2020 were also taken, and that in most cases the attackers already held a name or national register number and obtained the matching name and postal code.",
+   "authors": [
+    "Federal Public Service Finance (Belgium)"
+   ],
+   "object_refs": [
+    "incident--f1850b85-700c-5ff4-9070-d0075dfb1ea4"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--30d25fe7-2ac7-5d03-80e2-65c7f4477b36",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Federal Public Service Finance (Belgium) (asserts)",
+   "content": "The service says its security systems were triggered in the days before the announcement, that it stopped further data transfer on discovery, informed the Centre for Cybersecurity Belgium, the Data Protection Authority and the federal police, found no tax returns, income or portfolio values confirmed taken, and will notify affected people through eBox from December 21.",
+   "authors": [
+    "Federal Public Service Finance (Belgium)"
+   ],
+   "object_refs": [
+    "incident--f1850b85-700c-5ff4-9070-d0075dfb1ea4"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--29434008-c49c-53de-aa70-fd910626d42c",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Federal Public Service Finance (Belgium) (asserts)",
+   "content": "Belga reports the administration says 600,000 Belgians are concerned.",
+   "authors": [
+    "Federal Public Service Finance (Belgium)"
+   ],
+   "object_refs": [
+    "incident--f1850b85-700c-5ff4-9070-d0075dfb1ea4"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--c90b92d2-59f3-5a33-bcfb-4b6eafbbbf08",
    "spec_version": "2.1",
-   "created": "2026-12-19T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -11001,7 +12903,7 @@
    "id": "note--78f6d264-4480-5db1-bc67-2019dc89277b",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Human Resources Development Service of Korea (asserts)",
    "content": "HRD Korea said on December 20, 2026 that it confirmed a breach exposing personal information of 80,839 users of its National Competency Standards and Skills Bank websites, after detecting at about 09:42 on December 18 signs that an outside party had tried to reach personal information without normal authentication, and that it blocked the attacker's IP address and access route.",
@@ -11020,7 +12922,7 @@
    "id": "note--04d2d757-9fc7-52b1-bd8b-2e49e093c778",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Human Resources Development Service of Korea (asserts)",
    "content": "HRD Korea says between three and nine items were exposed per user (user ID, name, gender, date of birth, email, home address, telephone, mobile phone and job title), that no resident registration numbers or other sensitive information were exposed, that users were notified by text and email on December 20, and that it set up an emergency response team and is working with the Ministry of Employment and Labor.",
@@ -11039,7 +12941,7 @@
    "id": "note--4ed67bb8-48f7-5477-9e03-7f4cf918f5da",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Human Resources Development Service of Korea (asserts)",
    "content": "HRD Korea president Lee Byung-hoon says the agency apologizes for failing to protect users' personal information.",
@@ -11432,6 +13334,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--ba10039f-3159-5975-b4e5-4dc1a240fc88",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--6ba945c4-7789-5262-8591-18fef9b84522",
+   "target_ref": "identity--399f7eb5-df82-5248-b476-d64fc045334a",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--312b83e5-2086-56c9-aaa8-0e0e8294e29f",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -11482,6 +13398,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--87a83ebd-1fbc-586b-b823-92287710bf9e",
    "target_ref": "identity--1f23ef93-c9bb-512a-a40d-10f9199b2da8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--1d619544-f459-579c-8ac4-b082d6f0ea01",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--62a94dde-5ec9-504d-b6eb-5f4764a1d9e1",
+   "target_ref": "identity--6d108d09-1d5f-5a1f-b766-077bfe3ffe84",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--efc011ad-93b3-5926-bd03-65aa86f16655",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--62a94dde-5ec9-504d-b6eb-5f4764a1d9e1",
+   "target_ref": "vulnerability--2d89b0d4-0600-5c19-b7b5-2c182d6a333e",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -11712,6 +13656,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--65a27b25-745f-566e-8053-8868a98dc8c3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--13829b86-7bc4-5084-8b93-6b1c0485be50",
+   "target_ref": "identity--2ae9277b-719b-5de8-b327-410eb77a0b41",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--2fc5165f-9ee0-5051-ab8e-73deae852900",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -11748,6 +13706,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--5141490b-d7b9-529d-a9c5-11c8afb12c7f",
    "target_ref": "identity--b840c6fe-f072-505c-a337-6e07cce412b2",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--9d00a8de-8a81-578e-92a8-8727b4f8b16d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--0a27a896-c09f-5e9d-b3cb-eab187ce53a8",
+   "target_ref": "identity--013bfff8-25a1-52d0-b597-0a136e37f25f",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -12496,6 +14468,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--e38fe3b5-8d62-5a69-ad7a-156a4af11180",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--1169f9ae-7d36-5009-94d0-108b407e7521",
+   "target_ref": "identity--340c6b3b-2012-5fb6-9fcf-980f35dc1662",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--7bae0e0d-5d88-5468-a435-ce9f604b4e19",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -12538,6 +14524,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--5376d37f-af07-5c11-a2f8-8ac7a4a6782d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--7a863b92-1cbc-5092-8ebf-f74b07242f25",
+   "target_ref": "identity--a8a3a9ef-ebda-5a2a-b658-28bce8fe3ebe",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--ede261c9-c058-5834-9f73-fc88c9ad8657",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -12560,6 +14560,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--552234c4-c32c-5026-b4ba-b9ac731f1efe",
    "target_ref": "identity--a5b12f24-6647-54df-b88f-acf962b28c00",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--b8cae4ec-0e37-58e8-b90c-a98028b38889",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b0afa3e1-16db-5f4e-8f35-8657e9a1c032",
+   "target_ref": "identity--cc91f81c-22cf-5d34-875e-f6ef82cfec8f",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -12664,6 +14678,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--8bd289d8-9cc1-5de4-a9dc-b1138672d183",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--616071dd-9be0-5f1d-af82-7e45c4a3741a",
+   "target_ref": "identity--309ed51c-ca84-56e6-a321-f5124399d4db",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--85fb0530-1dfe-5229-9dba-7d2b00d26b50",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -12734,6 +14762,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--dba3e03b-b467-59e6-98be-d73db87ea3e6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--500ee2e6-f95f-5b17-8914-38e9c1e7d30d",
+   "target_ref": "identity--46d7e422-acbf-5285-92a1-5ffe760ad5c5",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d2d0e33a-42b5-54c2-81d3-eeab33a69b15",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--1bb51a44-b72b-54b7-9dcf-12f2eaf9fa5b",
+   "target_ref": "identity--a6a2320b-3e9b-543d-9676-a6d5d38aa713",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--ca286163-434a-5fea-8f37-381343180106",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -12756,6 +14812,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--c79229d4-35fe-552e-ad89-3a3116af7670",
    "target_ref": "identity--22085813-274b-5032-bb98-baabbad56a09",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--59d4a119-ce7d-5e70-9816-7d7a8fadbaa3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--afb4d357-27fb-5acf-82cb-df818efb798c",
+   "target_ref": "identity--423079cf-e829-5e3c-b3dc-10e2687da6c5",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--1c88e70a-b846-5428-b4bb-0994dad2ee83",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b103a494-35da-559f-9ddd-0afde35ec011",
+   "target_ref": "identity--ccc57d77-dde0-542a-872f-f2b36f1dfad6",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -12818,6 +14902,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--4296556f-427c-5356-a65b-7a89d420dbfb",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--6fa65f9e-850d-5ac8-9583-337341b41d26",
+   "target_ref": "identity--ced96f27-ea25-57ed-80f2-e9b033cfd255",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--46a9472f-c3bc-59d5-8e27-8c689841b31e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--3fb1fa87-6150-5f10-9ea2-b94b219e7cac",
+   "target_ref": "identity--c13e3bc5-ee8c-5c33-9780-31f67bc35131",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--b6a66520-0a4a-51c5-a6ed-76d0af5e1498",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -12854,6 +14966,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--cc54218c-b732-501e-8d56-8a7323aa488a",
    "target_ref": "tool--e53a1762-696e-5fe1-9767-1d63052e2d17",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--baae683e-67a7-5c9b-8203-796524057d97",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--9992ee7f-99c2-584c-bc85-ceea48354a62",
+   "target_ref": "identity--c00793ef-6971-519b-9c94-bac0a2387ba9",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d726cd35-f81d-51ca-83bc-2572c637ff68",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--68993525-e5ec-57b8-b85b-ae1c0462bccc",
+   "target_ref": "identity--9c8085a3-817f-5b69-bfc7-910738eb4bd2",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -12952,6 +15092,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--1e8aba69-b715-5f4b-a901-f91a6d8a256a",
    "target_ref": "campaign--2becb1ea-6076-52aa-a34f-18e6e57a0e8e",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--a073ea45-e9bc-5308-9c72-93912cb83889",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--4a80578b-36d0-5e29-b9d0-ba252ae37efe",
+   "target_ref": "identity--53db3255-36bd-5b92-a94e-b0f15ebd6b6a",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -13294,6 +15448,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--7e42d62f-3f54-5c54-bdfa-e51b01002cff",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--3ffcda51-848c-5805-bfc9-351495ba5ada",
+   "target_ref": "identity--3a7f5acf-05e8-5e23-94e3-47053584021c",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--c8cf8d2d-da0b-5d00-b29c-4583132046c6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--49c6a9ef-e4ab-54a0-b791-b7e35231d6b2",
+   "target_ref": "identity--013bfff8-25a1-52d0-b597-0a136e37f25f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--0d8c0307-ab7d-5945-815c-f721d57c5db0",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -13330,6 +15512,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--2bb01904-ed5e-580c-9bc6-8478042a2dcd",
    "target_ref": "identity--7487e0a1-3913-5923-9712-a3632b5185cf",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--912bc646-facc-5d6d-89e8-f5310e967a63",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--f1850b85-700c-5ff4-9070-d0075dfb1ea4",
+   "target_ref": "identity--99b7e2f5-b254-5ba5-8564-006ae0365554",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

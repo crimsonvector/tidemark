@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T12:10:07Z",
-  "data_cutoff": "2026-12-20",
+  "generated": "2026-12-21T12:44:02Z",
+  "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 103,
+   "events": 123,
    "campaigns": 13,
-   "entities": 105,
+   "entities": 124,
    "tools": 3,
-   "vulnerabilities": 5,
+   "vulnerabilities": 6,
    "observed": 3,
-   "sources": 254
+   "sources": 305
   }
  },
  "events": [
@@ -141,6 +141,136 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260711-trustage"
+  },
+  {
+   "id": "EV-20260730-coinkite-coldcard",
+   "title": "About $116 million in bitcoin drained from Coldcard wallets through a firmware flaw",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-coinkite",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Coinkite Inc.",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-07-30",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-07-31",
+     "precision": "approximate",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement in the theft is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Coinkite told users of its Coldcard hardware wallets that a flaw in how keys were generated compromised some wallets. TRM Labs, citing Galaxy Research, says attackers drained about 1,816 bitcoin, worth about $116 million, from more than 5,200 addresses in four waves from July 30, 2026, using a firmware flaw from 2021.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Coinkite",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Insurance Journal reports Canada-based Coinkite notified users of its Coldcard devices late in the week before August 3, 2026 that a security flaw in the keys protecting their bitcoin had compromised some wallets.",
+     "sources": [
+      "SRC-86729cf107"
+     ],
+     "date": "2026-08-03"
+    },
+    {
+     "id": "C2",
+     "speaker": "TRM Labs",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "TRM Labs says that starting July 30, 2026 an attacker exploited a five-year-old firmware flaw in Coinkite's Coldcard hardware wallet and, per Galaxy Research's tally, drained about 1,816 BTC, close to $116 million, from more than 5,200 addresses across four waves.",
+     "sources": [
+      "SRC-366411d8ef"
+     ],
+     "date": "2026-08-05"
+    },
+    {
+     "id": "C3",
+     "speaker": "Galaxy Research",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports Galaxy Research identified second and third waves by August 1, raising its estimate to 1,367 BTC, about $88.6 million, from 4,585 addresses whose seeds came from a flawed random number generator.",
+     "sources": [
+      "SRC-dbf4266744"
+     ],
+     "date": "2026-08-02"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260730-coinkite-coldcard"
   },
   {
    "id": "EV-20260909-hilltop-national-bank",
@@ -569,6 +699,164 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260921-deloitte-us"
   },
   {
+   "id": "EV-20260924-bitget",
+   "title": "Bitget loses $387.5 million from hot wallets via a zero-day in security appliances",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "fraud",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-bitget",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Bitget",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-08-31",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "detected": {
+     "date": "2026-09-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-09-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Bitget exchange withdrawals (suspended September 24, resumed in phases from September 28)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [
+     "VULN-bitget-security-appliance-zero-day-2026-09"
+    ],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The event is in lane A because Bitget's investigators report a zero-day in third-party security appliances.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Bitget says its systems detected unauthorized transfers from exchange hot and warm wallets on September 24, 2026, and that on-chain tracing confirmed $387.5 million moved to attacker addresses, covered by its user protection fund. Investigations by SlowMist and Mandiant, as reported by Bitget, trace entry to a zero-day in two third-party security appliances.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Bitget",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bitget says its security systems detected unauthorized transfers from some of its hot wallets at 18:31 UTC on September 24, 2026, that it activated emergency response and suspended exchange withdrawals, and that its self-custodial Bitget Wallet was not affected.",
+     "sources": [
+      "SRC-a8b52b6b02",
+      "SRC-00d187ed17"
+     ],
+     "date": "2026-09-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "Bitget",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bitget says on-chain tracing confirmed $387.5 million was transferred to attacker-controlled addresses, up from an initial $351.6 million, and that the loss falls within its User Protection Fund of more than $464 million.",
+     "sources": [
+      "SRC-00d187ed17"
+     ],
+     "date": "2026-09-25"
+    },
+    {
+     "id": "C3",
+     "speaker": "SlowMist",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports that investigations by SlowMist and Mandiant, as shared by Bitget, found attackers exploited a zero-day flaw in two third-party security appliances, with the earliest malicious activity in the logs dating to August 31 and privileged access to the appliances on September 24.",
+     "sources": [
+      "SRC-d4af6bc98e"
+     ],
+     "date": "2026-09-30"
+    },
+    {
+     "id": "C4",
+     "speaker": "Bitget",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bitget chief executive Gracy Chen attributes the attack to North Korean hackers, citing IP behavior patterns and on-chain analysis.",
+     "sources": [
+      "SRC-d4af6bc98e",
+      "SRC-a8b52b6b02"
+     ],
+     "date": "2026-09-30"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260924-bitget"
+  },
+  {
    "id": "EV-20261001-shinhan-bank",
    "title": "Shinhan Bank discloses an intrusion through its loan-agent inquiry service",
    "status": "published",
@@ -872,8 +1160,19 @@
      "LabHQ"
     ],
     "data_types": [
-     "patient records"
-    ]
+     "patient records",
+     "names",
+     "dates of birth",
+     "Social Security numbers",
+     "test orders, diagnosis codes and results",
+     "health insurance identifiers"
+    ],
+    "people_affected": {
+     "value": 2450000,
+     "claims": [
+      "#C5"
+     ]
+    }
    },
    "ai_link": {
     "level": 0,
@@ -894,8 +1193,10 @@
      "claims": []
     },
     "reach": {
-     "score": null,
-     "claims": []
+     "score": 2,
+     "claims": [
+      "#C5"
+     ]
     },
     "criticality": {
      "score": 2,
@@ -904,8 +1205,10 @@
      ]
     },
     "data": {
-     "score": null,
-     "claims": []
+     "score": 3,
+     "claims": [
+      "#C5"
+     ]
     },
     "consequence": {
      "score": 1,
@@ -915,7 +1218,7 @@
     }
    },
    "confidence": "Moderate",
-   "summary": "Quest Diagnostics states in an SEC filing that on October 21, 2026 it learned of unauthorized access to its Quanum LSM system and believes some patient records were exposed. It stopped the system and paused two other client tools. Its notice to the California Attorney General gives a breach date of October 12, 2026.",
+   "summary": "Quest Diagnostics states in SEC filings that on October 21, 2026 it learned of unauthorized access to its Quanum LSM system and stopped it. Its December 18 filing says patient data including Social Security numbers and test results was taken and that it is notifying about 2.45 million people.",
    "claims": [
     {
      "id": "C1",
@@ -960,10 +1263,21 @@
       "SRC-98e756b9bb"
      ],
      "date": "2026-10-23"
+    },
+    {
+     "id": "C5",
+     "speaker": "Quest Diagnostics",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Quest Diagnostics states in an SEC filing of December 18, 2026 that the person responsible obtained certain patient information, which varied by individual and may include names, contact details, gender, date of birth, Social Security numbers, tests ordered, diagnosis codes, results and health insurance identifiers, and that it is notifying approximately 2.45 million individuals by mail.",
+     "sources": [
+      "SRC-5d869e53de"
+     ],
+     "date": "2026-12-18"
     }
    ],
    "first_seen": "2026-12-19",
-   "last_updated": "2026-12-19",
+   "last_updated": "2026-12-21",
    "last_verified": "2026-12-19",
    "sector_groups": [
     "health"
@@ -2040,6 +2354,140 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261026-best-egg"
   },
   {
+   "id": "EV-20261029-binance",
+   "title": "Binance loses about $6.3 billion from hot wallets in the largest recorded crypto theft",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-binance",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Binance",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-29",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Binance withdrawals and deposits (paused after the theft)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Binance describes social engineering, malware and abuse of an internal signing service.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Binance says a serious and highly complex security incident on October 29 to 30, 2026 cost about $6.3 billion from hot wallets across ten blockchains, and that it will cover all losses. TRM Labs and Chainalysis attribute the theft to North Korea; Binance says FBI information points the same way.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Binance",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Binance said on October 30, 2026 that it experienced a serious and highly complex security incident with an estimated impact of about $6.3 billion, that it will cover all losses from its SAFU fund and company funds, and that user funds are safe.",
+     "sources": [
+      "SRC-584753a592",
+      "SRC-3b5d3e613a"
+     ],
+     "date": "2026-10-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "TRM Labs",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Reuters reports TRM Labs and Chainalysis attribute the theft to North Korea, and TRM says the attackers made Binance wallets empty into attacker-controlled wallets, resembling the 2025 Bybit heist.",
+     "sources": [
+      "SRC-f783122fe5"
+     ],
+     "date": "2026-10-30"
+    },
+    {
+     "id": "C3",
+     "speaker": "Binance",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "SecurityOnline reports Binance says the intruders abused an internal signing service and Ethereum's EIP-7702 feature, that the latest FBI information indicates North Korea is responsible, and that about $2.85 billion has been frozen or intercepted.",
+     "sources": [
+      "SRC-7b137cf348"
+     ],
+     "date": "2026-11-02"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261029-binance"
+  },
+  {
    "id": "EV-20261030-abrigo",
    "title": "Abrigo takes its Sageworks lending platform offline after irregular activity",
    "status": "published",
@@ -2278,6 +2726,149 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261030-sony-life-insurance"
+  },
+  {
+   "id": "EV-20261101-nojima-online",
+   "title": "Nojima reports a breach of Nojima Online exposing data on about 7.18 million people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-nojima",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Nojima Corporation",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-01",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-02",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 7179818,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "services": [
+     "Nojima Online and the used-smartphone buyback site (suspended)"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "genders",
+     "addresses",
+     "phone numbers",
+     "login IDs",
+     "encrypted passwords",
+     "email addresses",
+     "bank account details (4,223 people)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Nojima names no attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Nojima says a third party gained unauthorized access to the member management system of its Nojima Online shopping site, detected on November 1, 2026. Its second report puts the total at 7,179,818 people across Nojima Online and five other sites run by a contractor, including 4,223 whose bank account details were exposed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Nojima",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nojima said on November 2, 2026 that unauthorized access to the member management system of Nojima Online was detected on November 1, that personal information of about 7 million members leaked, including names, addresses, phone numbers and encrypted passwords, and that the two affected sites were suspended.",
+     "sources": [
+      "SRC-361089b033"
+     ],
+     "date": "2026-11-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "Nojima",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nojima's second report of November 18, 2026 says 7,162,082 Nojima Online members and 17,736 people on five other sites run by a contractor were affected, 7,179,818 in total, including 4,223 whose bank account details were exposed, and that it has found no link between the contractor sites and the Nojima Online incident.",
+     "sources": [
+      "SRC-8a783482e3"
+     ],
+     "date": "2026-11-18"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261101-nojima-online"
   },
   {
    "id": "EV-20261101-osaic-wealth",
@@ -8359,6 +8950,152 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261203-nrg-energy"
   },
   {
+   "id": "EV-20261204-australia-post",
+   "title": "Australia Post reports theft of personal data of about 5 million customers",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-australia-post",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Australia Post",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-04",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-08",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 5000000,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "customer personal information",
+     "employee personal information"
+    ]
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Attorney-General Michelle Rowland ties the wave of attacks on well-known Australian companies to an AI-fuelled global surge; nothing specific to this event is reported.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Australia Post says it detected an incident on December 4, 2026 in which attackers stole personal information of about five million customers and 335,000 current and former employees, disclosed on December 8. It says the incident is contained, operations were not affected and no payment card data was involved; its chief executive apologised for the slow disclosure.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Australia Post",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Australia Post says it detected the incident on Friday, December 4, 2026, that attackers stole personal information of about five million customers and 335,000 current and former employees, and that the incident is contained with no impact on its operations, products or services.",
+     "sources": [
+      "SRC-6a829ce31b"
+     ],
+     "date": "2026-12-08"
+    },
+    {
+     "id": "C2",
+     "speaker": "Australia Post",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Chief executive Paul Graham said on December 9, 2026 that Australia Post apologises unreservedly; the company detected the unauthorised access on December 4, disclosed it on December 8, and says no payment card information was involved.",
+     "sources": [
+      "SRC-5dfd70bb87"
+     ],
+     "date": "2026-12-09"
+    },
+    {
+     "id": "C3",
+     "speaker": "Australian Attorney-General",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Reuters reports Attorney-General Michelle Rowland said on December 9, 2026 that the wave of hacks on some of Australia's best-known companies is part of a global surge in breaches fuelled by artificial intelligence.",
+     "sources": [
+      "SRC-844cc76c87"
+     ],
+     "date": "2026-12-09"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261204-australia-post"
+  },
+  {
    "id": "EV-20261204-helsana",
    "title": "Helsana takes its customer portal offline after phished logins open about 100 accounts",
    "status": "published",
@@ -8612,6 +9349,146 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261204-infomaniak"
   },
   {
+   "id": "EV-20261204-spain-agencia-tributaria",
+   "title": "Spanish Tax Agency reports mass unauthorized lookups of taxpayer names by tax ID",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-spain-agencia-tributaria",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Agencia Estatal de Administración Tributaria (Spain)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-04",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Help system for filing form 289 on the Agency's electronic office (closed)"
+    ],
+    "data_types": [
+     "names linked to tax ID numbers",
+     "company names"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "HerQles, relaying El Mundo, says the Tax Agency attack is one of three Spanish attacks attributed to an AI agent, while noting some sources do not confirm AI involvement; the Agency itself has not said AI was used.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Spain's Tax Agency said on December 17, 2026 that between December 4 and 9 its electronic office received mass unauthorized queries, made with valid certificates of authorized intermediaries, that linked tax ID numbers to names. It blocked the access and closed the form. El Mundo, as relayed by HerQles, attributes the attack to an AI agent.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Agencia Tributaria",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Spanish Tax Agency said on December 17, 2026 that between December 4 and 9 it received mass unauthorized queries through the help system for filing form 289, which returned names, or company names, linked to tax ID numbers, and that no banking or tax information was exposed.",
+     "sources": [
+      "SRC-84c7b876cd"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C2",
+     "speaker": "Agencia Tributaria",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Agency says the queries were made with valid electronic certificates of authorized intermediaries who file on behalf of others, and that it blocked the access and closed the form to stop further queries.",
+     "sources": [
+      "SRC-8a4aeb9630",
+      "SRC-84c7b876cd"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C3",
+     "speaker": "El Mundo",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "HerQles, relaying El Mundo, says the Tax Agency, Interior Ministry and Aena attacks are the Spanish incidents attributed to an AI agent, and notes that some sources do not confirm AI involvement in the Tax Agency case.",
+     "sources": [
+      "SRC-ecf556fe98"
+     ],
+     "date": "2026-12-18"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261204-spain-agencia-tributaria"
+  },
+  {
    "id": "EV-20261204-us-state-unemployment-systems",
    "title": "Attacks hit unemployment systems in at least 17 US states",
    "status": "published",
@@ -8724,10 +9601,22 @@
       "SRC-003e4bc20b"
      ],
      "date": "2026-12-09"
+    },
+    {
+     "id": "C3",
+     "speaker": "Mississippi Department of Employment Security",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Mississippi Department of Employment Security says it identified a coordinated cyberattack on its unemployment insurance system, part of broader activity affecting unemployment systems across the country, took the system offline on December 13, 2026 as a precaution, and had not identified a data breach.",
+     "sources": [
+      "SRC-780a567ad2",
+      "SRC-ef950eaefa"
+     ],
+     "date": "2026-12-13"
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-21",
    "sector_groups": [
     "government"
    ],
@@ -8938,6 +9827,149 @@
     "retail_consumer"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261204-woolworths-group"
+  },
+  {
+   "id": "EV-20261205-hashicorp",
+   "title": "HashiCorp suspends HCP Terraform after intrusions in its CI systems and cloud environment",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "supply_chain",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-hashicorp",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "HashiCorp",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-05",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-07",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "HCP Terraform (full outage from December 9)",
+     "HCP Waypoint"
+    ],
+    "data_types": [
+     "customer data in HCP Terraform (small subset of customers)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. HashiCorp names no attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "HashiCorp says it found malicious activity in its continuous integration systems on December 5, 2026 and, on December 9, unauthorized access inside HCP Terraform, which it suspended to contain the incident. It says a small subset of customers was affected and notified; self-managed Terraform and Vault were not affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "HashiCorp",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "HashiCorp says in security bulletin HCSEC-2026-64 that it identified potentially malicious activity in its continuous integration systems on December 5, 2026, disclosed it on December 7, restricted releases and rotated credentials.",
+     "sources": [
+      "SRC-a8629318d5",
+      "SRC-8bd68a044e"
+     ],
+     "date": "2026-12-07"
+    },
+    {
+     "id": "C2",
+     "speaker": "HashiCorp",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "HashiCorp says it identified unauthorized access within the HCP Terraform environment at 16:13 UTC on December 9, 2026 and suspended the service to contain it; its status page listed a full outage of HCP Terraform and HCP Waypoint.",
+     "sources": [
+      "SRC-a8629318d5",
+      "SRC-8bd68a044e"
+     ],
+     "date": "2026-12-09"
+    },
+    {
+     "id": "C3",
+     "speaker": "HashiCorp",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "HashiCorp said on December 11, 2026 that a small subset of customers was affected and notified, and that HCP Terraform stayed suspended for security hardening before restoration; self-managed Terraform and Vault were not affected.",
+     "sources": [
+      "SRC-7cdf4dcf18",
+      "SRC-8bd68a044e"
+     ],
+     "date": "2026-12-11"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261205-hashicorp"
   },
   {
    "id": "EV-20261205-standard-chartered",
@@ -9661,6 +10693,150 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261208-latitude-sh"
   },
   {
+   "id": "EV-20261208-ontop",
+   "title": "Payroll fintech Ontop suspends platform access for about six days after unusual activity",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-ontop",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Ontop",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-14",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Ontop web and mobile platform for remote-worker payroll, card and crypto transactions (suspended, restored in stages)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Ontop describes only security alerts and unusual activity.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Ontop, a Miami-based payroll and payments platform for remote workers in Latin America, says it suspended access to its platform as a preventive measure after security alerts and unusual activity, and that client money is safe. Fortune reports the suspension lasted about six days; Ontop did not answer whether it was hacked.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Ontop",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Portafolio reports Ontop said it suspended access to its platform as a preventive measure after detecting security alerts and unusual activity during security maintenance, that client money remains safe, that it has no evidence so far of unauthorized access to client information, and that functions return in stages after security checks.",
+     "sources": [
+      "SRC-6a5ff8cbb3"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Ontop",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Fortune reports Ontop told users on X that customer money remains safe and that it has no evidence of unauthorized access to client information, and that Ontop did not respond to questions on whether its platform was hacked.",
+     "sources": [
+      "SRC-641ea6a1ee"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C3",
+     "speaker": "Fortune",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Fortune reports that Ontop's suspension of platform access lasted about six days and that users reported being unable to reach their funds, with partial restoration reported by Portafolio.",
+     "sources": [
+      "SRC-641ea6a1ee"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C4",
+     "speaker": "Fortune",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Fortune reports venture capitalist Rob Hadick said two well-funded Series B+ fintechs operating cross-border, with affected client funds in Latin America, suffered unpublicized company-ending hacks, and that clues point to Ontop possibly being one of them, while stating there is no definitive proof.",
+     "sources": [
+      "SRC-641ea6a1ee"
+     ],
+     "date": "2026-12-17"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261208-ontop"
+  },
+  {
    "id": "EV-20261209-athene-holding",
    "title": "Athene detects unauthorized activity and takes some systems offline",
    "status": "published",
@@ -10043,6 +11219,254 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261209-luxembourg-igss"
   },
   {
+   "id": "EV-20261209-queensland-department-of-justice",
+   "title": "Queensland Department of Justice documents accessed after a fake IT support call",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-queensland-department-of-justice",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Department of Justice (Queensland)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-09",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "justice department documents"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The state attributes the incident to phishing and human error.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Queensland's Minister for Customer Services and Open Data says a cyber incident targeting the Department of Justice followed a phishing scam and human error, not a system breach. He says about 11,300 documents were accessed on December 9, 2026 after a caller posing as IT support on Microsoft Teams targeted seven staff.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Queensland Government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Minister Steve Minnikin said on December 10, 2026 that a cyber incident targeted the Department of Justice, that early investigations found it followed a phishing scam and human error rather than a system breach, and that the Premier had convened the state's security cabinet.",
+     "sources": [
+      "SRC-c677995bf4"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C2",
+     "speaker": "Queensland Government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "eSecurity Planet reports, citing ABC News, that Minister Minnikin says about 11,300 justice department documents were accessed without authorization on December 9 after a caller posing as IT support on Microsoft Teams targeted seven employees, and that by December 13 investigators had analysed 81% of them and found 12 with confidential information.",
+     "sources": [
+      "SRC-a4e3e1a0b0"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261209-queensland-department-of-justice"
+  },
+  {
+   "id": "EV-20261210-australia-attorney-generals-department",
+   "title": "Australia's Attorney-General's Department reports access to its family dispute register",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-australia-attorney-generals-department",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Attorney-General's Department (Australia)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Family Dispute Resolution Practitioner Register"
+    ],
+    "data_types": [
+     "practitioner personal information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this incident; the department names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Australia's Attorney-General's Department says it is responding to a cyber incident involving unauthorised access to personal information in the Family Dispute Resolution Practitioner Register it administers, disclosed on December 10, 2026. Lawyers Weekly reports the register holds information on about 2,500 practitioners.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Attorney-General's Department (Australia)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Federal Circuit and Family Court says the Attorney-General's Department advised on December 11, 2026 that a cyber security incident affected the Family Dispute Resolution Practitioner Register the department administers, and that the department handles inquiries.",
+     "sources": [
+      "SRC-e4c3a380e5"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C2",
+     "speaker": "Attorney-General's Department (Australia)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The department says it is responding to a cyber incident involving unauthorised access to personal information held in the Family Dispute Resolution Register.",
+     "sources": [
+      "SRC-de5d0ccc6b"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C3",
+     "speaker": "Lawyers Weekly",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Lawyers Weekly reports the department revealed the incident on December 10, 2026 and that the public-facing register holds information on 2,500 family dispute resolution practitioners.",
+     "sources": [
+      "SRC-10a3f47f09"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261210-australia-attorney-generals-department"
+  },
+  {
    "id": "EV-20261210-czech-interior-ministry",
    "title": "Czech Interior Ministry disconnects its network after a serious cyberattack",
    "status": "published",
@@ -10328,6 +11752,260 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261210-french-treasury"
+  },
+  {
+   "id": "EV-20261210-korea-press-arbitration-commission",
+   "title": "Korea's Press Arbitration Commission reports possible leak from its e-filing system",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-korea-press-arbitration-commission",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Press Arbitration Commission (Republic of Korea)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "KR"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Electronic application system"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "contact details",
+     "email addresses",
+     "addresses",
+     "identity document copies (2026 applicants)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The commission describes exploitation of an operating system vulnerability.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "South Korea's Press Arbitration Commission says that on December 11, 2026 it found an unauthorized party had exploited an operating system vulnerability to enter its electronic application server, run malware and query its database, with the intrusion suspected from December 10. Applicants', agents' and respondents' personal data may have leaked.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Press Arbitration Commission (Korea)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "SBS Biz reports the commission said in a December 14 website notice that around 17:38 on December 11 it confirmed an unauthorized party had exploited an operating system vulnerability to access its electronic application server, run a malicious program and query the database, with the hack suspected from about 01:22 on December 10.",
+     "sources": [
+      "SRC-03589604a0"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Press Arbitration Commission (Korea)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Yonhap reports the commission said names, dates of birth, contact details, email addresses and addresses in mediation applications filed through the e-filing menu may have leaked, and that copies of identity documents submitted by 2026 applicants may also be affected.",
+     "sources": [
+      "SRC-85927e0fc5",
+      "SRC-03589604a0"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261210-korea-press-arbitration-commission"
+  },
+  {
+   "id": "EV-20261210-unnamed-financial-company-group-ib",
+   "title": "Group-IB recovers logs of an attacker agent that spent 54 hours inside a financial firm",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-unnamed-financial-company-group-ib",
+     "role": "victim",
+     "identification": "unnamed_source",
+     "name": "Unnamed financial company (Group-IB case)",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "researcher_report",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "financial records (15.6 million reached)"
+    ]
+   },
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "operations",
+     "scale_automation"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Group-IB, from its own investigation, names the method: an autonomous AI agent whose logs it recovered from the attacker's server, writing over 2,000 attack templates and about 400 scripts. It names no model or framework for this case.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Attributed",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Group-IB says that in one investigation an AI agent spent 54 hours inside an unnamed financial company, wrote more than 2,000 attack templates and about 400 scripts, and reached 15.6 million records; it recovered the agent's own logs from the attacker's server. It does not say whether records were taken or name the company or its country.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Group-IB",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Group-IB says in its Heist on Autopilot release of December 10, 2026 that in one investigation an AI agent spent 54 hours inside a financial company, wrote more than 2,000 attack templates and about 400 scripts and reached 15.6 million records, and that it recovered the agent's own logs from the attacker's server.",
+     "sources": [
+      "SRC-66dcfb1d96"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C2",
+     "speaker": "Group-IB",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "FF News reports Group-IB's figures that AI-driven attacks on financial firms rose about twentyfold since the first half of 2026 and that the agent in the lead case reached 15.6 million records in 54 hours.",
+     "sources": [
+      "SRC-2d3a6f7f5c"
+     ],
+     "date": "2026-12-11"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261210-unnamed-financial-company-group-ib"
   },
   {
    "id": "EV-20261210-vimo-state-health-marketplaces",
@@ -10651,6 +12329,282 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261211-reserve-bank-of-new-zealand"
   },
   {
+   "id": "EV-20261211-spain-ont",
+   "title": "Spain's National Transplant Organization cuts remote access after a cyberattack",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-spain-ont",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Organización Nacional de Trasplantes (Spain)",
+     "kind": "government",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Remote access to the ONT's information systems (disabled)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this organization.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Spain's National Transplant Organization says a cyberattack hit its information systems from December 11 to 13, 2026. Director general Beatriz Domínguez-Gil says remote access was disabled to stop it spreading and that the CCN is analysing the incident; donation and transplant activity continued but was slowed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Organización Nacional de Trasplantes",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Director general Beatriz Domínguez-Gil says the ONT's systems suffered a cyberattack on Friday, December 11, 2026 and that its technical services disabled remote access to its information systems to stop the attack spreading.",
+     "sources": [
+      "SRC-0ea96affd3"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C2",
+     "speaker": "Organización Nacional de Trasplantes",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Euronews reports Domínguez-Gil said the incident, under analysis by the National Cryptologic Centre (CCN), did not suspend the donation and transplant circuit, though it slowed the organization's work.",
+     "sources": [
+      "SRC-2651d4391e"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C3",
+     "speaker": "Organización Nacional de Trasplantes",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "AFP reports the ONT said on X that it suffered a cyberattack from Friday, December 11 to Sunday, December 13, which did not interrupt donation and transplant activity.",
+     "sources": [
+      "SRC-8998ff3e26"
+     ],
+     "date": "2026-12-18"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261211-spain-ont"
+  },
+  {
+   "id": "EV-20261212-government-of-alberta",
+   "title": "Alberta government confirms breach exposing social insurance and health card numbers",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-government-of-alberta",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Government of Alberta",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "provincial"
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-12",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Provincial online services (brief interruptions during security work)"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "addresses",
+     "Alberta health care numbers",
+     "social insurance numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The province attributes the attack to a criminal group it does not name.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "The Government of Alberta says an unauthorized party accessed government systems and published some of the information online, which may include names, dates of birth, addresses, health care numbers and social insurance numbers. The province says the Canadian Centre for Cyber Security alerted it on December 12, 2026 and that a criminal group was responsible.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Government of Alberta",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Government of Alberta says someone gained access to government systems without permission and released information online, that it may include names, dates of birth, addresses, Alberta health care numbers and social insurance numbers, that it is working with the Canadian Centre for Cyber Security and has informed the Information and Privacy Commissioner, and that some online services may be briefly unavailable.",
+     "sources": [
+      "SRC-b85fbf10e6"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C2",
+     "speaker": "Government of Alberta",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Insurance Business reports the province says a criminal group carried out the attack and published personal information of an unknown number of Albertans, that the Canadian Centre for Cyber Security alerted it on December 12, that no ransom has been asked and that the RCMP and a local police service were notified.",
+     "sources": [
+      "SRC-77bee18a29"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C3",
+     "speaker": "Government of Alberta",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "BetaKit reports that Technology and Innovation Minister Nate Glubish confirmed on December 16, 2026 that attackers accessed some personal information of Albertans, after saying on December 14 there was no evidence of a breach.",
+     "sources": [
+      "SRC-9caaadc080"
+     ],
+     "date": "2026-12-16"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261212-government-of-alberta"
+  },
+  {
    "id": "EV-20261212-onamae-rental-server",
    "title": "Onamae.com Rental Server stops all web servers after unauthorized access",
    "status": "published",
@@ -10933,6 +12887,251 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261213-cyber-folks"
+  },
+  {
+   "id": "EV-20261213-korea-ministry-of-justice-k-eta",
+   "title": "Korea's Justice Ministry reports K-ETA application data of about 12,000 foreigners leaked",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-korea-ministry-of-justice",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Ministry of Justice (Republic of Korea)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "KR"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "people_affected": {
+     "value": 12000,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "K-ETA website",
+     "Visa Portal",
+     "HiKorea"
+    ],
+    "data_types": [
+     "K-ETA application information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The ministry describes an attack exploiting a website security vulnerability.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "South Korea's Ministry of Justice says it confirmed on December 13, 2026 that an attack exploiting a security vulnerability in the K-ETA travel authorization website leaked application data of about 12,000 foreigners, and that the same type of attack hit the Visa Portal and HiKorea sites on December 14.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Ministry of Justice (Korea)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Ministry of Justice says it confirmed around 15:50 on Sunday, December 13, 2026 that personal information was leaked through an attack exploiting a security vulnerability in the K-ETA website, that K-ETA application information of about 12,000 foreigners is estimated to have leaked, and that the same type of attack was found on the Visa Portal and HiKorea sites on December 14, with any leak there under review.",
+     "sources": [
+      "SRC-4063d6bb9a"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Ministry of Justice (Korea)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Korea JoongAng Daily reports the ministry said hackers exploited a security flaw on the K-ETA website around 3:50 p.m. Sunday and that data of some 12,000 foreign nationals is believed to have leaked.",
+     "sources": [
+      "SRC-e16d04e6f6"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261213-korea-ministry-of-justice-k-eta"
+  },
+  {
+   "id": "EV-20261213-mississippi-department-of-transportation",
+   "title": "Mississippi Department of Transportation reports a cyberattack that reached HR records",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-mississippi-department-of-transportation",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Mississippi Department of Transportation",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "human resources records"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this department.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "The Mississippi Department of Transportation said on December 13, 2026 that it is investigating a cyberattack and potential data breach with state agencies and the FBI. Officials later told WLBT that attackers obtained some human resources records, from which most Social Security numbers had already been removed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Mississippi Department of Transportation",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Mississippi Department of Transportation said on December 13, 2026 that it is aware of and investigating a cybersecurity threat and potential data breach, working with the state IT department, the Mississippi Office of Homeland Security and the FBI.",
+     "sources": [
+      "SRC-2d93a78bc8"
+     ],
+     "date": "2026-12-13"
+    },
+    {
+     "id": "C2",
+     "speaker": "Mississippi Department of Transportation",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "WLBT reports MDOT officials said the attackers did get some HR records, in which most Social Security numbers had already been removed.",
+     "sources": [
+      "SRC-ef950eaefa"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261213-mississippi-department-of-transportation"
   },
   {
    "id": "EV-20261213-nsw-police-force",
@@ -11549,6 +13748,145 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261213-us-doj-alert-system"
+  },
+  {
+   "id": "EV-20261214-aena",
+   "title": "Spanish airport operator Aena reports data taken from document repositories",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-aena",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Aena S.M.E., S.A.",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "document repository files",
+     "parking reservation data (names, phone numbers, email addresses, licence plates)"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "HerQles, relaying El Mundo, says the Aena attack is one of three Spanish attacks attributed to an AI agent; Aena itself has not said AI was used.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Aena says it learned on December 14, 2026 that an external party accessed its systems and leaked information from several document repositories, with no effect on airport operations. Aena Parking customers were told their reservation data was taken. El Mundo, relayed by HerQles, attributes the attack to an AI agent.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Aena",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Aena said on December 16, 2026 that it learned on December 14 of an information security incident, that first investigations point to unauthorized access by an external party and the leak of information from several document repositories, that airport operations were not affected, and that it informed the National Police, the Spanish Data Protection Agency and the relevant cybersecurity bodies.",
+     "sources": [
+      "SRC-10332d1eb9",
+      "SRC-d71156d8a4"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "Aena",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Escudo Digital reports that Aena emailed Aena Parking customers that an external party accessed several of its systems and extracted personal information linked to reservations, such as names, phone numbers, email addresses and licence plates, without giving a count.",
+     "sources": [
+      "SRC-5b78590591"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C3",
+     "speaker": "El Mundo",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "HerQles, relaying El Mundo, says the Interior Ministry, Tax Agency and Aena attacks are the Spanish incidents attributed to an AI agent.",
+     "sources": [
+      "SRC-ecf556fe98"
+     ],
+     "date": "2026-12-18"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261214-aena"
   },
   {
    "id": "EV-20261214-kentucky-state-government",
@@ -13191,6 +15529,274 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261215-trend-micro"
   },
   {
+   "id": "EV-20261216-konami-style",
+   "title": "Konami takes its Konami Style store offline after a breach of 2.24 million accounts",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-konami-digital-entertainment",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Konami Digital Entertainment Co., Ltd.",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 2240000,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "services": [
+     "Konami Style online store (Japan), offline from December 16"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "phone numbers",
+     "addresses",
+     "email addresses",
+     "purchase histories",
+     "login IDs",
+     "digital game codes"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Konami describes the attacker only as an unknown third party.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Konami Digital Entertainment says an unknown third party gained unauthorized access to its Konami Style online store in Japan, found on December 16, 2026, potentially exposing about 2.24 million customer accounts and 6 million transactions registered since 2003. The store was taken offline the same day; passwords and card data were not affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Konami Digital Entertainment",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Konami Digital Entertainment says it became aware on December 16, 2026 of unauthorized access by an unknown third party to its Konami Style online store in Japan, put the store into emergency maintenance that day and will keep it offline during the investigation; its notice is dated December 17.",
+     "sources": [
+      "SRC-ad03e930aa"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C2",
+     "speaker": "Konami Digital Entertainment",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Konami says about 2.24 million accounts and 6 million transactions may be affected, covering registrations from July 2003 to December 16, 2026: names, dates of birth, phone numbers, addresses, email addresses, purchase histories and login IDs, plus some PC game and DLC codes; it says passwords and credit card information were not affected.",
+     "sources": [
+      "SRC-ad03e930aa",
+      "SRC-3acf350ad4"
+     ],
+     "date": "2026-12-17"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261216-konami-style"
+  },
+  {
+   "id": "EV-20261216-nojima-data-analysis-system",
+   "title": "Nojima reports up to 18.48 million customer records leaked from an analysis system",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-nojima",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Nojima Corporation",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "customer information (fields other than names, phone numbers, street addresses, card data and passwords)",
+     "employee information (398 people)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Nojima names no attacker or entry point.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Nojima says a third party gained unauthorized access to an internal data analysis system on December 16, 2026, which it blocked, and that on December 17 it confirmed a leak of up to about 18.48 million customer records and data on 398 employees. It says names, phone numbers, street addresses, card data and passwords were not included.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Nojima",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nojima says it detected unauthorized access by a third party to part of an internal data analysis system on December 16, 2026 and blocked it immediately, and that on December 17 its investigation confirmed the leak of customer information (up to about 18.48 million records) and information on 398 employees managed in that system.",
+     "sources": [
+      "SRC-c3b0c20203"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "Nojima",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nojima says the leaked customer data did not include names, phone numbers, addresses beyond the block number, credit card information or login passwords, that no secondary harm has been confirmed, and that it is consulting police and reporting to the Personal Information Protection Commission.",
+     "sources": [
+      "SRC-c3b0c20203"
+     ],
+     "date": "2026-12-18"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261216-nojima-data-analysis-system"
+  },
+  {
    "id": "EV-20261216-origin-energy",
    "title": "Origin Energy reports unauthorised access to its online customer portal",
    "status": "published",
@@ -13688,6 +16294,151 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261217-us-department-of-state"
   },
   {
+   "id": "EV-20261218-belgium-fps-finance",
+   "title": "Belgian Federal Public Service Finance reports theft of data on about 600,000 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-belgium-fps-finance",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Federal Public Service Finance (Belgium)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "BE"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-18",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "people_affected": {
+     "value": 600000,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "names",
+     "postal codes",
+     "addresses",
+     "bank account numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The service names no attacker, tool or entry point.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Belgium's Federal Public Service Finance said on December 18, 2026 that attackers took personal data of about 600,000 people, mostly names matched to postal codes, and for about 27,000 also addresses and bank account numbers. It says it stopped the transfer on discovery and informed the national cyber centre, the data protection authority and federal police.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Federal Public Service Finance (Belgium)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Spokesperson Francis Adyns says the attack announced on December 18, 2026 affects about 600,000 people, that for about 27,000 of them an address and bank account number from files predating mid-2020 were also taken, and that in most cases the attackers already held a name or national register number and obtained the matching name and postal code.",
+     "sources": [
+      "SRC-c632413062"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "Federal Public Service Finance (Belgium)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The service says its security systems were triggered in the days before the announcement, that it stopped further data transfer on discovery, informed the Centre for Cybersecurity Belgium, the Data Protection Authority and the federal police, found no tax returns, income or portfolio values confirmed taken, and will notify affected people through eBox from December 21.",
+     "sources": [
+      "SRC-c632413062"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C3",
+     "speaker": "Federal Public Service Finance (Belgium)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Belga reports the administration says 600,000 Belgians are concerned.",
+     "sources": [
+      "SRC-a104ddf448"
+     ],
+     "date": "2026-12-18"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261218-belgium-fps-finance"
+  },
+  {
    "id": "EV-20261218-hrd-korea",
    "title": "HRD Korea reports exposure of 80,839 users' data from its NCS and Skills Bank websites",
    "status": "published",
@@ -13832,9 +16583,9 @@
      "date": "2026-12-20"
     }
    ],
-   "first_seen": "2026-12-19",
-   "last_updated": "2026-12-19",
-   "last_verified": "2026-12-19",
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
    "sector_groups": [
     "government"
    ],

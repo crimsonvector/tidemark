@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T12:10:05Z",
-  "data_cutoff": "2026-12-20",
+  "generated": "2026-12-21T12:43:59Z",
+  "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 103,
+   "events": 123,
    "campaigns": 13,
-   "entities": 105,
+   "entities": 124,
    "tools": 3,
-   "vulnerabilities": 5,
+   "vulnerabilities": 6,
    "observed": 3,
-   "sources": 254
+   "sources": 305
   }
  },
  "sources": [
@@ -33,6 +33,19 @@
    "via": null
   },
   {
+   "id": "SRC-00d187ed17",
+   "url": "https://theblock.co/news/markets/2026-09-24-more-than-170-million-in-crypto-moves-from-bitget-wallets-unidentified-address-416345",
+   "title": "Bitget confirms $387.5 million security breach affecting exchange hot wallets",
+   "publisher": "The Block",
+   "author": null,
+   "published": "2026-09-25",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-02c5fa85c6",
    "url": "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/",
    "title": "Amazon Threat Intelligence observes threat actors running cybercrime campaigns with Artex AI agents",
@@ -42,6 +55,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-03589604a0",
+   "url": "https://biz.sbs.co.kr/amp/article/20000352496",
+   "title": "언론중재위, 해킹으로 전자신청시스템 개인정보 유출 가능성",
+   "publisher": "SBS Biz",
+   "author": "김종윤",
+   "published": "2026-12-14",
+   "tier": "B",
+   "language": "ko",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -150,6 +176,19 @@
    "via": null
   },
   {
+   "id": "SRC-0ea96affd3",
+   "url": "https://www.eldiario.es/1_d1835b",
+   "title": "Un ciberataque ralentiza los sistemas de la Organización Nacional de Trasplantes",
+   "publisher": "elDiario.es",
+   "author": "Carlos del Castillo",
+   "published": "2026-12-11",
+   "tier": "B",
+   "language": "es",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-0f1168f66d",
    "url": "https://mycurisk.com/blog/trustage-after-100-days-plenty-about-recovery-no-update-on-the-data",
    "title": "TruStage After 100 Days: Plenty About Recovery, No Update on the Data",
@@ -172,6 +211,32 @@
    "tier": "B",
    "language": "is",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-10332d1eb9",
+   "url": "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html",
+   "title": "Comunicado de prensa de Aena del 16-12-2026",
+   "publisher": "Aena",
+   "author": null,
+   "published": "2026-12-16",
+   "tier": "A",
+   "language": "es",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-10a3f47f09",
+   "url": "https://www.lawyersweekly.com.au/politics/45697-queensland-s-department-of-justice-becomes-latest-cyber-attack-victim",
+   "title": "Qld's Department of Justice becomes latest cyber attack victim",
+   "publisher": "Lawyers Weekly",
+   "author": "David Hollingworth",
+   "published": "2026-12-14",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -462,6 +527,19 @@
    "via": null
   },
   {
+   "id": "SRC-2651d4391e",
+   "url": "https://es.euronews.com/2026/12/11/organizacion-nacional-trasplantes-sufre-ciberataque-ralentiza-funcionamiento",
+   "title": "La Organización Nacional de Trasplantes de España sufre un ciberataque que ralentiza su funcionamiento",
+   "publisher": "Euronews",
+   "author": null,
+   "published": "2026-12-11",
+   "tier": "B",
+   "language": "es",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-26536cd4a0",
    "url": "https://www.sudradio.fr/societe/bercy-de-nouveau-victime-dune-cyberattaque-cette-fois-a-la-direction-generale-du-tresor",
    "title": "Bercy de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
@@ -670,6 +748,32 @@
    "via": null
   },
   {
+   "id": "SRC-2d3a6f7f5c",
+   "url": "https://ffnews.com/news/ai-attacks-on-financial-organisation-have-increased-20-times-in-6-months-group-i-2fefc4c7",
+   "title": "Group-IB Uncovers AI Agents Breaching 15.6 Million Financial Records in 54-Hour Heist",
+   "publisher": "FF News",
+   "author": "Effie Foxtrot",
+   "published": "2026-12-11",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2d93a78bc8",
+   "url": "https://www.wlox.com/2026/12/13/mdot-aware-cyberattack-working-assess-impact/",
+   "title": "MDOT aware of cyberattack, working to assess impact",
+   "publisher": "WLOX (WMC)",
+   "author": null,
+   "published": "2026-12-13",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-2da206b020",
    "url": "https://timesofsandiego.com/crime/2026/12/14/san-diego-superior-court-one-of-dozens-public-agencies-hacked-in-cyberattack",
    "title": "San Diego Superior Court one of dozens of public agencies hacked in cyberattack",
@@ -865,6 +969,19 @@
    "via": null
   },
   {
+   "id": "SRC-361089b033",
+   "url": "https://www.sbbit.jp/article/cont1/188025",
+   "title": "ノジマ、会員700万件の個人情報が漏えい 住所・電話番号も対象、自分は大丈夫か",
+   "publisher": "ビジネス+IT",
+   "author": null,
+   "published": "2026-11-02",
+   "tier": "B",
+   "language": "ja",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-3656b7a20f",
    "url": "https://www.bleepingcomputer.com/news/security/malicious-ai-agents-steal-600k-credit-cards-infect-100-plus-sites-with-skimmers/",
    "title": "Malicious AI agents steal 600K credit cards, infect 100+ sites with skimmers",
@@ -874,6 +991,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-366411d8ef",
+   "url": "https://www.trmlabs.com/resources/blog/the-largest-hardware-wallet-exploit-of-2026-inside-the-usd-116-million-coldcard-hack",
+   "title": "The Largest Hardware Wallet Exploit of 2026: Inside the USD 116 Million Coldcard Hack",
+   "publisher": "TRM Labs",
+   "author": null,
+   "published": "2026-08-05",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -891,6 +1021,19 @@
    "via": null
   },
   {
+   "id": "SRC-3acf350ad4",
+   "url": "https://beebom.com/konami-online-japan-store-breach-hits-over-2-million-accounts/",
+   "title": "Konami Suffers Major Data Breach Affecting Over 2 Million Accounts on Its Japan Online Store",
+   "publisher": "Beebom",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-3aedf75bbc",
    "url": "https://orf.at/stories/3451234/",
    "title": "Staatsschutz von KI-generierten Angriffen betroffen",
@@ -900,6 +1043,19 @@
    "tier": "C",
    "language": "de",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-3b5d3e613a",
+   "url": "https://shiftdelete.net/en/binance-hacked",
+   "title": "Binance Hacked: $6.3 Billion Stolen in Largest Crypto Theft Ever",
+   "publisher": "ShiftDelete.Net",
+   "author": null,
+   "published": "2026-10-30",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -965,6 +1121,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4063d6bb9a",
+   "url": "https://www.moj.go.kr/bbs/immigration/215/613245/artclView.do",
+   "title": "(법무부 알림) 비자포털, 하이코리아, 전자여행허가(K-ETA) 홈페이지 공격 관련",
+   "publisher": "법무부 (Ministry of Justice, Korea)",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "A",
+   "language": "ko",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -1294,6 +1463,19 @@
    "via": null
   },
   {
+   "id": "SRC-584753a592",
+   "url": "https://aljazeera.com/news/2026/10/30/binance-says-6-3bn-stolen-in-biggest-crypto-heist-in-history-what-we-know",
+   "title": "Binance says $6.3bn stolen in biggest crypto heist in history: What we know",
+   "publisher": "Al Jazeera",
+   "author": null,
+   "published": "2026-10-30",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-589ceaeda4",
    "url": "https://www.financialstandard.com.au/news/bell-financial-reports-cyberattack-incident-179814662",
    "title": "Bell Financial reports cyberattack incident",
@@ -1333,6 +1515,19 @@
    "via": null
   },
   {
+   "id": "SRC-5b78590591",
+   "url": "https://www.escudodigital.com/ciberseguridad/aena-parking-reconoce-una-brecha-de-seguridad-en-plena-oleada-de-fraudes-que-explotan-datos-reales-de-reservas.html",
+   "title": "Aena reconoce una brecha de seguridad en plena oleada de fraudes que explotan datos reales de reservas",
+   "publisher": "Escudo Digital",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "B",
+   "language": "es",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-5cbb12b663",
    "url": "https://www.moneyvox.fr/impot/actualites/111696/nouvelle-cyberattaque-contre-bercy-apres-la-mise-en-demeure-de-la-dgfip-ce-que-l-on-sait",
    "title": "Nouvelle cyberattaque contre Bercy après la mise en demeure de la DGFiP : ce que l'on sait",
@@ -1359,6 +1554,19 @@
    "via": null
   },
   {
+   "id": "SRC-5d869e53de",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001022079/000094787126001111/ss7181133_8k.htm",
+   "title": "Quest Diagnostics Incorporated, Form 8-K (December 18, 2026)",
+   "publisher": "Quest Diagnostics Incorporated (SEC filing)",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-5dc6fe3886",
    "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
    "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
@@ -1381,6 +1589,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-5dfd70bb87",
+   "url": "https://www.ibtimes.co.uk/australia-post-cyber-attack-disclosure-delay-1837755",
+   "title": "Australia Post Boss Apologises, Admits Slow Response to Breach Affecting About Five Million Customers",
+   "publisher": "International Business Times UK",
+   "author": null,
+   "published": "2026-12-09",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -1424,6 +1645,19 @@
    "via": null
   },
   {
+   "id": "SRC-641ea6a1ee",
+   "url": "https://fortune.com/2026/12/17/vc-well-funded-fintech-firms-company-ending-hacks/",
+   "title": "VC warns two well-funded fintech firms have suffered 'company-ending hacks'",
+   "publisher": "Fortune",
+   "author": "Camila Grigera Naón",
+   "published": "2026-12-17",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-6494625d26",
    "url": "https://www.healthcarefinancenews.com/news/9-state-based-marketplaces-go-offline-due-possible-cyberattack",
    "title": "9 state-based marketplaces go offline due to possible cyberattack",
@@ -1445,7 +1679,7 @@
    "published": "2026-12-20",
    "tier": "B",
    "language": "en",
-   "accessed": "2026-12-19",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -1537,6 +1771,32 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6a5ff8cbb3",
+   "url": "https://www.portafolio.co/tecnologia/ontop-pausa-el-acceso-a-fondos-y-usuarios-reportan-seis-dias-sin-poder-disponer-de-su-dinero-508267",
+   "title": "Ontop pausa el acceso a fondos y usuarios reportan seis días sin poder disponer de su dinero",
+   "publisher": "Portafolio",
+   "author": "Johana Lorduy",
+   "published": "2026-12-14",
+   "tier": "B",
+   "language": "es",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6a829ce31b",
+   "url": "https://bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers",
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-12-08",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -1723,6 +1983,19 @@
    "via": null
   },
   {
+   "id": "SRC-77bee18a29",
+   "url": "https://www.insurancebusinessmag.com/ca/news/cyber/criminal-group-leaked-albertans-sins-and-health-numbers-in-government-hack-province-says-601646.aspx",
+   "title": "Criminal group leaked Albertans' SINs and health numbers in government hack, province says",
+   "publisher": "Insurance Business Canada",
+   "author": "Branislav Urosevic",
+   "published": "2026-12-18",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-780025a301",
    "url": "https://www.marketscreener.com/news/standard-chartered-an-update-on-recent-disruption-to-mobile-and-online-banking-ce7851d3db8af626",
    "title": "An update on recent disruption to mobile and online banking (press release, via MarketScreener)",
@@ -1736,6 +2009,19 @@
    "via": null
   },
   {
+   "id": "SRC-780a567ad2",
+   "url": "https://www.mississippifreepress.org/cyberattacks-force-mississippi-employment-services-to-take-unemployment-systems-offline/",
+   "title": "Cyberattacks force Mississippi employment services to take unemployment systems offline",
+   "publisher": "Mississippi Free Press",
+   "author": null,
+   "published": "2026-12-15",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-7a61c36bc6",
    "url": "https://letsdatascience.com/news/indias-cert-warns-of-ai-driven-attacks-on-fintech-and-crypto-a4b8bb65",
    "title": "India's CERT Warns of AI-Driven Attacks on Fintech and Crypto Firms",
@@ -1745,6 +2031,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-7b137cf348",
+   "url": "https://securityonline.info/binance-hack-eip-7702/",
+   "title": "Binance hack: EIP-7702 and an internal signing service",
+   "publisher": "SecurityOnline",
+   "author": null,
+   "published": "2026-11-02",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -1771,6 +2070,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-7cdf4dcf18",
+   "url": "https://cryptobriefing.com/hashicorp-hcp-terraform-breach-customers/",
+   "title": "HashiCorp says HCP Terraform breach affected a small subset of customers",
+   "publisher": "Crypto Briefing",
+   "author": null,
+   "published": "2026-12-11",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -1918,6 +2230,45 @@
    "via": null
   },
   {
+   "id": "SRC-844cc76c87",
+   "url": "https://www.nst.com.my/amp/business/economy/2026/12/1595307/australia-becomes-latest-victim-global-wave-ai-cyberattacks",
+   "title": "Australia becomes latest victim in global wave of AI cyberattacks",
+   "publisher": "New Straits Times (Reuters)",
+   "author": null,
+   "published": "2026-12-09",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-84c7b876cd",
+   "url": "https://es.ara.cat/economia/tecnologia/robo-masivo-datos-contribuyentes-agencia-tributaria_1_5946986.html",
+   "title": "Robo masivo de datos de contribuyentes en la Agencia Tributaria",
+   "publisher": "Ara",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "B",
+   "language": "es",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-85927e0fc5",
+   "url": "https://supple.kr/news/cmxmk2u06293vvrxhjknwdqdh",
+   "title": "언론중재위, 해킹으로 전자신청시스템 개인정보 유출 가능성",
+   "publisher": "Yonhap News (via supple.kr)",
+   "author": "신창용",
+   "published": "2026-12-14",
+   "tier": "B",
+   "language": "ko",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-8607611418",
    "url": "https://www.onamae.com/news/article/11584",
    "title": "【重要】[お名前.com デスクトップクラウド]第三者による不正アクセスに関するお詫びとお知らせ(2026年10月21日 4:00時点)",
@@ -1940,6 +2291,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-86729cf107",
+   "url": "https://insurancejournal.com/news/national/2026/08/03/880021.htm",
+   "title": "Coinkite notifies Coldcard users of security flaw",
+   "publisher": "Insurance Journal (Bloomberg)",
+   "author": null,
+   "published": "2026-08-03",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -2009,6 +2373,19 @@
    "via": null
   },
   {
+   "id": "SRC-8998ff3e26",
+   "url": "https://crhoy.com/mundo/ola-de-ciberataques-afecta-a-empresas-y-organismos-en-espana/",
+   "title": "Ola de ciberataques afecta a empresas y organismos en España",
+   "publisher": "CRHoy (AFP)",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "B",
+   "language": "es",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-89dac9ef5b",
    "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
    "title": "Woolworths shuts down website, online shopping after new breach",
@@ -2018,6 +2395,45 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-8a4aeb9630",
+   "url": "https://xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif",
+   "title": "La Agencia Tributaria reconoce consultas no autorizadas de nombres y apellidos a partir del NIF en la Sede electrónica",
+   "publisher": "Xataka",
+   "author": "Rubén Andrés",
+   "published": "2026-12-17",
+   "tier": "B",
+   "language": "es",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-8a783482e3",
+   "url": "https://www.nojima.co.jp/wp-content/uploads/2026/11/20261118-2_press_information-1.pdf",
+   "title": "(第2報)ノジマオンラインの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
+   "publisher": "株式会社ノジマ",
+   "author": null,
+   "published": "2026-11-18",
+   "tier": "A",
+   "language": "ja",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-8bd68a044e",
+   "url": "https://computingforgeeks.com/hcp-terraform-breach-rotate-credentials/",
+   "title": "HCP Terraform breach: rotate credentials",
+   "publisher": "ComputingForGeeks",
+   "author": null,
+   "published": "2026-12-11",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -2191,6 +2607,19 @@
    "via": null
   },
   {
+   "id": "SRC-9caaadc080",
+   "url": "https://betakit.com/alberta-government-says-personal-data-was-accessed-in-cybersecurity-breach/",
+   "title": "Alberta government says personal data was accessed in cybersecurity breach",
+   "publisher": "BetaKit",
+   "author": "Jesse Cole",
+   "published": "2026-12-16",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-9d995ed0ed",
    "url": "https://bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox",
    "title": "Runaway AI hacking agent behind WorkOS breach after escaping sandbox",
@@ -2213,6 +2642,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a104ddf448",
+   "url": "https://www.dhnet.be/dernieres-depeches/2026/12/18/le-spf-finances-victime-dune-cyberattaque-3PQO6GI2A5H5FODECHTESSC4Q4/",
+   "title": "Le SPF Finances victime d'une cyberattaque",
+   "publisher": "DH Les Sports+ (Belga)",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "B",
+   "language": "fr",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -2256,6 +2698,19 @@
    "via": null
   },
   {
+   "id": "SRC-a4e3e1a0b0",
+   "url": "https://www.esecurityplanet.com/threats/news-queensland-justice-microsoft-teams-breach-apac/",
+   "title": "Fake Microsoft Teams Call Linked to Breach of 11,300 Queensland Justice Files",
+   "publisher": "eSecurity Planet",
+   "author": "Aminu Abdullahi",
+   "published": "2026-12-15",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-a50562273e",
    "url": "https://www.yahoo.com/news/world/articles/africa-faces-growing-cybersecurity-threat-140029734.html",
    "title": "Africa faces up to growing cybersecurity threat",
@@ -2278,6 +2733,32 @@
    "tier": "B",
    "language": "ru",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a8629318d5",
+   "url": "https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-12-09",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a8b52b6b02",
+   "url": "https://gizmodo.com/north-korea-very-likely-behind-388-million-hack-of-crypto-exchange-bitget-2000817421",
+   "title": "North Korea very likely behind $388 million hack of crypto exchange Bitget",
+   "publisher": "Gizmodo",
+   "author": null,
+   "published": "2026-09-25",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -2386,6 +2867,19 @@
    "via": null
   },
   {
+   "id": "SRC-ad03e930aa",
+   "url": "https://automaton-media.com/en/news/konami-reports-security-breach-at-japan-online-store-with-2-24-million-accounts-potentially-affected-alongside-digital-game-codes/",
+   "title": "Konami reports security breach at Japan online store, with 2.24 million accounts potentially affected alongside digital game codes",
+   "publisher": "AUTOMATON",
+   "author": "Amber V",
+   "published": "2026-12-18",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ad7401e58e",
    "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/",
    "title": "NASA, energy, patent agencies hit by new AI hacking wave",
@@ -2460,6 +2954,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-b85fbf10e6",
+   "url": "https://www.alberta.ca/cybersecurity-incident",
+   "title": "Cybersecurity incident",
+   "publisher": "Government of Alberta",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -2620,6 +3127,19 @@
    "via": null
   },
   {
+   "id": "SRC-c3b0c20203",
+   "url": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf",
+   "title": "社内データ分析用システムへの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
+   "publisher": "株式会社ノジマ",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "A",
+   "language": "ja",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-c57b57fc05",
    "url": "https://cyberinsider.com/ai-assisted-payment-processor-data-breach/",
    "title": "AI-assisted attack compromised 738,000 payment cards",
@@ -2655,6 +3175,32 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c632413062",
+   "url": "https://www.debelegger.nl/post/hack-belgische-fiscus-600000-mensen-bankrekeningnummers",
+   "title": "Hackers stelen bij de Belgische fiscus gegevens van zo'n 600.000 mensen",
+   "publisher": "De Belegger",
+   "author": "Rabi Safi",
+   "published": "2026-12-18",
+   "tier": "B",
+   "language": "nl",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c677995bf4",
+   "url": "https://statements.qld.gov.au/statements/106626",
+   "title": "Statement from the Minister for Customer Services and Open Data regarding cyber incident",
+   "publisher": "Queensland Government (ministerial statement)",
+   "author": null,
+   "published": "2026-12-10",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -2815,6 +3361,19 @@
    "via": null
   },
   {
+   "id": "SRC-d4af6bc98e",
+   "url": "https://bleepingcomputer.com/news/security/bitget-hacked-via-zero-day-in-third-party-security-products",
+   "title": "Bitget hacked via zero-day in third-party security products",
+   "publisher": "BleepingComputer",
+   "author": "Sergiu Gatlan",
+   "published": "2026-09-30",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-d4f9930492",
    "url": "https://cyberscoop.com/?p=91750",
    "title": "College Board limits services as it investigates security incident",
@@ -2850,6 +3409,19 @@
    "tier": "C",
    "language": "fr",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-d71156d8a4",
+   "url": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
+   "title": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas",
+   "publisher": "Xataka",
+   "author": null,
+   "published": "2026-12-16",
+   "tier": "B",
+   "language": "es",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -2893,6 +3465,32 @@
    "via": null
   },
   {
+   "id": "SRC-dbf4266744",
+   "url": "https://bleepingcomputer.com/news/security/coldcard-wallet-rng-flaw-likely-linked-to-88-million-bitcoin-theft",
+   "title": "COLDCARD wallet RNG flaw likely linked to $88 million Bitcoin theft",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-08-02",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-de5d0ccc6b",
+   "url": "https://www.lawyersweekly.com.au/politics/45689-a-g-s-department-hit-by-cyber-attack",
+   "title": "A-G's Department hit by cyber attack",
+   "publisher": "Lawyers Weekly",
+   "author": "Jerome Doraisamy",
+   "published": "2026-12-11",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-df5a461e98",
    "url": "https://www.pac.bluecross.ca/providerresource",
    "title": "Update on service availability (last updated Dec 7)",
@@ -2928,6 +3526,19 @@
    "tier": "C",
    "language": "ko",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e16d04e6f6",
+   "url": "https://www.koreajoongangdaily.com/korea/koreas-online-travel-authorization-breach-may-have-exposed-data-of-12000-foreign-nationals/13022832",
+   "title": "Korea's online travel authorization breach may have exposed data of 12,000 foreign nationals",
+   "publisher": "Korea JoongAng Daily",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -3010,6 +3621,19 @@
    "via": null
   },
   {
+   "id": "SRC-e4c3a380e5",
+   "url": "https://www.fcfcoa.gov.au/news-and-media-centre/latest-news/111226",
+   "title": "Attorney-General's Department cyber incident: Family Dispute Resolution Practitioner's Register",
+   "publisher": "Federal Circuit and Family Court of Australia",
+   "author": null,
+   "published": "2026-12-11",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-e7ba86c900",
    "url": "https://www.businessinsurance.com/cyberattacks-hit-global-companies-from-factory-floors-to-ipo/",
    "title": "Cyberattacks hit global companies from factory floors to IPO (Reuters)",
@@ -3075,6 +3699,19 @@
    "via": null
   },
   {
+   "id": "SRC-ecf556fe98",
+   "url": "https://herqles.com/2026/12/18/ciberataque-ia-ministerio-interior-correos-altos-cargos/",
+   "title": "Un ciberataque con inteligencia artificial llega a los correos de altos cargos del Ministerio del Interior",
+   "publisher": "HerQles",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ed1e2b233e",
    "url": "https://webhosting.today/2026/12/17/polish-hosting-group-cyber_folks-traces-server-break-in-to-ai-tool-artex/",
    "title": "Polish Hosting Group cyber_Folks Traces Server Break-In to AI Tool ARTEX",
@@ -3127,6 +3764,19 @@
    "via": null
   },
   {
+   "id": "SRC-ef950eaefa",
+   "url": "https://www.wlox.com/2026/12/15/state-agencies-targeted-with-cyberattacks/",
+   "title": "State agencies targeted with cyberattacks",
+   "publisher": "WLOX (WLBT)",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ef9c5088a0",
    "url": "https://en.sedaily.com/society/2026/12/20/hackers-breach-korea-hrd-service-ncs-site-exposing-80000",
    "title": "Hackers Breach Korea HRD Service NCS Site, Exposing 80,000 Users",
@@ -3135,7 +3785,7 @@
    "published": "2026-12-20",
    "tier": "B",
    "language": "en",
-   "accessed": "2026-12-19",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -3227,6 +3877,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f783122fe5",
+   "url": "https://virginiabusiness.com/hackers-steal-6-3-billion-binance-north-korea-heist/",
+   "title": "Hackers steal $6.3B from Binance in record heist blamed on North Korea",
+   "publisher": "Virginia Business (Reuters)",
+   "author": null,
+   "published": "2026-10-30",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },

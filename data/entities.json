@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T12:10:05Z",
-  "data_cutoff": "2026-12-20",
+  "generated": "2026-12-21T12:43:59Z",
+  "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 103,
+   "events": 123,
    "campaigns": 13,
-   "entities": 105,
+   "entities": 124,
    "tools": 3,
-   "vulnerabilities": 5,
+   "vulnerabilities": 6,
    "observed": 3,
-   "sources": 254
+   "sources": 305
   }
  },
  "entities": [
@@ -59,6 +59,20 @@
    "country": "US",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-aena",
+   "name": "Aena S.M.E., S.A.",
+   "aliases": [
+    "Aena"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": "48",
+   "country": "ES",
+   "public_company": true,
+   "ticker": "AENA"
   },
   {
    "id": "ORG-agco",
@@ -143,6 +157,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-australia-attorney-generals-department",
+   "name": "Attorney-General's Department (Australia)",
+   "aliases": [
+    "AGD",
+    "Australian Attorney-General's Department"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "AU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-australia-department-of-home-affairs",
    "name": "Department of Home Affairs (Australia)",
    "aliases": [
@@ -154,6 +183,20 @@
    "naics": null,
    "country": "AU",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-australia-post",
+   "name": "Australia Post",
+   "aliases": [
+    "Australian Postal Corporation"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": "49",
+   "country": "AU",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -222,6 +265,22 @@
    "ticker": null
   },
   {
+   "id": "ORG-belgium-fps-finance",
+   "name": "Federal Public Service Finance (Belgium)",
+   "aliases": [
+    "FOD Financiën",
+    "SPF Finances",
+    "FPS Finance"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "BE",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-bell-financial-group",
    "name": "Bell Financial Group",
    "aliases": [],
@@ -243,6 +302,32 @@
    "naics": null,
    "country": "US",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-binance",
+   "name": "Binance",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": "52",
+   "country": "ZZ",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-bitget",
+   "name": "Bitget",
+   "aliases": [
+    "Bitget Exchange"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": "52",
+   "country": "ZZ",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -293,6 +378,20 @@
    "naics": "92",
    "country": "US",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-coinkite",
+   "name": "Coinkite Inc.",
+   "aliases": [
+    "Coldcard"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": "33",
+   "country": "CA",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -605,6 +704,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-government-of-alberta",
+   "name": "Government of Alberta",
+   "aliases": [
+    "Alberta government"
+   ],
+   "kind": "government",
+   "government_level": "provincial",
+   "sector_group": "government",
+   "naics": null,
+   "country": "CA",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-hanwha-life-insurance",
    "name": "Hanwha Life Insurance",
    "aliases": [],
@@ -614,6 +727,21 @@
    "naics": null,
    "country": "KR",
    "public_company": true,
+   "ticker": null
+  },
+  {
+   "id": "ORG-hashicorp",
+   "name": "HashiCorp",
+   "aliases": [
+    "HCP Terraform",
+    "Terraform Cloud"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": "51",
+   "country": "US",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -742,6 +870,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-konami-digital-entertainment",
+   "name": "Konami Digital Entertainment Co., Ltd.",
+   "aliases": [
+    "Konami",
+    "Konami Style"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": "51",
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-kontist",
    "name": "Kontist",
    "aliases": [],
@@ -750,6 +893,35 @@
    "sector_group": "finance_insurance",
    "naics": null,
    "country": "DE",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-korea-ministry-of-justice",
+   "name": "Ministry of Justice (Republic of Korea)",
+   "aliases": [
+    "법무부",
+    "K-ETA"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "KR",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-korea-press-arbitration-commission",
+   "name": "Press Arbitration Commission (Republic of Korea)",
+   "aliases": [
+    "언론중재위원회"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "KR",
    "public_company": null,
    "ticker": null
   },
@@ -832,6 +1004,20 @@
    "ticker": "MET"
   },
   {
+   "id": "ORG-mississippi-department-of-transportation",
+   "name": "Mississippi Department of Transportation",
+   "aliases": [
+    "MDOT"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-ms-ad-insurance-group",
    "name": "MS&AD Insurance Group (Mitsui Sumitomo Insurance, Aioi Nissay Dowa Insurance)",
    "aliases": [],
@@ -873,6 +1059,21 @@
    "country": "US",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-nojima",
+   "name": "Nojima Corporation",
+   "aliases": [
+    "ノジマ",
+    "Nojima"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": "44",
+   "country": "JP",
+   "public_company": true,
+   "ticker": "7419"
   },
   {
    "id": "ORG-nova-scotia-government",
@@ -925,6 +1126,20 @@
    "naics": null,
    "country": "US",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-ontop",
+   "name": "Ontop",
+   "aliases": [
+    "Ontop Holdings"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": "52",
+   "country": "US",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -1020,6 +1235,20 @@
    "country": "ZA",
    "public_company": true,
    "ticker": "JSE: KST"
+  },
+  {
+   "id": "ORG-queensland-department-of-justice",
+   "name": "Department of Justice (Queensland)",
+   "aliases": [
+    "Queensland Department of Justice"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "AU",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-quest-diagnostics",
@@ -1126,6 +1355,37 @@
    "sector_group": "finance_insurance",
    "naics": null,
    "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-spain-agencia-tributaria",
+   "name": "Agencia Estatal de Administración Tributaria (Spain)",
+   "aliases": [
+    "AEAT",
+    "Agencia Tributaria",
+    "Spanish Tax Agency"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "ES",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-spain-ont",
+   "name": "Organización Nacional de Trasplantes (Spain)",
+   "aliases": [
+    "ONT",
+    "National Transplant Organization"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "health",
+   "naics": null,
+   "country": "ES",
    "public_company": null,
    "ticker": null
   },
@@ -1268,6 +1528,18 @@
    "sector_group": "government",
    "naics": null,
    "country": "GB",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-unnamed-financial-company-group-ib",
+   "name": "Unnamed financial company (Group-IB case)",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": "52",
+   "country": "ZZ",
    "public_company": null,
    "ticker": null
   },
