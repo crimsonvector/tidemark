@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T17:25:13Z",
+  "generated": "2026-12-21T17:40:02Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 152,
+   "events": 168,
    "campaigns": 13,
-   "entities": 156,
+   "entities": 171,
    "tools": 3,
    "vulnerabilities": 6,
    "observed": 3,
-   "sources": 379
+   "sources": 403
   }
  },
  "sources": [
@@ -391,6 +391,19 @@
    "author": null,
    "published": "2026-04-16",
    "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-15526ec5cd",
+   "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x8bsmj63kjp.pdf",
+   "title": "UNI provides update on data breach",
+   "publisher": "Universal Store Holdings (ASX release)",
+   "author": null,
+   "published": "2026-12-16",
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,
@@ -800,6 +813,19 @@
    "via": null
   },
   {
+   "id": "SRC-2a2d0282e8",
+   "url": "https://www.world-nuclear-news.org/Articles/Lance-operations-suspended-after-cybersecurity-incident",
+   "title": "Lance operations suspended after cybersecurity incident",
+   "publisher": "World Nuclear News",
+   "author": null,
+   "published": "2026-11-26",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-2b1ee4c139",
    "url": "https://whnt.com/news/alabama-news/retirement-systems-of-alabama-temporarily-offline-after-detecting-attempted-cyberattack/",
    "title": "Retirement Systems of Alabama temporarily offline after attempted cyberattack",
@@ -1086,6 +1112,19 @@
    "via": null
   },
   {
+   "id": "SRC-32a034224f",
+   "url": "https://announcements.asx.com.au/asxpdf/20260427/pdf/06ywfx7dc3s9lf.pdf",
+   "title": "Generation Life Cyber Incident",
+   "publisher": "Generation Development Group (ASX release)",
+   "author": null,
+   "published": "2026-04-27",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-32b9d0e874",
    "url": "https://www.indailysa.com.au/news/just-in/2026/12/17/woolworths-online-shopping",
    "title": "Woolworths rushes to Supreme Court as hacking fallout grows",
@@ -1255,6 +1294,19 @@
    "via": null
   },
   {
+   "id": "SRC-3a32e4f776",
+   "url": "https://announcements.asx.com.au/asxpdf/20260618/pdf/070rbxcpjw8gqr.pdf",
+   "title": "Update on Third-Party Cyber Incident Impacting SunDoctors",
+   "publisher": "Australian Clinical Labs (ASX release)",
+   "author": null,
+   "published": "2026-06-18",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-3acf350ad4",
    "url": "https://beebom.com/konami-online-japan-store-breach-hits-over-2-million-accounts/",
    "title": "Konami Suffers Major Data Breach Affecting Over 2 Million Accounts on Its Japan Online Store",
@@ -1333,6 +1385,19 @@
    "via": null
   },
   {
+   "id": "SRC-3cb01c3108",
+   "url": "https://ans.org/news/article-8624/lance-isr-operations-to-resume-following-cyberattack/",
+   "title": "Lance ISR operations to resume following cyberattack",
+   "publisher": "Nuclear News (American Nuclear Society)",
+   "author": null,
+   "published": "2026-11-30",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-3d186f1d31",
    "url": "https://www.sonpo.or.jp/news/release/2026/cbqhip0000000lfp-att/261214_01.pdf",
    "title": "Unauthorized access to the agent and qualification information system, information leak and temporary suspension",
@@ -1372,6 +1437,19 @@
    "via": null
   },
   {
+   "id": "SRC-401d14a531",
+   "url": "https://www.cyberdaily.au/security/14616-alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack",
+   "title": "Alliance Airlines staff and commercial data stolen in cyber attack",
+   "publisher": "Cyber Daily",
+   "author": "Jake Nelson",
+   "published": "2026-12-18",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4063d6bb9a",
    "url": "https://www.moj.go.kr/bbs/immigration/215/613245/artclView.do",
    "title": "(법무부 알림) 비자포털, 하이코리아, 전자여행허가(K-ETA) 홈페이지 공격 관련",
@@ -1394,6 +1472,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-20",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-40ab0d5f7c",
+   "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pjg7zpnkhzy.pdf",
+   "title": "Cyber Security Incident",
+   "publisher": "McPherson's (ASX release)",
+   "author": null,
+   "published": "2026-12-10",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -1626,6 +1717,19 @@
    "author": null,
    "published": null,
    "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4f41acef27",
+   "url": "https://cyprus-mail.com/2026/12/17/australia-warns-against-panic-buying-as-woolworths-cyberattack-disrupts-christmas-supplies",
+   "title": "Australia warns against panic buying as Woolworths cyberattack disrupts Christmas supplies",
+   "publisher": "Cyprus Mail (Reuters)",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,
@@ -1931,6 +2035,19 @@
    "via": null
   },
   {
+   "id": "SRC-5caf9e8772",
+   "url": "https://www.theweeklysource.com.au/aged-care-cyber-security-incidents/",
+   "title": "Aged care swept up in wave of cyber security incidents worldwide",
+   "publisher": "The Weekly Source",
+   "author": "Caroline Egan",
+   "published": "2026-12-10",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-5cbb12b663",
    "url": "https://www.moneyvox.fr/impot/actualites/111696/nouvelle-cyberattaque-contre-bercy-apres-la-mise-en-demeure-de-la-dgfip-ce-que-l-on-sait",
    "title": "Nouvelle cyberattaque contre Bercy après la mise en demeure de la DGFiP : ce que l'on sait",
@@ -2042,6 +2159,19 @@
    "author": "Stephen Katte",
    "published": "2026-05-18",
    "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-5fae5d6a2c",
+   "url": "https://yourir.info/ezapi/announcements/8db63860d5a73118/2A1678086/BFL_BSP_update_on_unauthorised_third_party_access.pdf",
+   "title": "BSP update on unauthorised third-party access to Test Environment",
+   "publisher": "BSP Financial Group (ASX and PNGX announcement)",
+   "author": null,
+   "published": "2026-06-18",
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,
@@ -2178,6 +2308,19 @@
    "via": null
   },
   {
+   "id": "SRC-6781ba4e3c",
+   "url": "https://www.cyberdaily.au/security/13964-origin-energy-boss-confirms-almost-a-million-australians-compromised-by-data-breach",
+   "title": "Origin Energy boss confirms almost a million Australians compromised by data breach",
+   "publisher": "Cyber Daily",
+   "author": "David Hollingworth",
+   "published": "2026-07-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-67fe83c5c2",
    "url": "https://cointelegraph.com/news/mercado-bitcoin-hack",
    "title": "Mercado Bitcoin wallets show post-hack transfers after $46M theft",
@@ -2185,6 +2328,19 @@
    "author": "Isabelle Castro",
    "published": "2026-11-02",
    "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-699fbcc71a",
+   "url": "https://announcements.asx.com.au/asxpdf/20260430/pdf/06z16gbl0knzxs.pdf",
+   "title": "External IT Service Provider Cyber Incident Impacting SunDoctors",
+   "publisher": "Australian Clinical Labs (ASX release)",
+   "author": null,
+   "published": "2026-04-30",
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,
@@ -2250,6 +2406,19 @@
    "author": null,
    "published": "2026-12-08",
    "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6b33ded3aa",
+   "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077sr541gz0r62.pdf",
+   "title": "Cyber Security Incident - BrokerEngine Platform",
+   "publisher": "Australian Finance Group (ASX release)",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,
@@ -2330,6 +2499,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6fa43c38bb",
+   "url": "https://stockwirex.com/asx-stock-news/industrials/aqz-alliance-aviation-services-cyber-incident-december-2026/",
+   "title": "Alliance Aviation Probes Cyber Security Incident, Flights Unaffected",
+   "publisher": "StockWire X",
+   "author": "Josua Ferreira",
+   "published": "2026-12-16",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -2867,6 +3049,19 @@
    "via": null
   },
   {
+   "id": "SRC-874cc0dee3",
+   "url": "https://announcements.asx.com.au/asxpdf/20260505/pdf/06z7kdmgl5ft2g.pdf",
+   "title": "Cyber Security Incident",
+   "publisher": "ALS Limited (ASX release)",
+   "author": null,
+   "published": "2026-05-05",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-87cfad7aa5",
    "url": "https://wydarzenia.interia.pl/kraj/news-autopay-reaguje-ws-cyberataku-nowe-informacje-powiadomiono-o,nId,23577105",
    "title": "Autopay reaguje ws. cyberataku, nowe informacje. Powiadomiono organy",
@@ -2875,6 +3070,19 @@
    "published": null,
    "tier": "C",
    "language": "pl",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-887c65966e",
+   "url": "https://announcements.asx.com.au/asxpdf/20260813/pdf/072qq7npwsg9kd.pdf",
+   "title": "Security Incident",
+   "publisher": "Nick Scali (ASX release)",
+   "author": null,
+   "published": "2026-08-13",
+   "tier": "A",
+   "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
@@ -3127,6 +3335,19 @@
    "via": null
   },
   {
+   "id": "SRC-91696dfdef",
+   "url": "https://www.cyberdaily.au/security/14553-exclusive-estia-health-regis-healthcare-investigating-data-breaches-as-cyber-extortionist-lists-8-aussie-healthcare-providers",
+   "title": "Exclusive: Estia Health, Regis Healthcare investigating data breaches as cyber extortionist lists 8 Aussie healthcare providers",
+   "publisher": "Cyber Daily",
+   "author": "David Hollingworth",
+   "published": "2026-12-09",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-9306e36c0c",
    "url": "https://www.dawn.com/news/2049731/bank-of-khyber-suspends-digital-banking-services-after-cyber-attack",
    "title": "Bank of Khyber suspends digital banking services after cyber attack",
@@ -3237,6 +3458,19 @@
    "publisher": "The Crypto Times",
    "author": "Divya Mistry",
    "published": "2026-07-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-9c7bf15c11",
+   "url": "https://stockwirex.com/asx-stock-news/industrials/klv-klevo-group-fly-wallet-data-breach-december-2026/",
+   "title": "Klevo Flags a Possible Data Breach at a Provider Hitting 1,800 Customers",
+   "publisher": "StockWire X",
+   "author": "Josua Ferreira",
+   "published": "2026-12-17",
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
@@ -3439,6 +3673,19 @@
    "via": null
   },
   {
+   "id": "SRC-a62132c00b",
+   "url": "https://yourir.info/ezapi/announcements/8db63860d5a73118/2A1673874/BFL_BSP_investigates_unauthorised_third_party_access.pdf",
+   "title": "BSP investigates unauthorised third party access into Testing Environment",
+   "publisher": "BSP Financial Group (ASX and PNGX announcement)",
+   "author": null,
+   "published": "2026-05-26",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-a8629318d5",
    "url": "https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
@@ -3630,6 +3877,19 @@
    "tier": "B",
    "language": "is",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-af53f4126b",
+   "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077phyf9nbjsc8.pdf",
+   "title": "Third Party Service Provider Cyber Incident",
+   "publisher": "Endeavour Group (ASX release)",
+   "author": null,
+   "published": "2026-12-10",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -3868,6 +4128,19 @@
    "via": null
   },
   {
+   "id": "SRC-bf2d36cf52",
+   "url": "https://announcements.asx.com.au/asxpdf/20261116/pdf/076nddm0c9b7nk.pdf",
+   "title": "Industry Gift Card Cyber Incident",
+   "publisher": "Gratifii (ASX release)",
+   "author": null,
+   "published": "2026-11-16",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-bfe8e9b0ff",
    "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
    "title": "Czech government shuts down IT systems to contain cyberattack",
@@ -3968,6 +4241,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c5c248d2ec",
+   "url": "https://announcements.asx.com.au/asxpdf/20261002/pdf/074vkzv9zn0dkq.pdf",
+   "title": "Cybersecurity incident",
+   "publisher": "OFX Group (ASX release)",
+   "author": null,
+   "published": "2026-10-02",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -4343,6 +4629,19 @@
    "author": null,
    "published": "2026-08-02",
    "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-dd043d4c71",
+   "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf",
+   "title": "Statement to Australian Securities Exchange",
+   "publisher": "Flight Centre Travel Group (ASX release)",
+   "author": null,
+   "published": "2026-11-26",
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,
@@ -4787,6 +5086,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f5f5f6f64a",
+   "url": "https://ia.acs.org.au/article/2026/origin-energy-reveals-full-bank-account-numbers-exposed.html",
+   "title": "Origin Energy reveals full bank account numbers exposed",
+   "publisher": "Information Age (ACS)",
+   "author": "Leonard Bernardone",
+   "published": "2026-08-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },

@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--b7bc26ce-d246-517b-ab1c-a7e394478e1e",
+ "id": "bundle--5dad176c-9095-50f7-986b-cc703ee08a1a",
  "objects": [
   {
    "type": "identity",
@@ -110,6 +110,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--a61f509f-92ae-5dca-b992-7f71619f4520",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Alliance Aviation Services",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--7fbbb4d2-d180-5ed9-954a-5517c00adaa3",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -119,6 +135,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--af3c8f41-a094-55ba-b695-6bf2af77d8cd",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "ALS Limited",
+   "identity_class": "organization",
+   "sectors": [
+    "other"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -247,6 +279,38 @@
    "identity_class": "organization",
    "sectors": [
     "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--2d421e0d-4762-5f16-98a4-817f9f2b833b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Australian Clinical Labs",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--56398f60-5457-5a2b-aab4-df8162316ca5",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Australian Finance Group",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -436,6 +500,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "BonkDAO",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--5e5aa2d6-428d-579d-b517-a8d3cfdfaf52",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "BSP Financial Group",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -798,6 +878,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--f6c1bb63-b7e3-5e98-97da-636ff81c76ff",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Flight Centre Travel Group",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--22085813-274b-5032-bb98-baabbad56a09",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -868,6 +964,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "General Insurance Association of Japan",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--bfd88891-01bf-56de-b534-76105f135fcf",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Generation Development Group",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -951,6 +1063,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--d31c10c8-b740-51dd-9b5a-a60843c42d5c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Gratifii Limited",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1214,6 +1342,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--a26d4565-6906-5375-98f2-d4268b67052b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Klevo Group",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--3a7f5acf-05e8-5e23-94e3-47053584021c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1374,6 +1518,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--a6ca913c-4ba7-5a2f-92ea-c2dbd2000409",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "McPherson's Limited",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--b840c6fe-f072-505c-a337-6e07cce412b2",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1502,6 +1662,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--77249729-69ee-5f63-8c6d-8636b37901c0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Nick Scali Limited",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--013bfff8-25a1-52d0-b597-0a136e37f25f",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1559,6 +1735,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--8598a74d-d5a9-507d-8ecf-f1c94cce5478",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "OFX Group",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1678,6 +1870,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--eeec14ff-fb85-53f7-8e8d-31efb71c37a4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Peninsula Energy",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--d9aea8d2-6f81-5eb8-a29c-36dc4e8b8fe7",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1767,6 +1975,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--abcd5a6e-9b19-5194-a88a-bc57266250b4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Regis Healthcare",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2247,6 +2471,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--ac1b9eb2-2c21-5a91-afa9-d5fd2c279137",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Universal Store Holdings",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3676,6 +3916,160 @@
   },
   {
    "type": "incident",
+   "id": "incident--727a292d-1489-59d8-8cff-8df542961fa0",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Generation Life reports unauthorized access to part of its network through a supplier",
+   "description": "Generation Development Group told the ASX on April 27, 2026 that its subsidiary Generation Life was responding to a contained cyber incident: unauthorized access to a limited part of its network through a third-party service provider. It reported no evidence of impact on core systems or unauthorized transactions and notified APRA, the OAIC, the ACSC and NOCS.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260427-generation-life",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260427-generation-life"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d3401b41-c8c3-576c-bc0a-5e9daa3c753e",
+   "spec_version": "2.1",
+   "created": "2026-04-27T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Generation Development Group (asserts)",
+   "content": "Generation Development Group said in an ASX announcement on April 27, 2026 that its subsidiary Generation Life was responding to a contained cyber incident involving unauthorized access to a limited part of its network through a third-party service provider, that there was no evidence of impact on core systems or of unauthorized transactions, that the data affected was under investigation, and that it had notified APRA, the OAIC, the ACSC and the National Office of Cyber Security.",
+   "authors": [
+    "Generation Development Group"
+   ],
+   "object_refs": [
+    "incident--727a292d-1489-59d8-8cff-8df542961fa0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--f8e175fc-28a2-5d60-a5bb-241f3cd8d861",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "SunDoctors notifies about 280,000 people after a breach at an external IT provider",
+   "description": "Australian Clinical Labs told the ASX on April 30, 2026 that a cyber incident at an external IT provider gave an unauthorized party access to part of the systems of its subsidiary SunDoctors. On June 18 it said a small portion of data was taken, mostly contact and some health information, and that about 280,000 people were being contacted.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260430-sundoctors",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260430-sundoctors"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--93f27d7a-36f7-504b-bd15-1586e067bbd7",
+   "spec_version": "2.1",
+   "created": "2026-04-30T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Australian Clinical Labs (asserts)",
+   "content": "Australian Clinical Labs said in an ASX announcement on April 30, 2026 that an external IT service provider used by its subsidiary SunDoctors had a cyber incident that affected several organizations, that an unauthorized party gained access to a limited part of SunDoctors' systems, that practices were impacted for a short period before systems were restored, that its core laboratory systems were not affected, and that the ACSC, the OAIC and the National Office of Cyber Security had been notified.",
+   "authors": [
+    "Australian Clinical Labs"
+   ],
+   "object_refs": [
+    "incident--f8e175fc-28a2-5d60-a5bb-241f3cd8d861"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e31125c9-da49-57c9-9328-41eff226f45a",
+   "spec_version": "2.1",
+   "created": "2026-06-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Australian Clinical Labs (asserts)",
+   "content": "Australian Clinical Labs said in an ASX announcement on June 18, 2026 that data was accessed and a small portion taken, that most of it was basic contact information and some health information tied to skin cancer checks and related testing, that SunDoctors was contacting about 280,000 people because it could not confirm which individuals were in the portion taken, and that there was no evidence of the information being published online.",
+   "authors": [
+    "Australian Clinical Labs"
+   ],
+   "object_refs": [
+    "incident--f8e175fc-28a2-5d60-a5bb-241f3cd8d861"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--ac05dc66-2346-53a0-bd58-67c5fd8389bb",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "ALS reports unauthorized access to IT systems that disrupted parts of its operations",
+   "description": "ALS told the ASX on May 5, 2026 that it had identified malicious cyber activity involving unauthorized third-party access to some IT systems, which temporarily disrupted parts of its operations. It said the vast majority of operations had been restored, the effect on data was under investigation and the Australian Cyber Security Centre had been notified.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260505-als-limited",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260505-als-limited"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--692224a0-6822-5011-a1db-0ed39b41cfef",
+   "spec_version": "2.1",
+   "created": "2026-05-05T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "ALS Limited (asserts)",
+   "content": "ALS said in an ASX release on May 5, 2026 that it had recently identified malicious cyber activity involving unauthorized third-party access to some of its IT systems, that the incident caused temporary disruption to parts of the group's operations, that the vast majority of operations had been restored while remediation continued in specific areas, that the effect on data was still being investigated, and that it had notified the Australian Cyber Security Centre.",
+   "authors": [
+    "ALS Limited"
+   ],
+   "object_refs": [
+    "incident--ac05dc66-2346-53a0-bd58-67c5fd8389bb"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--c8cbcca7-7a55-5c58-a38b-708d4941124f",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -3836,6 +4230,70 @@
    ],
    "object_refs": [
     "incident--979a8a86-a846-58ea-a70e-b65db95561f0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--6bbcc3a6-7a5a-508b-9f81-cba30f383d97",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "BSP Financial Group suspends internet banking after access to a test environment",
+   "description": "BSP Financial Group told the ASX and PNGX on May 26, 2026 that it had identified unauthorized third-party access to a back-office test environment and disabled externally facing internet services as a precaution, disrupting internet banking outside Fiji before restoring service. On June 18 it said part of the test dataset was taken and production systems were not accessed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260526-bsp-financial-group",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260526-bsp-financial-group"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4536aba2-f3e7-5a05-86de-779708b80748",
+   "spec_version": "2.1",
+   "created": "2026-05-26T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BSP Financial Group (asserts)",
+   "content": "BSP Financial Group said in a market announcement on May 26, 2026 that it had identified unauthorized third-party access to a back-office test environment that is not customer facing, that it disabled externally facing internet services as a precaution, that internet banking was disrupted across the group except in Fiji and agency banking was affected in Papua New Guinea while mobile banking, ATMs, EFTPOS and branches were not, and that full services had since been restored.",
+   "authors": [
+    "BSP Financial Group"
+   ],
+   "object_refs": [
+    "incident--6bbcc3a6-7a5a-508b-9f81-cba30f383d97"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5f6c7dcb-1546-5930-b8b7-dcb65f1c10a8",
+   "spec_version": "2.1",
+   "created": "2026-06-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BSP Financial Group (asserts)",
+   "content": "BSP Financial Group said in a market announcement on June 18, 2026 that its investigation found no evidence of unauthorized access to production systems or customer accounts, that customer funds were secure, and that a portion of the test environment dataset was taken by the third party.",
+   "authors": [
+    "BSP Financial Group"
+   ],
+   "object_refs": [
+    "incident--6bbcc3a6-7a5a-508b-9f81-cba30f383d97"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -4485,6 +4943,108 @@
   },
   {
    "type": "incident",
+   "id": "incident--1ea1cb29-0381-5960-8e07-fa2d7576f394",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Origin Energy says data of about 900,000 current and former customers was accessed",
+   "description": "Origin Energy told the ASX on July 22, 2026 that it was investigating a potential security incident. On July 28 chief executive Frank Calabria said the information of about 900,000 current and former customers was accessed. Information Age reports an August 21 update listing full bank account numbers for about 60 customers and ID document numbers for about 100.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260722-origin-energy",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260722-origin-energy"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--620fd0cc-933f-528e-8a04-425e7a874efe",
+   "spec_version": "2.1",
+   "created": "2026-07-22T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Origin Energy (asserts)",
+   "content": "Origin Energy told the ASX on July 22, 2026 that it was investigating a potential security incident that may involve unauthorized access to some customers' data, and that it did not believe credit card or bank details were included, as reported by Cyber Daily.",
+   "authors": [
+    "Origin Energy"
+   ],
+   "object_refs": [
+    "incident--1ea1cb29-0381-5960-8e07-fa2d7576f394"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d69479a7-483b-5dd2-8b69-f1e969ed1a8d",
+   "spec_version": "2.1",
+   "created": "2026-07-28T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Frank Calabria, Origin Energy chief executive (asserts)",
+   "content": "Origin chief executive Frank Calabria said on July 28, 2026 that the initial review was complete and that the information of approximately 900,000 current and former customers was accessed, and Origin said it was working with the ACSC, the National Office of Cyber Security and the Australian Federal Police and had notified the OAIC, as reported by Cyber Daily.",
+   "authors": [
+    "Frank Calabria, Origin Energy chief executive"
+   ],
+   "object_refs": [
+    "incident--1ea1cb29-0381-5960-8e07-fa2d7576f394"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e06f05ad-f0e6-5519-bac6-014a41bfc0d2",
+   "spec_version": "2.1",
+   "created": "2026-08-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Origin Energy (asserts)",
+   "content": "Origin said on August 21, 2026 that full bank account numbers of about 60 customers, ID document numbers of about 100 and government concession numbers of roughly 15,000 were accessed, that for most people the data was name, address, date of birth, phone number and account information, and that it had contacted about 900,000 current and former customers, as reported by Information Age.",
+   "authors": [
+    "Origin Energy"
+   ],
+   "object_refs": [
+    "incident--1ea1cb29-0381-5960-8e07-fa2d7576f394"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d52fe8af-9477-5d1f-8336-411fa8917c3b",
+   "spec_version": "2.1",
+   "created": "2026-08-24T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Information Age (asserts)",
+   "content": "Information Age reports that the Australian Financial Review linked the breach to a former Manila-based employee of a contractor that helps run Origin's call centres, an allegation it describes as unproven, and that a person claiming responsibility said the data would not be leaked.",
+   "authors": [
+    "Information Age"
+   ],
+   "object_refs": [
+    "incident--1ea1cb29-0381-5960-8e07-fa2d7576f394"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--cf3c2250-b132-50a6-b103-4ccc9fc67152",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -4643,6 +5203,51 @@
    ],
    "object_refs": [
     "incident--6ba945c4-7789-5262-8591-18fef9b84522"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--69b0e94d-49ae-5602-8983-3a08daadc113",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Nick Scali takes systems offline while it investigates a security incident",
+   "description": "Nick Scali told the ASX on August 13, 2026 that it was investigating a security incident and had taken certain systems offline, causing delays for customers while orders and deliveries continued. It said it had no evidence of unauthorized access to customer data and had notified the Australian Cyber Security Centre and the Australian Federal Police.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260813-nick-scali",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260813-nick-scali"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5b090847-8132-5983-ac92-da5cb7f82eb9",
+   "spec_version": "2.1",
+   "created": "2026-08-13T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nick Scali (asserts)",
+   "content": "Nick Scali said in an ASX announcement on August 13, 2026 that it was investigating a security incident, that it had elected to take certain systems offline and was bringing them back online, that sales orders and deliveries were continuing with slower response times, that it had no evidence of unauthorized access to customer data, and that it had notified the Australian Cyber Security Centre and the Australian Federal Police.",
+   "authors": [
+    "Nick Scali"
+   ],
+   "object_refs": [
+    "incident--69b0e94d-49ae-5602-8983-3a08daadc113"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5243,6 +5848,51 @@
    ],
    "object_refs": [
     "incident--c160776c-35d0-54c3-9c33-043a1fdc0fbe"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--498160c7-ea62-5d1c-a2de-31ffac109eeb",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "OFX Group reports unauthorized access to data including some client data",
+   "description": "OFX Group told the ASX on October 2, 2026 that it was investigating unauthorized access to data, including data on some clients and possibly on job applicants. It said it had found no access to client accounts or funds, that services were operating normally, and that it had notified the ACSC, the OAIC and other regulators.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261002-ofx-group",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261002-ofx-group"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d6291212-d112-55ca-a1d7-9e9c720fc4ae",
+   "spec_version": "2.1",
+   "created": "2026-10-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "OFX Group (asserts)",
+   "content": "OFX Group said in an ASX announcement on October 2, 2026 that it was investigating a cybersecurity incident involving unauthorized access to data, including data relating to some clients and possibly job applicants, that copies of identity documents did not appear to have been accessed, that it had not identified unauthorized access to client accounts or funds, that its services remained fully available, and that it had notified the Australian Cyber Security Centre, the OAIC and other global regulators.",
+   "authors": [
+    "OFX Group"
+   ],
+   "object_refs": [
+    "incident--498160c7-ea62-5d1c-a2de-31ffac109eeb"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7505,6 +8155,50 @@
   },
   {
    "type": "incident",
+   "id": "incident--b71b94e0-8377-5fef-9c2b-6f7f76afcbd0",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Gratifii pulls gift cards from its rewards platform after an industry-wide incident",
+   "description": "Gratifii told the ASX on November 16, 2026 that a cyber incident affecting many companies that deal in gift cards had affected its Gratifii Connect platform. It said no customer or client data was accessed, that gift cards were temporarily removed and later reinstated, and that its exposure is limited by a A$26,000 stop-loss.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261116-gratifii",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261116-gratifii"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a2342378-8c92-5b2a-aab6-f8ced8ec0528",
+   "spec_version": "2.1",
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Gratifii (asserts)",
+   "content": "Gratifii said in an ASX announcement on November 16, 2026 that an industry cyber incident affecting many companies dealing with gift cards had affected Gratifii Connect, that no customer or client data was accessed or compromised, that gift cards were temporarily removed from the Gratifii Rewards Platform and have been reinstated, that its supplier arrangement has a stop-loss of A$26,000, and that it had notified its cyber and crime insurer.",
+   "authors": [
+    "Gratifii"
+   ],
+   "object_refs": [
+    "incident--b71b94e0-8377-5fef-9c2b-6f7f76afcbd0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--864181f6-6b02-5363-a258-60b14344dd7b",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -8176,6 +8870,70 @@
    ],
    "object_refs": [
     "incident--8dad5dad-1a27-51bf-b895-ebda8aaeb8d0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--e674e626-f21f-567c-87ec-71e87b9f7c96",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Peninsula Energy shuts its Lance uranium operation after a control-system incident",
+   "description": "Peninsula Energy told the ASX on November 25, 2026 that a cybersecurity incident identified on November 20 affected plant and wellfield operating and control systems at its Lance uranium project in Wyoming, and that it shut operations and isolated the systems. Nuclear News reports the company said on November 30 that extraction would resume within days.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261120-peninsula-energy",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261120-peninsula-energy"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2cc1effe-7b74-544c-a003-fa611a263e57",
+   "spec_version": "2.1",
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Peninsula Energy (asserts)",
+   "content": "Peninsula Energy said in an ASX announcement on November 25, 2026 that its subsidiary Strata Energy identified a cybersecurity incident on the morning of November 20 affecting the plant and wellfield operating and control systems at the Lance project, that it temporarily shut operations and isolated the affected systems, that corporate and administrative systems in the United States and Australia were not affected, and that US authorities were notified, as reported by World Nuclear News.",
+   "authors": [
+    "Peninsula Energy"
+   ],
+   "object_refs": [
+    "incident--e674e626-f21f-567c-87ec-71e87b9f7c96"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--846bf2c6-69ea-520b-92eb-67faf1d30376",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Peninsula Energy (asserts)",
+   "content": "Peninsula Energy said on November 30, 2026 that wellfield extraction at Lance was expected to resume in the next three to five days and the plant to reach full capacity in four to six weeks, after operating systems were restored from backups, as reported by Nuclear News.",
+   "authors": [
+    "Peninsula Energy"
+   ],
+   "object_refs": [
+    "incident--e674e626-f21f-567c-87ec-71e87b9f7c96"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8992,6 +9750,51 @@
    ],
    "object_refs": [
     "incident--b8a99d33-3e06-58ba-b818-991110aec56b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--aef5abdb-7c64-58bc-8172-653f6cecc0b1",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Flight Centre says customer records in a supplier's booking system may have been accessed",
+   "description": "Flight Centre Travel Group told the ASX on November 26, 2026 that it was investigating unusual activity in a third-party accommodation booking system used by its Flight Centre, Travel Associates and Cruiseabout brands. It said a significant number of customer records may have been accessed, mostly names, and that flight and corporate bookings were not affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261126-flight-centre",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261126-flight-centre"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4ed004ad-d5da-5233-8f0a-26540347d296",
+   "spec_version": "2.1",
+   "created": "2026-11-26T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Flight Centre Travel Group (asserts)",
+   "content": "Flight Centre Travel Group said in a statement to the ASX on November 26, 2026 that it was investigating unusual activity in a third-party accommodation booking system used by Flight Centre, Travel Associates, Cruiseabout and some independent agents, that it believed a significant number of customer records may have been accessed, that most held only names and some travel information while a very small percentage may include limited passport details, contact details or birth dates, and that flight and corporate bookings were not affected.",
+   "authors": [
+    "Flight Centre Travel Group"
+   ],
+   "object_refs": [
+    "incident--aef5abdb-7c64-58bc-8172-653f6cecc0b1"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -10431,6 +11234,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--f1d0a5a0-d309-5f61-9825-8bc003ee4155",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Regis Healthcare reports an incident affecting employee, resident and visitor data",
+   "description": "Regis Healthcare, an Australian aged-care operator, told the ASX on December 4, 2026 that an incident on December 1 affected some limited employee, resident and visitor data, Cyber Daily reports. Regis said clinical information, identity documents, government identifiers and financial information were not affected and that resident care continued.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261201-regis-healthcare",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261201-regis-healthcare"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3718f22a-43e9-58e8-9e38-1b3804e73c69",
+   "spec_version": "2.1",
+   "created": "2026-12-04T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Regis Healthcare (asserts)",
+   "content": "Regis Healthcare said in an ASX filing on December 4, 2026 that an incident occurred on December 1 and that some limited employee, resident and visitor data was impacted, with no impact found on clinical information, identity documents, government identifiers or bank and financial information, as reported by Cyber Daily and The Weekly Source.",
+   "authors": [
+    "Regis Healthcare"
+   ],
+   "object_refs": [
+    "incident--f1d0a5a0-d309-5f61-9825-8bc003ee4155"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3a948a81-a258-50d3-9469-ae21b3337ae8",
+   "spec_version": "2.1",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Cyber Daily (asserts)",
+   "content": "Cyber Daily reports that an extortion group calling itself 2027 Dataleaks lists Regis among 18 victims, most of them Australian healthcare providers.",
+   "authors": [
+    "Cyber Daily"
+   ],
+   "object_refs": [
+    "incident--f1d0a5a0-d309-5f61-9825-8bc003ee4155"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3ba58b03-2c8b-5f88-b966-08a7525fd4b5",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Weekly Source (asserts)",
+   "content": "The Weekly Source reports that Regis said care delivery was not affected, and that Estia Health and SwanCare disclosed separate incidents in the same week with no evidence the three are connected.",
+   "authors": [
+    "The Weekly Source"
+   ],
+   "object_refs": [
+    "incident--f1d0a5a0-d309-5f61-9825-8bc003ee4155"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--e5debb15-aa5b-5de5-bc02-c146f26c108b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -11270,7 +12156,7 @@
    "id": "incident--552234c4-c32c-5026-b4ba-b9ac731f1efe",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -11296,7 +12182,7 @@
    "id": "note--d5b239eb-3151-5820-850b-104f6d190e26",
    "spec_version": "2.1",
    "created": "2026-12-04T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Woolworths Group (asserts)",
    "content": "Woolworths Group says unauthorized access reached a database of about 14 million Everyday Rewards member records.",
@@ -11315,7 +12201,7 @@
    "id": "note--b23f7674-0ec4-5ac5-88dd-6033ef34b990",
    "spec_version": "2.1",
    "created": "2026-12-08T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "BleepingComputer (asserts)",
    "content": "BleepingComputer reports that Woolworths shut down its website and online shopping after a new breach.",
@@ -11334,7 +12220,7 @@
    "id": "note--ba01b287-3c12-5c9b-b714-969e81b06b2e",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Woolworths Group (asserts)",
    "content": "Woolworths Group states in a December 16, 2026 ASX announcement that its websites and apps remain offline after the incidents reported on December 4 and 8, that online services will not be restored until the new year, and that every store in Australia and New Zealand is open with gaps in supply.",
@@ -11353,7 +12239,7 @@
    "id": "note--b34798d9-f55f-5cb6-9f7c-f0fb68643e0b",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Volodymyr Diachenko (asserts)",
    "content": "Researcher Volodymyr Diachenko told ABC News he saw Woolworths data briefly exposed on the open web in early December, including employee records and identification documents beyond what the company has disclosed, and said the activity has the hallmarks of an AI-assisted hack.",
@@ -11372,7 +12258,7 @@
    "id": "note--e67fafaa-71d9-5a9c-a26f-783c2d94e1c3",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Woolworths Group (asserts)",
    "content": "Woolworths Group told ABC News that reports of its data being published are unverified and that the NSW Supreme Court granted it an interim injunction on December 13, 2026 barring access to or publication of the stolen data.",
@@ -11391,7 +12277,7 @@
    "id": "note--03e60031-c041-5dcd-b9e2-1eb506d6fc07",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Amanda Bardwell, Woolworths Group chief executive (asserts)",
    "content": "Woolworths Group chief executive Amanda Bardwell said on Nine's Today show on December 17, 2026 that online services would not be restored until the new year and that a return to normal operations could take weeks, as reported by The New Daily.",
@@ -11410,7 +12296,7 @@
    "id": "note--f31bc1c3-4f49-5746-a283-b16f2d74b0b0",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "The New Daily (asserts)",
    "content": "The New Daily reports, with AAP, that the roughly 14 million records taken in the incidents of December 4 and 8 include full names, email addresses, phone numbers, dates of birth and loyalty card details, and that Woolworths applied to the NSW Supreme Court for an injunction against access to or publication of the data.",
@@ -11429,12 +12315,31 @@
    "id": "note--7b91cbf6-8306-5839-885b-1f673a4c188c",
    "spec_version": "2.1",
    "created": "2026-12-18T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Inghams Group (asserts)",
    "content": "Inghams Group withdrew its full-year earnings guidance and estimated a A$10 million to A$20 million reduction in first-half EBIT after the cyber incident at its customer Woolworths disrupted ordering and distribution, as reported by Kalkine Media citing StockWire X.",
    "authors": [
     "Inghams Group"
+   ],
+   "object_refs": [
+    "incident--552234c4-c32c-5026-b4ba-b9ac731f1efe"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2d9fda12-868e-5ed1-b878-6a9f49231e76",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Endeavour Group (asserts)",
+   "content": "Endeavour Group, which owns the BWS and Dan Murphy's liquor chains, said in an ASX announcement on December 10, 2026 that some of its systems were impacted as a result of the Woolworths Group cyber security incident, that trading continued in store and online and in its hotels, and that there had been no material financial impact so far.",
+   "authors": [
+    "Endeavour Group"
    ],
    "object_refs": [
     "incident--552234c4-c32c-5026-b4ba-b9ac731f1efe"
@@ -12245,6 +13150,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--d5f248a5-2a56-5752-ab9b-70629b85f6f3",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "McPherson's cannot fulfil orders after unauthorized access to its IT systems",
+   "description": "McPherson's, an Australian supplier of health and beauty products, told the ASX on December 10, 2026 that unauthorized access to its IT systems was detected on December 9 and has prevented it from fulfilling orders placed since then. It said the incident was contained and that systems were being restored.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261209-mcphersons",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261209-mcphersons"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--77c07250-d64f-53d8-b42f-315ebdd0ae70",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "McPherson's (asserts)",
+   "content": "McPherson's said in an ASX announcement on December 10, 2026 that it had been subject to a cyber security incident involving unauthorized access to its IT systems, detected on December 9, that the incident prevented it from fulfilling orders placed from that date, that the incident was contained and restoration was under way, and that the financial impact, if any, was not yet determined.",
+   "authors": [
+    "McPherson's"
+   ],
+   "object_refs": [
+    "incident--d5f248a5-2a56-5752-ab9b-70629b85f6f3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--500ee2e6-f95f-5b17-8914-38e9c1e7d30d",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -13004,6 +13954,95 @@
    ],
    "object_refs": [
     "incident--6fa65f9e-850d-5ac8-9583-337341b41d26"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--9c74278a-7b7e-5801-af97-5c8a7b6e67df",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Universal Store says a database of customer and staff information was accessed",
+   "description": "Universal Store Holdings, an Australian fashion retailer, told the ASX on December 16, 2026 that on December 11 it became aware an unauthorized external party had gained access to a database containing customer and team member personal information. It said stores and online channels were trading as normal and that the OAIC and the ACSC had been notified.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261211-universal-store",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261211-universal-store"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5305c4b3-11f2-5d3c-b7c1-7add1806aedf",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Universal Store Holdings (asserts)",
+   "content": "Universal Store Holdings said in an ASX announcement on December 16, 2026 that on December 11 it became aware that an unauthorized external party had gained access to a database containing customer and team member personal information, that it was still determining the nature and extent of the information involved, that stores and online channels were trading as normal, and that it had notified the OAIC and the Australian Cyber Security Centre.",
+   "authors": [
+    "Universal Store Holdings"
+   ],
+   "object_refs": [
+    "incident--9c74278a-7b7e-5801-af97-5c8a7b6e67df"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--634bd250-b790-5b2b-8f0f-225db7ea6cc2",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Australian Finance Group takes its BrokerEngine platform offline after suspicious activity",
+   "description": "Australian Finance Group told the ASX on December 14, 2026 that it had identified suspicious activity on BrokerEngine, the platform mortgage brokers use to manage loan applications, became aware of it on December 12 and took the system offline, where it expected it to stay for the rest of the week. It reported no evidence that personal data was accessed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261212-australian-finance-group",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261212-australian-finance-group"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5ad838c0-bf36-5a05-a3c8-cd42b812b4c6",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Australian Finance Group (asserts)",
+   "content": "Australian Finance Group said in an ASX release on December 14, 2026 that it had identified suspicious activity affecting BrokerEngine, the platform subscribed mortgage brokers use to manage loan applications, that it became aware of the activity on December 12 and took the affected system offline, that it expected the platform to remain offline for the rest of the week, that it had found no evidence so far that personal data was accessed or removed, and that it had notified the Australian Cyber Security Centre.",
+   "authors": [
+    "Australian Finance Group"
+   ],
+   "object_refs": [
+    "incident--634bd250-b790-5b2b-8f0f-225db7ea6cc2"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -13981,6 +15020,51 @@
    ],
    "object_refs": [
     "incident--4a80578b-36d0-5e29-b9d0-ba252ae37efe"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--b875ebdb-ad49-5c8b-bd84-738d240c5398",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Alliance Aviation reports access to employee, contractor and commercial data",
+   "description": "Alliance Aviation Services, an Australian charter airline, told the ASX on December 16, 2026 that it was investigating a cyber security incident it became aware of on December 14. It said a small amount of employee, former employee and contractor personal information and commercial data was affected, with no passenger data identified and flight operations unaffected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261214-alliance-aviation",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261214-alliance-aviation"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--141d5ffa-03af-5274-8a5a-bf72b32d7538",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Alliance Aviation Services (asserts)",
+   "content": "Alliance Aviation Services said in an ASX announcement on December 16, 2026 that it was investigating a cyber security incident it became aware of on December 14, that the affected data was limited to a small amount of employee, former employee and contractor personal information and commercial data, that no passenger or client data had been identified as accessed, that aircraft operations and flight safety systems were unaffected, and that it had notified the Australian Cyber Security Centre, as reported by Cyber Daily and StockWire X.",
+   "authors": [
+    "Alliance Aviation Services"
+   ],
+   "object_refs": [
+    "incident--b875ebdb-ad49-5c8b-bd84-738d240c5398"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -15428,6 +16512,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--e67297b6-689b-5b8a-83f1-abc0e4980c1b",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Klevo says a supplier breach may have exposed details of about 1,800 Fly Wallet customers",
+   "description": "Klevo Group told the ASX on December 17, 2026 of a potential data breach at a third-party service provider to its subsidiary Fly Wallet that may have exposed contact details and card tokens of about 1,800 customers in Australia, StockWire X and Reuters report. Klevo said the tokens were replaced and its card programs continued to operate.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261217-klevo-fly-wallet",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261217-klevo-fly-wallet"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c09ce807-64b9-500a-bc4f-3cc0a9186bad",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Klevo Group (asserts)",
+   "content": "Klevo Group said in an ASX announcement on December 17, 2026 that a potential data breach at a third-party service provider to its subsidiary Fly Wallet may have exposed contact details and card tokens of about 1,800 customers in Australia, that the affected tokens were replaced, that no card numbers, PINs, passwords or identity documents were involved, that its own systems were not affected, and that affected customers and the regulator had been notified, as reported by StockWire X and Reuters.",
+   "authors": [
+    "Klevo Group"
+   ],
+   "object_refs": [
+    "incident--e67297b6-689b-5b8a-83f1-abc0e4980c1b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--f4960a0e-d8b6-59de-9a95-724fb6b8fe51",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -16514,6 +17643,48 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--29abce8d-36d5-5ef8-9fc8-e12dcb439763",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--727a292d-1489-59d8-8cff-8df542961fa0",
+   "target_ref": "identity--bfd88891-01bf-56de-b534-76105f135fcf",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--9eeda0fe-bf0c-5643-9ccf-3ee0791da665",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--f8e175fc-28a2-5d60-a5bb-241f3cd8d861",
+   "target_ref": "identity--2d421e0d-4762-5f16-98a4-817f9f2b833b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--3b1ebdba-62a0-570a-975e-8b526aa4345f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ac05dc66-2346-53a0-bd58-67c5fd8389bb",
+   "target_ref": "identity--af3c8f41-a094-55ba-b695-6bf2af77d8cd",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--19126301-e362-51b5-a52d-636b4de0f28b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -16536,6 +17707,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--979a8a86-a846-58ea-a70e-b65db95561f0",
    "target_ref": "identity--e3fb20a5-38fe-51d1-8813-0afd96f87e2b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--4bdb4075-1804-54a8-9e0e-6ff53c46cc53",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--6bbcc3a6-7a5a-508b-9f81-cba30f383d97",
+   "target_ref": "identity--5e5aa2d6-428d-579d-b517-a8d3cfdfaf52",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -16654,6 +17839,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--48535a4c-ba5a-5fe5-959a-0999c23f082d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--1ea1cb29-0381-5960-8e07-fa2d7576f394",
+   "target_ref": "identity--0de40707-f7e3-5a22-a5e9-ca05e8b86fd4",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--538ee04f-6080-5cab-bd17-de3c0cf29482",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -16676,6 +17875,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--6ba945c4-7789-5262-8591-18fef9b84522",
    "target_ref": "identity--399f7eb5-df82-5248-b476-d64fc045334a",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--4ce64ecd-f641-5b9c-83d0-0685021967e3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--69b0e94d-49ae-5602-8983-3a08daadc113",
+   "target_ref": "identity--77249729-69ee-5f63-8c6d-8636b37901c0",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -16830,6 +18043,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--c160776c-35d0-54c3-9c33-043a1fdc0fbe",
    "target_ref": "campaign--62b3ad4e-1eb4-5534-b5ac-1157089a478d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--102b65bd-ea71-538d-8ef0-4daa1208659e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--498160c7-ea62-5d1c-a2de-31ffac109eeb",
+   "target_ref": "identity--8598a74d-d5a9-507d-8ecf-f1c94cce5478",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -17326,6 +18553,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--23d0a509-25f4-56b6-919b-bcc155bb0f4a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b71b94e0-8377-5fef-9c2b-6f7f76afcbd0",
+   "target_ref": "identity--d31c10c8-b740-51dd-9b5a-a60843c42d5c",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--fca46b4d-8a79-59d9-9525-5612e831c742",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -17432,6 +18673,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--8dad5dad-1a27-51bf-b895-ebda8aaeb8d0",
    "target_ref": "identity--70608cdd-19da-5db3-b36c-30c9d2893f60",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--fea97dc7-644c-50aa-bb65-85118c06db1a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--e674e626-f21f-567c-87ec-71e87b9f7c96",
+   "target_ref": "identity--eeec14ff-fb85-53f7-8e8d-31efb71c37a4",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -17600,6 +18855,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--b8a99d33-3e06-58ba-b818-991110aec56b",
    "target_ref": "identity--f77a71b9-231d-5734-b931-36ce802c5f00",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--4af2ddf3-e195-515f-b1c2-25bf4bda1952",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--aef5abdb-7c64-58bc-8172-653f6cecc0b1",
+   "target_ref": "identity--f6c1bb63-b7e3-5e98-97da-636ff81c76ff",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -17866,6 +19135,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--7568b2f1-bf62-5b35-8142-cabd50abba12",
    "target_ref": "identity--01c83952-fee5-5844-b956-5d27d43dd16d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--c8c6e624-2f5f-5d0c-a759-7b02c34ed683",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--f1d0a5a0-d309-5f61-9825-8bc003ee4155",
+   "target_ref": "identity--abcd5a6e-9b19-5194-a88a-bc57266250b4",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -18278,6 +19561,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--f7dd7466-aa59-5525-894a-96f400253001",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d5f248a5-2a56-5752-ab9b-70629b85f6f3",
+   "target_ref": "identity--a6ca913c-4ba7-5a2f-92ea-c2dbd2000409",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--dba3e03b-b467-59e6-98be-d73db87ea3e6",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -18426,6 +19723,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--6fa65f9e-850d-5ac8-9583-337341b41d26",
    "target_ref": "identity--ced96f27-ea25-57ed-80f2-e9b033cfd255",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--19610b4d-4926-5b02-8829-a7eb36caae53",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--9c74278a-7b7e-5801-af97-5c8a7b6e67df",
+   "target_ref": "identity--ac1b9eb2-2c21-5a91-afa9-d5fd2c279137",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--614decdf-dce1-5100-ad4b-9ca5da5ed8e4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--634bd250-b790-5b2b-8f0f-225db7ea6cc2",
+   "target_ref": "identity--56398f60-5457-5a2b-aab4-df8162316ca5",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -18622,6 +19947,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--4a80578b-36d0-5e29-b9d0-ba252ae37efe",
    "target_ref": "identity--53db3255-36bd-5b92-a94e-b0f15ebd6b6a",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--283e4a8e-80b9-5d9c-9b22-78240d5e4ec2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b875ebdb-ad49-5c8b-bd84-738d240c5398",
+   "target_ref": "identity--a61f509f-92ae-5dca-b992-7f71619f4520",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -19000,6 +20339,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--e05775e8-6638-5865-b5f8-e123be40e6f3",
    "target_ref": "identity--0de40707-f7e3-5a22-a5e9-ca05e8b86fd4",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--002f22a3-aad6-52ae-9d25-50709e2dbd5d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--e67297b6-689b-5b8a-83f1-abc0e4980c1b",
+   "target_ref": "identity--a26d4565-6906-5375-98f2-d4268b67052b",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

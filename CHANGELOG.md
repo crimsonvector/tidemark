@@ -2,6 +2,26 @@
 
 ## 2026-12-21
 
+- Added: EV-20260427-generation-life, Generation Life reports unauthorized access to part of its network through a supplier
+- Added: EV-20260430-sundoctors, SunDoctors notifies about 280,000 people after a breach at an external IT provider
+- Added: EV-20260505-als-limited, ALS reports unauthorized access to IT systems that disrupted parts of its operations
+- Added: EV-20260526-bsp-financial-group, BSP Financial Group suspends internet banking after access to a test environment
+- Added: EV-20260722-origin-energy, Origin Energy says data of about 900,000 current and former customers was accessed
+- Added: EV-20260813-nick-scali, Nick Scali takes systems offline while it investigates a security incident
+- Added: EV-20261002-ofx-group, OFX Group reports unauthorized access to data including some client data
+- Added: EV-20261116-gratifii, Gratifii pulls gift cards from its rewards platform after an industry-wide incident
+- Added: EV-20261120-peninsula-energy, Peninsula Energy shuts its Lance uranium operation after a control-system incident
+- Added: EV-20261126-flight-centre, Flight Centre says customer records in a supplier's booking system may have been accessed
+- Added: EV-20261201-regis-healthcare, Regis Healthcare reports an incident affecting employee, resident and visitor data
+- Added: EV-20261209-mcphersons, McPherson's cannot fulfil orders after unauthorized access to its IT systems
+- Added: EV-20261211-universal-store, Universal Store says a database of customer and staff information was accessed
+- Added: EV-20261212-australian-finance-group, Australian Finance Group takes its BrokerEngine platform offline after suspicious activity
+- Added: EV-20261214-alliance-aviation, Alliance Aviation reports access to employee, contractor and commercial data
+- Added: EV-20261217-klevo-fly-wallet, Klevo says a supplier breach may have exposed details of about 1,800 Fly Wallet customers
+- Updated: EV-20261204-woolworths-group, Woolworths shuts online shopping and rewards after an Everyday Rewards breach
+
+## 2026-12-21
+
 - Added: EV-20261111-autopay, Polish payment provider Autopay reports unauthorized access to payment data
 - Added: EV-20261127-kinatico, Kinatico takes its Cited platform offline after unauthorized access to data of 320 people
 - Added: EV-20261203-apexx-global, Breach at payment platform APEXX exposes data of about 575,000 Ryanair and Jet2 customers

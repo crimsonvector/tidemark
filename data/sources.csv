@@ -28,6 +28,7 @@ SRC-13cb8a387c,https://thehackernews.com/2026/12/hackers-breach-us-justice-depar
 SRC-1440ddb4a6,https://www.staradvertiser.com/2026/12/01/breaking-news/allstate-prudential-customers-face-lengthy-website-outages/,"Allstate, Prudential customers face lengthy website outages (NYT)",The New York Times (via Honolulu Star-Advertiser),2026-12-01,C,en
 SRC-147510ad1d,https://securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services,European Commission Confirms AI-Assisted Cyberattack Disrupted Services,SecurityWeek,,C,en
 SRC-1513124bf7,https://www.elliptic.co/insights/sanctioned-russia-linked-crypto-exchange-grinex-halts-operations-following-alleged-hack/,"Sanctioned Russia-linked crypto exchange Grinex halts operations following alleged hack by ""Western Special Services""",Elliptic,2026-04-16,B,en
+SRC-15526ec5cd,https://announcements.asx.com.au/asxpdf/20261216/pdf/077x8bsmj63kjp.pdf,UNI provides update on data breach,Universal Store Holdings (ASX release),2026-12-16,A,en
 SRC-156c3889c8,https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker,"How Perplexity defended against an autonomous AI attacker (read through S69 and S70, not directly)",Perplexity,2026-12-02,A,en
 SRC-16afed6e15,https://diariodonordeste.verdesmares.com.br/negocios/apos-ataque-hacker-vazar-chaves-pix-e-30-mil-cadastros-tesouro-preve-normalizar-sistema-na-segunda-1.3805717,"Após ataque hacker vazar chaves Pix e 30 mil cadastros, Tesouro prevê normalizar sistema na segunda (Agência Brasil)",Diário do Nordeste,2026-11-13,C,pt
 SRC-16efc0f3d1,https://trmlabs.com/resources/blog/h1-2026-crypto-hacks-reach-record-high-as-losses-fall-below-usd-1-billion,H1 2026 Crypto Hacks Reach Record High as Losses Fall Below USD 1 Billion,TRM Labs,,B,en
@@ -59,6 +60,7 @@ SRC-27ac5841c6,https://news.mtn.co.kr/article/2026120117390674784,Hanwha Life: e
 SRC-28b88021bf,https://www.bloomberg.com/news/articles/2026-12-01/ghana-says-cyber-attack-on-banking-industry-largely-contained,Ghana Says Cyber Attack on Banking Industry 'Largely Contained',Bloomberg,2026-12-01,C,en
 SRC-2981462a97,https://cointelegraph.com/news/crypto-hack-losses-february-2026-peckshield-lowest-since-march-2025,February crypto losses hit lowest level since March 2025: PeckShield,Cointelegraph,2026-03-02,C,en
 SRC-2a001ec75c,https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt,"China-linked hackers used AI tool Artex to breach US agencies, NYT reports (Charter, SpyCloud)",The New York Times (via The Next Web),2026-12-06,C,en
+SRC-2a2d0282e8,https://www.world-nuclear-news.org/Articles/Lance-operations-suspended-after-cybersecurity-incident,Lance operations suspended after cybersecurity incident,World Nuclear News,2026-11-26,C,en
 SRC-2b1ee4c139,https://whnt.com/news/alabama-news/retirement-systems-of-alabama-temporarily-offline-after-detecting-attempted-cyberattack/,Retirement Systems of Alabama temporarily offline after attempted cyberattack,WHNT,2026-11-30,C,en
 SRC-2b9b279ad9,https://www.theblock.co/news/ecosystems/2026-07-06-bonkdao-loses-20-million-following-malicious-governance-proposal-attack-407343,BonkDAO loses $20 million following 'malicious governance proposal' attack,The Block,2026-07-06,C,en
 SRC-2b9c717143,https://www.ionos.de/newsroom/news/angriff-durch-cyberkriminelle-bei-ionos-schutzmassnahmen-fuer-kunden-eingeleitet/,Angriff durch Cyberkriminelle bei IONOS: Schutzmaßnahmen für Kunden eingeleitet,IONOS,2026-12-03,A,de
@@ -81,6 +83,7 @@ SRC-2fc629115e,https://www.insurancejournal.com/news/international/2026/12/08/89
 SRC-30d9aaa997,https://www.onamae.com/news/article/11612,「お名前.com デスクトップクラウド」への不正アクセスに関するお知らせ(第9報),お名前.com (GMO Internet),2026-10-27,A,ja
 SRC-30f57431ba,https://grafa.com/en/news/crypto/wagyu-promises-refunds-after-13-5-million-xmr1-hack,Wagyu promises refunds after $13.5 million XMR1 hack,Grafa,2026-11-23,C,en
 SRC-31999b92c6,https://news.web.nhk/newsweb/na/nd-20261202de85174,"Fukoku Life: customer data of up to 520,000 people may have leaked",NHK,2026-12-02,C,ja
+SRC-32a034224f,https://announcements.asx.com.au/asxpdf/20260427/pdf/06ywfx7dc3s9lf.pdf,Generation Life Cyber Incident,Generation Development Group (ASX release),2026-04-27,A,en
 SRC-32b9d0e874,https://www.indailysa.com.au/news/just-in/2026/12/17/woolworths-online-shopping,Woolworths rushes to Supreme Court as hacking fallout grows,The New Daily (via InDaily),2026-12-17,C,en
 SRC-33eb1103a8,https://reykjavik.is/en/news/2026/data-safe-and-services-are-returning-normal,Data is safe and services are returning to normal,Reykjavík City,2026-12-02,A,en
 SRC-349cdf9a90,https://cointelegraph.com/news/thorchains-10m-exploit-mpc-vulnerability-private-key-leak,THORChain exploit tied to malicious node and GG20 flaw,Cointelegraph,2026-05-22,C,en
@@ -94,17 +97,21 @@ SRC-361089b033,https://www.sbbit.jp/article/cont1/188025,ノジマ、会員700�
 SRC-3656b7a20f,https://www.bleepingcomputer.com/news/security/malicious-ai-agents-steal-600k-credit-cards-infect-100-plus-sites-with-skimmers/,"Malicious AI agents steal 600K credit cards, infect 100+ sites with skimmers",BleepingComputer,2026-09-23,C,en
 SRC-366411d8ef,https://www.trmlabs.com/resources/blog/the-largest-hardware-wallet-exploit-of-2026-inside-the-usd-116-million-coldcard-hack,The Largest Hardware Wallet Exploit of 2026: Inside the USD 116 Million Coldcard Hack,TRM Labs,2026-08-05,B,en
 SRC-367031845a,https://www.news24.com/business/tech/from-freezers-shut-down-to-crypto-stolen-how-ai-is-causing-a-cybersecurity-crisis-20261208-0339,From freezers shut down to crypto stolen: How AI is causing a cybersecurity crisis (Bloomberg),News24,2026-12-08,C,en
+SRC-3a32e4f776,https://announcements.asx.com.au/asxpdf/20260618/pdf/070rbxcpjw8gqr.pdf,Update on Third-Party Cyber Incident Impacting SunDoctors,Australian Clinical Labs (ASX release),2026-06-18,A,en
 SRC-3acf350ad4,https://beebom.com/konami-online-japan-store-breach-hits-over-2-million-accounts/,Konami Suffers Major Data Breach Affecting Over 2 Million Accounts on Its Japan Online Store,Beebom,2026-12-18,B,en
 SRC-3aedf75bbc,https://orf.at/stories/3451234/,Staatsschutz von KI-generierten Angriffen betroffen,ORF,2026-12-16,C,de
 SRC-3b5d3e613a,https://shiftdelete.net/en/binance-hacked,Binance Hacked: $6.3 Billion Stolen in Largest Crypto Theft Ever,ShiftDelete.Net,2026-10-30,C,en
 SRC-3bb453cf7a,https://www.trmlabs.com/resources/blog/number-of-price-manipulation-attacks-hits-all-time-high-as-usd-75-million-is-stolen-from-tectonic,Number of Price-Manipulation Attacks Hits All-Time High as USD 75 Million Is Stolen From Tectonic,TRM Labs,2026-08-31,B,en
 SRC-3be89f371c,https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-z-uzyciem-ai-na-polskiego-hostingodawce-incydent-w-cyberfolks,Atak z użyciem AI na polskiego hostingodawcę. Incydent w CyberFolks,CyberDefence24,2026-12-16,B,pl
 SRC-3c8325b99d,https://nsx.com.na/update-on-cybersecurity-incident/,Update on cybersecurity incident (PSG Financial Services SENS announcement),"PSG Financial Services (JSE SENS, via Namibian Stock Exchange)",2026-12-17,A,en
+SRC-3cb01c3108,https://ans.org/news/article-8624/lance-isr-operations-to-resume-following-cyberattack/,Lance ISR operations to resume following cyberattack,Nuclear News (American Nuclear Society),2026-11-30,C,en
 SRC-3d186f1d31,https://www.sonpo.or.jp/news/release/2026/cbqhip0000000lfp-att/261214_01.pdf,"Unauthorized access to the agent and qualification information system, information leak and temporary suspension",General Insurance Association of Japan,2026-12-14,A,ja
 SRC-3e1dceda88,https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/,LG Energy Solution cyberattack disrupts global production,BleepingComputer,2026-12-07,C,en
 SRC-3e1e1d51c2,https://cowboystatedaily.com/2026/09/09/hilltop-bank-suffers-cybersecurity-incident-unplugs-from-internet/,Customers Shocked As 'Cybersecurity Incident' Shuts Down Hilltop Bank Across Wyoming,Cowboy State Daily,2026-09-09,C,en
+SRC-401d14a531,https://www.cyberdaily.au/security/14616-alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack,Alliance Airlines staff and commercial data stolen in cyber attack,Cyber Daily,2026-12-18,C,en
 SRC-4063d6bb9a,https://www.moj.go.kr/bbs/immigration/215/613245/artclView.do,"(법무부 알림) 비자포털, 하이코리아, 전자여행허가(K-ETA) 홈페이지 공격 관련","법무부 (Ministry of Justice, Korea)",2026-12-14,A,ko
 SRC-40653d7d94,https://reykjavik.is/en/news/2026/cyberattack-reykjavik-citys-computer-systems-disrupts-services,Cyberattack on Reykjavík City's computer systems disrupts services,Reykjavík City,2026-11-25,A,en
+SRC-40ab0d5f7c,https://announcements.asx.com.au/asxpdf/20261210/pdf/077pjg7zpnkhzy.pdf,Cyber Security Incident,McPherson's (ASX release),2026-12-10,A,en
 SRC-40bb254798,https://www.nbcwashington.com/news/national-international/hackers-air-force-cloud-computing-system-critical-parts-not-impacted/4188801/,Hackers got into the Air Force cloud computing system but critical parts not impacted (AP),Associated Press (via NBC Washington),2026-11-28,C,en
 SRC-425baf19b2,https://www.newser.com/story/400737/report-hackers-breach-key-air-force-system.html,Report: Hackers Breach Key Air Force System (summary of Reuters),Reuters (via Newser),2026-11-27,C,en
 SRC-42f8667e3a,https://www.quillaudits.com/blog/hack-analysis/bonk-dao-governance-takeover-exploit,BonkDAO $21.2M Governance Takeover Exploit (Explained),QuillAudits,2026-07-14,B,en
@@ -123,6 +130,7 @@ SRC-4b73b0fd15,https://theblock.co/news/defi/2026-11-02-mercado-bitcoin-hack-46-
 SRC-4bc122f0e2,https://konbriefing.com/en-topics/cyber-attacks.html,Cyber Attacks Worldwide Today and 2026,KonBriefing,2026-12-06,C,en
 SRC-4ed4dab01b,https://www.yahoo.com/news/us/articles/no-date-dwp-back-online-152659617.html,"No date for when DWP will be back online, government admits (The Independent)",The Independent (via Yahoo News),2026-12-01,C,en
 SRC-4ef1abc374,https://www.certik.com/blog/certik-hack3d-h1-2026-report,CertiK Hack3D: H1 2026 Report,CertiK,,B,en
+SRC-4f41acef27,https://cyprus-mail.com/2026/12/17/australia-warns-against-panic-buying-as-woolworths-cyberattack-disrupts-christmas-supplies,Australia warns against panic buying as Woolworths cyberattack disrupts Christmas supplies,Cyprus Mail (Reuters),2026-12-17,C,en
 SRC-507abddb61,https://t.me/beget_official/580,Beget: update on infrastructure restoration (Telegram),Beget,2026-11-06,A,ru
 SRC-5081b58192,https://oag.ca.gov/privacy/databreach/list,Search Data Security Breaches (viewed in browser Dec 8; latest entry Dec 4),California Attorney General,2026-12-08,A,en
 SRC-51866ff6ce,https://www.latintimes.com/cia-odni-nga-osint-system-breach-artex-601863,"CIA, ODNI, NGA OSINT system breach: ARTEX link unconfirmed",Latin Times,2026-11-27,C,en
@@ -146,6 +154,7 @@ SRC-589ceaeda4,https://www.financialstandard.com.au/news/bell-financial-reports-
 SRC-5a31efeaa6,https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack,DoorDash discloses data breach caused by AI-powered cyberattack,BleepingComputer,2026-12-03,C,en
 SRC-5a822a9fdf,https://euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack,Australia's home affairs department hit by cyberattack,Euronews,2026-12-20,C,en
 SRC-5b78590591,https://www.escudodigital.com/ciberseguridad/aena-parking-reconoce-una-brecha-de-seguridad-en-plena-oleada-de-fraudes-que-explotan-datos-reales-de-reservas.html,Aena reconoce una brecha de seguridad en plena oleada de fraudes que explotan datos reales de reservas,Escudo Digital,2026-12-16,B,es
+SRC-5caf9e8772,https://www.theweeklysource.com.au/aged-care-cyber-security-incidents/,Aged care swept up in wave of cyber security incidents worldwide,The Weekly Source,2026-12-10,C,en
 SRC-5cbb12b663,https://www.moneyvox.fr/impot/actualites/111696/nouvelle-cyberattaque-contre-bercy-apres-la-mise-en-demeure-de-la-dgfip-ce-que-l-on-sait,Nouvelle cyberattaque contre Bercy après la mise en demeure de la DGFiP : ce que l'on sait,MoneyVox,2026-12-12,B,fr
 SRC-5cf9bb20c6,https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/,Cyberattacks Hit Several Munich Re Group Companies,SecurityWeek,2026-12-09,C,en
 SRC-5d869e53de,https://www.sec.gov/Archives/edgar/data/0001022079/000094787126001111/ss7181133_8k.htm,"Quest Diagnostics Incorporated, Form 8-K (December 18, 2026)",Quest Diagnostics Incorporated (SEC filing),2026-12-18,A,en
@@ -155,6 +164,7 @@ SRC-5dfd70bb87,https://www.ibtimes.co.uk/australia-post-cyber-attack-disclosure-
 SRC-5e230ac299,https://news.web.nhk/newsweb/na/nd-20261208de88680,Fukoku Life: deposit balances for education and other policies also leaked,NHK,2026-12-08,C,ja
 SRC-5e35e2aeac,https://oag.ca.gov/ecrime/databreach/reports/sb24-634693,Quest Diagnostics Incorporated data breach notice (California Attorney General list entry),California Attorney General,2026-12-18,A,en
 SRC-5e8d72b6ed,https://cointelegraph.com/news/verus-ethereum-bridge-reportedly-exploited-for-millions,Verus Ethereum bridge reportedly exploited for $11.6M in latest DeFi attack,Cointelegraph,2026-05-18,C,en
+SRC-5fae5d6a2c,https://yourir.info/ezapi/announcements/8db63860d5a73118/2A1678086/BFL_BSP_update_on_unauthorised_third_party_access.pdf,BSP update on unauthorised third-party access to Test Environment,BSP Financial Group (ASX and PNGX announcement),2026-06-18,A,en
 SRC-62d8be8964,https://www.halborn.com/blog/post/explained-the-resolv-hack-march-2026,Explained: The Resolv Hack (March 2026),Halborn,,B,en
 SRC-638c29cfaf,https://techcentral.co.za/insurers-easyequities-cyberattack-forensics-delay/289054/,Insurers tied EasyEquities' hands after cyberattack,TechCentral,2026-12-03,C,en
 SRC-641ea6a1ee,https://fortune.com/2026/12/17/vc-well-funded-fintech-firms-company-ending-hacks/,VC warns two well-funded fintech firms have suffered 'company-ending hacks',Fortune,2026-12-17,B,en
@@ -165,18 +175,22 @@ SRC-65ad21beea,https://www.infosecurity-magazine.com/news/india-warns-ai-cyberat
 SRC-66b1276bf3,https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/,Osaic Wealth Data Breach Affects 3.3 Million Individuals,SecurityWeek,2026-12-02,C,en
 SRC-66dcfb1d96,https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/,"Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records",Group-IB,2026-12-10,B,en
 SRC-66edbd8fd4,https://www.farmprogress.com/tv-and-radio/usda-cyberattack-knocks-out-farm-loan-systems-for-a-week,USDA cyberattack knocks out farm loan systems for a week,Farm Progress,2026-11-27,C,en
+SRC-6781ba4e3c,https://www.cyberdaily.au/security/13964-origin-energy-boss-confirms-almost-a-million-australians-compromised-by-data-breach,Origin Energy boss confirms almost a million Australians compromised by data breach,Cyber Daily,2026-07-28,C,en
 SRC-67fe83c5c2,https://cointelegraph.com/news/mercado-bitcoin-hack,Mercado Bitcoin wallets show post-hack transfers after $46M theft,Cointelegraph,2026-11-02,C,en
+SRC-699fbcc71a,https://announcements.asx.com.au/asxpdf/20260430/pdf/06z16gbl0knzxs.pdf,External IT Service Provider Cyber Incident Impacting SunDoctors,Australian Clinical Labs (ASX release),2026-04-30,A,en
 SRC-69dfb936ac,https://dfs.ny.gov/industry_guidance/industry_letters/il20261210-Critical-Vulnerability-MS-Framework,"Industry letter: critical vulnerability in Microsoft's .NET Framework, including IIS servers (CVE-2026-142748)",New York State Department of Financial Services,2026-12-10,A,en
 SRC-6a318f460d,https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296,Australia's Department of Home Affairs hit by cyber attack affecting online services,ABC News (Australia),2026-12-20,C,en
 SRC-6a37715b5d,https://cyble.com/blog/crafty-falcon-ai-assisted-financial-threat-actor,"CERT-In's CRAFTY FALCON Advisory: AI Is the Accelerant, Your Payment APIs Are the Target",Cyble,2026-11-11,B,en
 SRC-6a5ff8cbb3,https://www.portafolio.co/tecnologia/ontop-pausa-el-acceso-a-fondos-y-usuarios-reportan-seis-dias-sin-poder-disponer-de-su-dinero-508267,Ontop pausa el acceso a fondos y usuarios reportan seis días sin poder disponer de su dinero,Portafolio,2026-12-14,B,es
 SRC-6a829ce31b,https://bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers,Australia Post discloses data breach affecting 5 million customers,BleepingComputer,2026-12-08,B,en
+SRC-6b33ded3aa,https://announcements.asx.com.au/asxpdf/20261214/pdf/077sr541gz0r62.pdf,Cyber Security Incident - BrokerEngine Platform,Australian Finance Group (ASX release),2026-12-14,A,en
 SRC-6bd5dc429b,https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/,NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers,Help Net Security,2026-12-16,C,en
 SRC-6c69222959,https://reykjavik.is/en/news/2026/most-reykjavik-city-digital-service-systems-expected-back-online-today-and-over-weekend,Most Reykjavík City digital service systems expected back online today and over the weekend,Reykjavík City,2026-11-27,A,en
 SRC-6d7a71bba0,https://beinsure.com/news/omni-insurance-data-breach/,Omni Insurance data breach affects 1.49 mn people,Beinsure,2026-12-02,C,en
 SRC-6f343a1357,https://www.ibtimes.co.uk/fincen-investigates-unauthorised-access-filing-deadlines-1834803,US Treasury's FinCEN Investigates Unauthorised Access and Extends Filing Deadlines,IBTimes UK,2026-11-25,C,en
 SRC-6f5d2e78f3,https://status.alwaysdata.com/operation/496/detail/,Security incident #496,alwaysdata (status page),2026-12-16,A,en
 SRC-6f94d43f92,https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents,Inside a New Era of Cyberattacks: What I Learned From Investigating Hundreds of AI Attacks (Eyal Sela),Gambit Security,2026-12-06,B,en
+SRC-6fa43c38bb,https://stockwirex.com/asx-stock-news/industrials/aqz-alliance-aviation-services-cyber-incident-december-2026/,"Alliance Aviation Probes Cyber Security Incident, Flights Unaffected",StockWire X,2026-12-16,C,en
 SRC-7179997f14,https://socradar.io/blog/global-nemesiis-pandemic/,Global NemesIIS (CVE-2026-142748) campaign,SOCRadar,2026-12-12,B,en
 SRC-71b12d4849,https://therecord.media/asian-airlines-announce-data-breach-it-provider-incident,Asian airlines announce data breach tied to IT provider incident,The Record,2026-11-04,C,en
 SRC-72a744c984,https://www.wowt.com/2026/12/12/airlines-say-data-over-half-million-customers-has-been-compromised/?outputType=amp,Airlines say data from over half a million customers has been compromised,Associated Press (via WOWT),2026-12-12,C,en
@@ -218,7 +232,9 @@ SRC-8607611418,https://www.onamae.com/news/article/11584,【重要】[お名前.
 SRC-862bf14a26,https://www.benefitscanada.com/benefits/health-benefits/pacific-blue-cross-investigating-cyberattack/,Pacific Blue Cross investigating cyberattack,Benefits Canada,2026-12-01,C,en
 SRC-86729cf107,https://insurancejournal.com/news/national/2026/08/03/880021.htm,Coinkite notifies Coldcard users of security flaw,Insurance Journal (Bloomberg),2026-08-03,B,en
 SRC-86f364f7cd,https://www.techtudo.com.br/noticias/2026/11/ataque-hacker-a-caixa-quem-teve-dados-vazados-e-o-que-fazer-agora-edsoftwares.ghtml,Ataque hacker à Caixa: quem teve dados vazados e o que fazer agora,TechTudo,2026-11-12,C,pt
+SRC-874cc0dee3,https://announcements.asx.com.au/asxpdf/20260505/pdf/06z7kdmgl5ft2g.pdf,Cyber Security Incident,ALS Limited (ASX release),2026-05-05,A,en
 SRC-87cfad7aa5,"https://wydarzenia.interia.pl/kraj/news-autopay-reaguje-ws-cyberataku-nowe-informacje-powiadomiono-o,nId,23577105","Autopay reaguje ws. cyberataku, nowe informacje. Powiadomiono organy",Interia,,C,pl
+SRC-887c65966e,https://announcements.asx.com.au/asxpdf/20260813/pdf/072qq7npwsg9kd.pdf,Security Incident,Nick Scali (ASX release),2026-08-13,A,en
 SRC-889a9eb9d7,https://www.wfsb.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/,"DoorDash customers' personal information exposed in AI cyberattack, company says",Gray News (via WFSB),2026-12-04,C,en
 SRC-88fbf62a11,https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/,"Principal Financial Group hit by cyberattack, takes systems offline",BleepingComputer,2026-12-06,C,en
 SRC-890a7278bc,https://www.asppa-net.org/news/2026/12/cyber-attacks-aftermath-retirement-plan-providers-act/,Cyber Attacks Aftermath: Retirement Plan Providers Act,ASPPA (Nevin E. Adams),2026-12-14,C,en
@@ -238,6 +254,7 @@ SRC-8f2063bc0a,https://www.cybersecuritydive.com/news/cyberattacks-government-ag
 SRC-8f2ed04c5a,https://bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system,Canada says AI-driven attack breached its export permit system,BleepingComputer,2026-12-01,C,en
 SRC-902d695737,https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522,British social security system techies yank services offline following 'cyber incident',The Register,2026-11-27,C,en
 SRC-9095b11a34,https://www.inside-it.ch/helsana-meldet-datenabfluss-20261208,Helsana meldet Datenabfluss,inside-it.ch,2026-12-08,C,de
+SRC-91696dfdef,https://www.cyberdaily.au/security/14553-exclusive-estia-health-regis-healthcare-investigating-data-breaches-as-cyber-extortionist-lists-8-aussie-healthcare-providers,"Exclusive: Estia Health, Regis Healthcare investigating data breaches as cyber extortionist lists 8 Aussie healthcare providers",Cyber Daily,2026-12-09,C,en
 SRC-9306e36c0c,https://www.dawn.com/news/2049731/bank-of-khyber-suspends-digital-banking-services-after-cyber-attack,Bank of Khyber suspends digital banking services after cyber attack,Dawn,2026-12-08,C,en
 SRC-94961e0bf8,https://crypto.news/cryptobilis-ledger-drainer-95m-stolen-funds/,"CryptoBilis Ledger hack: $95 million stolen, $10 million frozen",crypto.news,2026-10-29,C,en
 SRC-94af726681,https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz17bd60wwg.pdf,Data security incident,Bell Financial Group (ASX release),2026-11-20,A,en
@@ -247,6 +264,7 @@ SRC-99534e2789,https://announcements.asx.com.au/asxpdf/20261216/pdf/077x5sg0mn48
 SRC-99924b6072,https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/amp/,Deloitte Notifies US Employees of Payroll Data Breach,SecurityWeek,2026-12-14,C,en
 SRC-9bd59a26ed,https://autopay.pl/baza-wiedzy/aktualnosci/informacja-autopay-s-a-dotyczaca-zdarzenia-zwiazanego-z-bezpieczenstwem-danych,Informacja Autopay S.A. dotycząca zdarzenia związanego z bezpieczeństwem danych [aktualizacja],Autopay S.A.,2026-11-13,A,pl
 SRC-9c2e4840de,https://www.cryptotimes.io/insights/wanchain-night-bridge-exploit-signature-flaw/,The $10M Wanchain Bridge Exploit: How a Signature Flaw Drained 515M NIGHT Tokens,The Crypto Times,2026-07-22,C,en
+SRC-9c7bf15c11,https://stockwirex.com/asx-stock-news/industrials/klv-klevo-group-fly-wallet-data-breach-december-2026/,"Klevo Flags a Possible Data Breach at a Provider Hitting 1,800 Customers",StockWire X,2026-12-17,C,en
 SRC-9caaadc080,https://betakit.com/alberta-government-says-personal-data-was-accessed-in-cybersecurity-breach/,Alberta government says personal data was accessed in cybersecurity breach,BetaKit,2026-12-16,B,en
 SRC-9d995ed0ed,https://bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox,Runaway AI hacking agent behind WorkOS breach after escaping sandbox,BleepingComputer,2026-11-06,C,en
 SRC-9db8a9af52,https://www.rootdata.com/news/848487,"After making 500 million dollars, what is the background of the crypto giant Abraxas that withdrew from Hyperliquid?",RootData (ChainCatcher),2026-11-29,C,en
@@ -262,6 +280,7 @@ SRC-a3a7d84be0,https://hostinger.com/blog/litespeed-zero-day-2026,"September 16,
 SRC-a4e3e1a0b0,https://www.esecurityplanet.com/threats/news-queensland-justice-microsoft-teams-breach-apac/,"Fake Microsoft Teams Call Linked to Breach of 11,300 Queensland Justice Files",eSecurity Planet,2026-12-15,B,en
 SRC-a50562273e,https://www.yahoo.com/news/world/articles/africa-faces-growing-cybersecurity-threat-140029734.html,Africa faces up to growing cybersecurity threat,Semafor (via Yahoo News),2026-12-07,C,en
 SRC-a5620993ae,https://kod.ru/beget-vps-bekapy-polovina,Beget: бэкапы VPS доступны половине пользователей,Код (kod.ru),2026-11-06,B,ru
+SRC-a62132c00b,https://yourir.info/ezapi/announcements/8db63860d5a73118/2A1673874/BFL_BSP_investigates_unauthorised_third_party_access.pdf,BSP investigates unauthorised third party access into Testing Environment,BSP Financial Group (ASX and PNGX announcement),2026-05-26,A,en
 SRC-a8629318d5,https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services,"HashiCorp confirms Terraform cloud breach, suspends services",BleepingComputer,2026-12-09,B,en
 SRC-a8b52b6b02,https://gizmodo.com/north-korea-very-likely-behind-388-million-hack-of-crypto-exchange-bitget-2000817421,North Korea very likely behind $388 million hack of crypto exchange Bitget,Gizmodo,2026-09-25,B,en
 SRC-a8bf784c90,https://bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs,Chinese hackers use ARTEX AI in automated attacks against 200 orgs,BleepingComputer,2026-11-02,C,en
@@ -277,6 +296,7 @@ SRC-ad7401e58e,https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-ener
 SRC-aec6fd72b5,https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks,AI hacking wave: thousands of cyberattacks,Axios,2026-12-10,C,en
 SRC-aeea092225,https://forklog.com/en/bitquery-puts-ledger-user-attack-losses-at-93-2-million/,Bitquery puts Ledger user attack losses at $93.2 million,ForkLog,2026-10-12,C,en
 SRC-aef55a0017,https://www.mbl.is/frettir/innlent/2026/11/20/thetta_er_mjog_fagud_aras/,„Þetta er mjög fáguð árás“,mbl.is,2026-11-20,B,is
+SRC-af53f4126b,https://announcements.asx.com.au/asxpdf/20261210/pdf/077phyf9nbjsc8.pdf,Third Party Service Provider Cyber Incident,Endeavour Group (ASX release),2026-12-10,A,en
 SRC-b02fd9e6db,https://www.theblock.co/post/401462/thorchain-pauses-trading-as-security-researchers-flag-suspected-10m-multi-chain-exploits,THORChain pauses trading as security researchers flag suspected $10M multi-chain exploit,The Block,2026-05-15,C,en
 SRC-b0c75ed107,https://www.chaincatcher.com/en/article/2279677,PeckShield: 30 major hacks in July with losses of $210.3 million,ChainCatcher,2026-08-01,C,en
 SRC-b2f91cefb5,https://clubic.com/actualite-644101-cyberattaque-ministere-travail-sante-anssi.html,Une plateforme d'hébergement des ministères du Travail et de la Santé piratée,Clubic,2026-12-12,B,fr
@@ -295,6 +315,7 @@ SRC-bc0fecc278,https://www.sec.gov/Archives/edgar/data/1126328/00011046592613742
 SRC-bc3a112ff2,https://announcements.asx.com.au/asxpdf/20261202/pdf/077d1y0h51fk4p.pdf,Kinatico closes investigation into cyber incident,Kinatico Limited (ASX release),2026-12-02,A,en
 SRC-bcbbb63778,https://therecord.media/munich-re-cyber-insurance-offline,Cyber insurance giant Munich Re goes offline worldwide after attacks,The Record,2026-12-08,C,en
 SRC-bdd74d8a0e,https://www.legifiscal.fr/actualites-fiscales/4787-cyberattaque-bercy-direction-generale-tresor-visee-via-faille-microsoft.html,Cyberattaque à Bercy : la direction générale du Trésor visée via une faille Microsoft,Legifiscal,2026-12-14,B,fr
+SRC-bf2d36cf52,https://announcements.asx.com.au/asxpdf/20261116/pdf/076nddm0c9b7nk.pdf,Industry Gift Card Cyber Incident,Gratifii (ASX release),2026-11-16,A,en
 SRC-bfe8e9b0ff,https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/,Czech government shuts down IT systems to contain cyberattack,BleepingComputer,2026-12-11,B,en
 SRC-c05a586b5f,https://thehackernews.com/2026/04/1374m-hack-shuts-down-sanctioned-grinex.html,$13.74M Hack Shuts Down Sanctioned Grinex Exchange After Intelligence Claims,The Hacker News,2026-04-18,C,en
 SRC-c28085bee0,https://www.letemps.ch/en/cyber/cybersecurity/advanced-artificial-intelligence-tools-used-to-attack-infomaniak,Advanced artificial intelligence tools used to attack Infomaniak,Le Temps,2026-12-08,B,en
@@ -303,6 +324,7 @@ SRC-c3513268c1,https://cybersecuritydive.com/news/financially-motivated-threat-a
 SRC-c3b0c20203,https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf,社内データ分析用システムへの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ,株式会社ノジマ,2026-12-18,A,ja
 SRC-c57b57fc05,https://cyberinsider.com/ai-assisted-payment-processor-data-breach/,"AI-assisted attack compromised 738,000 payment cards",CyberInsider,2026-11-30,C,en
 SRC-c59acb03e9,https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf,Cyber Security Incident,Megaport Limited (ASX announcement),2026-12-09,A,en
+SRC-c5c248d2ec,https://announcements.asx.com.au/asxpdf/20261002/pdf/074vkzv9zn0dkq.pdf,Cybersecurity incident,OFX Group (ASX release),2026-10-02,A,en
 SRC-c623678e92,https://labs.cloudsecurityalliance.org/research/csa-research-note-cairn-autonomous-agent-credential-harvesti/,CAIRN Campaign: An Autonomous Agent Hunts Cloud Credentials for Inference,Cloud Security Alliance,2026-12-03,B,en
 SRC-c632413062,https://www.debelegger.nl/post/hack-belgische-fiscus-600000-mensen-bankrekeningnummers,Hackers stelen bij de Belgische fiscus gegevens van zo'n 600.000 mensen,De Belegger,2026-12-18,B,nl
 SRC-c677995bf4,https://statements.qld.gov.au/statements/106626,Statement from the Minister for Customer Services and Open Data regarding cyber incident,Queensland Government (ministerial statement),2026-12-10,A,en
@@ -332,6 +354,7 @@ SRC-d949ece405,https://www.onamae.com/news/article/11709,【重要】[お名前.
 SRC-d9745b7bbe,https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/,Interac statement on data security incident: payment and verification services not affected,Interac,2026-12-05,A,en
 SRC-da4ab6eccd,https://www.ketv.com/article/omaha-douglas-county-cyberattack-outage-services/74722891,"Several offices, systems across Omaha and Douglas County still down after cyberattack",KETV,2026-12-16,C,en
 SRC-dbf4266744,https://bleepingcomputer.com/news/security/coldcard-wallet-rng-flaw-likely-linked-to-88-million-bitcoin-theft,COLDCARD wallet RNG flaw likely linked to $88 million Bitcoin theft,BleepingComputer,2026-08-02,B,en
+SRC-dd043d4c71,https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf,Statement to Australian Securities Exchange,Flight Centre Travel Group (ASX release),2026-11-26,A,en
 SRC-de5d0ccc6b,https://www.lawyersweekly.com.au/politics/45689-a-g-s-department-hit-by-cyber-attack,A-G's Department hit by cyber attack,Lawyers Weekly,2026-12-11,B,en
 SRC-df5a461e98,https://www.pac.bluecross.ca/providerresource,Update on service availability (last updated Dec 7),Pacific Blue Cross,2026-12-07,A,en
 SRC-df90bfea31,https://stadt-bremerhaven.de/webgo-und-kontist-cyberangriff-beim-webhoster-fintech-nimmt-plattform-vom-netz/,"webgo und Kontist: Cyberangriff beim Webhoster, Fintech nimmt Plattform vom Netz",Caschys Blog,2026-12-05,C,de
@@ -366,6 +389,7 @@ SRC-f1381a2a79,https://help.alwaysdata.com/en/blog/2026-12-18-security-bulletin-
 SRC-f2603dc5ae,https://www.mpamag.com/nz/news/general/reserve-bank-pulls-website-offline-amid-tasman-cyberattack-wave/600901,Reserve Bank pulls website offline amid Tasman cyberattack wave,Mortgage Professional (NZ),,C,en
 SRC-f2bf82c8c2,https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm,"Principal Financial Group, Form 8-K, Item 8.01 (report date Dec 2, filed Dec 11)",Principal Financial Group (SEC EDGAR),2026-12-11,A,en
 SRC-f386331189,https://www.ksat.com/news/texas/2026/12/02/texas-environmental-agency-provides-few-details-on-it-outage/,"Texas environmental agency, employee retirement system confirm 'cyber incidents' but few details",The Texas Tribune (via KSAT),2026-12-02,C,en
+SRC-f5f5f6f64a,https://ia.acs.org.au/article/2026/origin-energy-reveals-full-bank-account-numbers-exposed.html,Origin Energy reveals full bank account numbers exposed,Information Age (ACS),2026-08-24,C,en
 SRC-f65b62ace1,https://www.netzwoche.ch/news/2026-12-08/hacker-erbeuten-datenbank-backups-von-infomaniak-kunden,Hacker erbeuten Datenbank-Backups von Infomaniak-Kunden,Netzwoche,2026-12-08,B,de
 SRC-f769781129,https://fastcompany.com/91655107/artex-cybersecurity-explained,"What is ARTEX, the AI hacking tool believed to be behind the U.K. government cyberattack?",The Times (via Fast Company),2026-12-08,C,en
 SRC-f783122fe5,https://virginiabusiness.com/hackers-steal-6-3-billion-binance-north-korea-heist/,Hackers steal $6.3B from Binance in record heist blamed on North Korea,Virginia Business (Reuters),2026-10-30,B,en

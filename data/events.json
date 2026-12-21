@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T17:25:17Z",
+  "generated": "2026-12-21T17:40:05Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 152,
+   "events": 168,
    "campaigns": 13,
-   "entities": 156,
+   "entities": 171,
    "tools": 3,
    "vulnerabilities": 6,
    "observed": 3,
-   "sources": 379
+   "sources": 403
   }
  },
  "events": [
@@ -1193,6 +1193,338 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260418-kelpdao"
   },
   {
+   "id": "EV-20260427-generation-life",
+   "title": "Generation Life reports unauthorized access to part of its network through a supplier",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-generation-development-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Generation Development Group",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-04-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Generation Development Group told the ASX on April 27, 2026 that its subsidiary Generation Life was responding to a contained cyber incident: unauthorized access to a limited part of its network through a third-party service provider. It reported no evidence of impact on core systems or unauthorized transactions and notified APRA, the OAIC, the ACSC and NOCS.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Generation Development Group",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Generation Development Group said in an ASX announcement on April 27, 2026 that its subsidiary Generation Life was responding to a contained cyber incident involving unauthorized access to a limited part of its network through a third-party service provider, that there was no evidence of impact on core systems or of unauthorized transactions, that the data affected was under investigation, and that it had notified APRA, the OAIC, the ACSC and the National Office of Cyber Security.",
+     "sources": [
+      "SRC-32a034224f"
+     ],
+     "date": "2026-04-27"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260427-generation-life"
+  },
+  {
+   "id": "EV-20260430-sundoctors",
+   "title": "SunDoctors notifies about 280,000 people after a breach at an external IT provider",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-australian-clinical-labs",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Australian Clinical Labs",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-04-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "people_affected": {
+     "value": 280000,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "services": [
+     "SunDoctors practices (impacted for a short period)"
+    ],
+    "data_types": [
+     "contact information",
+     "health information linked to skin cancer checks and related testing"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Australian Clinical Labs told the ASX on April 30, 2026 that a cyber incident at an external IT provider gave an unauthorized party access to part of the systems of its subsidiary SunDoctors. On June 18 it said a small portion of data was taken, mostly contact and some health information, and that about 280,000 people were being contacted.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Australian Clinical Labs",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Australian Clinical Labs said in an ASX announcement on April 30, 2026 that an external IT service provider used by its subsidiary SunDoctors had a cyber incident that affected several organizations, that an unauthorized party gained access to a limited part of SunDoctors' systems, that practices were impacted for a short period before systems were restored, that its core laboratory systems were not affected, and that the ACSC, the OAIC and the National Office of Cyber Security had been notified.",
+     "sources": [
+      "SRC-699fbcc71a"
+     ],
+     "date": "2026-04-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "Australian Clinical Labs",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Australian Clinical Labs said in an ASX announcement on June 18, 2026 that data was accessed and a small portion taken, that most of it was basic contact information and some health information tied to skin cancer checks and related testing, that SunDoctors was contacting about 280,000 people because it could not confirm which individuals were in the portion taken, and that there was no evidence of the information being published online.",
+     "sources": [
+      "SRC-3a32e4f776"
+     ],
+     "date": "2026-06-18"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260430-sundoctors"
+  },
+  {
+   "id": "EV-20260505-als-limited",
+   "title": "ALS reports unauthorized access to IT systems that disrupted parts of its operations",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-als-limited",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "ALS Limited",
+     "kind": "company",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-05-05",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "parts of ALS Group operations (not specified)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "ALS told the ASX on May 5, 2026 that it had identified malicious cyber activity involving unauthorized third-party access to some IT systems, which temporarily disrupted parts of its operations. It said the vast majority of operations had been restored, the effect on data was under investigation and the Australian Cyber Security Centre had been notified.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "ALS Limited",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "ALS said in an ASX release on May 5, 2026 that it had recently identified malicious cyber activity involving unauthorized third-party access to some of its IT systems, that the incident caused temporary disruption to parts of the group's operations, that the vast majority of operations had been restored while remediation continued in specific areas, that the effect on data was still being investigated, and that it had notified the Australian Cyber Security Centre.",
+     "sources": [
+      "SRC-874cc0dee3"
+     ],
+     "date": "2026-05-05"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "other"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260505-als-limited"
+  },
+  {
    "id": "EV-20260515-thorchain",
    "title": "THORChain halts trading after about $10.7 million is taken from one of its vaults",
    "status": "published",
@@ -1458,6 +1790,124 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260518-verus-ethereum-bridge"
+  },
+  {
+   "id": "EV-20260526-bsp-financial-group",
+   "title": "BSP Financial Group suspends internet banking after access to a test environment",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-bsp-financial-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "BSP Financial Group",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "PG"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-05-26",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "internet banking across the group except Fiji",
+     "agency banking in Papua New Guinea"
+    ],
+    "data_types": [
+     "test environment dataset (types not stated)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "BSP Financial Group told the ASX and PNGX on May 26, 2026 that it had identified unauthorized third-party access to a back-office test environment and disabled externally facing internet services as a precaution, disrupting internet banking outside Fiji before restoring service. On June 18 it said part of the test dataset was taken and production systems were not accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "BSP Financial Group",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "BSP Financial Group said in a market announcement on May 26, 2026 that it had identified unauthorized third-party access to a back-office test environment that is not customer facing, that it disabled externally facing internet services as a precaution, that internet banking was disrupted across the group except in Fiji and agency banking was affected in Papua New Guinea while mobile banking, ATMs, EFTPOS and branches were not, and that full services had since been restored.",
+     "sources": [
+      "SRC-a62132c00b"
+     ],
+     "date": "2026-05-26"
+    },
+    {
+     "id": "C2",
+     "speaker": "BSP Financial Group",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "BSP Financial Group said in a market announcement on June 18, 2026 that its investigation found no evidence of unauthorized access to production systems or customer accounts, that customer funds were secure, and that a portion of the test environment dataset was taken by the third party.",
+     "sources": [
+      "SRC-5fae5d6a2c"
+     ],
+     "date": "2026-06-18"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260526-bsp-financial-group"
   },
   {
    "id": "EV-20260527-superfortune",
@@ -2492,6 +2942,156 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260720-wanchain"
   },
   {
+   "id": "EV-20260722-origin-energy",
+   "title": "Origin Energy says data of about 900,000 current and former customers was accessed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-origin-energy",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Origin Energy Limited",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-07-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "people_affected": {
+     "value": 900000,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "names",
+     "addresses",
+     "phone numbers",
+     "dates of birth",
+     "account details",
+     "bank account numbers (about 60 customers)",
+     "ID document numbers (about 100 customers)",
+     "government concession numbers (about 15,000 customers)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Origin Energy told the ASX on July 22, 2026 that it was investigating a potential security incident. On July 28 chief executive Frank Calabria said the information of about 900,000 current and former customers was accessed. Information Age reports an August 21 update listing full bank account numbers for about 60 customers and ID document numbers for about 100.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Origin Energy",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Origin Energy told the ASX on July 22, 2026 that it was investigating a potential security incident that may involve unauthorized access to some customers' data, and that it did not believe credit card or bank details were included, as reported by Cyber Daily.",
+     "sources": [
+      "SRC-6781ba4e3c"
+     ],
+     "date": "2026-07-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Frank Calabria, Origin Energy chief executive",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Origin chief executive Frank Calabria said on July 28, 2026 that the initial review was complete and that the information of approximately 900,000 current and former customers was accessed, and Origin said it was working with the ACSC, the National Office of Cyber Security and the Australian Federal Police and had notified the OAIC, as reported by Cyber Daily.",
+     "sources": [
+      "SRC-6781ba4e3c"
+     ],
+     "date": "2026-07-28"
+    },
+    {
+     "id": "C3",
+     "speaker": "Origin Energy",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Origin said on August 21, 2026 that full bank account numbers of about 60 customers, ID document numbers of about 100 and government concession numbers of roughly 15,000 were accessed, that for most people the data was name, address, date of birth, phone number and account information, and that it had contacted about 900,000 current and former customers, as reported by Information Age.",
+     "sources": [
+      "SRC-f5f5f6f64a"
+     ],
+     "date": "2026-08-21"
+    },
+    {
+     "id": "C4",
+     "speaker": "Information Age",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Information Age reports that the Australian Financial Review linked the breach to a former Manila-based employee of a contractor that helps run Origin's call centres, an allegation it describes as unproven, and that a person claiming responsibility said the data would not be leaked.",
+     "sources": [
+      "SRC-f5f5f6f64a"
+     ],
+     "date": "2026-08-24"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260722-origin-energy"
+  },
+  {
    "id": "EV-20260724-triple-a",
    "title": "Singapore payments firm Triple-A loses about $11.8 million from its treasury wallets",
    "status": "published",
@@ -2758,6 +3358,111 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260730-coinkite-coldcard"
+  },
+  {
+   "id": "EV-20260813-nick-scali",
+   "title": "Nick Scali takes systems offline while it investigates a security incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_suspected",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-nick-scali",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Nick Scali Limited",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-08-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "certain company systems (taken offline)",
+     "customer response times"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Nick Scali told the ASX on August 13, 2026 that it was investigating a security incident and had taken certain systems offline, causing delays for customers while orders and deliveries continued. It said it had no evidence of unauthorized access to customer data and had notified the Australian Cyber Security Centre and the Australian Federal Police.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Nick Scali",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Nick Scali said in an ASX announcement on August 13, 2026 that it was investigating a security incident, that it had elected to take certain systems offline and was bringing them back online, that sales orders and deliveries were continuing with slower response times, that it had no evidence of unauthorized access to customer data, and that it had notified the Australian Cyber Security Centre and the Australian Federal Police.",
+     "sources": [
+      "SRC-887c65966e"
+     ],
+     "date": "2026-08-13"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260813-nick-scali"
   },
   {
    "id": "EV-20260830-tectonic",
@@ -3742,6 +4447,109 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261001-shinhan-bank"
+  },
+  {
+   "id": "EV-20261002-ofx-group",
+   "title": "OFX Group reports unauthorized access to data including some client data",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-ofx-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "OFX Group",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-10-02",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "client data (not itemized)",
+     "job applicant data (possible)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "OFX Group told the ASX on October 2, 2026 that it was investigating unauthorized access to data, including data on some clients and possibly on job applicants. It said it had found no access to client accounts or funds, that services were operating normally, and that it had notified the ACSC, the OAIC and other regulators.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "OFX Group",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "OFX Group said in an ASX announcement on October 2, 2026 that it was investigating a cybersecurity incident involving unauthorized access to data, including data relating to some clients and possibly job applicants, that copies of identity documents did not appear to have been accessed, that it had not identified unauthorized access to client accounts or funds, that its services remained fully available, and that it had notified the Australian Cyber Security Centre, the OAIC and other global regulators.",
+     "sources": [
+      "SRC-c5c248d2ec"
+     ],
+     "date": "2026-10-02"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261002-ofx-group"
   },
   {
    "id": "EV-20261008-omni-insurance",
@@ -7493,6 +8301,111 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261115-agco"
   },
   {
+   "id": "EV-20261116-gratifii",
+   "title": "Gratifii pulls gift cards from its rewards platform after an industry-wide incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-gratifii",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Gratifii Limited",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "gift cards on the Gratifii Rewards Platform (temporarily removed)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Gratifii told the ASX on November 16, 2026 that a cyber incident affecting many companies that deal in gift cards had affected its Gratifii Connect platform. It said no customer or client data was accessed, that gift cards were temporarily removed and later reinstated, and that its exposure is limited by a A$26,000 stop-loss.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Gratifii",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Gratifii said in an ASX announcement on November 16, 2026 that an industry cyber incident affecting many companies dealing with gift cards had affected Gratifii Connect, that no customer or client data was accessed or compromised, that gift cards were temporarily removed from the Gratifii Rewards Platform and have been reinstated, that its supplier arrangement has a stop-loss of A$26,000, and that it had notified its cyber and crime insurer.",
+     "sources": [
+      "SRC-bf2d36cf52"
+     ],
+     "date": "2026-11-16"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261116-gratifii"
+  },
+  {
    "id": "EV-20261116-lighter",
    "title": "About $10.4 million in USDC taken from Lighter after a trader API key leak",
    "status": "published",
@@ -8483,6 +9396,131 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261120-bell-financial-group"
+  },
+  {
+   "id": "EV-20261120-peninsula-energy",
+   "title": "Peninsula Energy shuts its Lance uranium operation after a control-system incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-peninsula-energy",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Peninsula Energy",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "plant and wellfield operations at the Lance uranium project, Wyoming"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Peninsula Energy told the ASX on November 25, 2026 that a cybersecurity incident identified on November 20 affected plant and wellfield operating and control systems at its Lance uranium project in Wyoming, and that it shut operations and isolated the systems. Nuclear News reports the company said on November 30 that extraction would resume within days.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Peninsula Energy",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Peninsula Energy said in an ASX announcement on November 25, 2026 that its subsidiary Strata Energy identified a cybersecurity incident on the morning of November 20 affecting the plant and wellfield operating and control systems at the Lance project, that it temporarily shut operations and isolated the affected systems, that corporate and administrative systems in the United States and Australia were not affected, and that US authorities were notified, as reported by World Nuclear News.",
+     "sources": [
+      "SRC-2a2d0282e8"
+     ],
+     "date": "2026-11-25"
+    },
+    {
+     "id": "C2",
+     "speaker": "Peninsula Energy",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Peninsula Energy said on November 30, 2026 that wellfield extraction at Lance was expected to resume in the next three to five days and the plant to reach full capacity in four to six weeks, after operating systems were restored from backups, as reported by Nuclear News.",
+     "sources": [
+      "SRC-3cb01c3108"
+     ],
+     "date": "2026-11-30"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261120-peninsula-energy"
   },
   {
    "id": "EV-20261120-wagyu",
@@ -9870,6 +10908,110 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261125-reykjavik-city"
+  },
+  {
+   "id": "EV-20261126-flight-centre",
+   "title": "Flight Centre says customer records in a supplier's booking system may have been accessed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-flight-centre-travel-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Flight Centre Travel Group",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-26",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "customer names",
+     "basic travel information",
+     "passport details, contact details, birth dates and health or mobility information (a very small percentage of records)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Flight Centre Travel Group told the ASX on November 26, 2026 that it was investigating unusual activity in a third-party accommodation booking system used by its Flight Centre, Travel Associates and Cruiseabout brands. It said a significant number of customer records may have been accessed, mostly names, and that flight and corporate bookings were not affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Flight Centre Travel Group",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Flight Centre Travel Group said in a statement to the ASX on November 26, 2026 that it was investigating unusual activity in a third-party accommodation booking system used by Flight Centre, Travel Associates, Cruiseabout and some independent agents, that it believed a significant number of customer records may have been accessed, that most held only names and some travel information while a very small percentage may include limited passport details, contact details or birth dates, and that flight and corporate bookings were not affected.",
+     "sources": [
+      "SRC-dd043d4c71"
+     ],
+     "date": "2026-11-26"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261126-flight-centre"
   },
   {
    "id": "EV-20261126-uk-department-for-work-and-pensions",
@@ -12172,6 +13314,142 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261201-prudential-financial"
   },
   {
+   "id": "EV-20261201-regis-healthcare",
+   "title": "Regis Healthcare reports an incident affecting employee, resident and visitor data",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-regis-healthcare",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Regis Healthcare",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-01",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-04",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "employee data",
+     "resident data",
+     "visitor data"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Regis Healthcare, an Australian aged-care operator, told the ASX on December 4, 2026 that an incident on December 1 affected some limited employee, resident and visitor data, Cyber Daily reports. Regis said clinical information, identity documents, government identifiers and financial information were not affected and that resident care continued.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Regis Healthcare",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Regis Healthcare said in an ASX filing on December 4, 2026 that an incident occurred on December 1 and that some limited employee, resident and visitor data was impacted, with no impact found on clinical information, identity documents, government identifiers or bank and financial information, as reported by Cyber Daily and The Weekly Source.",
+     "sources": [
+      "SRC-91696dfdef",
+      "SRC-5caf9e8772"
+     ],
+     "date": "2026-12-04"
+    },
+    {
+     "id": "C2",
+     "speaker": "Cyber Daily",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Cyber Daily reports that an extortion group calling itself 2027 Dataleaks lists Regis among 18 victims, most of them Australian healthcare providers.",
+     "sources": [
+      "SRC-91696dfdef"
+     ],
+     "date": "2026-12-09"
+    },
+    {
+     "id": "C3",
+     "speaker": "The Weekly Source",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Weekly Source reports that Regis said care delivery was not affected, and that Estia Health and SwanCare disclosed separate incidents in the same week with no evidence the three are connected.",
+     "sources": [
+      "SRC-5caf9e8772"
+     ],
+     "date": "2026-12-10"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261201-regis-healthcare"
+  },
+  {
    "id": "EV-20261202-employees-retirement-system-of-texas",
    "title": "Employees Retirement System of Texas suspends its member portal after a cyber incident",
    "status": "published",
@@ -13708,7 +14986,8 @@
     "consequence": {
      "score": 3,
      "claims": [
-      "#C8"
+      "#C8",
+      "#C9"
      ]
     }
    },
@@ -13803,11 +15082,22 @@
       "SRC-543ede1e2f"
      ],
      "date": "2026-12-18"
+    },
+    {
+     "id": "C9",
+     "speaker": "Endeavour Group",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Endeavour Group, which owns the BWS and Dan Murphy's liquor chains, said in an ASX announcement on December 10, 2026 that some of its systems were impacted as a result of the Woolworths Group cyber security incident, that trading continued in store and online and in its hotels, and that there had been no material financial impact so far.",
+     "sources": [
+      "SRC-af53f4126b"
+     ],
+     "date": "2026-12-10"
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-18",
-   "last_verified": "2026-12-18",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
    "sector_groups": [
     "retail_consumer"
    ],
@@ -15204,6 +16494,117 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261209-luxembourg-igss"
   },
   {
+   "id": "EV-20261209-mcphersons",
+   "title": "McPherson's cannot fulfil orders after unauthorized access to its IT systems",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-mcphersons",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "McPherson's Limited",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "order fulfilment"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "McPherson's, an Australian supplier of health and beauty products, told the ASX on December 10, 2026 that unauthorized access to its IT systems was detected on December 9 and has prevented it from fulfilling orders placed since then. It said the incident was contained and that systems were being restored.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "McPherson's",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "McPherson's said in an ASX announcement on December 10, 2026 that it had been subject to a cyber security incident involving unauthorized access to its IT systems, detected on December 9, that the incident prevented it from fulfilling orders placed from that date, that the incident was contained and restoration was under way, and that the financial impact, if any, was not yet determined.",
+     "sources": [
+      "SRC-40ab0d5f7c"
+     ],
+     "date": "2026-12-10"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261209-mcphersons"
+  },
+  {
    "id": "EV-20261209-queensland-department-of-justice",
    "title": "Queensland Department of Justice documents accessed after a fake IT support call",
    "status": "published",
@@ -16448,6 +17849,230 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261211-spain-ont"
+  },
+  {
+   "id": "EV-20261211-universal-store",
+   "title": "Universal Store says a database of customer and staff information was accessed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-universal-store-holdings",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Universal Store Holdings",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "customer personal information",
+     "team member personal information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Universal Store Holdings, an Australian fashion retailer, told the ASX on December 16, 2026 that on December 11 it became aware an unauthorized external party had gained access to a database containing customer and team member personal information. It said stores and online channels were trading as normal and that the OAIC and the ACSC had been notified.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Universal Store Holdings",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Universal Store Holdings said in an ASX announcement on December 16, 2026 that on December 11 it became aware that an unauthorized external party had gained access to a database containing customer and team member personal information, that it was still determining the nature and extent of the information involved, that stores and online channels were trading as normal, and that it had notified the OAIC and the Australian Cyber Security Centre.",
+     "sources": [
+      "SRC-15526ec5cd"
+     ],
+     "date": "2026-12-16"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261211-universal-store"
+  },
+  {
+   "id": "EV-20261212-australian-finance-group",
+   "title": "Australian Finance Group takes its BrokerEngine platform offline after suspicious activity",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage"
+   ],
+   "outage_cause": "cyber_suspected",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-australian-finance-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Australian Finance Group",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-12",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "BrokerEngine loan application platform for mortgage brokers"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Australian Finance Group told the ASX on December 14, 2026 that it had identified suspicious activity on BrokerEngine, the platform mortgage brokers use to manage loan applications, became aware of it on December 12 and took the system offline, where it expected it to stay for the rest of the week. It reported no evidence that personal data was accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Australian Finance Group",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Australian Finance Group said in an ASX release on December 14, 2026 that it had identified suspicious activity affecting BrokerEngine, the platform subscribed mortgage brokers use to manage loan applications, that it became aware of the activity on December 12 and took the affected system offline, that it expected the platform to remain offline for the rest of the week, that it had found no evidence so far that personal data was accessed or removed, and that it had notified the Australian Cyber Security Centre.",
+     "sources": [
+      "SRC-6b33ded3aa"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261212-australian-finance-group"
   },
   {
    "id": "EV-20261212-government-of-alberta",
@@ -17872,6 +19497,117 @@
     "energy_utilities_transport"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261214-aena"
+  },
+  {
+   "id": "EV-20261214-alliance-aviation",
+   "title": "Alliance Aviation reports access to employee, contractor and commercial data",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-alliance-aviation-services",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Alliance Aviation Services",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "employee, former employee and contractor personal information",
+     "commercial data"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Alliance Aviation Services, an Australian charter airline, told the ASX on December 16, 2026 that it was investigating a cyber security incident it became aware of on December 14. It said a small amount of employee, former employee and contractor personal information and commercial data was affected, with no passenger data identified and flight operations unaffected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Alliance Aviation Services",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Alliance Aviation Services said in an ASX announcement on December 16, 2026 that it was investigating a cyber security incident it became aware of on December 14, that the affected data was limited to a small amount of employee, former employee and contractor personal information and commercial data, that no passenger or client data had been identified as accessed, that aircraft operations and flight safety systems were unaffected, and that it had notified the Australian Cyber Security Centre, as reported by Cyber Daily and StockWire X.",
+     "sources": [
+      "SRC-401d14a531",
+      "SRC-6fa43c38bb"
+     ],
+     "date": "2026-12-16"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261214-alliance-aviation"
   },
   {
    "id": "EV-20261214-kentucky-state-government",
@@ -19899,6 +21635,120 @@
     "energy_utilities_transport"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261216-origin-energy"
+  },
+  {
+   "id": "EV-20261217-klevo-fly-wallet",
+   "title": "Klevo says a supplier breach may have exposed details of about 1,800 Fly Wallet customers",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-klevo-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Klevo Group",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "people_affected": {
+     "value": 1800,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "contact details",
+     "card tokens"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Klevo Group told the ASX on December 17, 2026 of a potential data breach at a third-party service provider to its subsidiary Fly Wallet that may have exposed contact details and card tokens of about 1,800 customers in Australia, StockWire X and Reuters report. Klevo said the tokens were replaced and its card programs continued to operate.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Klevo Group",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Klevo Group said in an ASX announcement on December 17, 2026 that a potential data breach at a third-party service provider to its subsidiary Fly Wallet may have exposed contact details and card tokens of about 1,800 customers in Australia, that the affected tokens were replaced, that no card numbers, PINs, passwords or identity documents were involved, that its own systems were not affected, and that affected customers and the regulator had been notified, as reported by StockWire X and Reuters.",
+     "sources": [
+      "SRC-9c7bf15c11",
+      "SRC-4f41acef27"
+     ],
+     "date": "2026-12-17"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "last_verified": "2026-12-21",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261217-klevo-fly-wallet"
   },
   {
    "id": "EV-20261217-orlen",

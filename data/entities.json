@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T17:25:13Z",
+  "generated": "2026-12-21T17:40:02Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 152,
+   "events": 168,
    "campaigns": 13,
-   "entities": 156,
+   "entities": 171,
    "tools": 3,
    "vulnerabilities": 6,
    "observed": 3,
-   "sources": 379
+   "sources": 403
   }
  },
  "entities": [
@@ -101,6 +101,20 @@
    "ticker": "AGCO"
   },
   {
+   "id": "ORG-alliance-aviation-services",
+   "name": "Alliance Aviation Services",
+   "aliases": [
+    "Alliance Airlines"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "AQZ"
+  },
+  {
    "id": "ORG-allstate",
    "name": "The Allstate Corporation",
    "aliases": [
@@ -113,6 +127,20 @@
    "country": "US",
    "public_company": true,
    "ticker": "ALL"
+  },
+  {
+   "id": "ORG-als-limited",
+   "name": "ALS Limited",
+   "aliases": [
+    "ALS"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "ALQ"
   },
   {
    "id": "ORG-alwaysdata",
@@ -227,6 +255,36 @@
    "country": "AU",
    "public_company": false,
    "ticker": null
+  },
+  {
+   "id": "ORG-australian-clinical-labs",
+   "name": "Australian Clinical Labs",
+   "aliases": [
+    "ACL",
+    "SunDoctors"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "ACL"
+  },
+  {
+   "id": "ORG-australian-finance-group",
+   "name": "Australian Finance Group",
+   "aliases": [
+    "AFG",
+    "BrokerEngine"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "AFG"
   },
   {
    "id": "ORG-austria-dsn",
@@ -386,6 +444,21 @@
    "country": "ZZ",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-bsp-financial-group",
+   "name": "BSP Financial Group",
+   "aliases": [
+    "BSP",
+    "Bank South Pacific"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "PG",
+   "public_company": true,
+   "ticker": "BFL"
   },
   {
    "id": "ORG-bullhorn",
@@ -680,6 +753,22 @@
    "ticker": null
   },
   {
+   "id": "ORG-flight-centre-travel-group",
+   "name": "Flight Centre Travel Group",
+   "aliases": [
+    "Flight Centre",
+    "Travel Associates",
+    "Cruiseabout"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "FLT"
+  },
+  {
    "id": "ORG-france-dg-tresor",
    "name": "Direction générale du Trésor (France)",
    "aliases": [
@@ -745,6 +834,21 @@
    "country": "JP",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-generation-development-group",
+   "name": "Generation Development Group",
+   "aliases": [
+    "Generation Life",
+    "GDG"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "GDG"
   },
   {
    "id": "ORG-get-covered-illinois",
@@ -813,6 +917,21 @@
    "country": "CA",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-gratifii",
+   "name": "Gratifii Limited",
+   "aliases": [
+    "Gratifii",
+    "Gratifii Connect"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "GTI"
   },
   {
    "id": "ORG-grinex",
@@ -1038,6 +1157,21 @@
    "ticker": "KYP"
   },
   {
+   "id": "ORG-klevo-group",
+   "name": "Klevo Group",
+   "aliases": [
+    "Fly Wallet",
+    "Klevo Rewards"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "KLV"
+  },
+  {
    "id": "ORG-konami-digital-entertainment",
    "name": "Konami Digital Entertainment Co., Ltd.",
    "aliases": [
@@ -1174,6 +1308,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-mcphersons",
+   "name": "McPherson's Limited",
+   "aliases": [
+    "McPherson's"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "MCP"
+  },
+  {
    "id": "ORG-medicare-life",
    "name": "Medicare Life",
    "aliases": [],
@@ -1284,6 +1432,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-nick-scali",
+   "name": "Nick Scali Limited",
+   "aliases": [
+    "Nick Scali"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "NCK"
+  },
+  {
    "id": "ORG-nojima",
    "name": "Nojima Corporation",
    "aliases": [
@@ -1338,6 +1500,20 @@
    "country": "AU",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-ofx-group",
+   "name": "OFX Group",
+   "aliases": [
+    "OFX"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "OFX"
   },
   {
    "id": "ORG-omni-insurance",
@@ -1435,6 +1611,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-peninsula-energy",
+   "name": "Peninsula Energy",
+   "aliases": [
+    "Strata Energy",
+    "Lance Project"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "PEN"
+  },
+  {
    "id": "ORG-principal-financial-group",
    "name": "Principal Financial Group",
    "aliases": [],
@@ -1513,6 +1704,20 @@
    "country": "ES",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-regis-healthcare",
+   "name": "Regis Healthcare",
+   "aliases": [
+    "Regis Aged Care"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "REG"
   },
   {
    "id": "ORG-reserve-bank-of-new-zealand",
@@ -1924,6 +2129,20 @@
    "country": "GB",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-universal-store-holdings",
+   "name": "Universal Store Holdings",
+   "aliases": [
+    "Universal Store"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "UNI"
   },
   {
    "id": "ORG-unnamed-financial-company-group-ib",
