@@ -2,6 +2,13 @@
 
 ## 2026-12-21
 
+- Added: EV-20261111-autopay, Polish payment provider Autopay reports unauthorized access to payment data
+- Added: EV-20261127-kinatico, Kinatico takes its Cited platform offline after unauthorized access to data of 320 people
+- Added: EV-20261203-apexx-global, Breach at payment platform APEXX exposes data of about 575,000 Ryanair and Jet2 customers
+- Updated: EV-20261217-orlen, Orlen halts gas trading and Lithuanian fuel stations after a cyberattack
+
+## 2026-12-21
+
 - Added: EV-20260108-truebit, Truebit loses about $26.4 million through a flaw in an old smart contract
 - Added: EV-20260126-swapnet, Liquidity provider SwapNet loses about $13.3 million in a smart contract exploit
 - Added: EV-20260131-step-finance, Step Finance treasury and fee wallets drained of about $29 million

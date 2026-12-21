@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--d4f562f3-05db-5e19-b72e-d786e0f28dce",
+ "id": "bundle--b7bc26ce-d246-517b-ab1c-a7e394478e1e",
  "objects": [
   {
    "type": "identity",
@@ -174,6 +174,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--2d91106e-308a-539b-b2ef-9a7489b45f93",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "APEXX Global",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--d737a9ad-5a28-57e8-bb28-f2f25e68d0af",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -247,6 +263,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--09683084-cce2-5c68-b54e-6d410c59b9b1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Autopay S.A.",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1118,6 +1150,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--6a7d98e5-0b20-5ff4-b74c-fdef9decb54b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Jet2",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--0316b264-7894-5758-8899-e739597e4e0f",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1143,6 +1191,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--bd59c2d4-0ec4-50e3-a38a-c3b91c4c0ee1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Kinatico Limited",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1783,6 +1847,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--b9a81c79-1014-56b6-b82b-939c517cf6a2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Ryanair",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7019,6 +7099,146 @@
   },
   {
    "type": "incident",
+   "id": "incident--ab6625e2-4947-5a60-bc01-59ca3b391947",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Polish payment provider Autopay reports unauthorized access to payment data",
+   "description": "Autopay, a Polish payment services provider, says it detected unauthorized access to part of its infrastructure and payment data on November 11, 2026. It says email addresses, phone numbers, IP addresses and payment card data may be affected, and that the attack bore the features of automation strongly supported by AI. Interia reports banks blocked and reissued cards.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261111-autopay",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261111-autopay"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--59192411-7a18-5acd-adcf-bc75e7b6afb7",
+   "spec_version": "2.1",
+   "created": "2026-11-13T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Autopay (asserts)",
+   "content": "Autopay said in a statement first published on November 13, 2026 that on November 11 it found unauthorized access to its infrastructure and to part of the payment data it processed, that it had not confirmed the data was copied or used but could not rule that out, that it blocked the access and notified the data protection office UODO, the police and CSIRT KNF, and that payment processing continued without interruption.",
+   "authors": [
+    "Autopay"
+   ],
+   "object_refs": [
+    "incident--ab6625e2-4947-5a60-bc01-59ca3b391947"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7ff3e3c7-b875-5cc6-990c-56b406b6e29a",
+   "spec_version": "2.1",
+   "created": "2026-11-23T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Autopay (asserts)",
+   "content": "Autopay said in an update dated November 23, 2026 that the data possibly affected are payers' email addresses, phone numbers for mobile top-ups, IP addresses and the data of the payment card used, that app passwords and internet banking credentials were not affected, that the attack used no malware or phishing and bore the features of automation strongly supported by AI, and that the same attack model may be repeated against other companies.",
+   "authors": [
+    "Autopay"
+   ],
+   "object_refs": [
+    "incident--ab6625e2-4947-5a60-bc01-59ca3b391947"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--803fc4f6-fbc2-5eea-823c-08bb1d48340a",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Zuzanna Szybisty, Autopay spokesperson (asserts)",
+   "content": "Autopay spokesperson Zuzanna Szybisty said the attack used no malware or phishing and had the features of AI-supported automation, that the same model may be repeated against others, and that defending against it requires an automated response measured in minutes, not manual analysis, as reported by Interia.",
+   "authors": [
+    "Zuzanna Szybisty, Autopay spokesperson"
+   ],
+   "object_refs": [
+    "incident--ab6625e2-4947-5a60-bc01-59ca3b391947"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ad062d3f-24c1-5e05-a43c-04da84a12cea",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Interia (asserts)",
+   "content": "Interia reports that Autopay presented the attack to more than 350 people from the financial sector at a CSIRT KNF meeting on November 17, 2026, that the bank BGK is blocking affected cards and issuing new ones at no cost, that Bank Pekao applied extra protection to cards that may be affected, that BNP Paribas strengthened transaction monitoring, and that Allegro blocked Allegro Pay cards identified by Visa.",
+   "authors": [
+    "Interia"
+   ],
+   "object_refs": [
+    "incident--ab6625e2-4947-5a60-bc01-59ca3b391947"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d437950a-a0fc-536a-bed5-b255cd3864c1",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Komisja Nadzoru Finansowego (KNF) (asserts)",
+   "content": "KNF chair Jacek Jastrzębski and other KNF officials told journalists on December 21, 2026 that attacks on the financial sector in November exceeded the total of the previous two years and that December confirms the trend, that attacks using AI tools aim far more at customer data than at funds, and that customers will need to accept temporary suspension of some services, as reported by money.pl.",
+   "authors": [
+    "Komisja Nadzoru Finansowego (KNF)"
+   ],
+   "object_refs": [
+    "incident--ab6625e2-4947-5a60-bc01-59ca3b391947"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b54a3aad-716a-5e55-9273-91ec33da684f",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Komisja Nadzoru Finansowego (KNF) (asserts)",
+   "content": "KNF warned on December 21, 2026 that AI-assisted cyberattacks threaten fintechs that handle outsourced payment services for banks, and said attempted intrusions into financial-sector systems in November and early December exceeded those of the previous two years combined, according to Bloomberg as recounted by Quartz.",
+   "authors": [
+    "Komisja Nadzoru Finansowego (KNF)"
+   ],
+   "object_refs": [
+    "incident--ab6625e2-4947-5a60-bc01-59ca3b391947"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--01641ed5-4167-5eb3-bbd0-748577cd6762",
    "spec_version": "2.1",
    "created": "2026-12-19T00:00:00.000Z",
@@ -8862,6 +9082,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--2a6da54d-622b-5651-8e0c-fc85d06ef9ed",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Kinatico takes its Cited platform offline after unauthorized access to data of 320 people",
+   "description": "Kinatico told the ASX on November 27, 2026 that it was investigating a cyber incident relating to limited external AI agent driven activity in its legacy Cited platform, which it took offline. It says personal details of 320 people were accessed, including passport or driver's licence numbers for 19. Kinatico says Cited was back online by December 2.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261127-kinatico",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261127-kinatico"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f3c772c1-aeca-59ab-881e-ec5640d48a5c",
+   "spec_version": "2.1",
+   "created": "2026-11-27T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Kinatico (asserts)",
+   "content": "Kinatico said in an ASX release on November 27, 2026 that it was investigating a cyber incident relating to limited external AI agent driven activity within Cited, one of its legacy solutions, that it took Cited offline, contained the incident and engaged external cyber security experts, and that no other Kinatico product was affected.",
+   "authors": [
+    "Kinatico"
+   ],
+   "object_refs": [
+    "incident--2a6da54d-622b-5651-8e0c-fc85d06ef9ed"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a4e5937e-4fb7-5d85-80a7-65f563cf94ed",
+   "spec_version": "2.1",
+   "created": "2026-11-27T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Kinatico (asserts)",
+   "content": "Kinatico said unauthorized access reached the personal details of three groups: 13 individuals (name, gender, date and place of birth, address and employer), 19 individuals (the same details plus passport or driver's licence numbers) and 288 individuals (names, email addresses, location or mobile number). It said scanned identity documents, credit cards and bank details were not accessed.",
+   "authors": [
+    "Kinatico"
+   ],
+   "object_refs": [
+    "incident--2a6da54d-622b-5651-8e0c-fc85d06ef9ed"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fd5bd697-bbd9-5bcd-a7d6-23e720355453",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Kinatico (asserts)",
+   "content": "Kinatico said in an ASX release on December 2, 2026 that it had closed its internal investigation with no additional impacts identified, that Cited was back online, that it had contacted affected individuals directly and that the Office of the Australian Information Commissioner had been notified.",
+   "authors": [
+    "Kinatico"
+   ],
+   "object_refs": [
+    "incident--2a6da54d-622b-5651-8e0c-fc85d06ef9ed"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--604a1381-5aa9-5368-9832-124f6c338999",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -10351,6 +10654,108 @@
    ],
    "object_refs": [
     "incident--0801a33f-e314-5c3d-b897-3f41c736615e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--d3788808-8f09-56af-a971-6528acc61e49",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Breach at payment platform APEXX exposes data of about 575,000 Ryanair and Jet2 customers",
+   "description": "Ryanair said on December 11, 2026 that a breach at payment platform APEXX exposed names, contact details and booking references of about 500,000 passengers. Jet2 said 75,000 of its customers were affected, 23 with payment details accessed. BleepingComputer reports Ryanair's notices date the access to about December 3. APEXX says the incident is contained.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261203-apexx-global",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261203-apexx-global"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--69cfa0c6-acbb-5979-9dc6-724907a38693",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ryanair (asserts)",
+   "content": "Ryanair said on December 11, 2026 that a data breach at its third-party payment service provider APEXX affected the names, contact details and booking reference numbers, but no payment information, of approximately 500,000 passengers, that the incident did not affect Ryanair's own IT systems, and that APEXX was not processing Ryanair payments pending full resolution.",
+   "authors": [
+    "Ryanair"
+   ],
+   "object_refs": [
+    "incident--d3788808-8f09-56af-a971-6528acc61e49"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c9df8f50-ef32-5014-a086-38e93ce8f0cc",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BleepingComputer (asserts)",
+   "content": "BleepingComputer reports that Ryanair's notices to customers say an unauthorized third party accessed APEXX's database on or around December 3, 2026, that Ryanair reported the incident to Ireland's Data Protection Commission, and that it restricted online changes to names, dates, times and routes on bookings.",
+   "authors": [
+    "BleepingComputer"
+   ],
+   "object_refs": [
+    "incident--d3788808-8f09-56af-a971-6528acc61e49"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--631f4c9d-1c04-5241-8118-aa3f86641a09",
+   "spec_version": "2.1",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Jet2 (asserts)",
+   "content": "Jet2 said information from 75,000 customers was compromised in the APEXX breach, including 23 whose payment details were accessed, as reported by the Associated Press.",
+   "authors": [
+    "Jet2"
+   ],
+   "object_refs": [
+    "incident--d3788808-8f09-56af-a971-6528acc61e49"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--48b967c2-3b65-599a-b8cb-01be5f950f0b",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "APEXX Global (asserts)",
+   "content": "APEXX Global said it recently identified a security incident affecting part of its systems, that independent specialists confirmed it was contained and that its services were operating normally while it investigated the scope and impact.",
+   "authors": [
+    "APEXX Global"
+   ],
+   "object_refs": [
+    "incident--d3788808-8f09-56af-a971-6528acc61e49"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -15026,13 +15431,13 @@
    "id": "incident--f4960a0e-d8b6-59de-9a95-724fb6b8fe51",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
    "name": "Orlen halts gas trading and Lithuanian fuel stations after a cyberattack",
-   "description": "Orlen says its infrastructure suffered a serious cyberattack on December 17, 2026. Reuters reports gas trading on the Polish power exchange halted, an Orlen spokesperson says the Płock refinery was cut off from IT systems, and LRT reports all 30 Lithuanian stations were suspended. Business Insider Polska cites an unnamed source suggesting Russian hackers.",
+   "description": "Orlen says its infrastructure suffered a serious cyberattack on December 17, 2026. Reuters reports gas trading on the Polish power exchange halted, and LRT reports all 30 Lithuanian stations were suspended. Orlen says its fuel depots resumed on December 18. Polish ministers say attacks on state infrastructure have risen sharply since AI agents came into use.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -15041,7 +15446,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "outage"
@@ -15052,7 +15457,7 @@
    "id": "note--5b25a1b9-c032-56ce-a53f-87687a3eb813",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Orlen press office (asserts)",
    "content": "Orlen's press office said in a post on X on December 17, 2026 that the group's infrastructure suffered a serious cyberattack before noon and that its refineries and energy plants kept operating because of protective measures, as reported by BreachNews.",
@@ -15071,7 +15476,7 @@
    "id": "note--ec6e67a5-4507-5020-abfe-e9836d86cc3f",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Orlen spokesperson (asserts)",
    "content": "An Orlen spokesperson told Reuters that the Płock refinery had been disconnected from IT systems but was operating normally, as reported by BreachNews.",
@@ -15090,7 +15495,7 @@
    "id": "note--18107943-e5fc-520a-9a8e-0f08296f67d1",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Reuters (asserts)",
    "content": "Reuters reports that gas trading on the Polish power exchange was halted after the attack and that card payments were blocked at a Warsaw petrol station, as cited by BreachNews.",
@@ -15109,7 +15514,7 @@
    "id": "note--ed0e1aa4-e39a-57bd-84b6-a0933e576320",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Audinga Kubilienė, Orlen Baltics Retail (asserts)",
    "content": "Audinga Kubilienė of Orlen Baltics Retail told BNS that all 30 Orlen petrol stations in Lithuania were suspended shortly before 11:00 local time on December 17, 2026 to protect other systems and that no reopening time had been set, as reported by LRT at 15:32 local time.",
@@ -15128,7 +15533,7 @@
    "id": "note--9d7d7585-0a43-5732-a9e4-58fa290fc61c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Krzysztof Gawkowski, Deputy Prime Minister and Digital Affairs Minister of Poland (asserts)",
    "content": "Polish Deputy Prime Minister Krzysztof Gawkowski said on X that state services were supporting Orlen, that systems had been secured and partly shut down as a precaution, and that a crisis team was analyzing data, as reported by BreachNews.",
@@ -15147,7 +15552,7 @@
    "id": "note--6a603b5b-9b40-57b7-9fdd-fc0e00c141f9",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Business Insider Polska (asserts)",
    "content": "Business Insider Polska reports, citing an unnamed source, that Russian hackers may be behind the attack, as cited by LRT and BreachNews.",
@@ -15166,7 +15571,7 @@
    "id": "note--8f7091a8-8515-5ec6-9512-36fdc373d2fc",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Orlen spokesperson (asserts)",
    "content": "An Orlen spokesperson told Reuters the attack likely came from the East, as reported by BreachNews.",
@@ -15185,7 +15590,7 @@
    "id": "note--bd433ecd-e4f9-5182-8f76-a80222dcc2f5",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "BreachNews (asserts)",
    "content": "BreachNews reports that Orlen has not said how the attackers gained access or which systems they reached, and that no party has confirmed responsibility.",
@@ -15204,7 +15609,7 @@
    "id": "note--46379003-76a8-5a84-8b0b-f50ae9fcfb54",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Business Insider Polska (asserts)",
    "content": "Business Insider Polska reports that the attack disrupted Orlen's operations in the Czech Republic, where wholesale orders ran into problems, as cited by Meduza.",
@@ -15223,7 +15628,7 @@
    "id": "note--f3a31bed-6804-5172-bb55-4eca466ac68f",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Orlen Unipetrol (asserts)",
    "content": "Orlen Unipetrol reported temporary disruptions in processing wholesale fuel orders in the Czech Republic and said its stations had sufficient stock, as reported by AFP.",
@@ -15242,12 +15647,88 @@
    "id": "note--ae29c230-54c0-5e71-9f0c-8d0c60795684",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Mateusz Witczynski, Orlen spokesperson (asserts)",
    "content": "Orlen spokesperson Mateusz Witczynski told AFP that the group's refineries and energy installations were operating but that temporary card payment disruptions at fuel stations may occur.",
    "authors": [
     "Mateusz Witczynski, Orlen spokesperson"
+   ],
+   "object_refs": [
+    "incident--f4960a0e-d8b6-59de-9a95-724fb6b8fe51"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fa2017f3-1321-5ebf-8101-833f89a7be1f",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Wojciech Balczun, Poland's Minister of State Assets (asserts)",
+   "content": "Wojciech Balczun said on December 21, 2026, after meeting heads of state-owned companies about the attacks on Orlen and Tauron, that attacks on state infrastructure have risen drastically, that the threat changed once AI agents came into use in cyberattacks, that one company reported AI agents found 20% of the vulnerabilities in its systems in October alone, and that Orlen's procedures avoided much larger consequences, as reported by PAP via Energetyka24 and TVN24.",
+   "authors": [
+    "Wojciech Balczun, Poland's Minister of State Assets"
+   ],
+   "object_refs": [
+    "incident--f4960a0e-d8b6-59de-9a95-724fb6b8fe51"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2018040a-5aad-587e-80d3-5449d15dd313",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Tomasz Siemoniak, Poland's minister coordinating the special services (asserts)",
+   "content": "Tomasz Siemoniak said on December 21, 2026 that the use of AI in cyberattacks has created a new threat reality and that what once took a hacker several weeks now takes AI agents a few hours, as reported by PAP via Energetyka24.",
+   "authors": [
+    "Tomasz Siemoniak, Poland's minister coordinating the special services"
+   ],
+   "object_refs": [
+    "incident--f4960a0e-d8b6-59de-9a95-724fb6b8fe51"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--563d7769-2c5c-5771-a2eb-e0aa00805b1c",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Orlen (asserts)",
+   "content": "Orlen said on the evening of December 18, 2026 that all of its fuel depots had resumed operation after the attack, as reported by TVN24 citing PAP.",
+   "authors": [
+    "Orlen"
+   ],
+   "object_refs": [
+    "incident--f4960a0e-d8b6-59de-9a95-724fb6b8fe51"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2bea5143-69c5-5d21-a940-afee42854602",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "TVN24 (asserts)",
+   "content": "TVN24 reports, citing PAP, that the attack disrupted payments, closed Orlen stations in Lithuania and Slovakia, delayed refuelling at Warsaw Chopin Airport and disrupted some wholesale orders in the Czech Republic.",
+   "authors": [
+    "TVN24"
    ],
    "object_refs": [
     "incident--f4960a0e-d8b6-59de-9a95-724fb6b8fe51"
@@ -16789,6 +17270,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--2a6a20d5-abb5-5476-810a-ef8c7d1c1db3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ab6625e2-4947-5a60-bc01-59ca3b391947",
+   "target_ref": "identity--09683084-cce2-5c68-b54e-6d410c59b9b1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--e3d04da7-f13e-5361-9a21-ec8459ec1aab",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -17139,6 +17634,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--aee53469-dc3d-53da-98cf-eb32e67a1214",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--2a6da54d-622b-5651-8e0c-fc85d06ef9ed",
+   "target_ref": "identity--bd59c2d4-0ec4-50e3-a38a-c3b91c4c0ee1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--4ea296cc-cafd-5f61-b84c-09534914b7e2",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -17399,6 +17908,48 @@
    "relationship_type": "related-to",
    "source_ref": "incident--0801a33f-e314-5c3d-b897-3f41c736615e",
    "target_ref": "identity--1fd0c255-ddae-5385-8646-b6db4a60a193",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--5e8027ed-4d12-5660-becb-3c329d12044d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d3788808-8f09-56af-a971-6528acc61e49",
+   "target_ref": "identity--2d91106e-308a-539b-b2ef-9a7489b45f93",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--4fc3c753-6240-5d8d-abf3-329e75acc263",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d3788808-8f09-56af-a971-6528acc61e49",
+   "target_ref": "identity--b9a81c79-1014-56b6-b82b-939c517cf6a2",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--8f42bde8-8e6a-5c4b-b861-c65a7b8529c2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d3788808-8f09-56af-a971-6528acc61e49",
+   "target_ref": "identity--6a7d98e5-0b20-5ff4-b74c-fdef9decb54b",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

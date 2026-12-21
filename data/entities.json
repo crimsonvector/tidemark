@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T13:30:58Z",
+  "generated": "2026-12-21T17:25:13Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 149,
+   "events": 152,
    "campaigns": 13,
-   "entities": 151,
+   "entities": 156,
    "tools": 3,
    "vulnerabilities": 6,
    "observed": 3,
-   "sources": 369
+   "sources": 379
   }
  },
  "entities": [
@@ -157,6 +157,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-apexx-global",
+   "name": "APEXX Global",
+   "aliases": [
+    "APEXX",
+    "Apexx"
+   ],
+   "kind": "shared_platform",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "GB",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-athene-holding",
    "name": "Athene Holding",
    "aliases": [
@@ -226,6 +241,20 @@
    "naics": null,
    "country": "AT",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-autopay",
+   "name": "Autopay S.A.",
+   "aliases": [
+    "Autopay"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "PL",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -950,6 +979,21 @@
    "ticker": "IOS"
   },
   {
+   "id": "ORG-jet2",
+   "name": "Jet2",
+   "aliases": [
+    "Jet2.com",
+    "Jet2 plc"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "GB",
+   "public_company": true,
+   "ticker": "JET2"
+  },
+  {
    "id": "ORG-kelpdao",
    "name": "KelpDAO",
    "aliases": [
@@ -977,6 +1021,21 @@
    "country": "US",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-kinatico",
+   "name": "Kinatico Limited",
+   "aliases": [
+    "Kinatico",
+    "Cited"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "KYP"
   },
   {
    "id": "ORG-konami-digital-entertainment",
@@ -1526,6 +1585,20 @@
    "country": "ZZ",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-ryanair",
+   "name": "Ryanair",
+   "aliases": [
+    "Ryanair Holdings"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "IE",
+   "public_company": true,
+   "ticker": "RYA"
   },
   {
    "id": "ORG-san-diego-superior-court",

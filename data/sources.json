@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T13:30:58Z",
+  "generated": "2026-12-21T17:25:13Z",
   "data_cutoff": "2026-12-21",
   "counts": {
-   "events": 149,
+   "events": 152,
    "campaigns": 13,
-   "entities": 151,
+   "entities": 156,
    "tools": 3,
    "vulnerabilities": 6,
    "observed": 3,
-   "sources": 369
+   "sources": 379
   }
  },
  "sources": [
@@ -1132,6 +1132,19 @@
    "author": null,
    "published": "2026-05-22",
    "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-34e3fce021",
+   "url": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf",
+   "title": "Kinatico response to cyber incident",
+   "publisher": "Kinatico Limited (ASX release)",
+   "author": null,
+   "published": "2026-11-27",
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,
@@ -2347,6 +2360,19 @@
    "via": null
   },
   {
+   "id": "SRC-72a744c984",
+   "url": "https://www.wowt.com/2026/12/12/airlines-say-data-over-half-million-customers-has-been-compromised/?outputType=amp",
+   "title": "Airlines say data from over half a million customers has been compromised",
+   "publisher": "Associated Press (via WOWT)",
+   "author": null,
+   "published": "2026-12-12",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-7348cc25e2",
    "url": "https://bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack",
    "title": "American Bar Association battles AI-powered cyberattack (updated Dec 7)",
@@ -2471,6 +2497,19 @@
    "author": "Amy Schafer",
    "published": "2026-12-15",
    "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-781925caaa",
+   "url": "https://qz.com/poland-knf-ai-cyberattacks-payment-fintechs-122126",
+   "title": "Poland's financial watchdog warns AI attacks threaten payment fintechs",
+   "publisher": "Quartz",
+   "author": "Ella Rodrigo",
+   "published": "2026-12-21",
+   "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
    "machine_written": false,
@@ -2828,6 +2867,19 @@
    "via": null
   },
   {
+   "id": "SRC-87cfad7aa5",
+   "url": "https://wydarzenia.interia.pl/kraj/news-autopay-reaguje-ws-cyberataku-nowe-informacje-powiadomiono-o,nId,23577105",
+   "title": "Autopay reaguje ws. cyberataku, nowe informacje. Powiadomiono organy",
+   "publisher": "Interia",
+   "author": "Jakub Pogorzelski",
+   "published": null,
+   "tier": "C",
+   "language": "pl",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-889a9eb9d7",
    "url": "https://www.wfsb.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
    "title": "DoorDash customers' personal information exposed in AI cyberattack, company says",
@@ -2958,6 +3010,19 @@
    "via": null
   },
   {
+   "id": "SRC-8bf6a0bdef",
+   "url": "https://www.money.pl/gielda/lawinowy-przyrost-cyberatakow-knf-klientow-bankow-czeka-duza-zmiana-7364034967525856a.html",
+   "title": "Lawinowy przyrost cyberataków. KNF: klientów banków czeka duża zmiana",
+   "publisher": "money.pl",
+   "author": "Tomasz Setta",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "pl",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-8ca827aaea",
    "url": "https://www.fanews.co.za/article/views-letters-interviews-comments/18/all/1102/can-your-clients-survive-a-week-long-system-shutdown/45369",
    "title": "Can your clients survive a week-long system shutdown?",
@@ -2980,6 +3045,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-8db29006bd",
+   "url": "https://energetyka24.com/energetyka/elektroenergetyka/19-rekomendacji-dla-spolek-skarbu-panstwa-map-odpowiada-na-cyberzagrozenia",
+   "title": "19 rekomendacji dla spółek Skarbu Państwa. MAP odpowiada na cyberzagrożenia",
+   "publisher": "Energetyka24 (PAP)",
+   "author": "Agnieszka Zielińska",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "pl",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -3136,6 +3214,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-9bd59a26ed",
+   "url": "https://autopay.pl/baza-wiedzy/aktualnosci/informacja-autopay-s-a-dotyczaca-zdarzenia-zwiazanego-z-bezpieczenstwem-danych",
+   "title": "Informacja Autopay S.A. dotycząca zdarzenia związanego z bezpieczeństwem danych [aktualizacja]",
+   "publisher": "Autopay S.A.",
+   "author": null,
+   "published": "2026-11-13",
+   "tier": "A",
+   "language": "pl",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -3738,6 +3829,19 @@
    "via": null
   },
   {
+   "id": "SRC-bc3a112ff2",
+   "url": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077d1y0h51fk4p.pdf",
+   "title": "Kinatico closes investigation into cyber incident",
+   "publisher": "Kinatico Limited (ASX release)",
+   "author": null,
+   "published": "2026-12-02",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-bcbbb63778",
    "url": "https://therecord.media/munich-re-cyber-insurance-offline",
    "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
@@ -4072,6 +4176,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-d2a535e8b5",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "publisher": "BleepingComputer",
+   "author": "Lawrence Abrams",
+   "published": "2026-12-11",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -4540,6 +4657,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-20",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-ee9be64cbb",
+   "url": "https://tvn24.pl/biznes/z-kraju/ataki-na-orlen-i-traun-wojciech-balczun-i-tomasz-siemoniak-spotkali-sie-z-prezesami-spolek-skarbu-panstwa-wykaz-dla-spolek-gotowy-st9398735",
+   "title": "Ataki na Orlen i Traun. Wojciech Balczun i Tomasz Siemoniak spotkali się z prezesami spółek Skarbu Państwa",
+   "publisher": "TVN24 (PAP)",
+   "author": "Alicja Skiba",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "pl",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
