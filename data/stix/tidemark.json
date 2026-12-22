@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--b1461cc7-0404-5089-a02b-3394503cae11",
+ "id": "bundle--ed9ece17-baaf-5653-81b4-0fd8e35ed739",
  "objects": [
   {
    "type": "identity",
@@ -375,6 +375,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--0182dfaa-9d1c-5699-9370-2a0d5c936d6b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "ApolloMD",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1262,6 +1278,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--5ef4adae-fab2-52fb-83e0-54a98606dfe9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "DC Department of Health Care Finance",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--1f23ef93-c9bb-512a-a40d-10f9199b2da8",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1284,6 +1316,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "DentaQuest",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--a66c83c1-d26b-5fb0-a855-0642974e8e8e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Denver Health Medical Plan",
    "identity_class": "organization",
    "sectors": [
     "health"
@@ -1431,6 +1479,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--f6dabfe5-a10a-58dd-aa4c-ce3be8b91aeb",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Erie Family Health Centers",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1950,6 +2014,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--e4140300-f1eb-5d53-abcc-b18a0eea4656",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Illinois Department of Human Services",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--ed6bc7e3-367f-533b-954b-736f05011877",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2302,6 +2382,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--a0281b09-737d-5aa2-85f2-e445520eb405",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Laurel Eye Clinic",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--c739030e-82d2-5f77-9109-817dcacf4ade",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2439,6 +2535,22 @@
    "identity_class": "organization",
    "sectors": [
     "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--d936f26b-bc79-59b7-8750-98f275acacac",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Lumexa Imaging",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2615,6 +2727,38 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--f7022acf-2b40-51da-a6cc-0e67b2702cd9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Midwest Spine & Brain Institute",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--dd83a1fc-9c7c-564f-b504-6960dbb33158",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Minnesota Department of Human Services",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2903,6 +3047,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--d5becf80-fdd9-57c0-8f89-263f06f38fca",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "NYC Health + Hospitals",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3582,6 +3742,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--742f3d84-3e11-5a91-a293-33e4a650f7f5",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Saint Anthony Hospital",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--02ceea9b-2a0a-5142-91b6-0f522001095c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -3639,6 +3815,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--0604eb4c-17d8-5a54-be87-969b37f7cc39",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Southern Illinois Dermatology",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -4046,6 +4238,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--19d11f51-2c38-5b87-816e-8069132a6f37",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "UFCW & Employers Benefits Trust",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--4eda22d9-f996-52dd-969a-4443324ae680",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4334,6 +4542,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--3241adae-f95e-52bc-a206-379641ca29cc",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Vikor Scientific",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--681848fb-6d7e-5b27-b6fc-573fd92e584e",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4455,6 +4679,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--9d40bb24-603c-5ed9-a83e-d55b275e9d14",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Wound Technology Network",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5048,6 +5288,50 @@
   },
   {
    "type": "incident",
+   "id": "incident--4c3b6f0c-a145-5e0f-a163-8c77bdcac61b",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Illinois Department of Human Services reports health data breach of 705,017 people",
+   "description": "Illinois Department of Human Services, a health plan in Illinois, reported a breach of protected health information affecting 705,017 people to the US Department of Health and Human Services on January 9, 2026. The department's breach portal archive lists it as unauthorized access or disclosure involving network server. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260109-illinois-department-of-human-services",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260109-illinois-department-of-human-services"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--29a6805d-8b41-57ef-b183-d8aa6cb0ff7a",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Illinois Department of Human Services (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on January 9, 2026 by Illinois Department of Human Services (IL), a health plan, covering 705,017 individuals, with the type of breach given as unauthorized access or disclosure and the location of the breached information as network server.",
+   "authors": [
+    "Illinois Department of Human Services"
+   ],
+   "object_refs": [
+    "incident--4c3b6f0c-a145-5e0f-a163-8c77bdcac61b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--5edebac2-7497-59c0-aad1-2ef3c77dae47",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -5086,6 +5370,50 @@
    ],
    "object_refs": [
     "incident--5edebac2-7497-59c0-aad1-2ef3c77dae47"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--0f33096f-ff9b-59b6-ac7a-e1d02c9f9f33",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Minnesota Department of Human Services reports health data breach of 303,965 people",
+   "description": "Minnesota Department of Human Services, a health plan in Minnesota, reported a breach of protected health information affecting 303,965 people to the US Department of Health and Human Services on January 16, 2026. The department's breach portal archive lists it as unauthorized access or disclosure involving network server. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260116-minnesota-department-of-human-services",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260116-minnesota-department-of-human-services"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--76170796-02e0-59c5-8d76-998de79767da",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Minnesota Department of Human Services (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on January 16, 2026 by Minnesota Department of Human Services (MN), a health plan, covering 303,965 individuals, with the type of breach given as unauthorized access or disclosure and the location of the breached information as network server.",
+   "authors": [
+    "Minnesota Department of Human Services"
+   ],
+   "object_refs": [
+    "incident--0f33096f-ff9b-59b6-ac7a-e1d02c9f9f33"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5149,6 +5477,51 @@
    ],
    "object_refs": [
     "incident--f3d8f5bb-f42e-50da-b336-31554b41fdca"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--4e1245e1-bc07-56ac-909f-52a292eddd82",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Wound Technology Network reports a health data breach affecting 139,830 people",
+   "description": "Wound Technology Network, a healthcare provider in Florida, reported a breach of protected health information affecting 139,830 people to the US Department of Health and Human Services on January 28, 2026. The department's breach portal archive lists it as a hacking or IT incident involving network server. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260128-wound-technology-network",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260128-wound-technology-network"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fb260a2d-4b80-5af0-a4f8-ef19221c479a",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Wound Technology Network (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on January 28, 2026 by Wound Technology Network, Inc. (FL), a healthcare provider, covering 139,830 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+   "authors": [
+    "Wound Technology Network"
+   ],
+   "object_refs": [
+    "incident--4e1245e1-bc07-56ac-909f-52a292eddd82"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5265,6 +5638,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--eb3c6769-bd5b-5d8f-9f60-1fdd0b906265",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Vikor Scientific reports a health data breach affecting 139,964 people",
+   "description": "Vikor Scientific, a healthcare provider in South Carolina, reported a breach of protected health information affecting 139,964 people to the US Department of Health and Human Services on February 6, 2026. The department's breach portal archive lists it as a hacking or IT incident involving network server, other. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260206-vikor-scientific",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260206-vikor-scientific"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--20a21ccf-c338-52a0-97d7-92ba3e08f02f",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Vikor Scientific (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on February 6, 2026 by Vikor Scientific, LLC. (SC), a healthcare provider, covering 139,964 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server, other.",
+   "authors": [
+    "Vikor Scientific"
+   ],
+   "object_refs": [
+    "incident--eb3c6769-bd5b-5d8f-9f60-1fdd0b906265"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--b130182b-027b-567c-980a-e59888ff643a",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -5302,6 +5720,51 @@
    ],
    "object_refs": [
     "incident--b130182b-027b-567c-980a-e59888ff643a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--d79c0ec2-1e5f-5f40-aae3-1e6ec70bcb00",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "ApolloMD reports a health data breach affecting 626,540 people",
+   "description": "ApolloMD, a business associate of healthcare organizations in Georgia, reported a breach of protected health information affecting 626,540 people to the US Department of Health and Human Services on February 10, 2026. The department's breach portal archive lists it as a hacking or IT incident involving network server. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260210-apollomd",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260210-apollomd"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--52bb8c19-690f-5cd8-8ed8-d13703fa189a",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "ApolloMD (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on February 10, 2026 by ApolloMD Business Services, LLC (GA), a business associate of healthcare organizations, covering 626,540 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+   "authors": [
+    "ApolloMD"
+   ],
+   "object_refs": [
+    "incident--d79c0ec2-1e5f-5f40-aae3-1e6ec70bcb00"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5552,6 +6015,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--1ead0acf-280c-5872-a810-6d40078468b1",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Saint Anthony Hospital reports a health data breach affecting 146,108 people",
+   "description": "Saint Anthony Hospital, a healthcare provider in Illinois, reported a breach of protected health information affecting 146,108 people to the US Department of Health and Human Services on March 6, 2026. The department's breach portal archive lists it as a hacking or IT incident involving email. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260306-saint-anthony-hospital",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260306-saint-anthony-hospital"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5fd5067c-6993-54d2-9e8c-e7cb8d7bfa9f",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Saint Anthony Hospital (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on March 6, 2026 by Saint Anthony Hospital (IL), a healthcare provider, covering 146,108 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as email.",
+   "authors": [
+    "Saint Anthony Hospital"
+   ],
+   "object_refs": [
+    "incident--1ead0acf-280c-5872-a810-6d40078468b1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--7cd47ac9-451f-5b79-a094-a0f08b2abad3",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -5790,6 +6298,96 @@
   },
   {
    "type": "incident",
+   "id": "incident--350e3519-5f52-5c56-ac2d-18697772d85f",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "NYC Health + Hospitals reports a health data breach affecting 1.80 million people",
+   "description": "NYC Health + Hospitals, a healthcare provider in New York, reported a breach of protected health information affecting 1,800,000 people to the US Department of Health and Human Services on March 24, 2026. The department's breach portal archive lists it as a hacking or IT incident involving network server. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260324-nyc-health-hospitals",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260324-nyc-health-hospitals"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--02c2af1f-252d-5ac2-aa49-c7754a01a1e5",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "NYC Health + Hospitals (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on March 24, 2026 by New York City Health and Hospitals Corporation (NY), a healthcare provider, covering 1,800,000 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+   "authors": [
+    "NYC Health + Hospitals"
+   ],
+   "object_refs": [
+    "incident--350e3519-5f52-5c56-ac2d-18697772d85f"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--9c1a260c-3a5e-501d-8c4c-0ef1fc8c4dd0",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Erie Family Health Centers reports a health data breach affecting 570,000 people",
+   "description": "Erie Family Health Centers, a healthcare provider in Illinois, reported a breach of protected health information affecting 570,000 people to the US Department of Health and Human Services on March 27, 2026. The department's breach portal archive lists it as a hacking or IT incident involving network server. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260327-erie-family-health-centers",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260327-erie-family-health-centers"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--99eeb0ca-d731-5c4d-b1f6-ba18cfe2188e",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Erie Family Health Centers (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on March 27, 2026 by Erie Family Health Centers (IL), a healthcare provider, covering 570,000 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+   "authors": [
+    "Erie Family Health Centers"
+   ],
+   "object_refs": [
+    "incident--9c1a260c-3a5e-501d-8c4c-0ef1fc8c4dd0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--0bfc49d3-c093-5993-bfe7-c81e08292790",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -5930,6 +6528,51 @@
    ],
    "object_refs": [
     "incident--35d53ce3-2ae5-5e91-88cc-4a132f498b6f"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--d438f569-ccd2-5a2b-8184-75866a88d1ca",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Southern Illinois Dermatology reports a health data breach affecting 160,312 people",
+   "description": "Southern Illinois Dermatology, a healthcare provider in Illinois, reported a breach of protected health information affecting 160,312 people to the US Department of Health and Human Services on April 2, 2026. The department's breach portal archive lists it as a hacking or IT incident involving network server. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260402-southern-illinois-dermatology",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260402-southern-illinois-dermatology"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ea9046ad-c2cd-59cc-83d1-520282e1c503",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Southern Illinois Dermatology (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on April 2, 2026 by Southern Illinois Dermatology (IL), a healthcare provider, covering 160,312 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+   "authors": [
+    "Southern Illinois Dermatology"
+   ],
+   "object_refs": [
+    "incident--d438f569-ccd2-5a2b-8184-75866a88d1ca"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -6396,6 +7039,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--713fc816-14ba-5587-b6e2-50caff8f4a57",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Laurel Eye Clinic reports a health data breach affecting 145,221 people",
+   "description": "Laurel Eye Clinic, a healthcare provider in Pennsylvania, reported a breach of protected health information affecting 145,221 people to the US Department of Health and Human Services on April 22, 2026. The department's breach portal archive lists it as a hacking or IT incident involving network server. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260422-laurel-eye-clinic",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260422-laurel-eye-clinic"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--22777730-231c-523a-95b9-2517381709b3",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Laurel Eye Clinic (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on April 22, 2026 by Laurel Eye Clinic (PA), a healthcare provider, covering 145,221 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+   "authors": [
+    "Laurel Eye Clinic"
+   ],
+   "object_refs": [
+    "incident--713fc816-14ba-5587-b6e2-50caff8f4a57"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--e5553aee-624d-5d08-8ec0-7df2e892bfac",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -6845,6 +7533,51 @@
    ],
    "object_refs": [
     "incident--71dda75b-78b6-5748-affc-efa8c6d9689a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--eb355671-4a8f-572a-ba6f-2bbf2f5fafb4",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Lumexa Imaging reports a health data breach affecting 5.83 million people",
+   "description": "Lumexa Imaging, a healthcare provider in North Carolina, reported a breach of protected health information affecting 5,830,949 people to the US Department of Health and Human Services on May 15, 2026. The department's breach portal archive lists it as a hacking or IT incident involving network server. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260515-lumexa-imaging",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260515-lumexa-imaging"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d81f9352-a073-5237-900a-c08fffbf6841",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Lumexa Imaging (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on May 15, 2026 by Lumexa Imaging (NC), a healthcare provider, covering 5,830,949 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+   "authors": [
+    "Lumexa Imaging"
+   ],
+   "object_refs": [
+    "incident--eb355671-4a8f-572a-ba6f-2bbf2f5fafb4"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9447,6 +10180,50 @@
   },
   {
    "type": "incident",
+   "id": "incident--9878a03b-aa49-57d1-af2b-ae48b7236354",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Midwest Spine & Brain Institute reports a health data breach affecting 108,487 people",
+   "description": "Midwest Spine & Brain Institute, a healthcare provider in Minnesota, reported a breach of protected health information affecting 108,487 people to the US Department of Health and Human Services on August 14, 2026. The department's breach portal archive lists it as unauthorized access or disclosure involving network server, other. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260814-midwest-spine-brain-institute",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260814-midwest-spine-brain-institute"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--76c8e68e-0f2d-5c41-b119-716cc373fd04",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Midwest Spine & Brain Institute (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on August 14, 2026 by Midwest Spine & Brain Institute (MN), a healthcare provider, covering 108,487 individuals, with the type of breach given as unauthorized access or disclosure and the location of the breached information as network server, other.",
+   "authors": [
+    "Midwest Spine & Brain Institute"
+   ],
+   "object_refs": [
+    "incident--9878a03b-aa49-57d1-af2b-ae48b7236354"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--02f8e707-491c-5b01-b855-5c74aaac2da4",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -9697,6 +10474,50 @@
    ],
    "object_refs": [
     "incident--12d5a14b-20c2-5853-8ad4-ffea09f61bca"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--70e66282-5c37-55e6-9a15-dab466a8bc9f",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "DC Department of Health Care Finance reports a health data breach affecting 399,086 people",
+   "description": "DC Department of Health Care Finance, a health plan in the District of Columbia, reported a breach of protected health information affecting 399,086 people to the US Department of Health and Human Services on September 3, 2026. The department's breach portal archive lists it as unauthorized access or disclosure involving electronic medical record. It gives no dates for the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260903-dc-department-of-health-care-finance",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260903-dc-department-of-health-care-finance"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3b0d72ea-54e3-56fb-b613-753ef0bf25c4",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "DC Department of Health Care Finance (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on September 3, 2026 by District of Columbia, Department of Health Care Finance (MD), a health plan, covering 399,086 individuals, with the type of breach given as unauthorized access or disclosure and the location of the breached information as electronic medical record.",
+   "authors": [
+    "DC Department of Health Care Finance"
+   ],
+   "object_refs": [
+    "incident--70e66282-5c37-55e6-9a15-dab466a8bc9f"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -10959,6 +11780,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--201273bc-9c3a-5d5f-9ec1-1b344c36bbcc",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Denver Health Medical Plan reports a health data breach affecting 238,083 people",
+   "description": "Denver Health Medical Plan, a health plan in Colorado, reported a breach of protected health information affecting 238,083 people to the US Department of Health and Human Services on October 1, 2026. The department's breach portal lists it in its archive as a hacking or IT incident involving network server. The entry gives no dates for the incident itself.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261001-denver-health-medical-plan",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261001-denver-health-medical-plan"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0bcfc502-b393-5c87-973f-41d1b16b048c",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Denver Health Medical Plan (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on October 1, 2026 by Denver Health Medical Plan (CO), a health plan, covering 238,083 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+   "authors": [
+    "Denver Health Medical Plan"
+   ],
+   "object_refs": [
+    "incident--201273bc-9c3a-5d5f-9ec1-1b344c36bbcc"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--7c0395d6-d30e-52a1-a757-ad62644e109e",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -11651,6 +12517,51 @@
    ],
    "object_refs": [
     "incident--afe055ab-9fac-56bd-8fe8-ec17f64580b8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--8bc9055c-fa60-57e1-b0f7-4957a6332208",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "UFCW & Employers Benefits Trust reports a health data breach affecting 120,901 people",
+   "description": "UFCW & Employers Benefits Trust, a health plan in California, reported a breach of protected health information affecting 120,901 people to the US Department of Health and Human Services on October 11, 2026. The department's breach portal lists it in its archive as a hacking or IT incident involving network server. The entry gives no dates for the incident itself.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261011-ufcw-employers-benefits-trust",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261011-ufcw-employers-benefits-trust"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0a06a38b-4a04-5b4c-9ee2-7b14f5a45460",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "UFCW & Employers Benefits Trust (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists in its archive a report filed on October 11, 2026 by UFCW & Employers Benefits Trust (CA), a health plan, covering 120,901 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+   "authors": [
+    "UFCW & Employers Benefits Trust"
+   ],
+   "object_refs": [
+    "incident--8bc9055c-fa60-57e1-b0f7-4957a6332208"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -26104,6 +27015,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--e68b24d2-7f23-5464-b678-59878e864a1d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--4c3b6f0c-a145-5e0f-a163-8c77bdcac61b",
+   "target_ref": "identity--e4140300-f1eb-5d53-abcc-b18a0eea4656",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--32bdbc7f-1faa-5647-9bc4-7551a5102b18",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -26118,6 +27043,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--5d4ec239-8305-5391-80a3-5ec75d745bed",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--0f33096f-ff9b-59b6-ac7a-e1d02c9f9f33",
+   "target_ref": "identity--dd83a1fc-9c7c-564f-b504-6960dbb33158",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--22487007-ebda-5fa0-a693-c20a306c90d4",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -26126,6 +27065,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--f3d8f5bb-f42e-50da-b336-31554b41fdca",
    "target_ref": "identity--bc8ff9b9-88f6-5d4d-978d-200fd69ecd62",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--2c3c0714-3fea-5eeb-a868-bc60e1a1d769",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--4e1245e1-bc07-56ac-909f-52a292eddd82",
+   "target_ref": "identity--9d40bb24-603c-5ed9-a83e-d55b275e9d14",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -26160,6 +27113,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--069564f6-b9bf-5ef9-b6c6-3b978179e7ba",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--eb3c6769-bd5b-5d8f-9f60-1fdd0b906265",
+   "target_ref": "identity--3241adae-f95e-52bc-a206-379641ca29cc",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--7d4a76e1-5283-5643-95db-9ffec19e6742",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -26168,6 +27135,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--b130182b-027b-567c-980a-e59888ff643a",
    "target_ref": "identity--a30c91d9-7635-5d61-9f8b-62162c63d7f1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--e77f9737-46b7-5e61-a819-342d4027dc84",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d79c0ec2-1e5f-5f40-aae3-1e6ec70bcb00",
+   "target_ref": "identity--0182dfaa-9d1c-5699-9370-2a0d5c936d6b",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -26244,6 +27225,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--22ddec90-bcbc-5c64-9deb-aabb59f090c7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--1ead0acf-280c-5872-a810-6d40078468b1",
+   "target_ref": "identity--742f3d84-3e11-5a91-a293-33e4a650f7f5",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--9c6625b1-803d-54ae-b272-87d61598ba82",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -26300,6 +27295,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--2a89930e-0dab-52c3-8a1d-c89f4db7d50f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--350e3519-5f52-5c56-ac2d-18697772d85f",
+   "target_ref": "identity--d5becf80-fdd9-57c0-8f89-263f06f38fca",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--27b9c82f-770e-5851-a9a4-b9bc0ecafcd4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--9c1a260c-3a5e-501d-8c4c-0ef1fc8c4dd0",
+   "target_ref": "identity--f6dabfe5-a10a-58dd-aa4c-ce3be8b91aeb",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--8361c38b-82f5-503a-ac6d-c18de40b78a7",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -26322,6 +27345,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--35d53ce3-2ae5-5e91-88cc-4a132f498b6f",
    "target_ref": "identity--16365d14-5765-5975-8922-31572dddb71c",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--ce55aedf-ae67-5b41-8daa-c1e1bdae26b1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d438f569-ccd2-5a2b-8184-75866a88d1ca",
+   "target_ref": "identity--0604eb4c-17d8-5a54-be87-969b37f7cc39",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -26406,6 +27443,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--1969f74b-9b57-5c6a-a9ad-e10ae4e84ec5",
    "target_ref": "identity--0316b264-7894-5758-8899-e739597e4e0f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--90c09f09-fcbf-5733-af0c-66d9518210ca",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--713fc816-14ba-5587-b6e2-50caff8f4a57",
+   "target_ref": "identity--a0281b09-737d-5aa2-85f2-e445520eb405",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -26532,6 +27583,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--71dda75b-78b6-5748-affc-efa8c6d9689a",
    "target_ref": "identity--a818cdd6-1a9c-554f-899d-8de7d81ba172",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--731b126a-8566-5d46-befc-596b01d0dc29",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--eb355671-4a8f-572a-ba6f-2bbf2f5fafb4",
+   "target_ref": "identity--d936f26b-bc79-59b7-8750-98f275acacac",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -27140,6 +28205,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--05b85272-c9d8-5b29-871a-9d7147d6f84a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--9878a03b-aa49-57d1-af2b-ae48b7236354",
+   "target_ref": "identity--f7022acf-2b40-51da-a6cc-0e67b2702cd9",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--14cea42b-1019-5606-a00e-cca177668e8a",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -27190,6 +28269,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--12d5a14b-20c2-5853-8ad4-ffea09f61bca",
    "target_ref": "identity--0602e579-e72a-51af-bfcf-0264bab616d9",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--92f0c347-06a0-5e6e-8278-b4f908578811",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--70e66282-5c37-55e6-9a15-dab466a8bc9f",
+   "target_ref": "identity--5ef4adae-fab2-52fb-83e0-54a98606dfe9",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -27504,6 +28597,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--6f90840d-a093-55c3-ad3a-a5f1268e0ba7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--201273bc-9c3a-5d5f-9ec1-1b344c36bbcc",
+   "target_ref": "identity--a66c83c1-d26b-5fb0-a855-0642974e8e8e",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--7a7b3637-7de4-5674-9bd3-354e79f57b35",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -27680,6 +28787,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--afe055ab-9fac-56bd-8fe8-ec17f64580b8",
    "target_ref": "identity--1887ed40-f5cc-58a2-98f2-50de2e99a452",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--21d3847a-ca7d-5c31-98cf-b5d8013aefbc",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--8bc9055c-fa60-57e1-b0f7-4957a6332208",
+   "target_ref": "identity--19d11f51-2c38-5b87-816e-8069132a6f37",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

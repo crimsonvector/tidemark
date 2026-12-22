@@ -8,7 +8,7 @@ Site: https://crimsonvector.com/tidemark/
 
 | File | Contents |
 |---|---|
-| `data/events.json`, `data/events.csv` | Events (279) |
+| `data/events.json`, `data/events.csv` | Events (294) |
 | `data/campaigns.json` | Campaigns and exploitation waves (13) |
 | `data/entities.json`, `data/tools.json`, `data/vulnerabilities.json` | Referenced organizations, tools and vulnerabilities |
 | `data/claims.csv` | Every claim: speaker, stance, statement, date, sources |

@@ -6,12 +6,12 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:52:13Z",
+  "generated": "2026-12-22T12:58:13Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 279,
+   "events": 294,
    "campaigns": 13,
-   "entities": 282,
+   "entities": 297,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
@@ -335,6 +335,20 @@
    "sector_group": "finance_insurance",
    "naics": null,
    "country": "GB",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-apollomd",
+   "name": "ApolloMD",
+   "aliases": [
+    "ApolloMD Business Services, LLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
    "public_company": null,
    "ticker": null
   },
@@ -1099,6 +1113,21 @@
    "ticker": "7458"
   },
   {
+   "id": "ORG-dc-department-of-health-care-finance",
+   "name": "DC Department of Health Care Finance",
+   "aliases": [
+    "District of Columbia Department of Health Care Finance",
+    "District of Columbia, Department of Health Care Finance"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-deloitte-us",
    "name": "Deloitte (US)",
    "aliases": [
@@ -1120,6 +1149,18 @@
     "DentaQuest, LLC"
    ],
    "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-denver-health-medical-plan",
+   "name": "Denver Health Medical Plan",
+   "aliases": [],
+   "kind": "other",
    "government_level": null,
    "sector_group": "health",
    "naics": null,
@@ -1251,6 +1292,18 @@
    "kind": "government",
    "government_level": "state",
    "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-erie-family-health-centers",
+   "name": "Erie Family Health Centers",
+   "aliases": [],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
    "naics": null,
    "country": "US",
    "public_company": null,
@@ -1706,6 +1759,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-illinois-department-of-human-services",
+   "name": "Illinois Department of Human Services",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-infomaniak",
    "name": "Infomaniak Network SA",
    "aliases": [
@@ -2019,6 +2084,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-laurel-eye-clinic",
+   "name": "Laurel Eye Clinic",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-lcnb",
    "name": "LCNB Corp.",
    "aliases": [
@@ -2141,6 +2218,18 @@
    "naics": null,
    "country": "KR",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-lumexa-imaging",
+   "name": "Lumexa Imaging",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -2293,6 +2382,30 @@
    "country": "US",
    "public_company": true,
    "ticker": "MET"
+  },
+  {
+   "id": "ORG-midwest-spine-brain-institute",
+   "name": "Midwest Spine & Brain Institute",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-minnesota-department-of-human-services",
+   "name": "Minnesota Department of Human Services",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-mississippi-department-of-transportation",
@@ -2543,6 +2656,20 @@
    "sector_group": "government",
    "naics": null,
    "country": "AU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-nyc-health-hospitals",
+   "name": "NYC Health + Hospitals",
+   "aliases": [
+    "New York City Health and Hospitals Corporation"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
    "public_company": null,
    "ticker": null
   },
@@ -3131,6 +3258,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-saint-anthony-hospital",
+   "name": "Saint Anthony Hospital",
+   "aliases": [],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-san-diego-superior-court",
    "name": "Superior Court of California, County of San Diego",
    "aliases": [
@@ -3181,6 +3320,18 @@
    "sector_group": "finance_insurance",
    "naics": null,
    "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-southern-illinois-dermatology",
+   "name": "Southern Illinois Dermatology",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
    "public_company": null,
    "ticker": null
   },
@@ -3527,6 +3678,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-ufcw-employers-benefits-trust",
+   "name": "UFCW & Employers Benefits Trust",
+   "aliases": [],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-uk-atomic-energy-authority",
    "name": "UK Atomic Energy Authority",
    "aliases": [
@@ -3773,6 +3936,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-vikor-scientific",
+   "name": "Vikor Scientific",
+   "aliases": [
+    "Vikor Scientific, LLC."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-vimo",
    "name": "Vimo Inc.",
    "aliases": [
@@ -3875,6 +4052,20 @@
    "kind": "company",
    "government_level": null,
    "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-wound-technology-network",
+   "name": "Wound Technology Network",
+   "aliases": [
+    "Wound Technology Network, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
    "naics": null,
    "country": "US",
    "public_company": null,

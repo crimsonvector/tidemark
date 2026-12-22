@@ -2,6 +2,24 @@
 
 ## 2026-12-22
 
+- Added: EV-20260109-illinois-department-of-human-services, Illinois Department of Human Services reports health data breach of 705,017 people
+- Added: EV-20260116-minnesota-department-of-human-services, Minnesota Department of Human Services reports health data breach of 303,965 people
+- Added: EV-20260128-wound-technology-network, Wound Technology Network reports a health data breach affecting 139,830 people
+- Added: EV-20260206-vikor-scientific, Vikor Scientific reports a health data breach affecting 139,964 people
+- Added: EV-20260210-apollomd, ApolloMD reports a health data breach affecting 626,540 people
+- Added: EV-20260306-saint-anthony-hospital, Saint Anthony Hospital reports a health data breach affecting 146,108 people
+- Added: EV-20260324-nyc-health-hospitals, NYC Health + Hospitals reports a health data breach affecting 1.80 million people
+- Added: EV-20260327-erie-family-health-centers, Erie Family Health Centers reports a health data breach affecting 570,000 people
+- Added: EV-20260402-southern-illinois-dermatology, Southern Illinois Dermatology reports a health data breach affecting 160,312 people
+- Added: EV-20260422-laurel-eye-clinic, Laurel Eye Clinic reports a health data breach affecting 145,221 people
+- Added: EV-20260515-lumexa-imaging, Lumexa Imaging reports a health data breach affecting 5.83 million people
+- Added: EV-20260814-midwest-spine-brain-institute, Midwest Spine & Brain Institute reports a health data breach affecting 108,487 people
+- Added: EV-20260903-dc-department-of-health-care-finance, DC Department of Health Care Finance reports a health data breach affecting 399,086 people
+- Added: EV-20261001-denver-health-medical-plan, Denver Health Medical Plan reports a health data breach affecting 238,083 people
+- Added: EV-20261011-ufcw-employers-benefits-trust, UFCW & Employers Benefits Trust reports a health data breach affecting 120,901 people
+
+## 2026-12-22
+
 - Added: EV-20260116-insightin-health, Insightin Health reports a health data breach affecting 1.95 million people
 - Added: EV-20260206-trizetto-provider-solutions, TriZetto Provider Solutions reports a health data breach affecting 3.43 million people
 - Added: EV-20260222-qualderm-partners, QualDerm Partners reports a health data breach affecting 2.95 million people
