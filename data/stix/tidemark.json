@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--f730e169-ccf6-57da-a9b5-3d7668809315",
+ "id": "bundle--83c53220-1595-5b4b-be1e-d7b9b281a2d5",
  "objects": [
   {
    "type": "identity",
@@ -15689,7 +15689,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -15763,6 +15763,25 @@
    "content": "The university disabled the affected system functions, separated the compromised networks from the rest of its infrastructure, blocked suspicious addresses, engaged outside forensic specialists and began contacting people whose information may have been exposed, as reported by The Standard.",
    "authors": [
     "Hong Kong Metropolitan University"
+   ],
+   "object_refs": [
+    "incident--6081e1a5-b01e-5048-a816-e757a1fa7380"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f38cbce5-d38f-56c6-b26b-2ca460f416d8",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong) (asserts)",
+   "content": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+   "authors": [
+    "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)"
    ],
    "object_refs": [
     "incident--6081e1a5-b01e-5048-a816-e757a1fa7380"
@@ -15964,7 +15983,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -16019,6 +16038,25 @@
    "content": "Sogo disclosed that unauthorised parties accessed its systems, potentially exposing the personal information of up to 820,000 loyalty members, as reported by the South China Morning Post.",
    "authors": [
     "Sogo Hong Kong"
+   ],
+   "object_refs": [
+    "incident--9c051a55-79c3-5ac8-a597-6aff5e62da90"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9bba2092-57bc-51b9-9e2b-3c2c97c1ac08",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong) (asserts)",
+   "content": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+   "authors": [
+    "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)"
    ],
    "object_refs": [
     "incident--9c051a55-79c3-5ac8-a597-6aff5e62da90"
@@ -16348,7 +16386,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -16403,6 +16441,25 @@
    "content": "Chow Sang Sang said late on Thursday, November 12, 2026 that it detected unauthorized access to its systems on Monday with potential extraction of customer and employee personal data, and that it is notifying affected customers and employees while the investigation continues, as summarized by MLex from the company's official statement.",
    "authors": [
     "Chow Sang Sang Holdings International"
+   ],
+   "object_refs": [
+    "incident--a64d488a-42e4-5e01-b53b-c6025bc6d492"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fa66ed40-f2b1-50d4-94b2-7bd2e33e7bec",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong) (asserts)",
+   "content": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+   "authors": [
+    "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)"
    ],
    "object_refs": [
     "incident--a64d488a-42e4-5e01-b53b-c6025bc6d492"
@@ -17208,7 +17265,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -17263,6 +17320,25 @@
    "content": "The privacy commissioner said her office had received 429 complaints and 114 inquiries about the cyberattack on OneDegree and that no concrete losses had been reported among complainants so far, as reported by The Standard.",
    "authors": [
     "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--66ab0eb9-8f7c-5500-9158-5b6213b57a6e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--128953c0-598f-569f-ab99-cb82b0b9faa0",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong) (asserts)",
+   "content": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+   "authors": [
+    "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)"
    ],
    "object_refs": [
     "incident--66ab0eb9-8f7c-5500-9158-5b6213b57a6e"
@@ -17400,7 +17476,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "outage"
@@ -17474,6 +17550,25 @@
    "content": "AEON Credit Service (Asia) said on Friday, November 27, 2026 that it set card-not-present transaction limits to HK$0 for affected cardholders and is issuing free replacement cards with new card numbers, as the South China Morning Post reports.",
    "authors": [
     "AEON Credit Service (Asia)"
+   ],
+   "object_refs": [
+    "incident--2fb27319-6d97-59d1-a8b6-ccb1c9127a57"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8befeda9-87d1-5ab7-bc8f-400f8199d6e4",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong) (asserts)",
+   "content": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+   "authors": [
+    "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)"
    ],
    "object_refs": [
     "incident--2fb27319-6d97-59d1-a8b6-ccb1c9127a57"
@@ -18973,7 +19068,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach",
@@ -19010,6 +19105,25 @@
    "content": "Dimsum Daily reported on November 28, 2026 that the department learned of the breach from its contractor, that the intrusion was discovered on Tuesday, November 24 and affected about 1.3 million users, and that names or usernames, telephone numbers and email addresses were exposed.",
    "authors": [
     "Dimsum Daily"
+   ],
+   "object_refs": [
+    "incident--872f6a03-4715-5658-8ba0-44130c90a043"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a2628152-e8fd-5993-85cf-b159839ecd1f",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong) (asserts)",
+   "content": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+   "authors": [
+    "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)"
    ],
    "object_refs": [
     "incident--872f6a03-4715-5658-8ba0-44130c90a043"
@@ -19460,7 +19574,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -19496,6 +19610,25 @@
    "content": "The council said it suspended the app at once, engaged independent cybersecurity forensic specialists, reported the case to the police and notified the privacy commissioner's office and the Digital Policy Office, and that its other systems and the site entry card system were unaffected, as RTHK and Dimsum Daily report.",
    "authors": [
     "Construction Industry Council (Hong Kong)"
+   ],
+   "object_refs": [
+    "incident--2f46269f-36a5-514f-98d1-092d16d76090"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4bc2eb4f-dc73-5b1c-aa0d-92149e5309d8",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong) (asserts)",
+   "content": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+   "authors": [
+    "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)"
    ],
    "object_refs": [
     "incident--2f46269f-36a5-514f-98d1-092d16d76090"
@@ -19607,7 +19740,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -19652,6 +19785,25 @@
    ]
   },
   {
+   "type": "note",
+   "id": "note--64cd384a-d3f2-56d6-a694-53d77782cc6b",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong) (asserts)",
+   "content": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+   "authors": [
+    "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)"
+   ],
+   "object_refs": [
+    "incident--ff75fb74-d29e-55c5-9c12-ad9b3ebce4c5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
    "type": "incident",
    "id": "incident--1c3778bb-4c75-5963-8a50-51ac00476dc1",
    "spec_version": "2.1",
@@ -19671,7 +19823,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -19726,6 +19878,25 @@
    "content": "Octopus said the data did not include bank account numbers, credit card information, login details or passwords, that no funds were transferred and no customer loss has been identified, that transfers from the Octopus Wallet to bank accounts by mobile phone number may be temporarily affected for some users, and that it engaged two independent cybersecurity firms and updated the privacy commissioner's office, as China Daily reports.",
    "authors": [
     "Octopus Cards Limited"
+   ],
+   "object_refs": [
+    "incident--1c3778bb-4c75-5963-8a50-51ac00476dc1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e7f384bc-32ae-51a2-8acb-d896b2bf19b3",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong) (asserts)",
+   "content": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+   "authors": [
+    "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)"
    ],
    "object_refs": [
     "incident--1c3778bb-4c75-5963-8a50-51ac00476dc1"
@@ -20691,7 +20862,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -20727,6 +20898,25 @@
    "content": "Hong Kong's privacy commissioner's office said on December 2, 2026 that it was notified the day before and that preliminary information shows personal data of about 110,000 customers may be affected: names, some policy information and broker information of about 82,000; names, email addresses and phone numbers of about 27,000 customers and insurance advisers; health data of about 800, including diagnoses, dates and claim amounts; and addresses and bank account numbers of a small number. The office has opened an investigation, as RTHK and AASTOCKS report.",
    "authors": [
     "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--b0e94f49-91e7-5c40-b1d9-a926f77ba553"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0e3c5f3c-638b-5558-8b87-8132473b3013",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong) (asserts)",
+   "content": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+   "authors": [
+    "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)"
    ],
    "object_refs": [
     "incident--b0e94f49-91e7-5c40-b1d9-a926f77ba553"

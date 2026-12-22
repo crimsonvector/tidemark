@@ -6,7 +6,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T17:03:19Z",
+  "generated": "2026-12-22T17:08:51Z",
   "data_cutoff": "2026-12-22",
   "counts": {
    "events": 328,
@@ -15,7 +15,7 @@
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 625
+   "sources": 626
   }
  },
  "events": [
@@ -19002,15 +19002,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported. Neither the university nor the regulator names an attacker.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Hong Kong's Secretary for Innovation, Technology and Industry, in remarks the government published, ties the wave of intrusions at Hong Kong organisations in the two months to November 30, 2026 to AI lowering the barrier to attack and to hackers' use of agentic AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C5"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -19088,6 +19092,17 @@
       "SRC-21e4cb084a"
      ],
      "date": "2026-12-04"
+    },
+    {
+     "id": "C5",
+     "speaker": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+     "sources": [
+      "SRC-96bcb19ff3"
+     ],
+     "date": "2026-11-30"
     }
    ],
    "first_seen": "2026-12-22",
@@ -19501,15 +19516,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event. Neither the store nor the regulator names an attacker.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Hong Kong's Secretary for Innovation, Technology and Industry, in remarks the government published, ties the wave of intrusions at Hong Kong organisations in the two months to November 30, 2026 to AI lowering the barrier to attack and to hackers' use of agentic AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -19576,6 +19595,17 @@
       "SRC-1143e7a4a2"
      ],
      "date": "2026-11-12"
+    },
+    {
+     "id": "C4",
+     "speaker": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+     "sources": [
+      "SRC-96bcb19ff3"
+     ],
+     "date": "2026-11-30"
     }
    ],
    "first_seen": "2026-12-22",
@@ -20254,15 +20284,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event. The company names no attacker or method.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Hong Kong's Secretary for Innovation, Technology and Industry, in remarks the government published, ties the wave of intrusions at Hong Kong organisations in the two months to November 30, 2026 to AI lowering the barrier to attack and to hackers' use of agentic AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -20327,6 +20361,17 @@
       "SRC-0ce6deb6e0"
      ],
      "date": "2026-11-13"
+    },
+    {
+     "id": "C4",
+     "speaker": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+     "sources": [
+      "SRC-96bcb19ff3"
+     ],
+     "date": "2026-11-30"
     }
    ],
    "first_seen": "2026-12-22",
@@ -21751,15 +21796,19 @@
     "data_types": []
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event. Neither the insurer nor the regulator names an attacker.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Hong Kong's Secretary for Innovation, Technology and Industry, in remarks the government published, ties the wave of intrusions at Hong Kong organisations in the two months to November 30, 2026 to AI lowering the barrier to attack and to hackers' use of agentic AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -21824,6 +21873,17 @@
       "SRC-65faf55c25"
      ],
      "date": "2026-12-22"
+    },
+    {
+     "id": "C4",
+     "speaker": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+     "sources": [
+      "SRC-96bcb19ff3"
+     ],
+     "date": "2026-11-30"
     }
    ],
    "first_seen": "2026-12-22",
@@ -22138,15 +22198,19 @@
     "data_types": []
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event. The company names no attacker or method.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Hong Kong's Secretary for Innovation, Technology and Industry, in remarks the government published, ties the wave of intrusions at Hong Kong organisations in the two months to November 30, 2026 to AI lowering the barrier to attack and to hackers' use of agentic AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C5"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -22224,6 +22288,17 @@
       "SRC-092988ce45"
      ],
      "date": "2026-11-27"
+    },
+    {
+     "id": "C5",
+     "speaker": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+     "sources": [
+      "SRC-96bcb19ff3"
+     ],
+     "date": "2026-11-30"
     }
    ],
    "first_seen": "2026-12-22",
@@ -24601,15 +24676,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event. The department names no attacker.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Hong Kong's Secretary for Innovation, Technology and Industry, in remarks the government published, ties the wave of intrusions at Hong Kong organisations in the two months to November 30, 2026 to AI lowering the barrier to attack and to hackers' use of agentic AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -24665,6 +24744,17 @@
       "SRC-168e92bcd1"
      ],
      "date": "2026-11-28"
+    },
+    {
+     "id": "C3",
+     "speaker": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+     "sources": [
+      "SRC-96bcb19ff3"
+     ],
+     "date": "2026-11-30"
     }
    ],
    "first_seen": "2026-12-22",
@@ -25489,15 +25579,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event. The council names no attacker or method.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Hong Kong's Secretary for Innovation, Technology and Industry, in remarks the government published, ties the wave of intrusions at Hong Kong organisations in the two months to November 30, 2026 to AI lowering the barrier to attack and to hackers' use of agentic AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -25557,6 +25651,17 @@
       "SRC-006d13eb48"
      ],
      "date": "2026-11-28"
+    },
+    {
+     "id": "C3",
+     "speaker": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+     "sources": [
+      "SRC-96bcb19ff3"
+     ],
+     "date": "2026-11-30"
     }
    ],
    "first_seen": "2026-12-22",
@@ -25772,15 +25877,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event. Neither the department nor the regulator names an attacker.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Hong Kong's Secretary for Innovation, Technology and Industry, in remarks the government published, ties the wave of intrusions at Hong Kong organisations in the two months to November 30, 2026 to AI lowering the barrier to attack and to hackers' use of agentic AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -25836,6 +25945,17 @@
       "SRC-168e92bcd1"
      ],
      "date": "2026-11-28"
+    },
+    {
+     "id": "C3",
+     "speaker": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+     "sources": [
+      "SRC-96bcb19ff3"
+     ],
+     "date": "2026-11-30"
     }
    ],
    "first_seen": "2026-12-22",
@@ -25903,15 +26023,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event. The company names no attacker or method.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Hong Kong's Secretary for Innovation, Technology and Industry, in remarks the government published, ties the wave of intrusions at Hong Kong organisations in the two months to November 30, 2026 to AI lowering the barrier to attack and to hackers' use of agentic AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -25981,6 +26105,17 @@
       "SRC-2d02da427d"
      ],
      "date": "2026-12-02"
+    },
+    {
+     "id": "C4",
+     "speaker": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+     "sources": [
+      "SRC-96bcb19ff3"
+     ],
+     "date": "2026-11-30"
     }
    ],
    "first_seen": "2026-12-22",
@@ -27546,15 +27681,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event. Neither the company nor the regulator names an attacker or method.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Hong Kong's Secretary for Innovation, Technology and Industry, in remarks the government published, ties the wave of intrusions at Hong Kong organisations in the two months to November 30, 2026 to AI lowering the barrier to attack and to hackers' use of agentic AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -27611,6 +27750,17 @@
       "SRC-35c3db9249"
      ],
      "date": "2026-12-02"
+    },
+    {
+     "id": "C3",
+     "speaker": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+     "sources": [
+      "SRC-96bcb19ff3"
+     ],
+     "date": "2026-11-30"
     }
    ],
    "first_seen": "2026-12-22",

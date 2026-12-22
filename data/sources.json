@@ -6,7 +6,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T17:03:13Z",
+  "generated": "2026-12-22T17:08:51Z",
   "data_cutoff": "2026-12-22",
   "counts": {
    "events": 328,
@@ -15,7 +15,7 @@
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 625
+   "sources": 626
   }
  },
  "sources": [
@@ -5010,6 +5010,19 @@
    "tier": "C",
    "language": "de",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-96bcb19ff3",
+   "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000625.htm",
+   "title": "創新科技及工業局局長在有關加強防範資料外洩及網絡安全記者會開場發言（只有中文）（附圖）",
+   "publisher": "Hong Kong SAR Government",
+   "author": null,
+   "published": "2026-11-30",
+   "tier": "A",
+   "language": "zh",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
