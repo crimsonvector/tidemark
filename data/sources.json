@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T11:31:32Z",
+  "generated": "2026-12-22T12:04:55Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 206,
+   "events": 207,
    "campaigns": 13,
-   "entities": 209,
+   "entities": 210,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 491
+   "sources": 493
   }
  },
  "sources": [
@@ -2107,6 +2107,19 @@
    "author": null,
    "published": "2026-12-21",
    "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4f3c3ebbfc",
+   "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+   "title": "Cyberattacks hit four continents in December as AI hacking tools spread",
+   "publisher": "The Next Web",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
    "machine_written": false,
@@ -5138,6 +5151,19 @@
    "tier": "B",
    "language": "nl",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c64facdf54",
+   "url": "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector",
+   "title": "ARTEX threat actor targeting Japan and China's public sector",
+   "publisher": "Have I Been Squatted",
+   "author": "Charlie Kelly",
+   "published": "2026-12-02",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },

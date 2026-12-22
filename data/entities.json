@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T11:31:32Z",
+  "generated": "2026-12-22T12:04:55Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 206,
+   "events": 207,
    "campaigns": 13,
-   "entities": 209,
+   "entities": 210,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 491
+   "sources": 493
   }
  },
  "entities": [
@@ -2670,6 +2670,18 @@
    "sector_group": "energy_utilities_transport",
    "naics": null,
    "country": "GB",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-unnamed-university-platforms-have-i-been-squatted",
+   "name": "Unnamed university and research platforms (Have I Been Squatted case)",
+   "aliases": [],
+   "kind": "education",
+   "government_level": null,
+   "sector_group": "education_research",
+   "naics": "61",
+   "country": "ZZ",
    "public_company": null,
    "ticker": null
   },

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T11:31:38Z",
+  "generated": "2026-12-22T12:04:59Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 206,
+   "events": 207,
    "campaigns": 13,
-   "entities": 209,
+   "entities": 210,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 491
+   "sources": 493
   }
  },
  "events": [
@@ -5677,6 +5677,165 @@
     "other"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260921-deloitte-us"
+  },
+  {
+   "id": "EV-20260923-unnamed-university-platforms-have-i-been-squatted",
+   "title": "Exposed attacker server shows ARTEX agents taking account data from unnamed universities",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-unnamed-university-platforms-have-i-been-squatted",
+     "role": "victim",
+     "identification": "unnamed_source",
+     "name": "Unnamed university and research platforms (Have I Been Squatted case)",
+     "kind": "education",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-09-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-02",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "researcher_report",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "directory records",
+     "account records",
+     "password hashes",
+     "staff records"
+    ]
+   },
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "operations",
+     "scale_automation"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Researchers at haveibeensquatted.com hold the operator's own logs, configurations and transcripts and name ARTEX, DesRedTeam, CyberStrikeAI and Claude Code as the tools. They tie ARTEX to the university back office and meeting-board actions; for the largest data exposure they do not state the tool.",
+    "claims": [
+     "#C1",
+     "#C2"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Researchers at haveibeensquatted.com reported on December 2, 2026 that an operator's open server held two months of logs showing ARTEX and other AI agents acting on 1,910 hosts from 166 prompts. Five unnamed targets were affected, including university platforms where account records and password hashes were read. Press accounts describe a Japanese university; the post names none.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Have I Been Squatted",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Researchers at haveibeensquatted.com reported on December 2, 2026 that an operator left a server's home folder open to the internet, and that the recovered logs, configurations and transcripts cover September 23 to November 28, 2026: 166 operator prompts and 93,225 tool actions through November 27 across ARTEX, DesRedTeam and CyberStrikeAI, plus 27,132 tool calls from a Claude Code scheduler on November 27 and 28, acting on 1,910 public hosts.",
+     "sources": [
+      "SRC-c64facdf54"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "Have I Been Squatted",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Researchers at haveibeensquatted.com reported five affected targets, all anonymized: a university online-services platform where 187,772 directory records were exposed, a 191,494-row account database was queried and 31 password hashes were sampled; a university computing service whose 196-row account table was downloaded; a clinical-research platform where 58 staff records and one site-visit report were read; a university back office where an ARTEX agent read account data without logging in; and a meeting-board service where one live record was changed.",
+     "sources": [
+      "SRC-c64facdf54"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C3",
+     "speaker": "Have I Been Squatted",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Researchers at haveibeensquatted.com reported that the operator's target lists held 15 Chinese universities in eight cities and a teaching hospital, and that 401 Japanese and 55 Nigerian government hosts were scanned and probed with no confirmed data theft. They said the logs point to DeepSeek models, that they found no Anthropic keys, that the operator wrote in Simplified Chinese and is not identified, and that they began notifying affected parties on November 30.",
+     "sources": [
+      "SRC-c64facdf54"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C4",
+     "speaker": "BBC",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The BBC reported that the operator's agents stole private data and passwords from a Japanese university, as recapped by The Next Web on December 18, 2026.",
+     "sources": [
+      "SRC-4f3c3ebbfc"
+     ],
+     "date": "2026-12-18"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260923-unnamed-university-platforms-have-i-been-squatted"
   },
   {
    "id": "EV-20260924-bitget",

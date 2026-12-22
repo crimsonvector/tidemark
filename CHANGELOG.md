@@ -2,6 +2,10 @@
 
 ## 2026-12-22
 
+- Added: EV-20260923-unnamed-university-platforms-have-i-been-squatted, Exposed attacker server shows ARTEX agents taking account data from unnamed universities
+
+## 2026-12-22
+
 - Added: EV-20260515-revspring, RevSpring reports breach of a bill pay support tool affecting about 2.2 million people
 - Added: EV-20260619-abbott-cancer-diagnostics, Abbott Cancer Diagnostics, formerly Exact Sciences, notifies patients of June data breach
 - Added: EV-20261205-lotte-on, Lotte ON says data of about 7.14 million members leaked after unauthorized logins
