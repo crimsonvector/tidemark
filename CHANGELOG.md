@@ -2,6 +2,13 @@
 
 ## 2026-12-22
 
+- Added: EV-20261104-hong-kong-metropolitan-university, Hong Kong Metropolitan University breach may affect more than 670,000 people
+- Added: EV-20261203-water-supplies-department-hong-kong, Hong Kong Water Supplies Department suspends five online services after intrusion
+- Added: EV-20261204-hkicpa, Hong Kong accountants' institute says hackers accessed data on about 110,000 members
+- Added: EV-20261213-research-council-of-norway, Research Council of Norway says supplier breach exposed data on about 28,000 people
+
+## 2026-12-22
+
 - Added: EV-20260928-times-mobility, Times Car confirms breach of about 6.6 million accounts, with licence images exposed
 - Added: EV-20261001-monogatari-corporation, Yakiniku King operator reports leak of about 10.79 million customer records
 - Added: EV-20261106-nitori-holdings, Nitori says up to 37.62 million customer records may have leaked

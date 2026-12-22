@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T13:04:25Z",
+  "generated": "2026-12-22T13:13:04Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 298,
+   "events": 302,
    "campaigns": 13,
-   "entities": 301,
+   "entities": 305,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 543
+   "sources": 557
   }
  },
  "events": [
@@ -13170,6 +13170,7 @@
    "status": "published",
    "lane": "B",
    "event_types": [
+    "intrusion",
     "data_breach"
    ],
    "outage_cause": null,
@@ -13190,11 +13191,18 @@
     "JP"
    ],
    "dates": {
-    "disclosed": {
-     "date": "2026-10-01",
-     "precision": "month",
+    "detected": {
+     "date": "2026-10-02",
+     "precision": "day",
      "claims": [
-      "#C2"
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-05",
+     "precision": "day",
+     "claims": [
+      "#C3"
      ]
     }
    },
@@ -13202,6 +13210,8 @@
    "impact": {
     "services": [],
     "data_types": [
+     "member numbers",
+     "names",
      "email addresses",
      "phone numbers"
     ]
@@ -13227,7 +13237,7 @@
     "reach": {
      "score": 3,
      "claims": [
-      "#C2"
+      "#C3"
      ]
     },
     "criticality": {
@@ -13239,7 +13249,7 @@
     "data": {
      "score": 1,
      "claims": [
-      "#C1"
+      "#C4"
      ]
     },
     "consequence": {
@@ -13248,7 +13258,7 @@
     }
    },
    "confidence": "Moderate",
-   "summary": "Monogatari Corporation, which runs Japan's Yakiniku King restaurant chain, said in October 2026 that customer data such as email addresses and phone numbers were exposed, the Qatar Tribune reported. Another outlet puts the leak at 10,788,963 records. The company said no misuse of the data had been confirmed.",
+   "summary": "Monogatari Corporation, operator of Japan's Yakiniku King restaurant chain, announced on October 5, 2026 that unauthorized access to the member system of the chain's official app leaked 10,788,963 member records, nearly all of the app's registered users. It confirmed the access on October 2. Passwords were not among the leaked items.",
    "claims": [
     {
      "id": "C1",
@@ -13271,6 +13281,28 @@
       "SRC-ce4ad91e50"
      ],
      "date": "2026-10-16"
+    },
+    {
+     "id": "C3",
+     "speaker": "Monogatari Corporation",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Monogatari Corporation announced on October 5, 2026 that a third party gained unauthorized access to the member management system of the official Yakiniku King app and that 10,788,963 member records leaked, out of 10,808,784 registered users; it confirmed the access on October 2 and the leak on October 3, as reported by ASCII.jp.",
+     "sources": [
+      "SRC-330576bf8d"
+     ],
+     "date": "2026-10-05"
+    },
+    {
+     "id": "C4",
+     "speaker": "Monogatari Corporation",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The company said the leaked items are member numbers, names as registered in the app, email addresses and phone numbers, that login passwords, birth dates and store visit histories did not leak, that it holds no payment card information, and that it reported to the Personal Information Protection Commission and the police, as reported by Rocket Boys.",
+     "sources": [
+      "SRC-b51d2374c8"
+     ],
+     "date": "2026-12-22"
     }
    ],
    "first_seen": "2026-12-22",
@@ -18219,6 +18251,152 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261104-credit-mutuel-arkea"
   },
   {
+   "id": "EV-20261104-hong-kong-metropolitan-university",
+   "title": "Hong Kong Metropolitan University breach may affect more than 670,000 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-hong-kong-metropolitan-university",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Hong Kong Metropolitan University",
+     "kind": "education",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-04",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "student numbers",
+     "names",
+     "dates of birth",
+     "identity card or passport numbers",
+     "addresses",
+     "phone numbers",
+     "academic records",
+     "payment records"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Neither the university nor the regulator names an attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hong Kong's privacy commissioner's office said on December 4, 2026 that a breach at Hong Kong Metropolitan University may have compromised personal information of more than 670,000 people, up from an initial estimate of about 5,000. The university discovered the incident on November 4. The data may include identity card or passport numbers.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's Office of the Privacy Commissioner for Personal Data said a breach at Hong Kong Metropolitan University may have compromised the personal information of more than 670,000 people after an apparent cyberattack, and that the university first notified the office in November 2026 and gave updated findings on December 2; the data may include student numbers, names, dates of birth and Hong Kong identity card or passport numbers, as reported by The Standard on December 4, 2026.",
+     "sources": [
+      "SRC-21e4cb084a"
+     ],
+     "date": "2026-12-04"
+    },
+    {
+     "id": "C2",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The privacy commissioner's office said on December 4, 2026 that the number of potential victims in the university breach had risen to more than 670,000 from an initial 5,000, as reported by the South China Morning Post.",
+     "sources": [
+      "SRC-f6c5bd61ce"
+     ],
+     "date": "2026-12-04"
+    },
+    {
+     "id": "C3",
+     "speaker": "Hong Kong Metropolitan University",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Hong Kong Metropolitan University said it discovered an information security incident on November 4, 2026 and that a preliminary investigation indicated about 5,000 individuals could be affected, as reported by the South China Morning Post.",
+     "sources": [
+      "SRC-aa7a3e26ba"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C4",
+     "speaker": "Hong Kong Metropolitan University",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The university disabled the affected system functions, separated the compromised networks from the rest of its infrastructure, blocked suspicious addresses, engaged outside forensic specialists and began contacting people whose information may have been exposed, as reported by The Standard.",
+     "sources": [
+      "SRC-21e4cb084a"
+     ],
+     "date": "2026-12-04"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261104-hong-kong-metropolitan-university"
+  },
+  {
    "id": "EV-20261104-tesouro-nacional",
    "title": "Brazil's National Treasury reports unauthorized access to its portal and Pix key data",
    "status": "published",
@@ -21198,7 +21376,8 @@
     "reach": {
      "score": 2,
      "claims": [
-      "#C2"
+      "#C2",
+      "#C4"
      ]
     },
     "criticality": {
@@ -21255,6 +21434,17 @@
       "SRC-cbc01f7577"
      ],
      "date": "2026-11-27"
+    },
+    {
+     "id": "C4",
+     "speaker": "Mitsui Fudosan",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Mitsui Fudosan and Mitsui Fudosan Retail Management announced on November 26, 2026 that unauthorized access to the Mitsui Shopping Park app leaked customer information on 3.119 million people, covering names, addresses, email addresses and phone numbers but not credit card information, and said they had identified the route and method of the access and confirmed no effect on surrounding systems, as reported by Kyodo News.",
+     "sources": [
+      "SRC-fc4352b805"
+     ],
+     "date": "2026-11-26"
     }
    ],
    "first_seen": "2026-12-22",
@@ -27412,6 +27602,155 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261203-nrg-energy"
   },
   {
+   "id": "EV-20261203-water-supplies-department-hong-kong",
+   "title": "Hong Kong Water Supplies Department suspends five online services after intrusion",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-water-supplies-department-hong-kong",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Water Supplies Department (Hong Kong)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "provincial"
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-03",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-05",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Water Efficiency Labelling applications",
+     "Drinking Devices Labelling applications",
+     "General Acceptance of Pipes and Fittings applications",
+     "Quality Water Supply for Buildings applications",
+     "Permits for activities in waterworks areas"
+    ],
+    "data_types": [
+     "company names",
+     "contact names",
+     "phone numbers",
+     "addresses",
+     "fax numbers",
+     "email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The department names no attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hong Kong's Water Supplies Department detected a breach of one of its electronic application systems on December 3, 2026 and suspended five online application services, The Standard reported. The system holds about 1,400 corporate or organizational accounts. The department said no individual citizens are involved and that it is still checking whether personal data leaked.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Water Supplies Department",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Water Supplies Department said it detected a breach of one of its electronic application systems on the evening of December 3, 2026; that preliminary findings indicate hackers compromised the system's email account, which may have sent unauthorized emails carrying verification codes; that the system holds about 1,400 corporate or organizational accounts, with no individual citizens involved; and that it reported the case to the police, the privacy commissioner's office and the Digital Policy Office, as reported by The Standard on December 5, 2026.",
+     "sources": [
+      "SRC-b344e9c516"
+     ],
+     "date": "2026-12-05"
+    },
+    {
+     "id": "C2",
+     "speaker": "Water Supplies Department",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The department temporarily suspended five online application services, covering water efficiency labelling, labelling of drinking devices, acceptance of pipes and fittings, quality water supply for buildings and permits for activities in waterworks areas, as reported by The Standard.",
+     "sources": [
+      "SRC-b344e9c516"
+     ],
+     "date": "2026-12-05"
+    },
+    {
+     "id": "C3",
+     "speaker": "CyberDelegate",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "CyberDelegate reported that the department suspended five online application services after hackers gained unauthorized access to an electronic application system holding records for about 1,400 corporate and organizational users, and that the incident does not establish a disruption to the water supply.",
+     "sources": [
+      "SRC-3de8d9e662"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261203-water-supplies-department-hong-kong"
+  },
+  {
    "id": "EV-20261204-australia-post",
    "title": "Australia Post reports theft of personal data of about 5 million customers",
    "status": "published",
@@ -27667,6 +28006,145 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261204-helsana"
+  },
+  {
+   "id": "EV-20261204-hkicpa",
+   "title": "Hong Kong accountants' institute says hackers accessed data on about 110,000 members",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-hkicpa",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Hong Kong Institute of Certified Public Accountants",
+     "kind": "other",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-04",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-05",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "identity document numbers",
+     "correspondence addresses",
+     "phone numbers",
+     "email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The institute names no attacker and does not say how access was gained.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "The Hong Kong Institute of Certified Public Accountants said it discovered on December 4, 2026 that hackers had infiltrated parts of its network and accessed personal data of about 110,000 current and former members and students, The Standard reported. The data include names and identity document numbers. The institute notified the police and the privacy commissioner's office.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Hong Kong Institute of Certified Public Accountants",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Hong Kong Institute of Certified Public Accountants said it discovered on December 4, 2026 that unauthorized parties had infiltrated parts of its network and unlawfully accessed personal data of about 110,000 current and former members and students, including names, identity document numbers, correspondence addresses, phone numbers and email addresses, and that it reported the incident to the police, the privacy commissioner's office and the Accounting and Financial Reporting Council, as reported by The Standard on December 5, 2026.",
+     "sources": [
+      "SRC-2b7db1193e"
+     ],
+     "date": "2026-12-05"
+    },
+    {
+     "id": "C2",
+     "speaker": "South China Morning Post",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The South China Morning Post reported that personal data of 110,000 current and former members of the institute leaked in a cybersecurity breach, the latest in a run of recent attacks in Hong Kong.",
+     "sources": [
+      "SRC-4d383a7504"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "Hong Kong Institute of Certified Public Accountants",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The institute disclosed the breach on December 5, 2026, a day after discovering it, with current, former and student members among those affected, as reported by eSecurity Planet.",
+     "sources": [
+      "SRC-94f3991039"
+     ],
+     "date": "2026-12-08"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "other"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261204-hkicpa"
   },
   {
    "id": "EV-20261204-infomaniak",
@@ -33192,6 +33670,144 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261213-omaha-douglas-county"
+  },
+  {
+   "id": "EV-20261213-research-council-of-norway",
+   "title": "Research Council of Norway says supplier breach exposed data on about 28,000 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-research-council-of-norway",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Research Council of Norway",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "NO"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-15",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "project information",
+     "names",
+     "telephone numbers",
+     "email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The Council does not identify who took the data.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "The Research Council of Norway said on December 15, 2026 that backup files from its applicant system, stored with the supplier OutSystems, were taken in a data breach at that supplier. About 28,000 people are affected. The data include project information, names, telephone numbers and email addresses. The Council says its own systems were not breached.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Research Council of Norway",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Research Council of Norway said a supplier informed it on the evening of Sunday, December 13, 2026 that backup files holding information from its applicant system had been subject to a data breach; that the breach took place at OutSystems, from which it had bought cloud storage; that its own systems were not breached; that about 28,000 people are affected; that it shut its new application system as a precaution; and that it notified the police, its ministry, the Norwegian Security Authority and the Data Protection Authority.",
+     "sources": [
+      "SRC-f49215735f"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C2",
+     "speaker": "Research Council of Norway",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Research Council of Norway said it ended the cloud storage service in September 2026 for geopolitical and security reasons and moved the system on-premise in Norway, that the application system remains intact and open, and that by December 16 everyone affected by the data theft had been told by email.",
+     "sources": [
+      "SRC-aa3ff8711e"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "University of Oslo",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "The University of Oslo said on December 17, 2026 that data from applications submitted to the Research Council were compromised after a breach at one of the Council's suppliers, in systems outside the university's control, and that the data include project information and personal data such as names, telephone numbers and email addresses, with no data classified under the Security Act.",
+     "sources": [
+      "SRC-067b358bdb"
+     ],
+     "date": "2026-12-17"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261213-research-council-of-norway"
   },
   {
    "id": "EV-20261213-us-doj-alert-system",

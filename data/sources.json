@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T13:04:20Z",
+  "generated": "2026-12-22T13:12:59Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 298,
+   "events": 302,
    "campaigns": 13,
-   "entities": 301,
+   "entities": 305,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 543
+   "sources": 557
   }
  },
  "sources": [
@@ -172,6 +172,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-067b358bdb",
+   "url": "https://www.uio.no/english/for-employees/current-matters/2026/data-research-council-applications-compromised.html",
+   "title": "Data from The Research Council of Norway applications compromised",
+   "publisher": "University of Oslo",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -865,6 +878,19 @@
    "via": null
   },
   {
+   "id": "SRC-21e4cb084a",
+   "url": "https://www.thestandard.com.hk/news/article/350490/Suspected-cyberattack-at-HKMU-compromises-personal-data-of-over-670000-people",
+   "title": "Suspected cyberattack at HKMU compromises personal data of over 670000 people",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": "2026-12-04",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-21f86badde",
    "url": "https://www.issoh.co.jp/tech/details/21444/",
    "title": "Japan General Insurance Association unauthorized access: route of 20,000 insurer user records (analysis citing the association's Dec 14 release)",
@@ -1216,6 +1242,19 @@
    "via": null
   },
   {
+   "id": "SRC-2b7db1193e",
+   "url": "https://www.thestandard.com.hk/news/article/350511",
+   "title": "Data breach at HK accountants body compromises personal info of 110,000 members",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": "2026-12-05",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-2b9b279ad9",
    "url": "https://www.theblock.co/news/ecosystems/2026-07-06-bonkdao-loses-20-million-following-malicious-governance-proposal-attack-407343",
    "title": "BonkDAO loses $20 million following 'malicious governance proposal' attack",
@@ -1541,6 +1580,19 @@
    "via": null
   },
   {
+   "id": "SRC-330576bf8d",
+   "url": "https://ascii.jp/elem/000/004/440/4440100/",
+   "title": "焼肉きんぐに不正アクセス、1078万人分の情報流出 アプリ登録者ほぼ全員が対象",
+   "publisher": "ASCII.jp",
+   "author": "G.Raymond",
+   "published": "2026-10-05",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-330ad79e17",
    "url": "https://dysruptionhub.com/duke-university-cybersecurity-incident/",
    "title": "Cybersecurity incident disrupts Duke University websites in North Carolina",
@@ -1836,6 +1888,19 @@
    "tier": "A",
    "language": "ja",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-3de8d9e662",
+   "url": "https://www.cyberdelegate.com/hong-kong-water-supplies-department-reports-cybersecurity-breach-affecting-1-400-users/",
+   "title": "Hong Kong Water Supplies Department Reports Cybersecurity Breach Affecting 1,400 Users",
+   "publisher": "CyberDelegate",
+   "author": "The CyberDiplomat",
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -2200,6 +2265,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4d383a7504",
+   "url": "https://scmp.com/news/hong-kong/law-and-crime/article/3376954/hong-kong-accountant-institute-hacked-data-110000-current-ex-members-leaked",
+   "title": "Hong Kong accountant institute hacked, data of 110,000 current, ex-members leaked",
+   "publisher": "South China Morning Post",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -4349,6 +4427,19 @@
    "via": null
   },
   {
+   "id": "SRC-94f3991039",
+   "url": "https://www.esecurityplanet.com/threats/news-hong-kong-hkicpa-data-breach-apac/",
+   "title": "Hong Kong Accounting Body Breach Exposes Data of 110,000 People",
+   "publisher": "eSecurity Planet",
+   "author": "Kezia Jungco",
+   "published": "2026-12-08",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-95d4efdc76",
    "url": "https://www.mobiflip.de/kontist-seit-tagen-offline-das-sind-die-bekannten-details-zum-vorfall/amp/",
    "title": "Kontist seit Tagen offline: Das sind die bekannten Details zum Vorfall",
@@ -4895,6 +4986,32 @@
    "via": null
   },
   {
+   "id": "SRC-aa3ff8711e",
+   "url": "https://www.forskningsradet.no/en/news/2026/update-data-breach/",
+   "title": "Updates on the data breach",
+   "publisher": "Research Council of Norway",
+   "author": null,
+   "published": null,
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-aa7a3e26ba",
+   "url": "https://www.scmp.com/news/hong-kong/education/article/3374511/5000-people-linked-hkmu-may-have-had-personal-data-leaked-cyber-breach",
+   "title": "5,000 people linked to HKMU may have had personal data leaked in cyber breach",
+   "publisher": "South China Morning Post",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-aaef3b8be5",
    "url": "https://bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports",
    "title": "Texas Workforce Commission down for days amid account hijack reports",
@@ -5129,6 +5246,19 @@
    "via": null
   },
   {
+   "id": "SRC-b344e9c516",
+   "url": "https://www.thestandard.com.hk/news/article/350562/WSD-reports-breach-affecting-1400-corporate-accounts",
+   "title": "WSD reports breach affecting 1400 corporate accounts",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": "2026-12-05",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-b3fcfdb416",
    "url": "https://www.cp24.com/news/canada/2026/12/07/interac-confirms-ai-assisted-data-security-incident/",
    "title": "Interac confirms data security incident that used 'AI-assisted methods' (Canadian Press)",
@@ -5163,6 +5293,19 @@
    "published": null,
    "tier": "C",
    "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-b51d2374c8",
+   "url": "https://rocket-boys.co.jp/?p=42522",
+   "title": "焼肉きんぐ 公式アプリに不正アクセスによるサイバー攻撃-約1,078万8,963件の個人情報漏洩",
+   "publisher": "Rocket Boys",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "ja",
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
@@ -6806,6 +6949,19 @@
    "via": null
   },
   {
+   "id": "SRC-f49215735f",
+   "url": "https://www.forskningsradet.no/en/news/2026/data-breach-supplier/",
+   "title": "Data breach at a supplier",
+   "publisher": "Research Council of Norway",
+   "author": null,
+   "published": "2026-12-15",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-f4a7a32c9d",
    "url": "https://sbs.com.au/news/article/nab-customers-experiencing-outage/35hhtyot2",
    "title": "NAB internet and web services restored after cyber attack, bank says",
@@ -6841,6 +6997,19 @@
    "tier": "B",
    "language": "de",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f6c5bd61ce",
+   "url": "https://scmp.com/news/hong-kong/society/article/3376928/hong-kong-considers-free-cyber-scans-medical-institutions-using-ehealth-system",
+   "title": "Hong Kong considers free cyber scans for medical institutions using eHealth system",
+   "publisher": "South China Morning Post",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -6947,6 +7116,20 @@
    "accessed": "2026-12-19",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-fc4352b805",
+   "url": "https://www.oanda.jp/lab-education/?p=134892",
+   "title": "三井不動産、300万人分流出",
+   "publisher": "Kyodo News (via OANDA Japan)",
+   "author": null,
+   "published": "2026-11-26",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null,
+   "origin": "Kyodo News"
   },
   {
    "id": "SRC-fc4b80a693",

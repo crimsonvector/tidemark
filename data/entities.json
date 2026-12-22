@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T13:04:20Z",
+  "generated": "2026-12-22T13:12:59Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 298,
+   "events": 302,
    "campaigns": 13,
-   "entities": 301,
+   "entities": 305,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 543
+   "sources": 557
   }
  },
  "entities": [
@@ -1700,6 +1700,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-hkicpa",
+   "name": "Hong Kong Institute of Certified Public Accountants",
+   "aliases": [
+    "HKICPA"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "HK",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-hon-hai-precision-industry",
    "name": "Hon Hai Precision Industry (Foxconn)",
    "aliases": [
@@ -1713,6 +1727,20 @@
    "country": "TW",
    "public_company": true,
    "ticker": "2317"
+  },
+  {
+   "id": "ORG-hong-kong-metropolitan-university",
+   "name": "Hong Kong Metropolitan University",
+   "aliases": [
+    "HKMU"
+   ],
+   "kind": "education",
+   "government_level": null,
+   "sector_group": "education_research",
+   "naics": null,
+   "country": "HK",
+   "public_company": false,
+   "ticker": null
   },
   {
    "id": "ORG-hostinger",
@@ -3163,6 +3191,21 @@
    "ticker": "RGG"
   },
   {
+   "id": "ORG-research-council-of-norway",
+   "name": "Research Council of Norway",
+   "aliases": [
+    "Forskningsrådet",
+    "Norges forskningsråd"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "NO",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-reserve-bank-of-new-zealand",
    "name": "Reserve Bank of New Zealand",
    "aliases": [
@@ -4064,6 +4107,21 @@
    "sector_group": "technology_telecom",
    "naics": "51",
    "country": "ZZ",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-water-supplies-department-hong-kong",
+   "name": "Water Supplies Department (Hong Kong)",
+   "aliases": [
+    "WSD",
+    "Hong Kong Water Supplies Department"
+   ],
+   "kind": "government",
+   "government_level": "provincial",
+   "sector_group": "government",
+   "naics": null,
+   "country": "HK",
    "public_company": false,
    "ticker": null
   },

@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--966e79c4-ad97-5651-9a81-68052cd4ac1f",
+ "id": "bundle--7a955355-3aa5-5252-a48c-c51aeb12ea48",
  "objects": [
   {
    "type": "identity",
@@ -1950,6 +1950,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--db38d00a-b8c4-544e-8b1a-59232decf69c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Hong Kong Institute of Certified Public Accountants",
+   "identity_class": "organization",
+   "sectors": [
+    "other"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--a818cdd6-1a9c-554f-899d-8de7d81ba172",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1959,6 +1975,22 @@
    "identity_class": "organization",
    "sectors": [
     "manufacturing_industrial"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--037b7115-e2c5-5ddd-a823-ca5b6b81c196",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Hong Kong Metropolitan University",
+   "identity_class": "organization",
+   "sectors": [
+    "education_research"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3630,6 +3662,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--3e33914b-5c89-50d6-99cd-bb126e6377c0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Research Council of Norway",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--9f936846-b020-5bd8-a5f1-62578e04c9cc",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4679,6 +4727,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--d678ca03-81be-59ff-97e3-a6fcd9c2ad3d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Water Supplies Department (Hong Kong)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -11962,7 +12026,7 @@
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
    "name": "Yakiniku King operator reports leak of about 10.79 million customer records",
-   "description": "Monogatari Corporation, which runs Japan's Yakiniku King restaurant chain, said in October 2026 that customer data such as email addresses and phone numbers were exposed, the Qatar Tribune reported. Another outlet puts the leak at 10,788,963 records. The company said no misuse of the data had been confirmed.",
+   "description": "Monogatari Corporation, operator of Japan's Yakiniku King restaurant chain, announced on October 5, 2026 that unauthorized access to the member system of the chain's official app leaked 10,788,963 member records, nearly all of the app's registered users. It confirmed the access on October 2. Passwords were not among the leaked items.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -11973,6 +12037,7 @@
    "labels": [
     "ai-link-l0",
     "lane-B",
+    "intrusion",
     "data_breach"
    ]
   },
@@ -12006,6 +12071,44 @@
    "content": "SQ Magazine reported on October 16, 2026 that Monogatari Corporation said earlier in October that 10,788,963 records had leaked.",
    "authors": [
     "SQ Magazine"
+   ],
+   "object_refs": [
+    "incident--ecbd6df7-4ce9-5c8d-869a-af5e07f4c563"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9859afae-1ec9-57f7-9aa9-87127248fbf5",
+   "spec_version": "2.1",
+   "created": "2026-10-05T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Monogatari Corporation (asserts)",
+   "content": "Monogatari Corporation announced on October 5, 2026 that a third party gained unauthorized access to the member management system of the official Yakiniku King app and that 10,788,963 member records leaked, out of 10,808,784 registered users; it confirmed the access on October 2 and the leak on October 3, as reported by ASCII.jp.",
+   "authors": [
+    "Monogatari Corporation"
+   ],
+   "object_refs": [
+    "incident--ecbd6df7-4ce9-5c8d-869a-af5e07f4c563"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--824df36b-2006-5542-bc09-7f302fff9098",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Monogatari Corporation (asserts)",
+   "content": "The company said the leaked items are member numbers, names as registered in the app, email addresses and phone numbers, that login passwords, birth dates and store visit histories did not leak, that it holds no payment card information, and that it reported to the Personal Information Protection Commission and the police, as reported by Rocket Boys.",
+   "authors": [
+    "Monogatari Corporation"
    ],
    "object_refs": [
     "incident--ecbd6df7-4ce9-5c8d-869a-af5e07f4c563"
@@ -14752,6 +14855,108 @@
   },
   {
    "type": "incident",
+   "id": "incident--6081e1a5-b01e-5048-a816-e757a1fa7380",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Hong Kong Metropolitan University breach may affect more than 670,000 people",
+   "description": "Hong Kong's privacy commissioner's office said on December 4, 2026 that a breach at Hong Kong Metropolitan University may have compromised personal information of more than 670,000 people, up from an initial estimate of about 5,000. The university discovered the incident on November 4. The data may include identity card or passport numbers.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261104-hong-kong-metropolitan-university",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261104-hong-kong-metropolitan-university"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4fb11233-fc2f-543a-842f-baa1a1f634d3",
+   "spec_version": "2.1",
+   "created": "2026-12-04T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (asserts)",
+   "content": "Hong Kong's Office of the Privacy Commissioner for Personal Data said a breach at Hong Kong Metropolitan University may have compromised the personal information of more than 670,000 people after an apparent cyberattack, and that the university first notified the office in November 2026 and gave updated findings on December 2; the data may include student numbers, names, dates of birth and Hong Kong identity card or passport numbers, as reported by The Standard on December 4, 2026.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--6081e1a5-b01e-5048-a816-e757a1fa7380"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fbba5b53-56da-5146-9340-fc90686fb16b",
+   "spec_version": "2.1",
+   "created": "2026-12-04T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (asserts)",
+   "content": "The privacy commissioner's office said on December 4, 2026 that the number of potential victims in the university breach had risen to more than 670,000 from an initial 5,000, as reported by the South China Morning Post.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--6081e1a5-b01e-5048-a816-e757a1fa7380"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5d90d4f6-33f6-5e02-a797-397f538ae882",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hong Kong Metropolitan University (asserts)",
+   "content": "Hong Kong Metropolitan University said it discovered an information security incident on November 4, 2026 and that a preliminary investigation indicated about 5,000 individuals could be affected, as reported by the South China Morning Post.",
+   "authors": [
+    "Hong Kong Metropolitan University"
+   ],
+   "object_refs": [
+    "incident--6081e1a5-b01e-5048-a816-e757a1fa7380"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8e460bf9-2fb9-59ad-bac7-7eb8b56e4752",
+   "spec_version": "2.1",
+   "created": "2026-12-04T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hong Kong Metropolitan University (asserts)",
+   "content": "The university disabled the affected system functions, separated the compromised networks from the rest of its infrastructure, blocked suspicious addresses, engaged outside forensic specialists and began contacting people whose information may have been exposed, as reported by The Standard.",
+   "authors": [
+    "Hong Kong Metropolitan University"
+   ],
+   "object_refs": [
+    "incident--6081e1a5-b01e-5048-a816-e757a1fa7380"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--2eb05f6e-c512-5ebc-b54a-5c67a7cca958",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -16411,6 +16616,25 @@
    "content": "Mitsui Fudosan Retail Management said the Mitsui Shopping Park app, suspended to address unauthorized access, resumed service at 11:00 a.m. on Friday, November 27.",
    "authors": [
     "Mitsui Fudosan Retail Management"
+   ],
+   "object_refs": [
+    "incident--1c6f8f32-5233-5c29-9e8c-68d06d87d4be"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8d04e21f-cd33-59be-acd1-7862656daff9",
+   "spec_version": "2.1",
+   "created": "2026-11-26T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Mitsui Fudosan (asserts)",
+   "content": "Mitsui Fudosan and Mitsui Fudosan Retail Management announced on November 26, 2026 that unauthorized access to the Mitsui Shopping Park app leaked customer information on 3.119 million people, covering names, addresses, email addresses and phone numbers but not credit card information, and said they had identified the route and method of the access and confirmed no effect on surrounding systems, as reported by Kyodo News.",
+   "authors": [
+    "Mitsui Fudosan"
    ],
    "object_refs": [
     "incident--1c6f8f32-5233-5c29-9e8c-68d06d87d4be"
@@ -20116,6 +20340,90 @@
   },
   {
    "type": "incident",
+   "id": "incident--e2603421-803d-55aa-b892-cd6dcb6e9bc5",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Hong Kong Water Supplies Department suspends five online services after intrusion",
+   "description": "Hong Kong's Water Supplies Department detected a breach of one of its electronic application systems on December 3, 2026 and suspended five online application services, The Standard reported. The system holds about 1,400 corporate or organizational accounts. The department said no individual citizens are involved and that it is still checking whether personal data leaked.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261203-water-supplies-department-hong-kong",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261203-water-supplies-department-hong-kong"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3c15fee3-7543-5475-8357-b139f5000a96",
+   "spec_version": "2.1",
+   "created": "2026-12-05T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Water Supplies Department (asserts)",
+   "content": "The Water Supplies Department said it detected a breach of one of its electronic application systems on the evening of December 3, 2026; that preliminary findings indicate hackers compromised the system's email account, which may have sent unauthorized emails carrying verification codes; that the system holds about 1,400 corporate or organizational accounts, with no individual citizens involved; and that it reported the case to the police, the privacy commissioner's office and the Digital Policy Office, as reported by The Standard on December 5, 2026.",
+   "authors": [
+    "Water Supplies Department"
+   ],
+   "object_refs": [
+    "incident--e2603421-803d-55aa-b892-cd6dcb6e9bc5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e37688b1-7c5f-59d7-8e53-e0b41c8dacaf",
+   "spec_version": "2.1",
+   "created": "2026-12-05T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Water Supplies Department (asserts)",
+   "content": "The department temporarily suspended five online application services, covering water efficiency labelling, labelling of drinking devices, acceptance of pipes and fittings, quality water supply for buildings and permits for activities in waterworks areas, as reported by The Standard.",
+   "authors": [
+    "Water Supplies Department"
+   ],
+   "object_refs": [
+    "incident--e2603421-803d-55aa-b892-cd6dcb6e9bc5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--946443fb-8489-5221-a2e0-5967292db325",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CyberDelegate (asserts)",
+   "content": "CyberDelegate reported that the department suspended five online application services after hackers gained unauthorized access to an electronic application system holding records for about 1,400 corporate and organizational users, and that the incident does not establish a disruption to the water supply.",
+   "authors": [
+    "CyberDelegate"
+   ],
+   "object_refs": [
+    "incident--e2603421-803d-55aa-b892-cd6dcb6e9bc5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--1169f9ae-7d36-5009-94d0-108b407e7521",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -20256,6 +20564,89 @@
    ],
    "object_refs": [
     "incident--c4d77f20-e291-5997-9a48-17ea0300b86c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--bf0152c6-56e9-525b-8c40-53ad8b210680",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Hong Kong accountants' institute says hackers accessed data on about 110,000 members",
+   "description": "The Hong Kong Institute of Certified Public Accountants said it discovered on December 4, 2026 that hackers had infiltrated parts of its network and accessed personal data of about 110,000 current and former members and students, The Standard reported. The data include names and identity document numbers. The institute notified the police and the privacy commissioner's office.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261204-hkicpa",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261204-hkicpa"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8d748f6e-521e-5f46-a29f-692bc059ae48",
+   "spec_version": "2.1",
+   "created": "2026-12-05T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hong Kong Institute of Certified Public Accountants (asserts)",
+   "content": "The Hong Kong Institute of Certified Public Accountants said it discovered on December 4, 2026 that unauthorized parties had infiltrated parts of its network and unlawfully accessed personal data of about 110,000 current and former members and students, including names, identity document numbers, correspondence addresses, phone numbers and email addresses, and that it reported the incident to the police, the privacy commissioner's office and the Accounting and Financial Reporting Council, as reported by The Standard on December 5, 2026.",
+   "authors": [
+    "Hong Kong Institute of Certified Public Accountants"
+   ],
+   "object_refs": [
+    "incident--bf0152c6-56e9-525b-8c40-53ad8b210680"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2a7b908c-8bfb-50b2-acfc-9eb583b3b652",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "South China Morning Post (asserts)",
+   "content": "The South China Morning Post reported that personal data of 110,000 current and former members of the institute leaked in a cybersecurity breach, the latest in a run of recent attacks in Hong Kong.",
+   "authors": [
+    "South China Morning Post"
+   ],
+   "object_refs": [
+    "incident--bf0152c6-56e9-525b-8c40-53ad8b210680"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6df71b5e-978e-58b4-a48a-0e192094f867",
+   "spec_version": "2.1",
+   "created": "2026-12-08T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hong Kong Institute of Certified Public Accountants (asserts)",
+   "content": "The institute disclosed the breach on December 5, 2026, a day after discovering it, with current, former and student members among those affected, as reported by eSecurity Planet.",
+   "authors": [
+    "Hong Kong Institute of Certified Public Accountants"
+   ],
+   "object_refs": [
+    "incident--bf0152c6-56e9-525b-8c40-53ad8b210680"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -23579,6 +23970,89 @@
    ],
    "object_refs": [
     "incident--b856f860-6767-5d93-bc38-90cd2e80f100"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--6a5dc1d8-d412-5b31-ae86-dcbd4850351d",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Research Council of Norway says supplier breach exposed data on about 28,000 people",
+   "description": "The Research Council of Norway said on December 15, 2026 that backup files from its applicant system, stored with the supplier OutSystems, were taken in a data breach at that supplier. About 28,000 people are affected. The data include project information, names, telephone numbers and email addresses. The Council says its own systems were not breached.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261213-research-council-of-norway",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261213-research-council-of-norway"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d07793c9-3d91-5c2f-b8b1-7553588a46d0",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Research Council of Norway (asserts)",
+   "content": "The Research Council of Norway said a supplier informed it on the evening of Sunday, December 13, 2026 that backup files holding information from its applicant system had been subject to a data breach; that the breach took place at OutSystems, from which it had bought cloud storage; that its own systems were not breached; that about 28,000 people are affected; that it shut its new application system as a precaution; and that it notified the police, its ministry, the Norwegian Security Authority and the Data Protection Authority.",
+   "authors": [
+    "Research Council of Norway"
+   ],
+   "object_refs": [
+    "incident--6a5dc1d8-d412-5b31-ae86-dcbd4850351d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c0b091eb-08f3-56ee-a805-64265a57f401",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Research Council of Norway (asserts)",
+   "content": "The Research Council of Norway said it ended the cloud storage service in September 2026 for geopolitical and security reasons and moved the system on-premise in Norway, that the application system remains intact and open, and that by December 16 everyone affected by the data theft had been told by email.",
+   "authors": [
+    "Research Council of Norway"
+   ],
+   "object_refs": [
+    "incident--6a5dc1d8-d412-5b31-ae86-dcbd4850351d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--76ede8d4-8741-542d-ba2a-61abf3b1cdf9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "University of Oslo (asserts)",
+   "content": "The University of Oslo said on December 17, 2026 that data from applications submitted to the Research Council were compromised after a breach at one of the Council's suppliers, in systems outside the university's control, and that the data include project information and personal data such as names, telephone numbers and email addresses, with no data classified under the Security Act.",
+   "authors": [
+    "University of Oslo"
+   ],
+   "object_refs": [
+    "incident--6a5dc1d8-d412-5b31-ae86-dcbd4850351d"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -29623,6 +30097,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--45dab54d-704c-5383-8e54-df047e3506fc",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--6081e1a5-b01e-5048-a816-e757a1fa7380",
+   "target_ref": "identity--037b7115-e2c5-5ddd-a823-ca5b6b81c196",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--4c769018-c589-541e-81c0-1742e364f7bc",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -30729,6 +31217,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--e72c751d-5056-5c42-841b-0aa3c78769fc",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--e2603421-803d-55aa-b892-cd6dcb6e9bc5",
+   "target_ref": "identity--d678ca03-81be-59ff-97e3-a6fcd9c2ad3d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--e38fe3b5-8d62-5a69-ad7a-156a4af11180",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -30751,6 +31253,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--c4d77f20-e291-5997-9a48-17ea0300b86c",
    "target_ref": "identity--4711f7e8-dd99-5826-97cf-d352def3c7da",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--bf2f5850-7b75-54ad-9f8a-f71bc7ff3004",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--bf0152c6-56e9-525b-8c40-53ad8b210680",
+   "target_ref": "identity--db38d00a-b8c4-544e-8b1a-59232decf69c",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -31423,6 +31939,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--b856f860-6767-5d93-bc38-90cd2e80f100",
    "target_ref": "identity--640ecf17-1aee-5689-9722-97db051e4075",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--90697f3e-7c4a-5f88-859e-e242215f2276",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--6a5dc1d8-d412-5b31-ae86-dcbd4850351d",
+   "target_ref": "identity--3e33914b-5c89-50d6-99cd-bb126e6377c0",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
