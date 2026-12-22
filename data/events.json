@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T13:58:00Z",
+  "generated": "2026-12-22T14:19:27Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 309,
+   "events": 315,
    "campaigns": 13,
-   "entities": 312,
+   "entities": 318,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 577
+   "sources": 591
   }
  },
  "events": [
@@ -7222,6 +7222,114 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260701-surge-access-dental-partners"
   },
   {
+   "id": "EV-20260703-singapore-land-authority",
+   "title": "Singapore Land Authority says vendor test environment breach exposed about 70,000 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-singapore-land-authority",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Singapore Land Authority",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "SG"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-07-03",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "national identity numbers",
+     "property addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. The authority does not name an attacker or say how access was gained.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "The Singapore Land Authority said on July 3, 2026 that IBM, its vendor, had informed it of unauthorized access to an IBM-managed cloud environment used for development and testing of two of its systems. A test dataset there held the names, national identity numbers and property addresses of an estimated 70,000 people. Live systems were not affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Singapore Land Authority",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Singapore Land Authority said on July 3, 2026 that IBM had informed it of a data security incident involving unauthorised access to an IBM-managed cloud environment, which IBM ran as the development and testing environment for two of the authority's systems; a dataset meant for anonymised test data held the names, identity numbers and property addresses of an estimated 70,000 individuals; live operations and records were not affected; and the authority lodged a police report, notified the data protection commission and is working with IBM and two government technology and cyber agencies.",
+     "sources": [
+      "SRC-9eecc32b19"
+     ],
+     "date": "2026-07-03"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260703-singapore-land-authority"
+  },
+  {
    "id": "EV-20260706-bonkdao",
    "title": "BonkDAO treasury drained of about $20 million through a malicious governance proposal",
    "status": "published",
@@ -12840,6 +12948,154 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260925-saber-healthcare-group"
+  },
+  {
+   "id": "EV-20260927-fakturownia",
+   "title": "Polish invoicing service Fakturownia says a large part of its database was copied",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-fakturownia",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Fakturownia",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "PL"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-09-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-09-28",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-09-29",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "company and user details",
+     "hashed passwords",
+     "session IDs",
+     "API and integration keys",
+     "invoice amounts and older invoice contents",
+     "contractor data"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. The company names no attacker; one outlet relays a third party's attribution to a named account.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Fakturownia, a Polish online invoicing service, said an unauthorized person copied a large part of its database between September 27 and 28, 2026, and that the incident concerns every account. The data include company and user details, hashed passwords, session IDs and API keys. One outlet puts the company's customer base at more than 600,000.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Fakturownia",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Fakturownia said it found a personal data breach on September 28, 2026: an unauthorised person had access from about 3:20 on September 27 to about 17:45 on September 28 and copied a large part of the database; the incident concerns every account, and about 2,250 accounts lost all their 2022 to 2026 data. The data include company and user details, hashed passwords, session IDs and API and integration keys; certificates for the national e-invoicing system, bank logins and card details were not affected. It notified the data protection authority, CERT Polska and the police on September 29.",
+     "sources": [
+      "SRC-c661e22b4f"
+     ],
+     "date": "2026-10-01"
+    },
+    {
+     "id": "C2",
+     "speaker": "money.pl",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "money.pl reported that Fakturownia has more than 600,000 customers and that the service Zaufana Trzecia Strona, which first reported the attack with the company, attributes it to the same person or group behind earlier leaks at two medical software firms.",
+     "sources": [
+      "SRC-de8903d2fa"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "XYZ.pl",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "XYZ.pl reported the company's statement that the leak did not cover invoices issued after 2023 or card data and that it is working with CERT Polska and the Central Cybercrime Bureau, and a statement by the minister Krzysztof Gawkowski that no data leaked from the national e-invoicing system.",
+     "sources": [
+      "SRC-aad649f107"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260927-fakturownia"
   },
   {
    "id": "EV-20260928-times-mobility",
@@ -19033,6 +19289,144 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261105-proliance-surgeons"
   },
   {
+   "id": "EV-20261105-sogo-hong-kong",
+   "title": "Sogo Hong Kong membership system breach may affect about 820,000 members",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-sogo-hong-kong",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Sogo Hong Kong",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-05",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-12",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "email addresses",
+     "phone numbers",
+     "membership point balances"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. Neither the store nor the regulator names an attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hong Kong's privacy commissioner's office said on November 12, 2026 that a breach at the department store Sogo may affect the personal data of about 820,000 members. Sogo found abnormal data reading records in its membership system on November 5. The records may include names, email addresses, phone numbers and membership point balances.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's Office of the Privacy Commissioner for Personal Data said it received a data breach notification from Sogo on Thursday, November 12, 2026, and that preliminary information showed Sogo discovered abnormal data reading records in its membership system on November 5 and that the incident may affect about 820,000 members' personal data, possibly including names, email addresses and phone numbers, as reported by The Standard.",
+     "sources": [
+      "SRC-977c6fb17e"
+     ],
+     "date": "2026-11-12"
+    },
+    {
+     "id": "C2",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The office disclosed the Sogo figures on Thursday, hours after the store announced it had alerted authorities a week earlier to abnormal data access within its membership system; the compromised records may include members' names, email addresses, phone numbers and membership point balances, as reported by the South China Morning Post.",
+     "sources": [
+      "SRC-1143e7a4a2"
+     ],
+     "date": "2026-11-12"
+    },
+    {
+     "id": "C3",
+     "speaker": "Sogo Hong Kong",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Sogo disclosed that unauthorised parties accessed its systems, potentially exposing the personal information of up to 820,000 loyalty members, as reported by the South China Morning Post.",
+     "sources": [
+      "SRC-1143e7a4a2"
+     ],
+     "date": "2026-11-12"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261105-sogo-hong-kong"
+  },
+  {
    "id": "EV-20261106-caixa-vida-e-previdencia",
    "title": "Caixa Vida e Previdência discloses copying of data on about 7.6 million clients",
    "status": "published",
@@ -21010,6 +21404,137 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261116-lighter"
+  },
+  {
+   "id": "EV-20261116-onedegree",
+   "title": "Hong Kong virtual insurer OneDegree hacked; about 110,000 people may be affected",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-onedegree",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "OneDegree Hong Kong",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-24",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. Neither the insurer nor the regulator names an attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hong Kong's privacy commissioner's office said on November 24, 2026 that the virtual insurer OneDegree detected a hacking intrusion into its systems on November 16, potentially affecting about 110,000 people. OneDegree reported the incident to the police and notified the Insurance Authority and the office. The office has received 429 complaints about the breach.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's Office of the Privacy Commissioner for Personal Data revealed on November 24, 2026 that the virtual insurer OneDegree had detected a malicious hacking intrusion into its systems on November 16, potentially affecting about 110,000 people, as reported by Tiger Brokers News.",
+     "sources": [
+      "SRC-8efb9bfd01"
+     ],
+     "date": "2026-11-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "OneDegree Hong Kong",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "OneDegree said it had reported the incident to the police and notified the Insurance Authority and the Office of the Privacy Commissioner for Personal Data, as reported by Marketing-Interactive.",
+     "sources": [
+      "SRC-4ad0fda006"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The privacy commissioner said her office had received 429 complaints and 114 inquiries about the cyberattack on OneDegree and that no concrete losses had been reported among complainants so far, as reported by The Standard.",
+     "sources": [
+      "SRC-65faf55c25"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261116-onedegree"
   },
   {
    "id": "EV-20261116-sbc-medical-group-holdings",
@@ -23565,6 +24090,136 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261124-fincen"
+  },
+  {
+   "id": "EV-20261124-leisure-and-cultural-services-department-hong-kong",
+   "title": "Hong Kong's Urbtix ticketing system hacked; data of about 1.3 million users exposed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-leisure-and-cultural-services-department-hong-kong",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Leisure and Cultural Services Department (Hong Kong)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "provincial"
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Urbtix ticketing system"
+    ],
+    "data_types": [
+     "names",
+     "usernames",
+     "telephone numbers",
+     "email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. The department names no attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hong Kong's Leisure and Cultural Services Department said on November 25, 2026 that the contractor operating Urbtix, the government's online ticketing system, had found a hack the day before that exposed data of about 1.3 million users. Preliminary findings point to names, usernames, telephone numbers and email addresses. The system masks card information and holds no identity document numbers.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Leisure and Cultural Services Department",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Leisure and Cultural Services Department said on November 25, 2026 that the contractor operating the Urban Ticketing System (Urbtix) had uncovered a hack a day earlier exposing data of 1.3 million users, that preliminary findings suggested names, usernames, telephone numbers and email addresses were involved, that the system masks credit card information and does not collect identity document information, and that it and the contractor were arranging to tell the affected people, as reported by the South China Morning Post.",
+     "sources": [
+      "SRC-c1bd4b4fe1"
+     ],
+     "date": "2026-11-25"
+    },
+    {
+     "id": "C2",
+     "speaker": "Dimsum Daily",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Dimsum Daily reported on November 28, 2026 that the department learned of the breach from its contractor, that the intrusion was discovered on Tuesday, November 24 and affected about 1.3 million users, and that names or usernames, telephone numbers and email addresses were exposed.",
+     "sources": [
+      "SRC-168e92bcd1"
+     ],
+     "date": "2026-11-28"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261124-leisure-and-cultural-services-department-hong-kong"
   },
   {
    "id": "EV-20261125-easyequities",
@@ -35382,6 +36037,147 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261214-bank-of-maharashtra"
+  },
+  {
+   "id": "EV-20261214-eclass",
+   "title": "eClass school platform suspended after cyberattack; about 50 schools' data accessed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-eclass",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "eClass (school platform)",
+     "kind": "shared_platform",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK",
+    "MO"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-15",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "eClass cloud services for schools"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. The operator names no attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "eClass, the school management platform used by more than 800 Hong Kong kindergartens and schools, halted its cloud services on December 15, 2026 after a cyberattack the day before. Its operator told schools it had detected unauthorized data access involving about 50 institutions. Hong Kong's education authorities urged the operator to fix its security loopholes; schools went back to paper.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "eClass",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The operator of eClass halted cloud services on Tuesday, December 15, 2026 following a cyberattack on Monday and confirmed in a circular to partner schools late on Tuesday that it had detected unauthorised data access involving around 50 institutions, as reported by Macau Business, citing Sing Tao Headline; Macau's education bureau issued an alert on Wednesday morning advising schools to make other arrangements for administrative tasks, and more than 1,000 schools in Macau and Hong Kong were affected.",
+     "sources": [
+      "SRC-13b17ca0d1"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C2",
+     "speaker": "Education Bureau (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong education authorities urged eClass to fix its cybersecurity loopholes after the system, used by more than 800 local institutions, was hacked and suspended operations throughout the day, as reported by the South China Morning Post; eClass said it had advised schools to disconnect from the system.",
+     "sources": [
+      "SRC-d43dd22254"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C3",
+     "speaker": "The Standard",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Standard reported that Ying Wa Primary School switched back to paper and manual operations after eClass urgently suspended its cloud services on Tuesday following a cyberattack, and that the school said it does not store identity card numbers on the platform.",
+     "sources": [
+      "SRC-4c23b59929"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261214-eclass"
   },
   {
    "id": "EV-20261214-kentucky-state-government",

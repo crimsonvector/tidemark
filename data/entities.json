@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T13:57:56Z",
+  "generated": "2026-12-22T14:19:23Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 309,
+   "events": 315,
    "campaigns": 13,
-   "entities": 312,
+   "entities": 318,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 577
+   "sources": 591
   }
  },
  "entities": [
@@ -1284,6 +1284,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-eclass",
+   "name": "eClass (school platform)",
+   "aliases": [
+    "eClass",
+    "BroadLearning Education"
+   ],
+   "kind": "shared_platform",
+   "government_level": null,
+   "sector_group": "education_research",
+   "naics": null,
+   "country": "HK",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-elmet-group",
    "name": "Elmet Group",
    "aliases": [
@@ -1365,6 +1380,20 @@
    "naics": null,
    "country": "BE",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-fakturownia",
+   "name": "Fakturownia",
+   "aliases": [
+    "fakturownia.pl"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "PL",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -2211,6 +2240,22 @@
    "ticker": null
   },
   {
+   "id": "ORG-leisure-and-cultural-services-department-hong-kong",
+   "name": "Leisure and Cultural Services Department (Hong Kong)",
+   "aliases": [
+    "LCSD",
+    "URBTIX",
+    "Urbtix"
+   ],
+   "kind": "government",
+   "government_level": "provincial",
+   "sector_group": "government",
+   "naics": null,
+   "country": "HK",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-lg-energy-solution",
    "name": "LG Energy Solution",
    "aliases": [],
@@ -2831,6 +2876,20 @@
    "naics": null,
    "country": "US",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-onedegree",
+   "name": "OneDegree Hong Kong",
+   "aliases": [
+    "OneDegree"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "HK",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -3467,6 +3526,35 @@
    "aliases": [
     "Shun Hing Electronic Trading",
     "PanaShop"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "HK",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-singapore-land-authority",
+   "name": "Singapore Land Authority",
+   "aliases": [
+    "SLA"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "SG",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-sogo-hong-kong",
+   "name": "Sogo Hong Kong",
+   "aliases": [
+    "SOGO",
+    "Sogo"
    ],
    "kind": "company",
    "government_level": null,

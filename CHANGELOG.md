@@ -2,6 +2,15 @@
 
 ## 2026-12-22
 
+- Added: EV-20260703-singapore-land-authority, Singapore Land Authority says vendor test environment breach exposed about 70,000 people
+- Added: EV-20260927-fakturownia, Polish invoicing service Fakturownia says a large part of its database was copied
+- Added: EV-20261105-sogo-hong-kong, Sogo Hong Kong membership system breach may affect about 820,000 members
+- Added: EV-20261116-onedegree, Hong Kong virtual insurer OneDegree hacked; about 110,000 people may be affected
+- Added: EV-20261124-leisure-and-cultural-services-department-hong-kong, Hong Kong's Urbtix ticketing system hacked; data of about 1.3 million users exposed
+- Added: EV-20261214-eclass, eClass school platform suspended after cyberattack; about 50 schools' data accessed
+
+## 2026-12-22
+
 - Added: EV-20260323-shun-hing-group, Shun Hing Group breach may involve data of more than 920,000 customers in Hong Kong
 - Added: EV-20261002-daiwa-securities, Daiwa Securities says contractor breach may have exposed data on about 110,000 customers
 - Added: EV-20261120-kepco, KEPCO confirms breach of customer and procurement systems affecting about 1.52 million

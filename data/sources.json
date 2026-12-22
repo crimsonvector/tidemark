@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T13:57:56Z",
+  "generated": "2026-12-22T14:19:23Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 309,
+   "events": 315,
    "campaigns": 13,
-   "entities": 312,
+   "entities": 318,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 577
+   "sources": 591
   }
  },
  "sources": [
@@ -501,6 +501,19 @@
    "via": null
   },
   {
+   "id": "SRC-1143e7a4a2",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3374260/hong-kong-sogo-data-breach-puts-personal-information-820000-members-risk",
+   "title": "820,000 Sogo members at risk as department store, Chow Sang Sang hit by data breaches",
+   "publisher": "South China Morning Post",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-125e70a955",
    "url": "https://www.ceskenoviny.cz/zpravy/-kyberutok-je-podle-babise-zasadni-ohrozeni-statu/2914890",
    "title": "Kyberútok je podle Babiše zásadní ohrožení státu",
@@ -549,6 +562,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-13b17ca0d1",
+   "url": "https://macaubusiness.com/digital-school-hub-eclass-taken-offline-after-suspected-data-breach/",
+   "title": "Digital school hub eClass taken offline after suspected data breach",
+   "publisher": "Macau Business",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -627,6 +653,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-168e92bcd1",
+   "url": "https://www.dimsumdaily.hk/old-security-mistakes-are-meeting-new-machines-in-hong-kong/",
+   "title": "Old security mistakes are meeting new machines in Hong Kong",
+   "publisher": "Dimsum Daily",
+   "author": null,
+   "published": "2026-11-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -2308,6 +2347,19 @@
    "via": null
   },
   {
+   "id": "SRC-4ad0fda006",
+   "url": "https://www.marketing-interactive.com/zurich-insurance-onedegree-latest-hk-firms-hit-by-hackers",
+   "title": "Zurich Insurance, OneDegree latest HK firms hit by hackers",
+   "publisher": "Marketing-Interactive",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4b117cffb9",
    "url": "https://dysruptionhub.com/texas-ers-member-portal-cyber-incident/",
    "title": "Employees Retirement System of Texas shuts portal after cyber incident",
@@ -2356,6 +2408,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4c23b59929",
+   "url": "https://www.thestandard.com.hk/news/article/351439/Ying-Wa-Primary-switches-to-paper-operations-after-cyberattack-halts-eClass-platform",
+   "title": "Ying Wa Primary switches to paper operations after cyberattack halts eClass platform",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3136,6 +3201,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-65faf55c25",
+   "url": "https://www.thestandard.com.hk/news/article/349734/No-confirmed-losses-reported-in-OneDegree-data-breach-as-cyberattacks-intensify-privacy-chief",
+   "title": "No confirmed losses reported in OneDegree data breach as cyberattacks intensify privacy chief",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -4401,6 +4479,19 @@
    "via": null
   },
   {
+   "id": "SRC-8efb9bfd01",
+   "url": "https://www.itiger.com/news/1106095777",
+   "title": "Five Hong Kong Insurers Hit by Cyber Intrusions, Roughly 160,000 Individuals' Data Potentially Exposed",
+   "publisher": "Tiger Brokers News",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-8f2063bc0a",
    "url": "https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/",
    "title": "'The scale here is really unreal': Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies",
@@ -4596,6 +4687,19 @@
    "via": null
   },
   {
+   "id": "SRC-977c6fb17e",
+   "url": "https://www.thestandard.com.hk/news/article/348370/SOGO-and-Chow-Sang-Sang-report-data-breaches-affecting-up-to-820000-members",
+   "title": "SOGO and Chow Sang Sang report data breaches affecting up to 820000 members",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-98e756b9bb",
    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-confirms-data-breach-exposed-patient-records/",
    "title": "Quest Diagnostics confirms data breach exposed patient records",
@@ -4785,6 +4889,19 @@
    "author": null,
    "published": null,
    "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-9eecc32b19",
+   "url": "https://www.sla.gov.sg/news/press-release/security-incident-involving-an-ibm-managed-cloud-environment-/",
+   "title": "Security Incident Involving an IBM-managed Cloud Environment",
+   "publisher": "Singapore Land Authority",
+   "author": null,
+   "published": "2026-07-03",
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-22",
    "machine_written": false,
@@ -5150,6 +5267,19 @@
    "published": null,
    "tier": "C",
    "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-aad649f107",
+   "url": "https://xyz.pl/dzieje-sie/fakturownia-padla-ofiara-hakerow-gawkowski-nie-doszlo-do-wycieku-danych-z-ksef-5839",
+   "title": "Fakturownia padła ofiarą hakerów. Gawkowski: nie doszło do wycieku danych z KSeF",
+   "publisher": "XYZ.pl",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "pl",
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
@@ -5714,6 +5844,20 @@
    "via": null
   },
   {
+   "id": "SRC-c1bd4b4fe1",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/27/hong-kong-ticketing-hack-exposes-data-of-13-million-users-as-cyber-breaches-surge",
+   "title": "Hong Kong ticketing hack exposes data of 1.3 million users as cyber breaches surge",
+   "publisher": "South China Morning Post (via The Star)",
+   "author": null,
+   "published": "2026-11-27",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null,
+   "origin": "South China Morning Post"
+  },
+  {
    "id": "SRC-c21f2f095f",
    "url": "https://therecord.media/dozens-of-credit-unions-hit-by-supplier-breach",
    "title": "Dozens of credit unions hit by supplier breach",
@@ -5890,6 +6034,19 @@
    "author": "Charlie Kelly",
    "published": "2026-12-02",
    "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c661e22b4f",
+   "url": "https://fakturownia.pl/incydent-eng",
+   "title": "Security incident at Fakturownia",
+   "publisher": "Fakturownia",
+   "author": null,
+   "published": "2026-10-01",
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-22",
    "machine_written": false,
@@ -6247,6 +6404,19 @@
    "via": null
   },
   {
+   "id": "SRC-d43dd22254",
+   "url": "https://scmp.com/news/hong-kong/education/article/3378098/hong-kong-school-intranet-city-electronic-recycling-system-hit-new-cyberattacks",
+   "title": "Hong Kong urges intranet operator to fix loopholes after breach hits over 800 schools",
+   "publisher": "South China Morning Post",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-d4af6bc98e",
    "url": "https://bleepingcomputer.com/news/security/bitget-hacked-via-zero-day-in-third-party-security-products",
    "title": "Bitget hacked via zero-day in third-party security products",
@@ -6503,6 +6673,19 @@
    "published": "2026-12-20",
    "tier": "C",
    "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-de8903d2fa",
+   "url": "https://www.money.pl/biznes/wyciek-danych-klientow-duzej-firmy-od-faktur-ma-ponad-600-tys-klientow-7334707825813728a.html",
+   "title": "Wyciek danych w dużej firmie od faktur. Ma ponad 600 tys. klientów",
+   "publisher": "money.pl",
+   "author": "Tomasz Sąsiada",
+   "published": null,
+   "tier": "C",
+   "language": "pl",
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null

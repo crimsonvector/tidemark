@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--1987bb1c-ca6b-5099-800c-70d2e72dfe84",
+ "id": "bundle--c845d5e8-889d-5b0d-9b38-2579eb6c8049",
  "objects": [
   {
    "type": "identity",
@@ -1470,6 +1470,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--df376618-7b43-5156-9854-433cc9b61e08",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "eClass (school platform)",
+   "identity_class": "organization",
+   "sectors": [
+    "education_research"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--a30c91d9-7635-5d61-9f8b-62162c63d7f1",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1559,6 +1575,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--7fc967c1-56e1-5755-86ef-5ee9bf83a6ae",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Fakturownia",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2526,6 +2558,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--79ac43fc-0d56-5205-a3da-fa294b8bdd50",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Leisure and Cultural Services Department (Hong Kong)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--c5403c0f-fa2d-5d53-b8c8-33ededc9446c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -3239,6 +3287,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--e9473035-6b47-5e6c-8865-88489c6374ad",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "OneDegree Hong Kong",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3972,6 +4036,38 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Shun Hing Group",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--2a982e27-a0ad-5730-a7ca-b862f579dc7d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Singapore Land Authority",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--48ddd12c-988b-5580-9bef-dde86dc367e8",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Sogo Hong Kong",
    "identity_class": "organization",
    "sectors": [
     "retail_consumer"
@@ -9084,6 +9180,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--99b1752b-4d37-5a99-a2ea-862990128318",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Singapore Land Authority says vendor test environment breach exposed about 70,000 people",
+   "description": "The Singapore Land Authority said on July 3, 2026 that IBM, its vendor, had informed it of unauthorized access to an IBM-managed cloud environment used for development and testing of two of its systems. A test dataset there held the names, national identity numbers and property addresses of an estimated 70,000 people. Live systems were not affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260703-singapore-land-authority",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260703-singapore-land-authority"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--42f6bb30-204f-566a-84d3-20e95c6dd1dc",
+   "spec_version": "2.1",
+   "created": "2026-07-03T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Singapore Land Authority (asserts)",
+   "content": "The Singapore Land Authority said on July 3, 2026 that IBM had informed it of a data security incident involving unauthorised access to an IBM-managed cloud environment, which IBM ran as the development and testing environment for two of the authority's systems; a dataset meant for anonymised test data held the names, identity numbers and property addresses of an estimated 70,000 individuals; live operations and records were not affected; and the authority lodged a police report, notified the data protection commission and is working with IBM and two government technology and cyber agencies.",
+   "authors": [
+    "Singapore Land Authority"
+   ],
+   "object_refs": [
+    "incident--99b1752b-4d37-5a99-a2ea-862990128318"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--a365c730-e267-5fa1-8a69-2065d54db715",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -11967,6 +12108,89 @@
    ],
    "object_refs": [
     "incident--984e0fe0-9c92-5a01-b8d2-aba36fb82e29"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--91264925-8d7d-51d8-9708-b6d9d9fd9227",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Polish invoicing service Fakturownia says a large part of its database was copied",
+   "description": "Fakturownia, a Polish online invoicing service, said an unauthorized person copied a large part of its database between September 27 and 28, 2026, and that the incident concerns every account. The data include company and user details, hashed passwords, session IDs and API keys. One outlet puts the company's customer base at more than 600,000.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260927-fakturownia",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260927-fakturownia"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f0e56579-cefb-58f5-9a7a-8dd27dbdd3aa",
+   "spec_version": "2.1",
+   "created": "2026-10-01T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Fakturownia (asserts)",
+   "content": "Fakturownia said it found a personal data breach on September 28, 2026: an unauthorised person had access from about 3:20 on September 27 to about 17:45 on September 28 and copied a large part of the database; the incident concerns every account, and about 2,250 accounts lost all their 2022 to 2026 data. The data include company and user details, hashed passwords, session IDs and API and integration keys; certificates for the national e-invoicing system, bank logins and card details were not affected. It notified the data protection authority, CERT Polska and the police on September 29.",
+   "authors": [
+    "Fakturownia"
+   ],
+   "object_refs": [
+    "incident--91264925-8d7d-51d8-9708-b6d9d9fd9227"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e9996e04-455a-54d6-a636-7e39237f90e0",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "money.pl (asserts)",
+   "content": "money.pl reported that Fakturownia has more than 600,000 customers and that the service Zaufana Trzecia Strona, which first reported the attack with the company, attributes it to the same person or group behind earlier leaks at two medical software firms.",
+   "authors": [
+    "money.pl"
+   ],
+   "object_refs": [
+    "incident--91264925-8d7d-51d8-9708-b6d9d9fd9227"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f9cf9710-3b91-5a71-81df-39de2cf8c63f",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "XYZ.pl (asserts)",
+   "content": "XYZ.pl reported the company's statement that the leak did not cover invoices issued after 2023 or card data and that it is working with CERT Polska and the Central Cybercrime Bureau, and a statement by the minister Krzysztof Gawkowski that no data leaked from the national e-invoicing system.",
+   "authors": [
+    "XYZ.pl"
+   ],
+   "object_refs": [
+    "incident--91264925-8d7d-51d8-9708-b6d9d9fd9227"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -15408,6 +15632,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--9c051a55-79c3-5ac8-a597-6aff5e62da90",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Sogo Hong Kong membership system breach may affect about 820,000 members",
+   "description": "Hong Kong's privacy commissioner's office said on November 12, 2026 that a breach at the department store Sogo may affect the personal data of about 820,000 members. Sogo found abnormal data reading records in its membership system on November 5. The records may include names, email addresses, phone numbers and membership point balances.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261105-sogo-hong-kong",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261105-sogo-hong-kong"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cf483600-d754-531c-9bea-44778049644a",
+   "spec_version": "2.1",
+   "created": "2026-11-12T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (asserts)",
+   "content": "Hong Kong's Office of the Privacy Commissioner for Personal Data said it received a data breach notification from Sogo on Thursday, November 12, 2026, and that preliminary information showed Sogo discovered abnormal data reading records in its membership system on November 5 and that the incident may affect about 820,000 members' personal data, possibly including names, email addresses and phone numbers, as reported by The Standard.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--9c051a55-79c3-5ac8-a597-6aff5e62da90"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d023c389-f40d-5fea-bdfc-9a6d208ee716",
+   "spec_version": "2.1",
+   "created": "2026-11-12T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (asserts)",
+   "content": "The office disclosed the Sogo figures on Thursday, hours after the store announced it had alerted authorities a week earlier to abnormal data access within its membership system; the compromised records may include members' names, email addresses, phone numbers and membership point balances, as reported by the South China Morning Post.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--9c051a55-79c3-5ac8-a597-6aff5e62da90"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--87045028-0496-53d7-bad5-705d19d83186",
+   "spec_version": "2.1",
+   "created": "2026-11-12T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sogo Hong Kong (asserts)",
+   "content": "Sogo disclosed that unauthorised parties accessed its systems, potentially exposing the personal information of up to 820,000 loyalty members, as reported by the South China Morning Post.",
+   "authors": [
+    "Sogo Hong Kong"
+   ],
+   "object_refs": [
+    "incident--9c051a55-79c3-5ac8-a597-6aff5e62da90"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--e78f1e9a-a7ac-5553-ba20-9cc2857dd310",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -16479,6 +16786,89 @@
    ],
    "object_refs": [
     "incident--864181f6-6b02-5363-a258-60b14344dd7b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--66ab0eb9-8f7c-5500-9158-5b6213b57a6e",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Hong Kong virtual insurer OneDegree hacked; about 110,000 people may be affected",
+   "description": "Hong Kong's privacy commissioner's office said on November 24, 2026 that the virtual insurer OneDegree detected a hacking intrusion into its systems on November 16, potentially affecting about 110,000 people. OneDegree reported the incident to the police and notified the Insurance Authority and the office. The office has received 429 complaints about the breach.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261116-onedegree",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261116-onedegree"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--00e1a0eb-10bc-5712-8a61-79c430294900",
+   "spec_version": "2.1",
+   "created": "2026-11-24T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (asserts)",
+   "content": "Hong Kong's Office of the Privacy Commissioner for Personal Data revealed on November 24, 2026 that the virtual insurer OneDegree had detected a malicious hacking intrusion into its systems on November 16, potentially affecting about 110,000 people, as reported by Tiger Brokers News.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--66ab0eb9-8f7c-5500-9158-5b6213b57a6e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fecf5d8b-8341-5d63-af51-5507d89b3110",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "OneDegree Hong Kong (asserts)",
+   "content": "OneDegree said it had reported the incident to the police and notified the Insurance Authority and the Office of the Privacy Commissioner for Personal Data, as reported by Marketing-Interactive.",
+   "authors": [
+    "OneDegree Hong Kong"
+   ],
+   "object_refs": [
+    "incident--66ab0eb9-8f7c-5500-9158-5b6213b57a6e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ad6d1aeb-d97c-53f6-98ab-80bf2d1332dc",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (asserts)",
+   "content": "The privacy commissioner said her office had received 429 complaints and 114 inquiries about the cyberattack on OneDegree and that no concrete losses had been reported among complainants so far, as reported by The Standard.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--66ab0eb9-8f7c-5500-9158-5b6213b57a6e"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -18059,6 +18449,71 @@
    ],
    "object_refs": [
     "incident--5d6b097f-cd07-5f69-a496-3c9c1e82a18f"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--872f6a03-4715-5658-8ba0-44130c90a043",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Hong Kong's Urbtix ticketing system hacked; data of about 1.3 million users exposed",
+   "description": "Hong Kong's Leisure and Cultural Services Department said on November 25, 2026 that the contractor operating Urbtix, the government's online ticketing system, had found a hack the day before that exposed data of about 1.3 million users. Preliminary findings point to names, usernames, telephone numbers and email addresses. The system masks card information and holds no identity document numbers.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261124-leisure-and-cultural-services-department-hong-kong",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261124-leisure-and-cultural-services-department-hong-kong"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7c1b06da-c07c-5d91-bdb0-655b959c5413",
+   "spec_version": "2.1",
+   "created": "2026-11-25T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Leisure and Cultural Services Department (asserts)",
+   "content": "The Leisure and Cultural Services Department said on November 25, 2026 that the contractor operating the Urban Ticketing System (Urbtix) had uncovered a hack a day earlier exposing data of 1.3 million users, that preliminary findings suggested names, usernames, telephone numbers and email addresses were involved, that the system masks credit card information and does not collect identity document information, and that it and the contractor were arranging to tell the affected people, as reported by the South China Morning Post.",
+   "authors": [
+    "Leisure and Cultural Services Department"
+   ],
+   "object_refs": [
+    "incident--872f6a03-4715-5658-8ba0-44130c90a043"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--980446e7-45c2-5d8b-8e11-4f7d7101d9f4",
+   "spec_version": "2.1",
+   "created": "2026-11-28T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Dimsum Daily (asserts)",
+   "content": "Dimsum Daily reported on November 28, 2026 that the department learned of the breach from its contractor, that the intrusion was discovered on Tuesday, November 24 and affected about 1.3 million users, and that names or usernames, telephone numbers and email addresses were exposed.",
+   "authors": [
+    "Dimsum Daily"
+   ],
+   "object_refs": [
+    "incident--872f6a03-4715-5658-8ba0-44130c90a043"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -25197,6 +25652,92 @@
   },
   {
    "type": "incident",
+   "id": "incident--08639b64-9024-579f-a219-e93312d084d2",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "eClass school platform suspended after cyberattack; about 50 schools' data accessed",
+   "description": "eClass, the school management platform used by more than 800 Hong Kong kindergartens and schools, halted its cloud services on December 15, 2026 after a cyberattack the day before. Its operator told schools it had detected unauthorized data access involving about 50 institutions. Hong Kong's education authorities urged the operator to fix its security loopholes; schools went back to paper.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261214-eclass",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261214-eclass"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--32c2d1fe-bd4f-5aba-ac28-ab86fc706de2",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "eClass (asserts)",
+   "content": "The operator of eClass halted cloud services on Tuesday, December 15, 2026 following a cyberattack on Monday and confirmed in a circular to partner schools late on Tuesday that it had detected unauthorised data access involving around 50 institutions, as reported by Macau Business, citing Sing Tao Headline; Macau's education bureau issued an alert on Wednesday morning advising schools to make other arrangements for administrative tasks, and more than 1,000 schools in Macau and Hong Kong were affected.",
+   "authors": [
+    "eClass"
+   ],
+   "object_refs": [
+    "incident--08639b64-9024-579f-a219-e93312d084d2"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fcebdb67-f1af-5b2e-b648-6ac3cedf1d9d",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Education Bureau (Hong Kong) (asserts)",
+   "content": "Hong Kong education authorities urged eClass to fix its cybersecurity loopholes after the system, used by more than 800 local institutions, was hacked and suspended operations throughout the day, as reported by the South China Morning Post; eClass said it had advised schools to disconnect from the system.",
+   "authors": [
+    "Education Bureau (Hong Kong)"
+   ],
+   "object_refs": [
+    "incident--08639b64-9024-579f-a219-e93312d084d2"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c7a87f3c-95c5-5990-b875-0718ae89b645",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Standard (asserts)",
+   "content": "The Standard reported that Ying Wa Primary School switched back to paper and manual operations after eClass urgently suspended its cloud services on Tuesday following a cyberattack, and that the school said it does not store identity card numbers on the platform.",
+   "authors": [
+    "The Standard"
+   ],
+   "object_refs": [
+    "incident--08639b64-9024-579f-a219-e93312d084d2"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--714a321e-9e52-5379-af60-43e6d5e6dc8a",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -29452,6 +29993,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--302681eb-9c20-545f-9426-d8c6e47fe901",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--99b1752b-4d37-5a99-a2ea-862990128318",
+   "target_ref": "identity--2a982e27-a0ad-5730-a7ca-b862f579dc7d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--2477e307-3a99-54ba-b165-e1cc4a54eff9",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -30146,6 +30701,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--984e0fe0-9c92-5a01-b8d2-aba36fb82e29",
    "target_ref": "identity--17f6aef0-41dd-5e33-9d84-43317b106ac0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--3277f23d-9333-5d91-9a61-89a88f643772",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--91264925-8d7d-51d8-9708-b6d9d9fd9227",
+   "target_ref": "identity--7fc967c1-56e1-5755-86ef-5ee9bf83a6ae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -30950,6 +31519,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--efb9ccbe-e0e2-5ecc-9e32-6493a0db9c81",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--9c051a55-79c3-5ac8-a597-6aff5e62da90",
+   "target_ref": "identity--48ddd12c-988b-5580-9bef-dde86dc367e8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--5af17908-77aa-5c3e-ab09-ffeb9357b969",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -31182,6 +31765,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--864181f6-6b02-5363-a258-60b14344dd7b",
    "target_ref": "identity--4ac2d73d-4016-5af9-890c-392678fed749",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--4b232753-2906-5dd8-b613-9531caaedb8d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--66ab0eb9-8f7c-5500-9158-5b6213b57a6e",
+   "target_ref": "identity--e9473035-6b47-5e6c-8865-88489c6374ad",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -31476,6 +32073,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--5d6b097f-cd07-5f69-a496-3c9c1e82a18f",
    "target_ref": "identity--26bf73f0-227e-5770-ac03-39961e65c80c",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--2fa7a2f1-dd9d-5c80-a38a-677980ecba42",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--872f6a03-4715-5658-8ba0-44130c90a043",
+   "target_ref": "identity--79ac43fc-0d56-5205-a3da-fa294b8bdd50",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -32904,6 +33515,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--8413bbb5-6150-5ce7-8e21-3d7680f01969",
    "target_ref": "identity--73843b10-6f03-5b2c-a40b-08ce26ba7e7b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d4b96a1c-a27e-55e3-9dfd-e0fbd349869e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--08639b64-9024-579f-a219-e93312d084d2",
+   "target_ref": "identity--df376618-7b43-5156-9854-433cc9b61e08",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
