@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T17:08:51Z",
+  "generated": "2026-12-22T17:17:04Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 328,
+   "events": 336,
    "campaigns": 13,
-   "entities": 330,
+   "entities": 338,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 626
+   "sources": 636
   }
  },
  "entities": [
@@ -1425,6 +1425,21 @@
    "naics": null,
    "country": "US",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-energy-queensland",
+   "name": "Energy Queensland",
+   "aliases": [
+    "Yurika",
+    "Yurika Metering"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "AU",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -3263,6 +3278,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-pricerite",
+   "name": "Pricerite",
+   "aliases": [
+    "Pricerite Home"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "HK",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-prince-philip-dental-hospital",
    "name": "Prince Philip Dental Hospital",
    "aliases": [
@@ -3358,10 +3387,80 @@
    "ticker": null
   },
   {
+   "id": "ORG-quality-healthcare-medical-services",
+   "name": "Quality HealthCare Medical Services",
+   "aliases": [
+    "QHMS",
+    "卓健醫療"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "HK",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-queensland-department-of-housing-and-public-works",
+   "name": "Queensland Department of Housing and Public Works",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "AU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-queensland-department-of-justice",
    "name": "Department of Justice (Queensland)",
    "aliases": [
     "Queensland Department of Justice"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "AU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-queensland-department-of-transport-and-main-roads",
+   "name": "Queensland Department of Transport and Main Roads",
+   "aliases": [
+    "TMR",
+    "Maritime Safety Queensland"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "AU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-queensland-parliament",
+   "name": "Queensland Parliament",
+   "aliases": [
+    "Parliament of Queensland"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "AU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-queensland-rural-and-industry-development-authority",
+   "name": "Queensland Rural and Industry Development Authority",
+   "aliases": [
+    "QRIDA"
    ],
    "kind": "government",
    "government_level": "state",
@@ -3901,6 +4000,18 @@
   {
    "id": "ORG-tafe-nsw",
    "name": "TAFE NSW",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "education_research",
+   "naics": null,
+   "country": "AU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-tafe-queensland",
+   "name": "TAFE Queensland",
    "aliases": [],
    "kind": "government",
    "government_level": "state",

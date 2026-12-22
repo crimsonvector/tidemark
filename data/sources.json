@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T17:08:51Z",
+  "generated": "2026-12-22T17:17:04Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 328,
+   "events": 336,
    "campaigns": 13,
-   "entities": 330,
+   "entities": 338,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 626
+   "sources": 636
   }
  },
  "sources": [
@@ -2062,6 +2062,19 @@
    "via": null
   },
   {
+   "id": "SRC-36f408f6e9",
+   "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+   "title": "Cyber response",
+   "publisher": "Queensland Government",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-37768e0c1f",
    "url": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/voya-20261221.htm",
    "title": "Voya Financial, Inc., Form 8-K, Item 8.01 (filed Dec 21, 2026)",
@@ -2708,6 +2721,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4f14d5e5c8",
+   "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+   "title": "Victims, witnesses confidential information accessed in justice department cyber incident",
+   "publisher": "ABC News (Australia)",
+   "author": "Liana Walker",
+   "published": "2026-12-12",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3570,6 +3596,19 @@
    "via": null
   },
   {
+   "id": "SRC-69e622daa7",
+   "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1879827-20261130.htm?spTabChangeable=0",
+   "title": "Quality HealthCare reports data breach",
+   "publisher": "RTHK",
+   "author": null,
+   "published": "2026-11-30",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-6a318f460d",
    "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
    "title": "Australia's Department of Home Affairs hit by cyber attack affecting online services",
@@ -3618,6 +3657,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6ac5288da1",
+   "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000703.htm",
+   "title": "DH follows up on cybersecurity incident involving Quality Healthcare Medical Services",
+   "publisher": "Hong Kong SAR Government",
+   "author": null,
+   "published": "2026-11-30",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3969,6 +4021,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-75ad8fce7a",
+   "url": "https://unwire.hk/2026/12/03/quality-healthcare-ehealth-connection-restored/tech-secure/",
+   "title": "卓健醫療重接醫健通 暫停期間健康紀錄將補存",
+   "publisher": "unwire.hk",
+   "author": "arthur",
+   "published": "2026-12-03",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -4775,6 +4840,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-8e558b8698",
+   "url": "https://www.thestandard.com.hk/news/article/351198/Pricerite-suffers-data-breach-exposing-13m-member-records",
+   "title": "Pricerite suffers data breach exposing 1.3m member records",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": "2026-12-12",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -6145,6 +6223,19 @@
    "via": null
   },
   {
+   "id": "SRC-bca841ccb1",
+   "url": "https://scmp.com/news/hong-kong/society/article/3377831/hong-kong-retailer-pricerite-hit-data-breach-affecting-13-million-members",
+   "title": "Hong Kong retailer Pricerite hit by data breach affecting 1.3 million members",
+   "publisher": "South China Morning Post",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-bcbbb63778",
    "url": "https://therecord.media/munich-re-cyber-insurance-offline",
    "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
@@ -6154,6 +6245,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-bd217aa460",
+   "url": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414",
+   "title": "Victims' names and children's court documents exposed in Queensland phishing attack",
+   "publisher": "ABC News (Australia)",
+   "author": "Claudia Williams",
+   "published": "2026-12-11",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -6516,6 +6620,19 @@
    "publisher": "BleepingComputer",
    "author": null,
    "published": "2026-10-16",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c86de4549b",
+   "url": "https://www.insurancebusinessmag.com/au/news/cyber/attorneygenerals-bunnings-and-james-cook-university-breached-600745.aspx",
+   "title": "Attorney-General's, Bunnings and James Cook University breached",
+   "publisher": "Insurance Business Australia",
+   "author": null,
+   "published": "2026-12-11",
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
@@ -7117,6 +7234,19 @@
    "published": null,
    "tier": "C",
    "language": "pl",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-df319a8e90",
+   "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1881283-20261212.htm?spTabChangeable=0",
+   "title": "Pricerite and AXA hit in latest data-breach attacks",
+   "publisher": "RTHK",
+   "author": null,
+   "published": "2026-12-12",
+   "tier": "C",
+   "language": "en",
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null

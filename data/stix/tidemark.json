@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--83c53220-1595-5b4b-be1e-d7b9b281a2d5",
+ "id": "bundle--e2d9a884-50bf-50fa-ad96-ed4908cf001a",
  "objects": [
   {
    "type": "identity",
@@ -1623,6 +1623,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--aa10412e-dfcd-5f56-91ec-fe9b2f389776",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Energy Queensland",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3726,6 +3742,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--f5fc8b87-afcd-5c43-896c-17f209be9a8f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Pricerite",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--3fb31dda-b573-5488-b12f-0eff8fbab236",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -3838,12 +3870,92 @@
   },
   {
    "type": "identity",
+   "id": "identity--71b68522-f1e9-56b0-8671-7721fb57f4fa",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Quality HealthCare Medical Services",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--257e5a71-019b-53ab-b789-c063a0c975ad",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Queensland Department of Housing and Public Works",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--46d7e422-acbf-5285-92a1-5ffe760ad5c5",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Department of Justice (Queensland)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--0a774742-295e-5f8c-a106-3a4d2b59fabe",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Queensland Department of Transport and Main Roads",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--5c9b7e88-1086-5270-86de-b11431991007",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Queensland Parliament",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--d7eaa63d-c457-5dca-9c48-c759f79840a9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Queensland Rural and Industry Development Authority",
    "identity_class": "organization",
    "sectors": [
     "government"
@@ -4468,6 +4580,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "TAFE NSW",
+   "identity_class": "organization",
+   "sectors": [
+    "education_research"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--e0fad7a8-c940-556c-b3ed-f0e65c7ab0b9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "TAFE Queensland",
    "identity_class": "organization",
    "sectors": [
     "education_research"
@@ -17907,6 +18035,126 @@
   },
   {
    "type": "incident",
+   "id": "incident--844a5ea8-7774-56d6-b3af-941f4710df1a",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Pricerite reports a breach affecting about 1.34 million members to privacy regulator",
+   "description": "Hong Kong's privacy regulator said it received a data breach report from the retailer Pricerite on November 18, 2026, the South China Morning Post reported. Preliminary information showed about 1.34 million members could be affected, with names, email addresses and membership numbers taken.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261118-pricerite",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261118-pricerite"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b0481bfc-e705-50fa-8b30-05c54e564653",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (Hong Kong) (asserts)",
+   "content": "Hong Kong's privacy regulator said it received a data breach report from Pricerite on November 18, 2026 and that preliminary information showed the incident could have affected about 1.34 million members, with names, email addresses and membership numbers taken and the phone numbers and addresses of 18 more members possibly compromised, as reported by the South China Morning Post.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data (Hong Kong)"
+   ],
+   "object_refs": [
+    "incident--844a5ea8-7774-56d6-b3af-941f4710df1a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3969760e-0bc7-534f-aa61-d457d5354554",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong) (asserts)",
+   "content": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+   "authors": [
+    "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)"
+   ],
+   "object_refs": [
+    "incident--844a5ea8-7774-56d6-b3af-941f4710df1a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fb6a50c7-d755-5534-bddf-f15ff5afd0c1",
+   "spec_version": "2.1",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (Hong Kong) (asserts)",
+   "content": "Hong Kong's privacy commissioner's office said on December 12, 2026 that Pricerite Group notified it on November 18 of a suspected hacking incident discovered on November 9 in which member account data was changed without authorisation, that about 1,339,650 members may have had names, email addresses and membership numbers affected and 18 more their phone numbers and addresses, and that the company suspended all API services, shut down the platform concerned and notified those affected, as RTHK reports.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data (Hong Kong)"
+   ],
+   "object_refs": [
+    "incident--844a5ea8-7774-56d6-b3af-941f4710df1a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7697b867-b550-50fe-a7d1-81332d01b548",
+   "spec_version": "2.1",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hong Kong Police Force (asserts)",
+   "content": "Hong Kong police said Pricerite reported on November 18, 2026 that a platform run by an external supplier was suspected of being hacked, and classified the case as access to a computer with criminal or dishonest intent, as The Standard reports; the paper says scammers posing as Pricerite staff used past purchase records to contact shoppers.",
+   "authors": [
+    "Hong Kong Police Force"
+   ],
+   "object_refs": [
+    "incident--844a5ea8-7774-56d6-b3af-941f4710df1a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0065d372-2dc9-5ddf-9b16-d4760efd9e23",
+   "spec_version": "2.1",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (Hong Kong) (asserts)",
+   "content": "The office said a second notification, from the subsidiary Pricerite Home, concerns names, phone numbers, addresses and purchase details of a number of people not yet determined, and that it is investigating both incidents, as RTHK reports.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data (Hong Kong)"
+   ],
+   "object_refs": [
+    "incident--844a5ea8-7774-56d6-b3af-941f4710df1a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--959b68e8-7a58-5550-8325-23ab9e74b60d",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -19466,6 +19714,127 @@
    ],
    "object_refs": [
     "incident--aef5abdb-7c64-58bc-8172-653f6cecc0b1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--6cb36d1a-f805-5867-8bd4-00e9b8664d5d",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Quality HealthCare database accessed; Hong Kong regulator says 300,000 may be affected",
+   "description": "Hong Kong's Department of Health said on November 30, 2026 that Quality HealthCare Medical Services had reported unauthorised access to personal data in one of its databases. The privacy commissioner's office put the number who may be affected at about 300,000. The Health Bureau suspended the provider's eHealth connection and restored it on December 3. Clinical records were not involved.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261126-quality-healthcare-medical-services",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261126-quality-healthcare-medical-services"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c882f5a9-75c8-5d8e-8a0e-9e41a8603410",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Department of Health (Hong Kong) (asserts)",
+   "content": "Hong Kong's Department of Health said on November 30, 2026 that Quality Healthcare Medical Services notified it that day of unauthorised access to personal data held in one of its databases, including names, dates of birth, Hong Kong identity card numbers and telephone numbers, that it sent staff to the provider and required a detailed investigation report within four weeks, and that it will assess whether the provider breached the Private Healthcare Facilities Ordinance.",
+   "authors": [
+    "Department of Health (Hong Kong)"
+   ],
+   "object_refs": [
+    "incident--6cb36d1a-f805-5867-8bd4-00e9b8664d5d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d61b6962-771a-561e-a31f-72dc35bd1dc7",
+   "spec_version": "2.1",
+   "created": "2026-12-03T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Health Bureau (Hong Kong) (asserts)",
+   "content": "Hong Kong's Health Bureau suspended the provider's connection to the eHealth system on November 30, 2026 as a precaution, saying the database concerned has no direct connection to eHealth and that eHealth was not compromised, as RTHK reports; the bureau restored the connection on December 3 after a security assessment, as unwire.hk reports.",
+   "authors": [
+    "Health Bureau (Hong Kong)"
+   ],
+   "object_refs": [
+    "incident--6cb36d1a-f805-5867-8bd4-00e9b8664d5d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a87cbe6a-d7e7-5006-a4bd-df3fb001389f",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (asserts)",
+   "content": "Hong Kong's privacy commissioner's office said on a preliminary assessment that about 300,000 people may be affected, that it received the provider's notification on November 26, 2026, and that the data may include names, identity card numbers, dates of birth, telephone numbers, gender, medical record numbers and registration numbers but not health data, as unwire.hk reports.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--6cb36d1a-f805-5867-8bd4-00e9b8664d5d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--684611db-c423-57e9-835a-4df4e4a67d20",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Quality HealthCare Medical Services (asserts)",
+   "content": "Quality HealthCare said its core clinical systems were not involved and that no patient health records, credit card details or payment information were accessed, as RTHK reports.",
+   "authors": [
+    "Quality HealthCare Medical Services"
+   ],
+   "object_refs": [
+    "incident--6cb36d1a-f805-5867-8bd4-00e9b8664d5d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ac1fec83-c3c4-533d-920d-be5061cf3f8a",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong) (asserts)",
+   "content": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+   "authors": [
+    "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)"
+   ],
+   "object_refs": [
+    "incident--6cb36d1a-f805-5867-8bd4-00e9b8664d5d"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -25492,6 +25861,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--512da5ce-de7a-5206-98ed-d8943751e2d8",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Queensland Parliament takes its website offline to counter a sustained cyberattack",
+   "description": "The Queensland Parliament took its website offline on December 11, 2026. Its notice said the site was down to address identified vulnerabilities and strengthen security. The Clerk of the Parliament said the step countered a sustained attack that did not reach any data or systems. ABC News reports the attempted attacks were unsuccessful.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261211-queensland-parliament",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261211-queensland-parliament"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "precautionary_takedown",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f4e47167-8d80-54b7-a569-3ead040f6ef9",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Queensland Parliament (asserts)",
+   "content": "The Queensland Parliament website was taken down as a precaution, with a notice saying it was offline to address identified vulnerabilities and strengthen security protections; attempted attacks were unsuccessful and no data was compromised, as ABC News reported on December 11, 2026.",
+   "authors": [
+    "Queensland Parliament"
+   ],
+   "object_refs": [
+    "incident--512da5ce-de7a-5206-98ed-d8943751e2d8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fefeda79-5bc8-544d-a40a-9acf7a72998a",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Neil Laurie, Clerk of the Parliament (asserts)",
+   "content": "Clerk of the Parliament Neil Laurie said the website was taken offline on December 11, 2026 to counter a sustained attack and that the institution was fortunate the attack did not result in access to any data or systems, as Insurance Business reports.",
+   "authors": [
+    "Neil Laurie, Clerk of the Parliament"
+   ],
+   "object_refs": [
+    "incident--512da5ce-de7a-5206-98ed-d8943751e2d8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--eeba2dae-7127-5afa-91d6-1dc4b3c69efc",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
+   ],
+   "object_refs": [
+    "incident--512da5ce-de7a-5206-98ed-d8943751e2d8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--455f889b-85e1-5e07-8eeb-03e780a7ff39",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -25759,6 +26211,89 @@
    ],
    "object_refs": [
     "incident--634bd250-b790-5b2b-8f0f-225db7ea6cc2"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--a857a200-d7fd-5dbe-a7bb-051a34c68c9e",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Energy Queensland suspends a Yurika metering platform after unauthorised access",
+   "description": "The Queensland Government said on December 12, 2026 that Energy Queensland, the state-owned electricity company, was investigating unauthorised access to an externally hosted platform used by its Yurika Metering business, and that access was suspended. ABC News reports the platform lets households check their energy meters and was taken offline that Saturday. The data involved is not stated.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261212-energy-queensland",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261212-energy-queensland"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e06cdd7f-b1ff-5e7a-8b62-a217cad4edac",
+   "spec_version": "2.1",
+   "created": "2026-12-13T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Queensland Government (asserts)",
+   "content": "The Queensland Government said in updates of December 12 and 13, 2026 that Energy Queensland is investigating a cyber security incident involving unauthorised access to an externally hosted platform used by Yurika Metering, and that access to the platform was suspended while investigations continue.",
+   "authors": [
+    "Queensland Government"
+   ],
+   "object_refs": [
+    "incident--a857a200-d7fd-5dbe-a7bb-051a34c68c9e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e2542a48-29ed-5e37-9b11-06bf5d1fffbc",
+   "spec_version": "2.1",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "ABC News (Australia) (asserts)",
+   "content": "ABC News reported on December 12, 2026 that a platform Queenslanders use to check their home energy meters was taken offline that Saturday after unauthorised access by a third party, that the platform is used by Yurika, a subsidiary of Energy Queensland, and that minister Steve Minnikin said he was aware of the incident.",
+   "authors": [
+    "ABC News (Australia)"
+   ],
+   "object_refs": [
+    "incident--a857a200-d7fd-5dbe-a7bb-051a34c68c9e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--714855ff-71e8-531b-843a-d81909b5be93",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
+   ],
+   "object_refs": [
+    "incident--a857a200-d7fd-5dbe-a7bb-051a34c68c9e"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -26047,6 +26582,173 @@
    ],
    "object_refs": [
     "incident--0f178321-c4cb-55d5-9511-cb5ad1e94ae8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--26c12e19-d443-5e15-9330-1980999fd331",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Queensland rural grants authority takes its portal offline after profiles were accessed",
+   "description": "Queensland minister Steve Minnikin said on December 12, 2026 that the Queensland Rural and Industry Development Authority's grant application portal suffered a cyber attack and that twelve individual profiles were accessed without authorisation. The state's updates say the portal was still offline on December 14, with paper forms available, and report no evidence of a broader compromise.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261212-queensland-rural-and-industry-development-authority",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261212-queensland-rural-and-industry-development-authority"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ffc8266b-82ab-502c-b039-c731ee8146c3",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Queensland Government (asserts)",
+   "content": "The Queensland Government said in updates of December 12 to 14, 2026 that a cyber security incident affected a small number of profiles in the Queensland Rural and Industry Development Authority's Apply Online Portal, that the portal remains temporarily offline with paper application forms available for most programs, and that there is no evidence of a broader compromise.",
+   "authors": [
+    "Queensland Government"
+   ],
+   "object_refs": [
+    "incident--26c12e19-d443-5e15-9330-1980999fd331"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d8ded956-1651-55ca-a54f-39e8d8ced5a9",
+   "spec_version": "2.1",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Steve Minnikin (asserts)",
+   "content": "Queensland minister Steve Minnikin said on December 12, 2026 that the authority's grant application portal suffered a cyber attack, that twelve individual profiles were accessed without authorisation and that the people affected have been contacted, as ABC News reports.",
+   "authors": [
+    "Steve Minnikin"
+   ],
+   "object_refs": [
+    "incident--26c12e19-d443-5e15-9330-1980999fd331"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1488b952-37a6-57d6-ab54-cff97aba4a48",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
+   ],
+   "object_refs": [
+    "incident--26c12e19-d443-5e15-9330-1980999fd331"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--227ea09d-d342-5488-96c6-456f6ad1a125",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "TAFE Queensland takes platforms offline after a flaw in an internet-facing server",
+   "description": "The Queensland Government said on December 12, 2026 that TAFE Queensland was investigating a cyber incident. It had identified a security vulnerability affecting an internet-facing server and taken several platforms offline as a precaution; they were still offline on December 14. Enrolments and training continued. The state reports no evidence that personal or other information was taken.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261212-tafe-queensland",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261212-tafe-queensland"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "precautionary_takedown",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d27d7022-d264-5630-b959-46ca212faf21",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Queensland Government (asserts)",
+   "content": "The Queensland Government said in updates of December 12 to 14, 2026 that TAFE Queensland is investigating a cyber incident, that it identified a security vulnerability affecting an internet-facing server and took several platforms offline as a precaution, that the platforms remain offline until investigations finish, that enrolments and training continue as normal, and that there is no evidence that personal or other information was taken.",
+   "authors": [
+    "Queensland Government"
+   ],
+   "object_refs": [
+    "incident--227ea09d-d342-5488-96c6-456f6ad1a125"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--92f5e9dc-c6ef-57cb-a2e7-7042c6a860f3",
+   "spec_version": "2.1",
+   "created": "2026-12-13T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Queensland Government (asserts)",
+   "content": "The Queensland Government said on December 13, 2026 that TAFE Queensland had completed security updates across all systems and devices, including Microsoft's latest security patches.",
+   "authors": [
+    "Queensland Government"
+   ],
+   "object_refs": [
+    "incident--227ea09d-d342-5488-96c6-456f6ad1a125"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8964d121-7c59-5aeb-b2be-3f1bc87a8b9e",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
+   ],
+   "object_refs": [
+    "incident--227ea09d-d342-5488-96c6-456f6ad1a125"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -26577,6 +27279,152 @@
    ],
    "object_refs": [
     "incident--b856f860-6767-5d93-bc38-90cd2e80f100"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--d1eff0a1-0c48-5e77-aa5c-febf380233c3",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Queensland housing department isolates a system after identifying a cyber threat",
+   "description": "The Queensland Government said on December 13, 2026 that the Department of Housing and Public Works had identified and contained a cyber threat. The affected system was isolated, further protective measures were added and recovery began. The state reports no evidence that information was stolen. Forensic investigations were continuing. The system is not named.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261213-queensland-department-of-housing-and-public-works",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261213-queensland-department-of-housing-and-public-works"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9f787e5b-5ad7-5e22-9ef3-2b5f1e88e9e2",
+   "spec_version": "2.1",
+   "created": "2026-12-13T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Queensland Government (asserts)",
+   "content": "The Queensland Government said on December 13, 2026 that the Department of Housing and Public Works identified and contained a cyber threat, isolated the affected system, added protective measures and began recovery, and that there is no evidence that information was stolen while forensic investigations continue.",
+   "authors": [
+    "Queensland Government"
+   ],
+   "object_refs": [
+    "incident--d1eff0a1-0c48-5e77-aa5c-febf380233c3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0d3686be-45fe-5a48-a42e-bee3b0c3aba4",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
+   ],
+   "object_refs": [
+    "incident--d1eff0a1-0c48-5e77-aa5c-febf380233c3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--7b1d3141-e2e5-5a43-aaa8-29f78e97d801",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Queensland transport department takes maritime mapping system offline over a software flaw",
+   "description": "The Queensland Government said on December 13, 2026 that the Department of Transport and Main Roads had identified a vulnerability in software used across state services and was applying updates. On December 14 it said Maritime Safety Queensland's geographic information system would stay offline until at least December 16, and that no data loss had been found.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261213-queensland-department-of-transport-and-main-roads",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261213-queensland-department-of-transport-and-main-roads"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "precautionary_takedown",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0a906c6e-3990-56cc-9354-cc9b0a38758f",
+   "spec_version": "2.1",
+   "created": "2026-12-13T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Queensland Government (asserts)",
+   "content": "The Queensland Government said on December 13, 2026 that the Department of Transport and Main Roads identified a vulnerability in software used across Queensland Government services, that updates were being applied and that some systems may be temporarily unavailable.",
+   "authors": [
+    "Queensland Government"
+   ],
+   "object_refs": [
+    "incident--7b1d3141-e2e5-5a43-aaa8-29f78e97d801"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--73c97775-9c27-52ab-8863-3e5b99614264",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Queensland Government (asserts)",
+   "content": "The Queensland Government said on December 14, 2026 that Maritime Safety Queensland's geographic information system would stay offline until at least Wednesday, December 16, and that current advice is that no data loss was found.",
+   "authors": [
+    "Queensland Government"
+   ],
+   "object_refs": [
+    "incident--7b1d3141-e2e5-5a43-aaa8-29f78e97d801"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--28015323-a735-545d-b7ef-c9f7405e70d4",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
+   ],
+   "object_refs": [
+    "incident--7b1d3141-e2e5-5a43-aaa8-29f78e97d801"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -33722,6 +34570,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--19cf67ca-d3dc-588b-8017-bd33a9178c7c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--844a5ea8-7774-56d6-b3af-941f4710df1a",
+   "target_ref": "identity--f5fc8b87-afcd-5c43-896c-17f209be9a8f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--f3022eca-a10d-5c71-9cfb-355c190c15d8",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -34024,6 +34886,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--aef5abdb-7c64-58bc-8172-653f6cecc0b1",
    "target_ref": "identity--f6c1bb63-b7e3-5e98-97da-636ff81c76ff",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--2aac8d09-e6d6-516a-ab3f-067ec24dd1c7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--6cb36d1a-f805-5867-8bd4-00e9b8664d5d",
+   "target_ref": "identity--71b68522-f1e9-56b0-8671-7721fb57f4fa",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -35164,6 +36040,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--aba85eb7-43e9-5516-9b6b-1ed5102c3f63",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--512da5ce-de7a-5206-98ed-d8943751e2d8",
+   "target_ref": "identity--5c9b7e88-1086-5270-86de-b11431991007",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--29bf94b7-9c79-51c9-9b29-aab4011a55c2",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -35220,6 +36110,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--2298e378-6e3b-5e46-86fa-9a91a589bd87",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a857a200-d7fd-5dbe-a7bb-051a34c68c9e",
+   "target_ref": "identity--aa10412e-dfcd-5f56-91ec-fe9b2f389776",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--46a9472f-c3bc-59d5-8e27-8c689841b31e",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -35270,6 +36174,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--0f178321-c4cb-55d5-9511-cb5ad1e94ae8",
    "target_ref": "tool--e53a1762-696e-5fe1-9767-1d63052e2d17",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--953f3eaa-31f0-5558-9eb6-a2b5ea559053",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--26c12e19-d443-5e15-9330-1980999fd331",
+   "target_ref": "identity--d7eaa63d-c457-5dca-9c48-c759f79840a9",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--c71f1adb-b2f4-535d-a44a-a6458d792af1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--227ea09d-d342-5488-96c6-456f6ad1a125",
+   "target_ref": "identity--e0fad7a8-c940-556c-b3ed-f0e65c7ab0b9",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -35368,6 +36300,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--b856f860-6767-5d93-bc38-90cd2e80f100",
    "target_ref": "identity--640ecf17-1aee-5689-9722-97db051e4075",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--9a349d4e-e57b-5753-8adf-b2d0d8216f2d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d1eff0a1-0c48-5e77-aa5c-febf380233c3",
+   "target_ref": "identity--257e5a71-019b-53ab-b789-c063a0c975ad",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--54780c43-6d7c-52a8-be14-acdf5e6c200d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--7b1d3141-e2e5-5a43-aaa8-29f78e97d801",
+   "target_ref": "identity--0a774742-295e-5f8c-a106-3a4d2b59fabe",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

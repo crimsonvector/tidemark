@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T17:08:51Z",
+  "generated": "2026-12-22T17:17:09Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 328,
+   "events": 336,
    "campaigns": 13,
-   "entities": 330,
+   "entities": 338,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 626
+   "sources": 636
   }
  },
  "events": [
@@ -22796,6 +22796,168 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261118-mitsui-fudosan"
   },
   {
+   "id": "EV-20261118-pricerite",
+   "title": "Pricerite reports a breach affecting about 1.34 million members to privacy regulator",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-pricerite",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Pricerite",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-18",
+     "precision": "approximate",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-11-09",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "email addresses",
+     "membership numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Hong Kong's Secretary for Innovation, Technology and Industry, in remarks the government published, ties the wave of intrusions at Hong Kong organisations in the two months to November 30, 2026 to AI lowering the barrier to attack and to hackers' use of agentic AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hong Kong's privacy regulator said it received a data breach report from the retailer Pricerite on November 18, 2026, the South China Morning Post reported. Preliminary information showed about 1.34 million members could be affected, with names, email addresses and membership numbers taken.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Office of the Privacy Commissioner for Personal Data (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's privacy regulator said it received a data breach report from Pricerite on November 18, 2026 and that preliminary information showed the incident could have affected about 1.34 million members, with names, email addresses and membership numbers taken and the phone numbers and addresses of 18 more members possibly compromised, as reported by the South China Morning Post.",
+     "sources": [
+      "SRC-bca841ccb1"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+     "sources": [
+      "SRC-96bcb19ff3"
+     ],
+     "date": "2026-11-30"
+    },
+    {
+     "id": "C3",
+     "speaker": "Office of the Privacy Commissioner for Personal Data (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's privacy commissioner's office said on December 12, 2026 that Pricerite Group notified it on November 18 of a suspected hacking incident discovered on November 9 in which member account data was changed without authorisation, that about 1,339,650 members may have had names, email addresses and membership numbers affected and 18 more their phone numbers and addresses, and that the company suspended all API services, shut down the platform concerned and notified those affected, as RTHK reports.",
+     "sources": [
+      "SRC-df319a8e90"
+     ],
+     "date": "2026-12-12"
+    },
+    {
+     "id": "C4",
+     "speaker": "Hong Kong Police Force",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong police said Pricerite reported on November 18, 2026 that a platform run by an external supplier was suspected of being hacked, and classified the case as access to a computer with criminal or dishonest intent, as The Standard reports; the paper says scammers posing as Pricerite staff used past purchase records to contact shoppers.",
+     "sources": [
+      "SRC-8e558b8698"
+     ],
+     "date": "2026-12-12"
+    },
+    {
+     "id": "C5",
+     "speaker": "Office of the Privacy Commissioner for Personal Data (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The office said a second notification, from the subsidiary Pricerite Home, concerns names, phone numbers, addresses and purchase details of a number of people not yet determined, and that it is investigating both incidents, as RTHK reports.",
+     "sources": [
+      "SRC-df319a8e90"
+     ],
+     "date": "2026-12-12"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261118-pricerite"
+  },
+  {
    "id": "EV-20261119-us-department-of-agriculture",
    "title": "USDA farm loan and payment systems go down for about a week after a breach",
    "status": "published",
@@ -25391,6 +25553,176 @@
     "retail_consumer"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261126-flight-centre"
+  },
+  {
+   "id": "EV-20261126-quality-healthcare-medical-services",
+   "title": "Quality HealthCare database accessed; Hong Kong regulator says 300,000 may be affected",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-quality-healthcare-medical-services",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Quality HealthCare Medical Services",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-26",
+     "precision": "on_or_before",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "Hong Kong identity card numbers",
+     "dates of birth",
+     "telephone numbers",
+     "gender",
+     "medical record numbers",
+     "registration numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Hong Kong's Secretary for Innovation, Technology and Industry, in remarks the government published, ties the wave of intrusions at Hong Kong organisations in the two months to November 30, 2026 to AI lowering the barrier to attack and to hackers' use of agentic AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C5"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Hong Kong's Department of Health said on November 30, 2026 that Quality HealthCare Medical Services had reported unauthorised access to personal data in one of its databases. The privacy commissioner's office put the number who may be affected at about 300,000. The Health Bureau suspended the provider's eHealth connection and restored it on December 3. Clinical records were not involved.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Department of Health (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's Department of Health said on November 30, 2026 that Quality Healthcare Medical Services notified it that day of unauthorised access to personal data held in one of its databases, including names, dates of birth, Hong Kong identity card numbers and telephone numbers, that it sent staff to the provider and required a detailed investigation report within four weeks, and that it will assess whether the provider breached the Private Healthcare Facilities Ordinance.",
+     "sources": [
+      "SRC-6ac5288da1"
+     ],
+     "date": "2026-11-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "Health Bureau (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's Health Bureau suspended the provider's connection to the eHealth system on November 30, 2026 as a precaution, saying the database concerned has no direct connection to eHealth and that eHealth was not compromised, as RTHK reports; the bureau restored the connection on December 3 after a security assessment, as unwire.hk reports.",
+     "sources": [
+      "SRC-69e622daa7",
+      "SRC-75ad8fce7a"
+     ],
+     "date": "2026-12-03"
+    },
+    {
+     "id": "C3",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's privacy commissioner's office said on a preliminary assessment that about 300,000 people may be affected, that it received the provider's notification on November 26, 2026, and that the data may include names, identity card numbers, dates of birth, telephone numbers, gender, medical record numbers and registration numbers but not health data, as unwire.hk reports.",
+     "sources": [
+      "SRC-75ad8fce7a"
+     ],
+     "date": "2026-11-30"
+    },
+    {
+     "id": "C4",
+     "speaker": "Quality HealthCare Medical Services",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Quality HealthCare said its core clinical systems were not involved and that no patient health records, credit card details or payment information were accessed, as RTHK reports.",
+     "sources": [
+      "SRC-69e622daa7"
+     ],
+     "date": "2026-11-30"
+    },
+    {
+     "id": "C5",
+     "speaker": "Sun Dong, Secretary for Innovation, Technology and Industry (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Sun Dong, Hong Kong's Secretary for Innovation, Technology and Industry, said in opening remarks at a press conference on November 30, 2026, published by the government, that Hong Kong, like other places, had come under a wave of cyberattacks over the past month or more, that the first feature of this wave is AI sharply lowering the barrier to attack, with hackers using agentic AI for round-the-clock scanning and exploitation, and that over the past two months dozens of public and private organisations in Hong Kong had been broken into. He named no organisation.",
+     "sources": [
+      "SRC-96bcb19ff3"
+     ],
+     "date": "2026-11-30"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261126-quality-healthcare-medical-services"
   },
   {
    "id": "EV-20261126-uk-department-for-work-and-pensions",
@@ -35278,6 +35610,138 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261210-vimo-state-health-marketplaces"
   },
   {
+   "id": "EV-20261211-queensland-parliament",
+   "title": "Queensland Parliament takes its website offline to counter a sustained cyberattack",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "precautionary_takedown",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-queensland-parliament",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Queensland Parliament",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Queensland Parliament website"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "The Queensland Parliament took its website offline on December 11, 2026. Its notice said the site was down to address identified vulnerabilities and strengthen security. The Clerk of the Parliament said the step countered a sustained attack that did not reach any data or systems. ABC News reports the attempted attacks were unsuccessful.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Queensland Parliament",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Queensland Parliament website was taken down as a precaution, with a notice saying it was offline to address identified vulnerabilities and strengthen security protections; attempted attacks were unsuccessful and no data was compromised, as ABC News reported on December 11, 2026.",
+     "sources": [
+      "SRC-bd217aa460"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C2",
+     "speaker": "Neil Laurie, Clerk of the Parliament",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Clerk of the Parliament Neil Laurie said the website was taken offline on December 11, 2026 to counter a sustained attack and that the institution was fortunate the attack did not result in access to any data or systems, as Insurance Business reports.",
+     "sources": [
+      "SRC-c86de4549b"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C3",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261211-queensland-parliament"
+  },
+  {
    "id": "EV-20261211-reserve-bank-of-new-zealand",
    "title": "Reserve Bank of New Zealand takes its main website offline to fix security vulnerabilities",
    "status": "published",
@@ -35778,6 +36242,145 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261212-australian-finance-group"
   },
   {
+   "id": "EV-20261212-energy-queensland",
+   "title": "Energy Queensland suspends a Yurika metering platform after unauthorised access",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-energy-queensland",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Energy Queensland",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-12",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-12",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "externally hosted platform used by Yurika Metering for checking home energy meters"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "The Queensland Government said on December 12, 2026 that Energy Queensland, the state-owned electricity company, was investigating unauthorised access to an externally hosted platform used by its Yurika Metering business, and that access was suspended. ABC News reports the platform lets households check their energy meters and was taken offline that Saturday. The data involved is not stated.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Queensland Government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Queensland Government said in updates of December 12 and 13, 2026 that Energy Queensland is investigating a cyber security incident involving unauthorised access to an externally hosted platform used by Yurika Metering, and that access to the platform was suspended while investigations continue.",
+     "sources": [
+      "SRC-36f408f6e9"
+     ],
+     "date": "2026-12-13"
+    },
+    {
+     "id": "C2",
+     "speaker": "ABC News (Australia)",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "ABC News reported on December 12, 2026 that a platform Queenslanders use to check their home energy meters was taken offline that Saturday after unauthorised access by a third party, that the platform is used by Yurika, a subsidiary of Energy Queensland, and that minister Steve Minnikin said he was aware of the incident.",
+     "sources": [
+      "SRC-4f14d5e5c8"
+     ],
+     "date": "2026-12-12"
+    },
+    {
+     "id": "C3",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261212-energy-queensland"
+  },
+  {
    "id": "EV-20261212-government-of-alberta",
    "title": "Alberta government confirms breach exposing social insurance and health card numbers",
    "status": "published",
@@ -36235,6 +36838,282 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261212-open-government-products"
+  },
+  {
+   "id": "EV-20261212-queensland-rural-and-industry-development-authority",
+   "title": "Queensland rural grants authority takes its portal offline after profiles were accessed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-queensland-rural-and-industry-development-authority",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Queensland Rural and Industry Development Authority",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-12",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "QRIDA Apply Online Portal"
+    ],
+    "data_types": [
+     "applicant profiles"
+    ]
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Queensland minister Steve Minnikin said on December 12, 2026 that the Queensland Rural and Industry Development Authority's grant application portal suffered a cyber attack and that twelve individual profiles were accessed without authorisation. The state's updates say the portal was still offline on December 14, with paper forms available, and report no evidence of a broader compromise.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Queensland Government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Queensland Government said in updates of December 12 to 14, 2026 that a cyber security incident affected a small number of profiles in the Queensland Rural and Industry Development Authority's Apply Online Portal, that the portal remains temporarily offline with paper application forms available for most programs, and that there is no evidence of a broader compromise.",
+     "sources": [
+      "SRC-36f408f6e9"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Steve Minnikin",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Queensland minister Steve Minnikin said on December 12, 2026 that the authority's grant application portal suffered a cyber attack, that twelve individual profiles were accessed without authorisation and that the people affected have been contacted, as ABC News reports.",
+     "sources": [
+      "SRC-4f14d5e5c8"
+     ],
+     "date": "2026-12-12"
+    },
+    {
+     "id": "C3",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261212-queensland-rural-and-industry-development-authority"
+  },
+  {
+   "id": "EV-20261212-tafe-queensland",
+   "title": "TAFE Queensland takes platforms offline after a flaw in an internet-facing server",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "precautionary_takedown",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-tafe-queensland",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "TAFE Queensland",
+     "kind": "government",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-12",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-12",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "several TAFE Queensland online platforms"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "The Queensland Government said on December 12, 2026 that TAFE Queensland was investigating a cyber incident. It had identified a security vulnerability affecting an internet-facing server and taken several platforms offline as a precaution; they were still offline on December 14. Enrolments and training continued. The state reports no evidence that personal or other information was taken.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Queensland Government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Queensland Government said in updates of December 12 to 14, 2026 that TAFE Queensland is investigating a cyber incident, that it identified a security vulnerability affecting an internet-facing server and took several platforms offline as a precaution, that the platforms remain offline until investigations finish, that enrolments and training continue as normal, and that there is no evidence that personal or other information was taken.",
+     "sources": [
+      "SRC-36f408f6e9"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Queensland Government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Queensland Government said on December 13, 2026 that TAFE Queensland had completed security updates across all systems and devices, including Microsoft's latest security patches.",
+     "sources": [
+      "SRC-36f408f6e9"
+     ],
+     "date": "2026-12-13"
+    },
+    {
+     "id": "C3",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261212-tafe-queensland"
   },
   {
    "id": "EV-20261213-cyber-folks",
@@ -37018,6 +37897,250 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261213-omaha-douglas-county"
+  },
+  {
+   "id": "EV-20261213-queensland-department-of-housing-and-public-works",
+   "title": "Queensland housing department isolates a system after identifying a cyber threat",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-queensland-department-of-housing-and-public-works",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Queensland Department of Housing and Public Works",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "The Queensland Government said on December 13, 2026 that the Department of Housing and Public Works had identified and contained a cyber threat. The affected system was isolated, further protective measures were added and recovery began. The state reports no evidence that information was stolen. Forensic investigations were continuing. The system is not named.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Queensland Government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Queensland Government said on December 13, 2026 that the Department of Housing and Public Works identified and contained a cyber threat, isolated the affected system, added protective measures and began recovery, and that there is no evidence that information was stolen while forensic investigations continue.",
+     "sources": [
+      "SRC-36f408f6e9"
+     ],
+     "date": "2026-12-13"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261213-queensland-department-of-housing-and-public-works"
+  },
+  {
+   "id": "EV-20261213-queensland-department-of-transport-and-main-roads",
+   "title": "Queensland transport department takes maritime mapping system offline over a software flaw",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "precautionary_takedown",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-queensland-department-of-transport-and-main-roads",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Queensland Department of Transport and Main Roads",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Maritime Safety Queensland geographic information system"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "The Queensland Government said on December 13, 2026 that the Department of Transport and Main Roads had identified a vulnerability in software used across state services and was applying updates. On December 14 it said Maritime Safety Queensland's geographic information system would stay offline until at least December 16, and that no data loss had been found.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Queensland Government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Queensland Government said on December 13, 2026 that the Department of Transport and Main Roads identified a vulnerability in software used across Queensland Government services, that updates were being applied and that some systems may be temporarily unavailable.",
+     "sources": [
+      "SRC-36f408f6e9"
+     ],
+     "date": "2026-12-13"
+    },
+    {
+     "id": "C2",
+     "speaker": "Queensland Government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Queensland Government said on December 14, 2026 that Maritime Safety Queensland's geographic information system would stay offline until at least Wednesday, December 16, and that current advice is that no data loss was found.",
+     "sources": [
+      "SRC-36f408f6e9"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C3",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261213-queensland-department-of-transport-and-main-roads"
   },
   {
    "id": "EV-20261213-research-council-of-norway",

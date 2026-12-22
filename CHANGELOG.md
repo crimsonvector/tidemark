@@ -2,6 +2,17 @@
 
 ## 2026-12-22
 
+- Added: EV-20261118-pricerite, Pricerite reports a breach affecting about 1.34 million members to privacy regulator
+- Added: EV-20261126-quality-healthcare-medical-services, Quality HealthCare database accessed; Hong Kong regulator says 300,000 may be affected
+- Added: EV-20261211-queensland-parliament, Queensland Parliament takes its website offline to counter a sustained cyberattack
+- Added: EV-20261212-energy-queensland, Energy Queensland suspends a Yurika metering platform after unauthorised access
+- Added: EV-20261212-queensland-rural-and-industry-development-authority, Queensland rural grants authority takes its portal offline after profiles were accessed
+- Added: EV-20261212-tafe-queensland, TAFE Queensland takes platforms offline after a flaw in an internet-facing server
+- Added: EV-20261213-queensland-department-of-housing-and-public-works, Queensland housing department isolates a system after identifying a cyber threat
+- Added: EV-20261213-queensland-department-of-transport-and-main-roads, Queensland transport department takes maritime mapping system offline over a software flaw
+
+## 2026-12-22
+
 - Added: EV-20261127-construction-industry-council-hong-kong, Hong Kong construction council app breach may expose about 500,000 workers' data
 - Added: EV-20261130-sun-life-hong-kong, Sun Life Hong Kong system accessed; about 110,000 customers may be affected
 - Added: EV-20261209-bunnings, Bunnings says a system flaw exposed data of about 70,000 customers and suppliers
