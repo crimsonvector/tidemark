@@ -2,6 +2,14 @@
 
 ## 2026-12-22
 
+- Added: EV-20260709-digital-agency-japan, Japan's Digital Agency says VPN flaw breach may have leaked data on 246,000 personnel
+- Added: EV-20260907-gangnam-unni, Gangnam Unni breach exposes consultation records and photos of about 220,000 users
+- Added: EV-20261111-rakuten-securities, Rakuten Securities test environment breach leaks 4.41 million customer records
+- Added: EV-20261209-gakken-holdings, Gakken ID portal breach leaks up to 2.63 million personal records
+- Added: EV-20261216-pan-pacific-international-holdings, Don Quijote operator reports majica server breach affecting 748,515 customers
+
+## 2026-12-22
+
 - Added: EV-20260408-avant, Avant reports breach through a vendor's credentials affecting nearly 11 million people
 - Added: EV-20261028-arara, Arara Message breach takes 82 million email addresses from 369 client companies
 - Added: EV-20261206-nhn-payco, NHN Payco breach exposes data of about 5.7 million users and 360,000 merchants

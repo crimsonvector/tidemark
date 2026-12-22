@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--a750899e-4029-57a9-961b-2733c6484199",
+ "id": "bundle--87170995-06f0-520e-b6d8-3a56f1c4d8c0",
  "objects": [
   {
    "type": "identity",
@@ -1022,6 +1022,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--ec8233dc-1b6b-5307-a8d2-c8961c34ed19",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Digital Agency (Japan)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--c5b68ed7-feee-5e35-9f7c-dec609e87ec5",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1278,6 +1294,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--d5b8b97f-2479-5553-b810-668244b66073",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Gakken Holdings",
+   "identity_class": "organization",
+   "sectors": [
+    "education_research"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--e15f4691-b223-518d-b6db-e3bce09b4090",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1444,6 +1476,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "HashiCorp",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--dedf0d80-426d-5db0-bf20-1ca0452f2722",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Healing Paper (Gangnam Unni)",
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
@@ -2462,6 +2510,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--208b3777-0064-50ce-86c7-7a582daad70b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Pan Pacific International Holdings",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--137c240f-66ef-50ce-ad28-aaa804375201",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2647,6 +2711,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--08154b57-19dc-5ece-95df-0ef22e61a2c3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Rakuten Securities",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -6214,6 +6294,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--69422d74-8316-5c2e-b246-7c5b37af85a3",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Japan's Digital Agency says VPN flaw breach may have leaked data on 246,000 personnel",
+   "description": "Japan's Digital Agency said on September 11, 2026 that personal information of employees and others may have leaked through unauthorized access to its Government Solution Service. It discovered on July 9 that a third party had exploited a flaw in a VPN device. Reports put those affected at about 246,000 people across 23 organizations.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260709-digital-agency-japan",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260709-digital-agency-japan"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5037c69c-e19d-5494-a309-7fc7515ab7db",
+   "spec_version": "2.1",
+   "created": "2026-09-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Digital Agency (Japan) (asserts)",
+   "content": "Japan's Digital Agency said on September 11, 2026 that personal information of employees and others may have leaked through unauthorized access to its Government Solution Service, that on July 9 it discovered a third party had breached the system by exploiting a vulnerability in a VPN device, and that it suspended a maintenance account and cut the device's external communications the same day.",
+   "authors": [
+    "Digital Agency (Japan)"
+   ],
+   "object_refs": [
+    "incident--69422d74-8316-5c2e-b246-7c5b37af85a3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5ea6b3d2-7937-5bcb-8d85-5652f4d57ce5",
+   "spec_version": "2.1",
+   "created": "2026-09-14T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "eSecurity Planet (asserts)",
+   "content": "eSecurity Planet reported on September 14, 2026 that the breach of the shared Government Solution Service network potentially exposed personal information of about 246,000 government personnel and private-sector workers across 23 organizations.",
+   "authors": [
+    "eSecurity Planet"
+   ],
+   "object_refs": [
+    "incident--69422d74-8316-5c2e-b246-7c5b37af85a3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--963ff541-c143-51a4-bdab-434cf0f629e0",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -7152,6 +7296,70 @@
    ],
    "object_refs": [
     "incident--0df3b3d4-92e3-562c-bc06-af0ee6866663"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--ad2bda22-2dbe-5bad-935c-15c9c8c09d5d",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Gangnam Unni breach exposes consultation records and photos of about 220,000 users",
+   "description": "Healing Paper, operator of the South Korean cosmetic medical platform Gangnam Unni, said a data breach affected about 220,000 users in South Korea and abroad, The Korea Herald reported on September 7, 2026. Exposed data includes contact details, consultation records, photos, procedures undergone and payment details. The company reported the breach to the privacy regulator.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260907-gangnam-unni",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260907-gangnam-unni"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cf30e422-94a4-5e68-8b6d-9b1ea81c9151",
+   "spec_version": "2.1",
+   "created": "2026-09-07T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Healing Paper (asserts)",
+   "content": "Healing Paper, the operator of the cosmetic medical platform Gangnam Unni, said a data breach affected about 220,000 users in South Korea and abroad, that the exposed data includes contact details, consultation and booking records, photos submitted for consultations, procedures undergone and payment details, and that it notified affected users individually, as reported by The Korea Herald on September 7, 2026 and by the Korea JoongAng Daily, which describes unauthorized API access.",
+   "authors": [
+    "Healing Paper"
+   ],
+   "object_refs": [
+    "incident--ad2bda22-2dbe-5bad-935c-15c9c8c09d5d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--00ff7318-eb87-54f3-92a5-72518f8c54f7",
+   "spec_version": "2.1",
+   "created": "2026-09-08T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "MLex (asserts)",
+   "content": "MLex reported on September 8, 2026 that Healing Paper reported the breach to South Korea's Personal Information Protection Commission on September 7, which placed it under preliminary review.",
+   "authors": [
+    "MLex"
+   ],
+   "object_refs": [
+    "incident--ad2bda22-2dbe-5bad-935c-15c9c8c09d5d"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -10839,6 +11047,89 @@
    ],
    "object_refs": [
     "incident--ab6625e2-4947-5a60-bc01-59ca3b391947"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--212f25ba-319d-5314-94d7-4e14ef1b3344",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Rakuten Securities test environment breach leaks 4.41 million customer records",
+   "description": "Rakuten Securities, a Japanese online brokerage, said an intrusion on November 11, 2026 reached a test environment holding real customer data and was found on November 16. It later put the leak at about 4.41 million records of personal information, about 1.68 million of them with asset balances, and said no unauthorized transactions were confirmed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261111-rakuten-securities",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261111-rakuten-securities"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d35d4dd7-f369-5918-b528-245b54db5a4c",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Rakuten Securities (asserts)",
+   "content": "Rakuten Securities said an intrusion on November 11, 2026 reached a test environment to which customer information had been transferred during a system update, that it discovered the intrusion on November 16, and that login IDs and branch codes for 11.25 million accounts and personal and banking information for 4.47 million accounts, including closed accounts, were exposed, as reported by CPO Magazine.",
+   "authors": [
+    "Rakuten Securities"
+   ],
+   "object_refs": [
+    "incident--212f25ba-319d-5314-94d7-4e14ef1b3344"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2e5f820a-eabf-51fd-b7ea-2f215c6666de",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Rakuten Securities (asserts)",
+   "content": "Rakuten Securities said about 4.41 million records containing customers' personal information were leaked, of which about 1.68 million held information on asset balances and about 14,000 held self-reported annual income, and that no unauthorized transactions had been confirmed, as reported by the Qatar Tribune.",
+   "authors": [
+    "Rakuten Securities"
+   ],
+   "object_refs": [
+    "incident--212f25ba-319d-5314-94d7-4e14ef1b3344"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--666a8d5c-227e-59e9-86b2-f06458e272cf",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Infosecurity Magazine (asserts)",
+   "content": "Infosecurity Magazine reported that the breach could affect nearly 16 million customers, the sum of the two groups of accounts in the company's first report.",
+   "authors": [
+    "Infosecurity Magazine"
+   ],
+   "object_refs": [
+    "incident--212f25ba-319d-5314-94d7-4e14ef1b3344"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -16923,6 +17214,72 @@
   },
   {
    "type": "incident",
+   "id": "incident--ec7331e8-1b5b-52b1-b071-deb886a8f3a0",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Gakken ID portal breach leaks up to 2.63 million personal records",
+   "description": "Gakken Holdings, a Japanese education publisher, announced on December 10, 2026 that unauthorized access to the portal of its group-wide Gakken ID service leaked up to 2,625,279 personal records, some belonging to minors. It found the leak on December 9, reported it to the privacy regulator and suspended the portal and linked service sites the same day.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261209-gakken-holdings",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261209-gakken-holdings"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1a40f795-e671-533a-a028-fe889e3410a6",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Gakken Holdings (asserts)",
+   "content": "Gakken Holdings announced on December 10, 2026 that unauthorized third-party access to the portal of Gakken ID, its group-wide member ID service, leaked up to 2,625,279 personal records, some of them of minors, covering users who registered or logged in to group service sites, and that the leak was discovered on December 9, as reported by SmartScope and ITトレンド.",
+   "authors": [
+    "Gakken Holdings"
+   ],
+   "object_refs": [
+    "incident--ec7331e8-1b5b-52b1-b071-deb886a8f3a0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--49afb8de-fd8d-57a9-b73b-1500bc701176",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Gakken Holdings (asserts)",
+   "content": "Gakken said it reported the leak to the Personal Information Protection Commission on the day it was found and stopped the portal and the service sites that use Gakken ID by 16:30 that day, and that the exposed items include names, addresses and phone numbers while passwords and credit card information are not included, as reported by ITトレンド.",
+   "authors": [
+    "Gakken Holdings"
+   ],
+   "object_refs": [
+    "incident--ec7331e8-1b5b-52b1-b071-deb886a8f3a0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--3360bc95-bc78-585c-93be-e64862121b9a",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -20764,6 +21121,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--62a90fbf-c550-5cca-801b-b936103f3dd1",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Don Quijote operator reports majica server breach affecting 748,515 customers",
+   "description": "Pan Pacific International Holdings, operator of Japan's Don Quijote stores, announced on December 18, 2026 that unauthorized access to a server holding inquiry records for its majica electronic money service exposed personal information of 748,515 customers. It detected the access on December 16 and shut the server down that day. A small share held card, bank account or passport numbers.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261216-pan-pacific-international-holdings",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261216-pan-pacific-international-holdings"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9a2a2132-bc9b-53dd-8088-d8894164f05d",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Pan Pacific International Holdings (asserts)",
+   "content": "Pan Pacific International Holdings reported a data leak affecting more than 748,000 customers after unauthorized access to a server for its majica electronic money service, and its notice lists about 570,000 phone numbers, about 260,000 names and about 120,000 email addresses as well as credit card, passport and bank account numbers, as reported by Kyodo News.",
+   "authors": [
+    "Pan Pacific International Holdings"
+   ],
+   "object_refs": [
+    "incident--62a90fbf-c550-5cca-801b-b936103f3dd1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--17b41b64-06ee-5c28-b0da-b05cbc5fbb89",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Pan Pacific International Holdings (asserts)",
+   "content": "Pan Pacific International Holdings announced on December 18, 2026 that a server holding majica inquiry records was accessed without authorization, exposing personal information of 748,515 customers, including 547 credit card numbers, 582 bank account numbers and 169 passport numbers, and contact details of staff at 645 business partners; it said it detected the access on December 16, shut the server down that day and believes a vulnerability was exploited, as reported by ビジネス+IT.",
+   "authors": [
+    "Pan Pacific International Holdings"
+   ],
+   "object_refs": [
+    "incident--62a90fbf-c550-5cca-801b-b936103f3dd1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--41c5e0c4-944d-510a-b73f-cdff3d39e0b3",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -22929,6 +23350,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--856986e1-3e42-5f34-80b5-53e2175f8761",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--69422d74-8316-5c2e-b246-7c5b37af85a3",
+   "target_ref": "identity--ec8233dc-1b6b-5307-a8d2-c8961c34ed19",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--5e2b4863-b6ea-5591-b5d0-2cd80f245f7b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -23105,6 +23540,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--0df3b3d4-92e3-562c-bc06-af0ee6866663",
    "target_ref": "identity--6386b48d-466b-5b88-a07c-5cf1ac22791b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--0e207531-bcc8-596c-8407-f02001f0144e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ad2bda22-2dbe-5bad-935c-15c9c8c09d5d",
+   "target_ref": "identity--dedf0d80-426d-5db0-bf20-1ca0452f2722",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -23973,6 +24422,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--ab6625e2-4947-5a60-bc01-59ca3b391947",
    "target_ref": "identity--09683084-cce2-5c68-b54e-6d410c59b9b1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--00dbbade-d673-50d2-b5ba-b5393bf089ce",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--212f25ba-319d-5314-94d7-4e14ef1b3344",
+   "target_ref": "identity--08154b57-19dc-5ece-95df-0ef22e61a2c3",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -25183,6 +25646,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--b8691415-e8f3-54f2-b38c-532413390e78",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ec7331e8-1b5b-52b1-b071-deb886a8f3a0",
+   "target_ref": "identity--d5b8b97f-2479-5553-b810-668244b66073",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--2f1ed61d-4643-5fe9-8cba-ba3538308984",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -26073,6 +26550,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--e05775e8-6638-5865-b5f8-e123be40e6f3",
    "target_ref": "identity--0de40707-f7e3-5a22-a5e9-ca05e8b86fd4",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--2f3d3044-8fa0-517d-af01-70de318ae8dd",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--62a90fbf-c550-5cca-801b-b936103f3dd1",
+   "target_ref": "identity--208b3777-0064-50ce-86c7-7a582daad70b",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

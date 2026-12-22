@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:25:08Z",
+  "generated": "2026-12-22T12:36:02Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 224,
+   "events": 229,
    "campaigns": 13,
-   "entities": 227,
+   "entities": 232,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 510
+   "sources": 522
   }
  },
  "entities": [
@@ -898,6 +898,22 @@
    "ticker": "DEZ"
   },
   {
+   "id": "ORG-digital-agency-japan",
+   "name": "Digital Agency (Japan)",
+   "aliases": [
+    "Digital Agency",
+    "デジタル庁",
+    "Government Solution Service"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-doordash",
    "name": "DoorDash",
    "aliases": [],
@@ -1122,6 +1138,22 @@
    "ticker": null
   },
   {
+   "id": "ORG-gakken-holdings",
+   "name": "Gakken Holdings",
+   "aliases": [
+    "Gakken",
+    "Gakken ID",
+    "学研ホールディングス"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "education_research",
+   "naics": null,
+   "country": "JP",
+   "public_company": true,
+   "ticker": "9470"
+  },
+  {
    "id": "ORG-general-insurance-association-of-japan",
    "name": "General Insurance Association of Japan",
    "aliases": [],
@@ -1267,6 +1299,22 @@
    "sector_group": "technology_telecom",
    "naics": "51",
    "country": "US",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-healing-paper",
+   "name": "Healing Paper (Gangnam Unni)",
+   "aliases": [
+    "Gangnam Unni",
+    "Healing Paper",
+    "UNNI"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "KR",
    "public_company": false,
    "ticker": null
   },
@@ -2157,6 +2205,23 @@
    "ticker": null
   },
   {
+   "id": "ORG-pan-pacific-international-holdings",
+   "name": "Pan Pacific International Holdings",
+   "aliases": [
+    "PPIH",
+    "Don Quijote",
+    "majica",
+    "Pan Pacific International Financial Service"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": true,
+   "ticker": "7532"
+  },
+  {
    "id": "ORG-park-dental-partners",
    "name": "Park Dental Partners",
    "aliases": [
@@ -2324,6 +2389,20 @@
    "country": "US",
    "public_company": true,
    "ticker": "RDNT"
+  },
+  {
+   "id": "ORG-rakuten-securities",
+   "name": "Rakuten Securities",
+   "aliases": [
+    "Rakuten Securities Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": false,
+   "ticker": null
   },
   {
    "id": "ORG-redsys",

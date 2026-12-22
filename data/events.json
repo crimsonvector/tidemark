@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:25:13Z",
+  "generated": "2026-12-22T12:36:07Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 224,
+   "events": 229,
    "campaigns": 13,
-   "entities": 227,
+   "entities": 232,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 510
+   "sources": 522
   }
  },
  "events": [
@@ -3612,6 +3612,130 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260709-afx-trade"
   },
   {
+   "id": "EV-20260709-digital-agency-japan",
+   "title": "Japan's Digital Agency says VPN flaw breach may have leaked data on 246,000 personnel",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-digital-agency-japan",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Digital Agency (Japan)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-07-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-09-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "personal information of government and contractor personnel"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The agency says a flaw in a VPN device was exploited and names no attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Japan's Digital Agency said on September 11, 2026 that personal information of employees and others may have leaked through unauthorized access to its Government Solution Service. It discovered on July 9 that a third party had exploited a flaw in a VPN device. Reports put those affected at about 246,000 people across 23 organizations.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Digital Agency (Japan)",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Japan's Digital Agency said on September 11, 2026 that personal information of employees and others may have leaked through unauthorized access to its Government Solution Service, that on July 9 it discovered a third party had breached the system by exploiting a vulnerability in a VPN device, and that it suspended a maintenance account and cut the device's external communications the same day.",
+     "sources": [
+      "SRC-0a1c45928c"
+     ],
+     "date": "2026-09-11"
+    },
+    {
+     "id": "C2",
+     "speaker": "eSecurity Planet",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "eSecurity Planet reported on September 14, 2026 that the breach of the shared Government Solution Service network potentially exposed personal information of about 246,000 government personnel and private-sector workers across 23 organizations.",
+     "sources": [
+      "SRC-85e3231409"
+     ],
+     "date": "2026-09-14"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260709-digital-agency-japan"
+  },
+  {
    "id": "EV-20260711-trustage",
    "title": "TruStage shuts down its network after a cybersecurity incident",
    "status": "published",
@@ -5261,6 +5385,131 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260906-liquid-network"
+  },
+  {
+   "id": "EV-20260907-gangnam-unni",
+   "title": "Gangnam Unni breach exposes consultation records and photos of about 220,000 users",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-healing-paper",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Healing Paper (Gangnam Unni)",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "KR",
+    "JP"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-09-07",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "contact details",
+     "consultation and booking records",
+     "consultation photos",
+     "procedure records",
+     "payment details"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. One outlet describes unauthorized API access; no attacker or tool is named.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Healing Paper, operator of the South Korean cosmetic medical platform Gangnam Unni, said a data breach affected about 220,000 users in South Korea and abroad, The Korea Herald reported on September 7, 2026. Exposed data includes contact details, consultation records, photos, procedures undergone and payment details. The company reported the breach to the privacy regulator.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Healing Paper",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Healing Paper, the operator of the cosmetic medical platform Gangnam Unni, said a data breach affected about 220,000 users in South Korea and abroad, that the exposed data includes contact details, consultation and booking records, photos submitted for consultations, procedures undergone and payment details, and that it notified affected users individually, as reported by The Korea Herald on September 7, 2026 and by the Korea JoongAng Daily, which describes unauthorized API access.",
+     "sources": [
+      "SRC-9470345af4",
+      "SRC-e93b3e90f3"
+     ],
+     "date": "2026-09-07"
+    },
+    {
+     "id": "C2",
+     "speaker": "MLex",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "MLex reported on September 8, 2026 that Healing Paper reported the breach to South Korea's Personal Information Protection Commission on September 7, which placed it under preliminary review.",
+     "sources": [
+      "SRC-a3b2ec6b96"
+     ],
+     "date": "2026-09-08"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260907-gangnam-unni"
   },
   {
    "id": "EV-20260909-hilltop-national-bank",
@@ -11752,6 +12001,146 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261111-autopay"
+  },
+  {
+   "id": "EV-20261111-rakuten-securities",
+   "title": "Rakuten Securities test environment breach leaks 4.41 million customer records",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-rakuten-securities",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Rakuten Securities",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-11-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "addresses",
+     "phone numbers",
+     "asset balances",
+     "login IDs and branch codes"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The reports read name no attacker; the intrusion reached a test environment holding real customer data.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Rakuten Securities, a Japanese online brokerage, said an intrusion on November 11, 2026 reached a test environment holding real customer data and was found on November 16. It later put the leak at about 4.41 million records of personal information, about 1.68 million of them with asset balances, and said no unauthorized transactions were confirmed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Rakuten Securities",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Rakuten Securities said an intrusion on November 11, 2026 reached a test environment to which customer information had been transferred during a system update, that it discovered the intrusion on November 16, and that login IDs and branch codes for 11.25 million accounts and personal and banking information for 4.47 million accounts, including closed accounts, were exposed, as reported by CPO Magazine.",
+     "sources": [
+      "SRC-6e93a5c244"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Rakuten Securities",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Rakuten Securities said about 4.41 million records containing customers' personal information were leaked, of which about 1.68 million held information on asset balances and about 14,000 held self-reported annual income, and that no unauthorized transactions had been confirmed, as reported by the Qatar Tribune.",
+     "sources": [
+      "SRC-9d37990d7c"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "Infosecurity Magazine",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Infosecurity Magazine reported that the breach could affect nearly 16 million customers, the sum of the two groups of accounts in the company's first report.",
+     "sources": [
+      "SRC-f928112c12"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261111-rakuten-securities"
   },
   {
    "id": "EV-20261113-coles-group",
@@ -21974,6 +22363,141 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261209-athene-holding"
   },
   {
+   "id": "EV-20261209-gakken-holdings",
+   "title": "Gakken ID portal breach leaks up to 2.63 million personal records",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-gakken-holdings",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Gakken Holdings",
+     "kind": "company",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Gakken ID portal and the group service sites that use it"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "addresses",
+     "phone numbers",
+     "email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The reports read name no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Gakken Holdings, a Japanese education publisher, announced on December 10, 2026 that unauthorized access to the portal of its group-wide Gakken ID service leaked up to 2,625,279 personal records, some belonging to minors. It found the leak on December 9, reported it to the privacy regulator and suspended the portal and linked service sites the same day.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Gakken Holdings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Gakken Holdings announced on December 10, 2026 that unauthorized third-party access to the portal of Gakken ID, its group-wide member ID service, leaked up to 2,625,279 personal records, some of them of minors, covering users who registered or logged in to group service sites, and that the leak was discovered on December 9, as reported by SmartScope and ITトレンド.",
+     "sources": [
+      "SRC-ada3900c2a",
+      "SRC-0a08bbeb68"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C2",
+     "speaker": "Gakken Holdings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Gakken said it reported the leak to the Personal Information Protection Commission on the day it was found and stopped the portal and the service sites that use Gakken ID by 16:30 that day, and that the exposed items include names, addresses and phone numbers while passwords and credit card information are not included, as reported by ITトレンド.",
+     "sources": [
+      "SRC-0a08bbeb68"
+     ],
+     "date": "2026-12-10"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261209-gakken-holdings"
+  },
+  {
    "id": "EV-20261209-general-insurance-association-of-japan",
    "title": "General Insurance Association of Japan shuts its agent system after unauthorized logins",
    "status": "published",
@@ -27925,6 +28449,135 @@
     "energy_utilities_transport"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261216-origin-energy"
+  },
+  {
+   "id": "EV-20261216-pan-pacific-international-holdings",
+   "title": "Don Quijote operator reports majica server breach affecting 748,515 customers",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-pan-pacific-international-holdings",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Pan Pacific International Holdings",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "phone numbers",
+     "email addresses",
+     "credit card numbers",
+     "bank account numbers",
+     "passport numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The company says a vulnerability was exploited and names no attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Pan Pacific International Holdings, operator of Japan's Don Quijote stores, announced on December 18, 2026 that unauthorized access to a server holding inquiry records for its majica electronic money service exposed personal information of 748,515 customers. It detected the access on December 16 and shut the server down that day. A small share held card, bank account or passport numbers.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Pan Pacific International Holdings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Pan Pacific International Holdings reported a data leak affecting more than 748,000 customers after unauthorized access to a server for its majica electronic money service, and its notice lists about 570,000 phone numbers, about 260,000 names and about 120,000 email addresses as well as credit card, passport and bank account numbers, as reported by Kyodo News.",
+     "sources": [
+      "SRC-9b05901291"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "Pan Pacific International Holdings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Pan Pacific International Holdings announced on December 18, 2026 that a server holding majica inquiry records was accessed without authorization, exposing personal information of 748,515 customers, including 547 credit card numbers, 582 bank account numbers and 169 passport numbers, and contact details of staff at 645 business partners; it said it detected the access on December 16, shut the server down that day and believes a vulnerability was exploited, as reported by ビジネス+IT.",
+     "sources": [
+      "SRC-d0a7ff9126"
+     ],
+     "date": "2026-12-18"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261216-pan-pacific-international-holdings"
   },
   {
    "id": "EV-20261217-advancedmd",

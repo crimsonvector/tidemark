@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:25:08Z",
+  "generated": "2026-12-22T12:36:02Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 224,
+   "events": 229,
    "campaigns": 13,
-   "entities": 227,
+   "entities": 232,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 510
+   "sources": 522
   }
  },
  "sources": [
@@ -263,6 +263,32 @@
    "tier": "A",
    "language": "fr",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0a08bbeb68",
+   "url": "https://it-trend.jp/news/01-385",
+   "title": "学研の共通会員ID「Gakken ID」に不正アクセス、個人情報最大2,625,279件が漏えい",
+   "publisher": "ITトレンド",
+   "author": null,
+   "published": "2026-12-11",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0a1c45928c",
+   "url": "https://www.digital.go.jp/en/news/2026-0911-01",
+   "title": "Possibility of Leakage of Personal Information of Employees, etc. by Unauthorized Access to Government Solution Services",
+   "publisher": "Digital Agency (Japan)",
+   "author": null,
+   "published": "2026-09-11",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3075,6 +3101,19 @@
    "via": null
   },
   {
+   "id": "SRC-6e93a5c244",
+   "url": "https://www.cpomagazine.com/?p=42744",
+   "title": "Rakuten Securities Data Breach Exposes Information From Millions of Customer Accounts",
+   "publisher": "CPO Magazine",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-6f343a1357",
    "url": "https://www.ibtimes.co.uk/fincen-investigates-unauthorised-access-filing-deadlines-1834803",
    "title": "US Treasury's FinCEN Investigates Unauthorised Access and Extends Filing Deadlines",
@@ -3738,6 +3777,19 @@
    "via": null
   },
   {
+   "id": "SRC-85e3231409",
+   "url": "https://esecurityplanet.com/cybersecurity/news-government-network-breach-apac-japan",
+   "title": "Japan Government Network Breach Puts 246,000 People at Risk",
+   "publisher": "eSecurity Planet",
+   "author": null,
+   "published": "2026-09-14",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-8607611418",
    "url": "https://www.onamae.com/news/article/11584",
    "title": "【重要】[お名前.com デスクトップクラウド]第三者による不正アクセスに関するお詫びとお知らせ(2026年10月21日 4:00時点)",
@@ -4154,6 +4206,19 @@
    "via": null
   },
   {
+   "id": "SRC-9470345af4",
+   "url": "https://mbiz.heraldcorp.com/article/10865498",
+   "title": "Gangnam Unni data breach exposes personal, medical records of 220,000 users",
+   "publisher": "The Korea Herald",
+   "author": "Jeong Ho-won",
+   "published": "2026-09-07",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-94961e0bf8",
    "url": "https://crypto.news/cryptobilis-ledger-drainer-95m-stolen-funds/",
    "title": "CryptoBilis Ledger hack: $95 million stolen, $10 million frozen",
@@ -4258,6 +4323,19 @@
    "via": null
   },
   {
+   "id": "SRC-9b05901291",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/japans-don-quijote-operator-reports-data-leak-affecting-over-748000-customers",
+   "title": "Japan's Don Quijote operator reports data leak affecting over 748,000 customers",
+   "publisher": "Kyodo News (via The Star)",
+   "author": null,
+   "published": "2026-12-20",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-9bd59a26ed",
    "url": "https://autopay.pl/baza-wiedzy/aktualnosci/informacja-autopay-s-a-dotyczaca-zdarzenia-zwiazanego-z-bezpieczenstwem-danych",
    "title": "Informacja Autopay S.A. dotycząca zdarzenia związanego z bezpieczeństwem danych [aktualizacja]",
@@ -4319,6 +4397,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-9d37990d7c",
+   "url": "https://www.qatar-tribune.com/article/266666/business/rakuten-securities-leak-sparks-class-action-lawsuit-push",
+   "title": "Rakuten Securities leak sparks class action lawsuit push",
+   "publisher": "Qatar Tribune",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -4514,6 +4605,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a3b2ec6b96",
+   "url": "https://www.mlex.com/mlex/articles/2522300",
+   "title": "South Korea's Gangnam Unni breach affecting nearly 220,000 users under PIPC review",
+   "publisher": "MLex",
+   "author": "Jenny Lee",
+   "published": "2026-09-08",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -4787,6 +4891,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-ada3900c2a",
+   "url": "https://smartscope.blog/en/blog/gakken-id-data-breach-up-2-625-279-2026/",
+   "title": "Gakken ID data breach: up to 2,625,279 records leaked, services suspended",
+   "publisher": "SmartScope",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -5519,6 +5636,19 @@
    "via": null
   },
   {
+   "id": "SRC-d0a7ff9126",
+   "url": "https://www.sbbit.jp/article/cont1/189463",
+   "title": "PPIHの電子マネーmajicaで74.9万名の個人情報が漏えい 口座番号やパスポート番号も",
+   "publisher": "ビジネス+IT",
+   "author": null,
+   "published": "2026-12-19",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-d11013726b",
    "url": "https://www.theregister.com/a/5314012",
    "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
@@ -6156,6 +6286,19 @@
    "via": null
   },
   {
+   "id": "SRC-e93b3e90f3",
+   "url": "https://www.koreajoongangdaily.com/korea/gangnam-unni-breach-exposes-sensitive-data-of-220000-users/12864319",
+   "title": "Gangnam Unni breach exposes sensitive data of 220,000 users",
+   "publisher": "Korea JoongAng Daily",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-e9f6f05f07",
    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
    "title": "Trend Micro discloses data breach after NemesIIS attacks",
@@ -6503,6 +6646,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f928112c12",
+   "url": "https://www.infosecurity-magazine.com/news/rakuten-securities-breach-15/",
+   "title": "Rakuten Securities Breach Could Impact 15 Million Customers",
+   "publisher": "Infosecurity Magazine",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
