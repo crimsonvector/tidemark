@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:23:14Z",
+  "generated": "2026-12-22T12:25:08Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 221,
+   "events": 224,
    "campaigns": 13,
-   "entities": 224,
+   "entities": 227,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 501
+   "sources": 510
   }
  },
  "entities": [
@@ -244,6 +244,22 @@
    "ticker": null
   },
   {
+   "id": "ORG-arara",
+   "name": "Arara",
+   "aliases": [
+    "arara inc.",
+    "Arara Message",
+    "PayCloud Holdings"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-asos",
    "name": "ASOS plc",
    "aliases": [
@@ -371,6 +387,20 @@
    "sector_group": "finance_insurance",
    "naics": null,
    "country": "PL",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-avant",
+   "name": "Avant",
+   "aliases": [
+    "Avant, LLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
    "public_company": false,
    "ticker": null
   },
@@ -1931,6 +1961,21 @@
    "country": "GB",
    "public_company": true,
    "ticker": "NXT"
+  },
+  {
+   "id": "ORG-nhn-payco",
+   "name": "NHN Payco",
+   "aliases": [
+    "NHN PAYCO",
+    "PAYCO"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "KR",
+   "public_company": false,
+   "ticker": null
   },
   {
    "id": "ORG-nick-scali",

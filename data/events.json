@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:23:19Z",
+  "generated": "2026-12-22T12:25:13Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 221,
+   "events": 224,
    "campaigns": 13,
-   "entities": 224,
+   "entities": 227,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 501
+   "sources": 510
   }
  },
  "events": [
@@ -886,6 +886,163 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260401-drift-protocol"
+  },
+  {
+   "id": "EV-20260408-avant",
+   "title": "Avant reports breach through a vendor's credentials affecting nearly 11 million people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-avant",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Avant",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-04-08",
+     "precision": "approximate",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-10-27",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-07",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "government identification details",
+     "bank account and routing numbers",
+     "card information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Avant says a vendor's credentials were used and names no attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Avant, a Chicago online lender, reported to the Oregon Department of Justice on December 7, 2026 that a breach affected 10,986,148 people, with a breach window of April 8 to October 26. It said an unauthorized party used a vendor's credentials to reach stored data. An extortion group claims the theft; Avant has not confirmed that.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Avant",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Avant said in a filing with the Oregon Department of Justice dated December 7, 2026 that the incident affects 10,986,148 people, with a breach window of April 8 to October 26, 2026; about 1.2 million are Texas residents according to a filing with the Texas Attorney General, as reported by SecurityWeek and CyberInsider.",
+     "sources": [
+      "SRC-fc6df17359",
+      "SRC-7b2e3bc8a7"
+     ],
+     "date": "2026-12-07"
+    },
+    {
+     "id": "C2",
+     "speaker": "Avant",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Avant disclosed on December 7, 2026 that someone used a vendor's credentials to access data it stored, that an alert detected on October 27 proved to be evidence of unauthorized access, and that the activity may have started as early as April 8, as reported by eSecurity Planet.",
+     "sources": [
+      "SRC-0ffde06a15"
+     ],
+     "date": "2026-12-07"
+    },
+    {
+     "id": "C3",
+     "speaker": "CyberInsider",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "CyberInsider reports that the exposed information includes government-issued identification details, bank account and routing numbers and Avant-branded credit card information, and that Avant says it has served more than four million customers without saying how many of those affected were customers or applicants.",
+     "sources": [
+      "SRC-7b2e3bc8a7"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C4",
+     "speaker": "N0n",
+     "speaker_type": "claimant",
+     "stance": "asserts",
+     "statement": "A data extortion group calling itself N0n claimed responsibility days before Avant's disclosure and alleged that it obtained credit reports and loan records, as reported by CyberInsider. Avant has not confirmed the group's involvement or that data was taken.",
+     "sources": [
+      "SRC-7b2e3bc8a7"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260408-avant"
   },
   {
    "id": "EV-20260409-zephyr-energy",
@@ -8715,6 +8872,150 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261026-best-egg"
+  },
+  {
+   "id": "EV-20261028-arara",
+   "title": "Arara Message breach takes 82 million email addresses from 369 client companies",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-arara",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Arara",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-28",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-29",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Arara Message email delivery service"
+    ],
+    "data_types": [
+     "email addresses",
+     "member details for some clients"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Arara's final report attributes the intrusion to an SQL injection flaw.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Arara, a Japanese email delivery provider, said unauthorized access to its Arara Message service in late October 2026 led to the theft of email addresses held for client companies. Its count rose from 3.01 million on October 29 to about 77 million on November 2 and 82 million from 369 companies in its final report of December 4.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "PayCloud Holdings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "PayCloud Holdings, Arara's parent, disclosed on November 2, 2026 that unauthorized access to the infrastructure behind the Arara Message service potentially affected 97 servers and about 380 client companies and may have exposed about 77 million email addresses, and said it had notified Japan's Personal Information Protection Commission and the police, as reported by eSecurity Planet.",
+     "sources": [
+      "SRC-9c72da71f3"
+     ],
+     "date": "2026-11-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "PayCloud Holdings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "PayCloud Holdings said on November 6, 2026 that 81,329,467 unique email addresses were taken from the Arara Message service, up from about 77 million in its November 2 report and 3.01 million in its first report on October 29, as reported by GBlock.",
+     "sources": [
+      "SRC-925e022405"
+     ],
+     "date": "2026-11-06"
+    },
+    {
+     "id": "C3",
+     "speaker": "Arara",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Arara said in its investigation report of December 4, 2026 that one SQL injection flaw led to 82 million email addresses being taken from 369 client companies, that it is rebuilding the service and that it will delete recipient lists after each send, as reported by SMTPedia.",
+     "sources": [
+      "SRC-6e751cc3f1"
+     ],
+     "date": "2026-12-04"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261028-arara"
   },
   {
    "id": "EV-20261029-binance",
@@ -20807,6 +21108,147 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261206-french-social-ministries"
+  },
+  {
+   "id": "EV-20261206-nhn-payco",
+   "title": "NHN Payco breach exposes data of about 5.7 million users and 360,000 merchants",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-nhn-payco",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "NHN Payco",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "KR"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-06",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-08",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "addresses",
+     "phone numbers",
+     "account numbers",
+     "nationalities",
+     "identity documents for some users"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. NHN Payco attributes the breach to malware installed by an unauthorized user.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "NHN Payco, a South Korean digital payment service, said on December 8, 2026 that a cyberattack exposed personal information of about 5.7 million users and 360,000 affiliated merchants. It said malware installed by an unauthorized user caused the breach, detected on December 6, and that it had reported the incident to the privacy and financial regulators.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "NHN Payco",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "NHN Payco said on December 8, 2026 that a cyberattack led to the leak of personal information of about 5.7 million users and 360,000 affiliated merchants, that the breach was caused by malware installed by an unauthorized user and detected on December 6, and that the information includes names, addresses, phone numbers, account numbers and nationalities, as reported by The Korea Times.",
+     "sources": [
+      "SRC-c5d4995bd7"
+     ],
+     "date": "2026-12-08"
+    },
+    {
+     "id": "C2",
+     "speaker": "NHN Payco",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "NHN Payco said it cut the connection to the compromised server, removed the malware and patched software vulnerabilities, and that it reported the incident to the Personal Information Protection Commission, the Financial Supervisory Service and other regulators, as reported by The Paypers and Electronic Payments International; The Paypers reports that identity documents were taken in some cases.",
+     "sources": [
+      "SRC-e79096a88c",
+      "SRC-92b1e3d3eb"
+     ],
+     "date": "2026-12-08"
+    },
+    {
+     "id": "C3",
+     "speaker": "Electronic Payments International",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Electronic Payments International reports that the breach reportedly originated from an attack on a data centre operated by NHN Cloud, another NHN subsidiary, and that the affiliates NHN Dooray and NHN KCP suffered security breaches the month before.",
+     "sources": [
+      "SRC-92b1e3d3eb"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261206-nhn-payco"
   },
   {
    "id": "EV-20261206-transnet",

@@ -2,6 +2,12 @@
 
 ## 2026-12-22
 
+- Added: EV-20260408-avant, Avant reports breach through a vendor's credentials affecting nearly 11 million people
+- Added: EV-20261028-arara, Arara Message breach takes 82 million email addresses from 369 client companies
+- Added: EV-20261206-nhn-payco, NHN Payco breach exposes data of about 5.7 million users and 360,000 merchants
+
+## 2026-12-22
+
 - Added: EV-20261009-blueberry-medical, Blueberry Medical reports a health data breach affecting 305,389 people
 - Added: EV-20261016-central-ohio-primary-care-physicians, Central Ohio Primary Care Physicians reports health data breach of 1.35 million people
 - Added: EV-20261023-valley-health-team, Valley Health Team reports a health data breach affecting 178,202 people
