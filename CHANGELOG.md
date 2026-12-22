@@ -2,6 +2,13 @@
 
 ## 2026-12-22
 
+- Added: EV-20261119-nestle, Nestlé confirms unauthorised access to company data; Turkish notice counts 122,540 people
+- Added: EV-20261208-cgi, CGI takes hosted Advantage systems offline, disrupting payroll in seven US states
+- Added: EV-20261214-acer-e-enabling-service-business, Acer IT services unit AEB says ticketing platform it runs for clients was breached
+- Added: EV-20261219-w3c, W3C says attacker used a flaw in its HTML validator to reach internal systems
+
+## 2026-12-22
+
 - Added: EV-20261124-james-cook-university, James Cook University says intruders accessed student and staff data in Singapore
 - Added: EV-20261210-queensland-government, Queensland takes Blue Card system and other sites offline to patch a Microsoft flaw
 

@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--4ea8e638-674d-5130-afe3-0a712cbd5509",
+ "id": "bundle--f839d538-5731-507d-8b7b-58517c082c32",
  "objects": [
   {
    "type": "identity",
@@ -116,6 +116,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "accesso Technology Group plc",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--dfbe587b-23a1-56e6-a47c-2bc3c6272162",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Acer e-Enabling Service Business",
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
@@ -1047,6 +1063,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--d3dee31e-d1bf-50f5-be6b-9bbd59c6d125",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "CGI",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3230,6 +3262,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--a9f25bc8-2547-59fa-a263-e96026d32b3b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Nestlé",
+   "identity_class": "organization",
+   "sectors": [
+    "manufacturing_industrial"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--38714e3a-ed1a-5870-b9c7-01ea2f8cd0e8",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4510,6 +4558,38 @@
   },
   {
    "type": "identity",
+   "id": "identity--f7799dd2-beea-59f5-9b63-1b5d2ce1c791",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "State of Iowa",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--cfe17e58-660b-5275-922d-1774247f7166",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "State of Wyoming",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--98a51946-b3a7-504b-864b-c8889825455c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -5246,6 +5326,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--4d729eea-ac49-5b4f-a903-cd85a5204de9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "World Wide Web Consortium",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--f53c5519-00a6-519d-92dd-6b4d8252cdb0",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -5598,6 +5694,19 @@
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
    "description": "LiteSpeed Technologies LiteSpeed Web Server (fixed in 6.3.7 Build 9). AI-assisted discovery: unknown."
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--399c773d-6fe0-5007-a7f2-7359528b4b84",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "GHSA-h42g-x9f9-rgvr",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Nu HTML Checker project Nu HTML Checker (fixed in 26.12.22). AI-assisted discovery: unknown."
   },
   {
    "type": "campaign",
@@ -18187,6 +18296,147 @@
   },
   {
    "type": "incident",
+   "id": "incident--604910f6-1e9a-5d6e-9bbc-ebb5776d2943",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Nestlé confirms unauthorised access to company data; Turkish notice counts 122,540 people",
+   "description": "Nestlé said on December 7, 2026 that it was investigating signs of a cybersecurity incident and confirmed on December 10 unauthorised third-party access to company data, including employee, consumer and partner information. Turkey's data protection authority published Nestlé Türkiye's notice estimating 122,540 employees and job applicants affected. Two extortion groups claim the theft; Nestlé has not confirmed their figures.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261119-nestle",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261119-nestle"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--738ba8f9-5f08-5399-bade-65a194758a17",
+   "spec_version": "2.1",
+   "created": "2026-12-07T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nestlé (asserts)",
+   "content": "Nestlé said on December 7, 2026 that it was investigating indications of a cybersecurity incident, had engaged third-party experts and saw no impact on operations.",
+   "authors": [
+    "Nestlé"
+   ],
+   "object_refs": [
+    "incident--604910f6-1e9a-5d6e-9bbc-ebb5776d2943"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--781b141d-75f2-5591-baaf-4c0ea0a9e355",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nestlé (asserts)",
+   "content": "Nestlé said on December 10, 2026 that it had confirmed \"unauthorized third-party access of some company data\", including employee information and some consumer and partner data, that the incident was contained and operations were unaffected, and that it was notifying authorities and, where appropriate, individuals. It gave no count, entry method, dates or attacker.",
+   "authors": [
+    "Nestlé"
+   ],
+   "object_refs": [
+    "incident--604910f6-1e9a-5d6e-9bbc-ebb5776d2943"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ef34ee74-3318-5a91-9d19-7d25c631316e",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Kişisel Verileri Koruma Kurumu (KVKK) (asserts)",
+   "content": "Turkey's data protection authority KVKK published a breach notification from Nestlé Türkiye Gıda Sanayi A.Ş. stating that a cyberattack on the systems of the group company Nestle Operational Services Worldwide S.A. gave unauthorised persons access from November 19 to November 28, 2026, that those affected are employees and job applicants, that the data covers identity, contact, personnel, professional experience, health and religion information, and that the estimated number of people is 122,540, with duplicate records still being checked.",
+   "authors": [
+    "Kişisel Verileri Koruma Kurumu (KVKK)"
+   ],
+   "object_refs": [
+    "incident--604910f6-1e9a-5d6e-9bbc-ebb5776d2943"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--14e5a27d-23bb-5710-ac73-b477133d0540",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Takvim (asserts)",
+   "content": "Takvim reports that KVKK notices published under Board decisions of December 16, 2026 cover four companies hit by the same attack, among them Erikli Su, Nespresso Türkiye and Cereal Partners, with about 125,990 people in total, and presents them as the Turkish side of the cyberattack on the Nestlé group.",
+   "authors": [
+    "Takvim"
+   ],
+   "object_refs": [
+    "incident--604910f6-1e9a-5d6e-9bbc-ebb5776d2943"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d660a6ac-37d0-5bc8-8696-9fa88193ba46",
+   "spec_version": "2.1",
+   "created": "2026-12-07T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Emperador; The Cabal (asserts)",
+   "content": "PPC Land reports that the group Emperador listed Nestlé on its leak site on December 6, 2026, claimed 51 GB of data including 987,909 employee-file records and demanded US$80 million with a deadline near December 26, and that a second group, The Cabal, posted on December 7 an archive it says holds 987,400 directory user records. Nestlé has confirmed none of these figures.",
+   "authors": [
+    "Emperador; The Cabal"
+   ],
+   "object_refs": [
+    "incident--604910f6-1e9a-5d6e-9bbc-ebb5776d2943"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4132b42a-63dc-58d3-b69c-594614666ff7",
+   "spec_version": "2.1",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Symantec Threat Hunter Team (asserts)",
+   "content": "BleepingComputer reports research by the Symantec Threat Hunter Team saying some scripts seen in Emperador ransomware incidents show \"patterns consistent with AI-assisted development\"; the report says the group has listed 63 victims since August and recently claimed an attack on Nestlé. It does not say Symantec examined the Nestlé intrusion.",
+   "authors": [
+    "Symantec Threat Hunter Team"
+   ],
+   "object_refs": [
+    "incident--604910f6-1e9a-5d6e-9bbc-ebb5776d2943"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--959b68e8-7a58-5550-8325-23ab9e74b60d",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -24319,6 +24569,108 @@
   },
   {
    "type": "incident",
+   "id": "incident--5453191e-3fbb-535d-8a3d-2d97f79baed7",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "CGI takes hosted Advantage systems offline, disrupting payroll in seven US states",
+   "description": "CGI found suspicious activity on December 8, 2026 on a server supporting its Advantage platform at a Phoenix data center and took all hosted Advantage environments offline. Payroll and payment processing were disrupted for state governments in Arizona, Colorado, Illinois, Iowa, Michigan, Utah and Wyoming. Iowa said its system was restored by December 11 and its data was not compromised.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261208-cgi",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261208-cgi"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8edbcdd2-3d57-59dd-b451-b752899e4640",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "SC Media (asserts)",
+   "content": "SC Media reports that suspicious cyber activity was found on December 8, 2026 on a server supporting CGI Advantage at CGI's data center in Phoenix, that CGI took all hosted Advantage environments offline to contain the incident, and that payroll and payment processing were disrupted in Arizona, Colorado, Illinois, Iowa, Michigan, Utah and Wyoming; it cites an Arizona report of December 10 and says that by December 11 Illinois had restored its payroll system while Arizona was running payroll from reports of two weeks earlier.",
+   "authors": [
+    "SC Media"
+   ],
+   "object_refs": [
+    "incident--5453191e-3fbb-535d-8a3d-2d97f79baed7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d599d7eb-fa79-5bed-a128-ee0cc8da1696",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CGI (asserts)",
+   "content": "A CGI spokesperson told SC Media by email that the company was investigating a cybersecurity incident affecting certain CGI Advantage clients in the United States, had taken steps to contain it and was working to restore services. The company gave no further details.",
+   "authors": [
+    "CGI"
+   ],
+   "object_refs": [
+    "incident--5453191e-3fbb-535d-8a3d-2d97f79baed7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--40f087f3-6a84-5316-9b21-286ffe631de5",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Governor of Iowa (asserts)",
+   "content": "The office of Iowa Governor Kim Reynolds said on December 11, 2026 that the system the state uses for all state payments, including payroll and vendor payments, had been restored, that the vendor CGI took it offline earlier that week as a precaution after suspicious activity in CGI's server environments, that the outage affected states across the country, that payroll went to the state's bank on time, and that there was no indication any Iowa systems or data were compromised.",
+   "authors": [
+    "Office of the Governor of Iowa"
+   ],
+   "object_refs": [
+    "incident--5453191e-3fbb-535d-8a3d-2d97f79baed7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--998be049-b513-5f78-826d-a7788103ae6c",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Kristi Racines, Wyoming State Auditor (asserts)",
+   "content": "Wyoming State Auditor Kristi Racines said the shutdown of CGI's payroll and payment system, used by Wyoming and other states, on December 8, 2026 was separate from the state web server incident of December 20, and that the system was again dispensing payments, as Cowboy State Daily reports.",
+   "authors": [
+    "Kristi Racines, Wyoming State Auditor"
+   ],
+   "object_refs": [
+    "incident--5453191e-3fbb-535d-8a3d-2d97f79baed7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--a9825b69-97f2-5738-9658-34d2554b2a31",
    "spec_version": "2.1",
    "created": "2026-12-19T00:00:00.000Z",
@@ -28032,6 +28384,71 @@
   },
   {
    "type": "incident",
+   "id": "incident--b77c9e9d-72d2-5e29-978e-8eb314636e6c",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Acer IT services unit AEB says ticketing platform it runs for clients was breached",
+   "description": "Acer e-Enabling Service Business (AEB, 6811) said in exchange filings of December 14 and 16, 2026 that a ticketing platform it operates for clients was attacked through a newly published Microsoft vulnerability, exposing members' names, national ID numbers, email addresses, addresses and birthdays. Three professional baseball clubs confirmed their ticketing members were affected. No count is stated.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261214-acer-e-enabling-service-business",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261214-acer-e-enabling-service-business"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b5ffd610-0822-5732-8a46-3117057fcbd3",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Acer e-Enabling Service Business (asserts)",
+   "content": "Acer e-Enabling Service Business (6811) said in a material information filing of December 16, 2026, supplementing one of December 14, that a ticketing platform it operates for clients was attacked through a vulnerability newly published by Microsoft and member data was leaked, possibly including names, gender, national ID numbers, encrypted mobile numbers, email addresses, addresses and birthdays but no card or payment data; it patched the operating system and IIS after Microsoft's fix, rebuilt the system and reported to the Ministry of Digital Affairs, as iThome and ETtoday report.",
+   "authors": [
+    "Acer e-Enabling Service Business"
+   ],
+   "object_refs": [
+    "incident--b77c9e9d-72d2-5e29-978e-8eb314636e6c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c73c83e0-2871-5fe6-9233-0e16d8875b63",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Fubon Guardians; CTBC Brothers; Wei Chuan Dragons (asserts)",
+   "content": "ETtoday reports that the filing dates the incident to December 14, 2026 and that the Fubon Guardians, CTBC Brothers and Wei Chuan Dragons baseball clubs each confirmed that member data on ticketing sites maintained by the company may have been accessed; CTBC Brothers said order data may also have leaked, and Wei Chuan Dragons said the vendor notified it on December 14.",
+   "authors": [
+    "Fubon Guardians; CTBC Brothers; Wei Chuan Dragons"
+   ],
+   "object_refs": [
+    "incident--b77c9e9d-72d2-5e29-978e-8eb314636e6c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--4a80578b-36d0-5e29-b9d0-ba252ae37efe",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -31478,6 +31895,109 @@
   },
   {
    "type": "incident",
+   "id": "incident--a9d02e99-d878-54d9-8e58-164ca24420f4",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "W3C says attacker used a flaw in its HTML validator to reach internal systems",
+   "description": "W3C said an attacker used a vulnerability in the Nu HTML Checker, which powers its HTML validator, to run commands on its servers on December 19, 2026 and moved through internal systems for about 32 hours. Account password hashes, member records, staff email and source code were exposed. The validators were taken offline and all account passwords reset.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261219-w3c",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261219-w3c"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-A",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d103f127-c6c8-5b22-a3e9-d23fc6209bb2",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "W3C (asserts)",
+   "content": "W3C said in a post of December 21, 2026 by Vivien Lacourba, its director of systems, that an attacker used a vulnerability in the Nu HTML Checker (GitHub advisory GHSA-h42g-x9f9-rgvr), which powers its HTML validator, to run commands on the servers hosting that service on December 19, then moved through internal systems for about 32 hours using SSH keys and passwords found along the way; W3C found the intrusion on December 20 through an alert about an access token and saw the last attacker activity at 16:40 UTC that day.",
+   "authors": [
+    "W3C"
+   ],
+   "object_refs": [
+    "incident--a9d02e99-d878-54d9-8e58-164ca24420f4"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--19313ae5-63d3-5cd4-ae3d-203b90a8a43a",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "W3C (asserts)",
+   "content": "W3C said it shut down the affected services, including the HTML validator, which stays offline until the vulnerability is fixed and the service runs in a more isolated environment, and suspended the CSS Validator, Internationalization Checker, Feed validator, RDF Validator and Link Checker as a precaution. It said it reset all account passwords and that its specifications were not changed.",
+   "authors": [
+    "W3C"
+   ],
+   "object_refs": [
+    "incident--a9d02e99-d878-54d9-8e58-164ca24420f4"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ecb0c7b4-84c8-5a96-91aa-81b664035b13",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "W3C (asserts)",
+   "content": "W3C said the attacker had access to account password hashes, member and participant records, staff and board email, some of which was copied, internal and Member-only documents, source code, configuration and credentials. It gave no count of accounts or people.",
+   "authors": [
+    "W3C"
+   ],
+   "object_refs": [
+    "incident--a9d02e99-d878-54d9-8e58-164ca24420f4"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--52688c61-7838-5014-80f5-18e1877f4752",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Hacker News (asserts)",
+   "content": "The Hacker News reports that the Nu HTML Checker maintainers released a fix in version 26.12.22 on December 22, 2026, after the intrusion, that the flaw is rated critical with a CVSS score of 9.8 and has no CVE identifier, and that it let a request name a schema able to run system commands without a login. It reports no attack on other organisations that run the checker.",
+   "authors": [
+    "The Hacker News"
+   ],
+   "object_refs": [
+    "incident--a9d02e99-d878-54d9-8e58-164ca24420f4"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--0041c89b-a247-57d8-a5ef-681a8a6439fe",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
@@ -34801,6 +35321,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--242b6ea9-b090-535e-96e8-b9be74ad42cd",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--604910f6-1e9a-5d6e-9bbc-ebb5776d2943",
+   "target_ref": "identity--a9f25bc8-2547-59fa-a263-e96026d32b3b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--f3022eca-a10d-5c71-9cfb-355c190c15d8",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -35949,6 +36483,48 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--b8b82c2b-ebf3-554c-bdfa-7793f0b1cf84",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--5453191e-3fbb-535d-8a3d-2d97f79baed7",
+   "target_ref": "identity--d3dee31e-d1bf-50f5-be6b-9bbd59c6d125",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--ff87ece1-a9d7-5dea-adf6-ab5b31b63331",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--5453191e-3fbb-535d-8a3d-2d97f79baed7",
+   "target_ref": "identity--f7799dd2-beea-59f5-9b63-1b5d2ce1c791",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--c5f743cc-552b-559f-bd4a-ad3bf090677e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--5453191e-3fbb-535d-8a3d-2d97f79baed7",
+   "target_ref": "identity--cfe17e58-660b-5275-922d-1774247f7166",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--c6921040-fd85-5edd-80bf-04a6c55d1ad5",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -36663,6 +37239,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--0cffde36-d53b-5961-9637-963d40646748",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b77c9e9d-72d2-5e29-978e-8eb314636e6c",
+   "target_ref": "identity--dfbe587b-23a1-56e6-a47c-2bc3c6272162",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--a073ea45-e9bc-5308-9c72-93912cb83889",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -37329,6 +37919,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--05186031-5e51-5ef0-b33c-9599bb8e5a17",
    "target_ref": "identity--b98a6644-ed1e-57b4-9922-3b32ab46ddbd",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--7776f033-3467-57df-826b-01a634d9974d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a9d02e99-d878-54d9-8e58-164ca24420f4",
+   "target_ref": "identity--4d729eea-ac49-5b4f-a903-cd85a5204de9",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--448cb329-9631-572f-85f1-1e498a0ca6a9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a9d02e99-d878-54d9-8e58-164ca24420f4",
+   "target_ref": "vulnerability--399c773d-6fe0-5007-a7f2-7359528b4b84",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

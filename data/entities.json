@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T17:59:14Z",
+  "generated": "2026-12-22T20:09:57Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 338,
+   "events": 342,
    "campaigns": 13,
-   "entities": 340,
+   "entities": 346,
    "tools": 3,
-   "vulnerabilities": 7,
+   "vulnerabilities": 8,
    "observed": 3,
-   "sources": 639
+   "sources": 652
   }
  },
  "entities": [
@@ -115,6 +115,23 @@
    "country": "GB",
    "public_company": true,
    "ticker": "ACSO"
+  },
+  {
+   "id": "ORG-acer-e-enabling-service-business",
+   "name": "Acer e-Enabling Service Business",
+   "aliases": [
+    "宏碁資訊",
+    "宏碁資訊服務",
+    "AEB",
+    "Acer Information Services"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "TW",
+   "public_company": true,
+   "ticker": "6811"
   },
   {
    "id": "ORG-act-policing",
@@ -919,6 +936,22 @@
    "country": "US",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-cgi",
+   "name": "CGI",
+   "aliases": [
+    "CGI Inc.",
+    "CGI Technologies and Solutions",
+    "CGI Advantage"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "CA",
+   "public_company": true,
+   "ticker": "GIB"
   },
   {
    "id": "ORG-chainflip",
@@ -2830,6 +2863,23 @@
    "ticker": null
   },
   {
+   "id": "ORG-nestle",
+   "name": "Nestlé",
+   "aliases": [
+    "Nestlé S.A.",
+    "Nestle",
+    "Nestlé Türkiye Gıda Sanayi A.Ş.",
+    "Nestle Operational Services Worldwide S.A."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "manufacturing_industrial",
+   "naics": null,
+   "country": "CH",
+   "public_company": true,
+   "ticker": "NESN"
+  },
+  {
    "id": "ORG-networking-technology",
    "name": "Networking Technology",
    "aliases": [
@@ -3941,6 +3991,34 @@
    "ticker": null
   },
   {
+   "id": "ORG-state-of-iowa",
+   "name": "State of Iowa",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-state-of-wyoming",
+   "name": "State of Wyoming",
+   "aliases": [
+    "Wyoming state government",
+    "Office of the Governor of Wyoming",
+    "Wyoming Secretary of State"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-step-finance",
    "name": "Step Finance",
    "aliases": [
@@ -4575,6 +4653,21 @@
    "country": "US",
    "public_company": true,
    "ticker": "VOYA"
+  },
+  {
+   "id": "ORG-w3c",
+   "name": "World Wide Web Consortium",
+   "aliases": [
+    "W3C",
+    "W3C, Inc."
+   ],
+   "kind": "nonprofit",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-wagyu",

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T17:59:14Z",
+  "generated": "2026-12-22T20:09:57Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 338,
+   "events": 342,
    "campaigns": 13,
-   "entities": 340,
+   "entities": 346,
    "tools": 3,
-   "vulnerabilities": 7,
+   "vulnerabilities": 8,
    "observed": 3,
-   "sources": 639
+   "sources": 652
   }
  },
  "sources": [
@@ -1126,6 +1126,32 @@
    "via": null
   },
   {
+   "id": "SRC-226ac5893e",
+   "url": "https://www.log.com.tr/kvkk-nestle-turkiye-icin-veri-ihlali-bildirimi-gecti-siber-saldiri-sonucunda-calisanlar-ve-is-basvurusu-yapan-adaylarin-kisisel-bilgilerine-erisim-saglandi",
+   "title": "KVKK, Nestle Türkiye için veri ihlali bildirimi geçti",
+   "publisher": "LOG",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "tr",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-22c162ba89",
+   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "publisher": "BleepingComputer",
+   "author": "Bill Toulas",
+   "published": "2026-12-09",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-23c0500223",
    "url": "https://www.escudodigital.com/ciberseguridad/redsys-brecha-datos-robo-tarjetas.html",
    "title": "Redsys confirma un ciberataque durante el Black Friday que expone hasta 3 millones de tarjetas",
@@ -2114,6 +2140,19 @@
    "via": null
   },
   {
+   "id": "SRC-3a1fb7183a",
+   "url": "https://finance.ettoday.net/news/3290014",
+   "title": "售票系統遭駭「3球隊遭殃」！球團均證實：會員資料外洩",
+   "publisher": "ETtoday",
+   "author": null,
+   "published": "2026-12-16",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-3a32e4f776",
    "url": "https://announcements.asx.com.au/asxpdf/20260618/pdf/070rbxcpjw8gqr.pdf",
    "title": "Update on Third-Party Cyber Incident Impacting SunDoctors",
@@ -2461,6 +2500,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4458a106c0",
+   "url": "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems",
+   "title": "CGI cybersecurity incident disrupts multiple state payroll systems",
+   "publisher": "SC Media",
+   "author": "Steve Zurier",
+   "published": "2026-12-11",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3726,6 +3778,19 @@
    "via": null
   },
   {
+   "id": "SRC-6cb64f7eda",
+   "url": "https://cowboystatedaily.com/2026/12/20/wyoming-state-systems-target-of-second-cyberattack-in-less-than-two-weeks/",
+   "title": "Wyoming State Servers Hit By Cyberattack, Second Hack To Affect State In Two Weeks",
+   "publisher": "Cowboy State Daily",
+   "author": "Clair McFarland",
+   "published": "2026-12-20",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-6d3c83faee",
    "url": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
    "title": "Interview with Handelsblatt",
@@ -3943,6 +4008,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-730697588b",
+   "url": "https://www.nestle.com/ask-nestle/our-company/answers/cyber-security-incident",
+   "title": "Cyber security incident",
+   "publisher": "Nestlé",
+   "author": null,
+   "published": "2026-12-10",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -4632,6 +4710,19 @@
    "tier": "C",
    "language": "pl",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-87f57c067f",
+   "url": "https://www.kvkk.gov.tr/Icerik/9295/kamuoyu-duyurusu-veri-ihlali-bildirimi-nestle-turkiye-gida-sanayi-a-s",
+   "title": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) - Nestle Türkiye Gıda Sanayi A.Ş.",
+   "publisher": "Kişisel Verileri Koruma Kurumu (KVKK)",
+   "author": null,
+   "published": "2026-12-16",
+   "tier": "A",
+   "language": "tr",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -5521,6 +5612,19 @@
    "via": null
   },
   {
+   "id": "SRC-a4d0b607ed",
+   "url": "https://www.takvim.com.tr/guncel/2026/12/22/nestlede-veri-skandali-yaklasik-126-bin-kisi-etkilendi",
+   "title": "Nestle'de veri skandalı: Erikli ve Nespresso dahil 4 şirketten 125.990 kişilik ihlal bildirimi",
+   "publisher": "Takvim",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "tr",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-a4e3e1a0b0",
    "url": "https://www.esecurityplanet.com/threats/news-queensland-justice-microsoft-teams-breach-apac/",
    "title": "Fake Microsoft Teams Call Linked to Breach of 11,300 Queensland Justice Files",
@@ -5699,6 +5803,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a9d8e0f101",
+   "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+   "title": "Security incident of 19-20 December 2026",
+   "publisher": "W3C",
+   "author": "Vivien Lacourba",
+   "published": "2026-12-21",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -5946,6 +6063,32 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-afbf4cccdf",
+   "url": "https://ppc.land/nestle-faces-80m-ransom-demand-after-hackers-reach-staff-and-consumer-data/",
+   "title": "Nestlé faces $80M ransom demand after hackers reach staff and consumer data",
+   "publisher": "PPC Land",
+   "author": "Luís Rijo",
+   "published": "2026-12-12",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-b0131a4859",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "publisher": "The Hacker News",
+   "author": "Swati Khandelwal",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -6791,6 +6934,19 @@
    "published": "2026-10-16",
    "tier": "C",
    "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-cec255f842",
+   "url": "https://www.ithome.com.tw/news/181423",
+   "title": "宏碁資訊代管的售票系統個資外洩、瑞奧服務後臺遭外部攻擊",
+   "publisher": "iThome",
+   "author": "周峻佑",
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "zh",
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
@@ -8146,6 +8302,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-fa5541a118",
+   "url": "https://governor.iowa.gov/press-release/2026-12-11/state-iowa-payment-processing-restored-payroll-processed-time",
+   "title": "State of Iowa payment processing restored; payroll processed on time",
+   "publisher": "Office of the Governor of Iowa",
+   "author": null,
+   "published": "2026-12-11",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },

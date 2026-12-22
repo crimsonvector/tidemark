@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T17:59:19Z",
+  "generated": "2026-12-22T20:10:04Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 338,
+   "events": 342,
    "campaigns": 13,
-   "entities": 340,
+   "entities": 346,
    "tools": 3,
-   "vulnerabilities": 7,
+   "vulnerabilities": 8,
    "observed": 3,
-   "sources": 639
+   "sources": 652
   }
  },
  "events": [
@@ -22958,6 +22958,189 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261118-pricerite"
   },
   {
+   "id": "EV-20261119-nestle",
+   "title": "Nestlé confirms unauthorised access to company data; Turkish notice counts 122,540 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-nestle",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Nestlé",
+     "kind": "company",
+     "sector_group": "manufacturing_industrial",
+     "sector_name": "Manufacturing and industrial",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "CH",
+    "TR"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-19",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-07",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 122540,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "employee information",
+     "job applicant data",
+     "identity and contact details",
+     "personnel files",
+     "health information",
+     "religion data",
+     "consumer and partner data"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported by Nestlé or the Turkish regulator. Symantec says some scripts seen in Emperador incidents show signs of AI-assisted development, but the group's claim on Nestlé is unconfirmed and no source says Symantec examined this intrusion, so the level stays at L0.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Nestlé said on December 7, 2026 that it was investigating signs of a cybersecurity incident and confirmed on December 10 unauthorised third-party access to company data, including employee, consumer and partner information. Turkey's data protection authority published Nestlé Türkiye's notice estimating 122,540 employees and job applicants affected. Two extortion groups claim the theft; Nestlé has not confirmed their figures.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Nestlé",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nestlé said on December 7, 2026 that it was investigating indications of a cybersecurity incident, had engaged third-party experts and saw no impact on operations.",
+     "sources": [
+      "SRC-730697588b"
+     ],
+     "date": "2026-12-07"
+    },
+    {
+     "id": "C2",
+     "speaker": "Nestlé",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nestlé said on December 10, 2026 that it had confirmed \"unauthorized third-party access of some company data\", including employee information and some consumer and partner data, that the incident was contained and operations were unaffected, and that it was notifying authorities and, where appropriate, individuals. It gave no count, entry method, dates or attacker.",
+     "sources": [
+      "SRC-730697588b"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C3",
+     "speaker": "Kişisel Verileri Koruma Kurumu (KVKK)",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Turkey's data protection authority KVKK published a breach notification from Nestlé Türkiye Gıda Sanayi A.Ş. stating that a cyberattack on the systems of the group company Nestle Operational Services Worldwide S.A. gave unauthorised persons access from November 19 to November 28, 2026, that those affected are employees and job applicants, that the data covers identity, contact, personnel, professional experience, health and religion information, and that the estimated number of people is 122,540, with duplicate records still being checked.",
+     "sources": [
+      "SRC-87f57c067f",
+      "SRC-226ac5893e"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C4",
+     "speaker": "Takvim",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Takvim reports that KVKK notices published under Board decisions of December 16, 2026 cover four companies hit by the same attack, among them Erikli Su, Nespresso Türkiye and Cereal Partners, with about 125,990 people in total, and presents them as the Turkish side of the cyberattack on the Nestlé group.",
+     "sources": [
+      "SRC-a4d0b607ed"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C5",
+     "speaker": "Emperador; The Cabal",
+     "speaker_type": "claimant",
+     "stance": "asserts",
+     "statement": "PPC Land reports that the group Emperador listed Nestlé on its leak site on December 6, 2026, claimed 51 GB of data including 987,909 employee-file records and demanded US$80 million with a deadline near December 26, and that a second group, The Cabal, posted on December 7 an archive it says holds 987,400 directory user records. Nestlé has confirmed none of these figures.",
+     "sources": [
+      "SRC-afbf4cccdf"
+     ],
+     "date": "2026-12-07"
+    },
+    {
+     "id": "C6",
+     "speaker": "Symantec Threat Hunter Team",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports research by the Symantec Threat Hunter Team saying some scripts seen in Emperador ransomware incidents show \"patterns consistent with AI-assisted development\"; the report says the group has listed 63 victims since August and recently claimed an attack on Nestlé. It does not say Symantec examined the Nestlé intrusion.",
+     "sources": [
+      "SRC-22c162ba89"
+     ],
+     "date": "2026-12-09"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "manufacturing_industrial"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261119-nestle"
+  },
+  {
    "id": "EV-20261119-us-department-of-agriculture",
    "title": "USDA farm loan and payment systems go down for about a week after a breach",
    "status": "published",
@@ -33050,6 +33233,174 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261207-lg-energy-solution"
   },
   {
+   "id": "EV-20261208-cgi",
+   "title": "CGI takes hosted Advantage systems offline, disrupting payroll in seven US states",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "supply_chain"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-cgi",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "CGI",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-state-of-iowa",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "State of Iowa",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    },
+    {
+     "entity": "ORG-state-of-wyoming",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "State of Wyoming",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-08",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "CGI Advantage hosted payroll, accounting and payment systems of state governments in Arizona, Colorado, Illinois, Iowa, Michigan, Utah and Wyoming"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. CGI and the states do not mention AI; a security vendor's general remark about AI-driven scanning, quoted by SC Media, is not about this incident.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "CGI found suspicious activity on December 8, 2026 on a server supporting its Advantage platform at a Phoenix data center and took all hosted Advantage environments offline. Payroll and payment processing were disrupted for state governments in Arizona, Colorado, Illinois, Iowa, Michigan, Utah and Wyoming. Iowa said its system was restored by December 11 and its data was not compromised.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "SC Media",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "SC Media reports that suspicious cyber activity was found on December 8, 2026 on a server supporting CGI Advantage at CGI's data center in Phoenix, that CGI took all hosted Advantage environments offline to contain the incident, and that payroll and payment processing were disrupted in Arizona, Colorado, Illinois, Iowa, Michigan, Utah and Wyoming; it cites an Arizona report of December 10 and says that by December 11 Illinois had restored its payroll system while Arizona was running payroll from reports of two weeks earlier.",
+     "sources": [
+      "SRC-4458a106c0"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C2",
+     "speaker": "CGI",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "A CGI spokesperson told SC Media by email that the company was investigating a cybersecurity incident affecting certain CGI Advantage clients in the United States, had taken steps to contain it and was working to restore services. The company gave no further details.",
+     "sources": [
+      "SRC-4458a106c0"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C3",
+     "speaker": "Office of the Governor of Iowa",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The office of Iowa Governor Kim Reynolds said on December 11, 2026 that the system the state uses for all state payments, including payroll and vendor payments, had been restored, that the vendor CGI took it offline earlier that week as a precaution after suspicious activity in CGI's server environments, that the outage affected states across the country, that payroll went to the state's bank on time, and that there was no indication any Iowa systems or data were compromised.",
+     "sources": [
+      "SRC-fa5541a118"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C4",
+     "speaker": "Kristi Racines, Wyoming State Auditor",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Wyoming State Auditor Kristi Racines said the shutdown of CGI's payroll and payment system, used by Wyoming and other states, on December 8, 2026 was separate from the state web server incident of December 20, and that the system was again dispensing payments, as Cowboy State Daily reports.",
+     "sources": [
+      "SRC-6cb64f7eda"
+     ],
+     "date": "2026-12-20"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government",
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261208-cgi"
+  },
+  {
    "id": "EV-20261208-latitude-sh",
    "title": "Megaport's Latitude.sh suspends virtual machines after 20 customer servers are accessed",
    "status": "published",
@@ -38945,6 +39296,139 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261214-1bill"
   },
   {
+   "id": "EV-20261214-acer-e-enabling-service-business",
+   "title": "Acer IT services unit AEB says ticketing platform it runs for clients was breached",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-acer-e-enabling-service-business",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Acer e-Enabling Service Business",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "Ticketing platform operated for clients, including the ticketing sites of three professional baseball clubs"
+    ],
+    "data_types": [
+     "names",
+     "national ID numbers",
+     "encrypted mobile numbers",
+     "email addresses",
+     "addresses",
+     "dates of birth"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The filing says attackers used a newly published Microsoft vulnerability; no source read names the flaw, so no vulnerability record is attached.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Acer e-Enabling Service Business (AEB, 6811) said in exchange filings of December 14 and 16, 2026 that a ticketing platform it operates for clients was attacked through a newly published Microsoft vulnerability, exposing members' names, national ID numbers, email addresses, addresses and birthdays. Three professional baseball clubs confirmed their ticketing members were affected. No count is stated.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Acer e-Enabling Service Business",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Acer e-Enabling Service Business (6811) said in a material information filing of December 16, 2026, supplementing one of December 14, that a ticketing platform it operates for clients was attacked through a vulnerability newly published by Microsoft and member data was leaked, possibly including names, gender, national ID numbers, encrypted mobile numbers, email addresses, addresses and birthdays but no card or payment data; it patched the operating system and IIS after Microsoft's fix, rebuilt the system and reported to the Ministry of Digital Affairs, as iThome and ETtoday report.",
+     "sources": [
+      "SRC-cec255f842",
+      "SRC-3a1fb7183a"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "Fubon Guardians; CTBC Brothers; Wei Chuan Dragons",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "ETtoday reports that the filing dates the incident to December 14, 2026 and that the Fubon Guardians, CTBC Brothers and Wei Chuan Dragons baseball clubs each confirmed that member data on ticketing sites maintained by the company may have been accessed; CTBC Brothers said order data may also have leaked, and Wei Chuan Dragons said the vendor notified it on December 14.",
+     "sources": [
+      "SRC-3a1fb7183a"
+     ],
+     "date": "2026-12-16"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261214-acer-e-enabling-service-business"
+  },
+  {
    "id": "EV-20261214-aena",
    "title": "Spanish airport operator Aena reports data taken from document repositories",
    "status": "published",
@@ -43966,6 +44450,176 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261219-libya-telecom-and-technology"
+  },
+  {
+   "id": "EV-20261219-w3c",
+   "title": "W3C says attacker used a flaw in its HTML validator to reach internal systems",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-w3c",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "World Wide Web Consortium",
+     "kind": "nonprofit",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "HTML validator (Nu HTML Checker)",
+     "CSS Validator",
+     "Internationalization Checker",
+     "Feed validator",
+     "RDF Validator",
+     "Link Checker"
+    ],
+    "data_types": [
+     "account password hashes",
+     "member and participant records",
+     "staff and board email",
+     "internal and Member-only documents",
+     "source code",
+     "credentials"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [
+     "VULN-nu-html-checker-rce-2026-12"
+    ],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported: W3C's account does not mention AI. The event enters lane A because the Nu HTML Checker flaw was exploited before a fix existed.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "W3C said an attacker used a vulnerability in the Nu HTML Checker, which powers its HTML validator, to run commands on its servers on December 19, 2026 and moved through internal systems for about 32 hours. Account password hashes, member records, staff email and source code were exposed. The validators were taken offline and all account passwords reset.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "W3C",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "W3C said in a post of December 21, 2026 by Vivien Lacourba, its director of systems, that an attacker used a vulnerability in the Nu HTML Checker (GitHub advisory GHSA-h42g-x9f9-rgvr), which powers its HTML validator, to run commands on the servers hosting that service on December 19, then moved through internal systems for about 32 hours using SSH keys and passwords found along the way; W3C found the intrusion on December 20 through an alert about an access token and saw the last attacker activity at 16:40 UTC that day.",
+     "sources": [
+      "SRC-a9d8e0f101"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "W3C",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "W3C said it shut down the affected services, including the HTML validator, which stays offline until the vulnerability is fixed and the service runs in a more isolated environment, and suspended the CSS Validator, Internationalization Checker, Feed validator, RDF Validator and Link Checker as a precaution. It said it reset all account passwords and that its specifications were not changed.",
+     "sources": [
+      "SRC-a9d8e0f101"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "W3C",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "W3C said the attacker had access to account password hashes, member and participant records, staff and board email, some of which was copied, internal and Member-only documents, source code, configuration and credentials. It gave no count of accounts or people.",
+     "sources": [
+      "SRC-a9d8e0f101"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C4",
+     "speaker": "The Hacker News",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Hacker News reports that the Nu HTML Checker maintainers released a fix in version 26.12.22 on December 22, 2026, after the intrusion, that the flaw is rated critical with a CVSS score of 9.8 and has no CVE identifier, and that it let a request name a schema able to run system commands without a login. It reports no attack on other organisations that run the checker.",
+     "sources": [
+      "SRC-b0131a4859"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261219-w3c"
   },
   {
    "id": "EV-20261220-australia-department-of-home-affairs",
