@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T20:10:04Z",
+  "generated": "2026-12-22T21:01:41Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 342,
+   "events": 356,
    "campaigns": 13,
-   "entities": 346,
+   "entities": 361,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 652
+   "sources": 678
   }
  },
  "events": [
@@ -2472,6 +2472,128 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260324-coastal-carolina-health-care"
+  },
+  {
+   "id": "EV-20260324-correctional-services-department-hong-kong",
+   "title": "Hong Kong prison service says hacker reached system holding data of 6,800 staff",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-correctional-services-department-hong-kong",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Correctional Services Department (Hong Kong)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "provincial"
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-03-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-03-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "people_affected": {
+     "value": 6800,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "names",
+     "genders",
+     "dates of birth",
+     "academic qualifications",
+     "employment history",
+     "email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The event predates the period covered by the Hong Kong wave statement.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Hong Kong's Correctional Services Department said on March 27, 2026 that a hacker's illegal access to an IT system holding staff personal data was found on March 24. The hacker entered through the internal Knowledge Management System. Data on about 6,800 serving and departing staff was involved; the department said there was no evidence it had been leaked.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Correctional Services Department (Hong Kong)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Correctional Services Department said on March 27, 2026 that a hacker's illegal access to an IT system holding staff personal data was found on March 24, that the hacker entered the internal Knowledge Management System and from it reached that system, that the data covers names, genders, birth dates, qualifications, employment history and email addresses of about 6,800 serving and departing staff, that there was no evidence the data had been leaked, and that it reported the incident to the Police, the Security Bureau, the privacy commissioner's office and the Digital Policy Office.",
+     "sources": [
+      "SRC-afde9e1b67"
+     ],
+     "date": "2026-03-27"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260324-correctional-services-department-hong-kong"
   },
   {
    "id": "EV-20260324-nyc-health-hospitals",
@@ -7010,6 +7132,157 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260626-mcbs"
   },
   {
+   "id": "EV-20260630-west-publishing",
+   "title": "Thomson Reuters unit says files were taken from court case system used in 11 US states",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-west-publishing",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "West Publishing Corporation",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-wyoming-judicial-branch",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Wyoming Judicial Branch",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "US",
+    "CA"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-03-01",
+     "precision": "month",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-06-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-09-02",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "C-Track court case management platform"
+    ],
+    "data_types": [
+     "names",
+     "Social Security numbers",
+     "driver's licence numbers",
+     "dates of birth",
+     "medical and health insurance information",
+     "sealed or confidential court information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "West Publishing Corporation, a Thomson Reuters unit, said on September 2, 2026 that an unauthorised party obtained files in March 2026 from C-Track, its court case management platform, discovered on June 30. Courts in 11 US states, the US Virgin Islands and Ontario are affected. Data may include names, Social Security numbers and sealed court information. No count is given.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "West Publishing Corporation",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "West Publishing Corporation said in a notice of September 2, 2026 that an unauthorised party obtained files from its C-Track court case management platform in March 2026, that it discovered the activity on June 30, that for a subset of records the data may include names, Social Security numbers, driver's licence numbers, dates of birth and medical and health insurance information, and that \"certain confidential, redacted or sealed information may have been impacted\" for some courts; The Hacker News, which reports the notice, lists courts in 11 US states, the US Virgin Islands and Ontario.",
+     "sources": [
+      "SRC-77c7935142"
+     ],
+     "date": "2026-09-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "Wyoming Judicial Branch",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Wyoming Judicial Branch said on September 2, 2026 that some court user data was acquired in a cybersecurity breach of its technology vendor West Publishing Corporation, involving historical data from the case management systems of the Wyoming Supreme Court and district courts, that the breach affected several other court systems across the country, and that to its knowledge no documents were compromised.",
+     "sources": [
+      "SRC-384f0182ff"
+     ],
+     "date": "2026-09-02"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government",
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260630-west-publishing"
+  },
+  {
    "id": "EV-20260701-lake-region-healthcare",
    "title": "Lake Region Healthcare reports a health data breach affecting 167,617 people",
    "status": "published",
@@ -10466,6 +10739,136 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260821-premier-medical-group-of-the-hudson-valley"
+  },
+  {
+   "id": "EV-20260824-digdir",
+   "title": "Denial-of-service attack disrupts Norway's ID-porten and Altinn for more than a day",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "ddos",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-digdir",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Norwegian Digitalisation Agency (Digdir)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "NO"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-08-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-08-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "ID-porten",
+     "MinID",
+     "Altinn",
+     "eInnsyn",
+     "six other shared government services"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "A distributed denial-of-service attack on Norway's Digitalisation Agency (Digdir) began at 03:38 on August 24, 2026 and disrupted ten shared government services, including ID-porten, MinID, Altinn and eInnsyn. Services recovered that morning, worsened in the evening and were reported stable on the afternoon of August 25. It was the third such attack on Digdir that summer.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Digdir",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Digdir said on its status page that problems affecting a long list of services began at 03:38 on August 24, 2026, and told TV 2 that its operating partner Vivicta confirmed a denial-of-service attack; ID-porten, MinID and Altinn were unavailable overnight and services were coming back from 07:25, as TV 2 reports.",
+     "sources": [
+      "SRC-356de6cf20"
+     ],
+     "date": "2026-08-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "Digdir",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "NTB, as carried by Digi.no, reports that ten services were affected by the denial-of-service attack that began on August 24, 2026, among them ID-porten, MinID, Altinn and eInnsyn, that the situation worsened on Monday evening with restrictions overnight, that the attack had lasted about 30 hours by Tuesday morning, that Digdir said the services were stable at about 13:00 on August 25, and that it was the third attack that summer.",
+     "sources": [
+      "SRC-861d723171"
+     ],
+     "date": "2026-08-25"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260824-digdir"
   },
   {
    "id": "EV-20260825-manchester-airports-group",
@@ -14770,6 +15173,140 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261003-irhythm-technologies"
   },
   {
+   "id": "EV-20261005-servicio-extremeno-de-salud",
+   "title": "Extremadura health service detects mass access to clinical data of 18,416 patients",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-servicio-extremeno-de-salud",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Servicio Extremeño de Salud",
+     "kind": "government",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-10-05",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-29",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "people_affected": {
+     "value": 18416,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "services": [
+     "Centro de Salud Online (CSOnline) application"
+    ],
+    "data_types": [
+     "clinical files and documents",
+     "diagnoses",
+     "treatments"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The access is described as automated and large-scale; no source ties it to an AI tool.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "The Extremadura Health Service (SES) detected on October 5, 2026 an unauthorised, automated and large-scale access to clinical information through its Centro de Salud Online application, from an anonymous virtual server abroad. It affected 18,416 users and more than 334,000 health records. The National Police arrested a suspect in Mérida and recovered the copies.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "INCIBE-CERT",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Spain's INCIBE-CERT says in its security log that the Extremadura Health Service detected on October 5, 2026 an unauthorised, automated and large-scale access to information available through the Centro de Salud Online application, that the connections came from an anonymous virtual server hosted abroad and affected the confidentiality of clinical information, and it lists statements of October 29, 2026 by the Junta de Extremadura and the National Police on the attack and the arrest of its suspected author.",
+     "sources": [
+      "SRC-f4fe2a9198"
+     ],
+     "date": "2026-11-05"
+    },
+    {
+     "id": "C2",
+     "speaker": "Junta de Extremadura",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "A Basque Government summary of the incident, dated November 12, 2026, says it affected 18,416 users of Extremadura's health system and more than 334,000 health records, including files, documents, diseases, diagnoses and treatments, that the National Police arrested the suspected author in Mérida, recovered the copies and prevented their sale, that the seized data is in judicial custody, and that the health service reported no loss of availability of care systems.",
+     "sources": [
+      "SRC-0bec892b85"
+     ],
+     "date": "2026-11-12"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261005-servicio-extremeno-de-salud"
+  },
+  {
    "id": "EV-20261006-asos",
    "title": "ASOS says customer data was accessed after an employee's credentials were obtained",
    "status": "published",
@@ -17702,6 +18239,145 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261030-abrigo"
   },
   {
+   "id": "EV-20261030-norad",
+   "title": "Norway's aid agency Norad shuts grants portal after attackers reach data on 20,614 users",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-norad",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Norad",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "NO"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-10-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-05",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "people_affected": {
+     "value": 20614,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "Norad Grants Portal"
+    ],
+    "data_types": [
+     "names",
+     "email addresses",
+     "grant application information of three organisations"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Norad, Norway's development cooperation agency, discovered an attack on its Grants Portal on October 30, 2026. Attackers logged in with 27 user accounts, reached the names and email addresses of all 20,614 users and took information on three organisations. Norad shut the portal, reported the attack to police and said later testing found the portal was not adequately secured.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Norad",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Norad said on November 18, 2026 that in the attack discovered on October 30 unauthorised parties used 27 user accounts to log in to its Grants Portal and gained access to the names and email addresses of all portal users and to information on three organisations, that information on about 12,500 organisations and 20,614 users may have been accessible, that testing by the security firm Mnemonic showed the portal was not adequately secured, that the portal was shut down and will not reopen until it is secure, and that the incident was reported to police.",
+     "sources": [
+      "SRC-f8f7dcf0b1"
+     ],
+     "date": "2026-11-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "Norad",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Help Net Security reports that Norad disclosed the attack in early November 2026, saying the names and email addresses of 20,614 registered users representing 12,511 organisations may be in attackers' hands and that applicants in conflict zones could be affected.",
+     "sources": [
+      "SRC-77444a270e"
+     ],
+     "date": "2026-11-05"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261030-norad"
+  },
+  {
    "id": "EV-20261030-revolve-group",
    "title": "Revolve Group reports unauthorized access that may have exposed saved payment card data",
    "status": "published",
@@ -20381,6 +21057,253 @@
     "retail_consumer"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261109-chow-sang-sang"
+  },
+  {
+   "id": "EV-20261109-korea-ministry-of-the-interior-and-safety",
+   "title": "Hackers reach about 300 accounts on South Korea's government work email system",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-korea-ministry-of-the-interior-and-safety",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Ministry of the Interior and Safety (South Korea)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "KR"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Administrative work email system run by the National Information Resources Service"
+    ],
+    "data_types": [
+     "personal data of account holders"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "South Korea's Ministry of the Interior and Safety said on November 16, 2026 that hackers reached the government's work email system through weak local government networks, exploiting a single sign-on flaw, and that abnormal access was confirmed on about 300 accounts. It learned of the hack on November 9 and reported a personal data leak to the privacy regulator.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Ministry of the Interior and Safety (South Korea)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "South Korea's Ministry of the Interior and Safety said on November 16, 2026 that it was notified on November 9 of a hack of administrative agencies' work email, that the attacker went through some local governments' vulnerable networks and exploited a single sign-on flaw to reach the email system run by the National Information Resources Service, that abnormal access was confirmed on about 300 accounts, that it reported a data leak to the privacy regulator and notified those affected, and that a joint inspection with the intelligence service and KISA was under way, as two outlets report.",
+     "sources": [
+      "SRC-548d47e03a",
+      "SRC-886a2a7d59"
+     ],
+     "date": "2026-11-16"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261109-korea-ministry-of-the-interior-and-safety"
+  },
+  {
+   "id": "EV-20261110-epuap",
+   "title": "Poland restricts access to its ePUAP government platform for nine days after an attack",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-poland-ministry-of-digital-affairs",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Ministry of Digital Affairs (Poland)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "PL"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-10",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-12",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "restored": {
+     "date": "2026-11-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "ePUAP, Poland's electronic platform of public administration services"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Poland's Ministry of Digital Affairs restricted access to the ePUAP government services platform on November 10, 2026 to stop a cyberattack, restored it in stages and announced full service on November 19. The minister said the attack was stopped and came from abroad. Analysis by NASK and the Internal Security Agency found the attack did not reach other public services.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Ministry of Digital Affairs (Poland)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Poland's Ministry of Digital Affairs said on November 19, 2026 that ePUAP was fully restored after the security incident it detected on November 10, when it restricted user access to stop a cyberattack; part of the functions returned on November 15 and most services the next day, and analysis by the research institute NASK and the Internal Security Agency found the attack did not reach other public services, as TVN24 reports.",
+     "sources": [
+      "SRC-72c1a15333"
+     ],
+     "date": "2026-11-19"
+    },
+    {
+     "id": "C2",
+     "speaker": "Krzysztof Gawkowski, Deputy Prime Minister and Minister of Digital Affairs",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Deputy Prime Minister and Digital Affairs Minister Krzysztof Gawkowski said a cyberattack on the state ePUAP system was detected and stopped and that it came from abroad, and that work to restore full access was continuing while ePUAP mailboxes were unavailable to citizens and offices, as PAP reports.",
+     "sources": [
+      "SRC-1d15b4e770"
+     ],
+     "date": "2026-11-12"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261110-epuap"
   },
   {
    "id": "EV-20261111-autopay",
@@ -35930,6 +36853,134 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261210-queensland-government"
   },
   {
+   "id": "EV-20261210-swedish-police-authority",
+   "title": "Supplier of Swedish police register of tracking hunters hit by suspected ransomware",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "ransomware",
+    "intrusion",
+    "supply_chain"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-swedish-police-authority",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Swedish Police Authority",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "SE"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Viltolycka.se, the system for the national register of tracking hunters"
+    ],
+    "data_types": [
+     "personal data of hunters",
+     "user accounts and encrypted passwords"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The police statement names no vulnerability and does not mention AI.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Swedish police said on December 18, 2026 that a supplier running the system for the national register of tracking hunters was hit by suspected ransomware: the supplier found a vulnerability, shut the server down and then found encrypted files. Police found no sign of data theft but could not rule it out, and reported it to the privacy authority.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Swedish Police Authority",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Swedish Police Authority said on December 18, 2026 that one of its system suppliers had been hit by a cyberattack: an outside supplier found a vulnerability in the IT system that manages the national register of tracking hunters, shut the server down at once and found encrypted files while fixing the flaw. Police suspect ransomware, said nothing indicated data was stolen but that it could not be ruled out, filed a report with the Swedish Authority for Privacy Protection and emailed the hunters in the register.",
+     "sources": [
+      "SRC-94d777147a"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "Svenska Jägareförbundet",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "The Swedish Hunters' Association reports that the system affected is Viltolycka.se, that it was restored within 24 hours of the attack, that data registered on the morning of December 10, 2026 was lost, and that user accounts and encrypted passwords were on the server.",
+     "sources": [
+      "SRC-5d1c03beac"
+     ],
+     "date": "2026-12-18"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261210-swedish-police-authority"
+  },
+  {
    "id": "EV-20261210-unnamed-financial-company-group-ib",
    "title": "Group-IB recovers logs of an attacker agent that spent 54 hours inside a financial firm",
    "status": "published",
@@ -36256,6 +37307,280 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261210-vimo-state-health-marketplaces"
+  },
+  {
+   "id": "EV-20261211-hearing-australia",
+   "title": "Hearing Australia investigates a cyber security incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-hearing-australia",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Hearing Australia",
+     "kind": "government",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event specifically.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Hearing Australia, the Australian Government's hearing services provider, said on December 18, 2026 that it identified a cyber security incident on December 11 and was investigating with external specialists. Services continued. It had not confirmed what personal information was accessed or who was affected and gave no count. It notified the Australian Cyber Security Centre and the privacy regulator.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Hearing Australia",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Hearing Australia said in a statement dated December 18, 2026 that it identified a cyber security incident on December 11, that it was investigating with external cyber security specialists to determine the extent and the impact on individuals, that hearing services continued as usual, that it had not yet confirmed what personal information was accessed, and that it had notified the Australian Cyber Security Centre, the Office of the Australian Information Commissioner and key stakeholders.",
+     "sources": [
+      "SRC-81ff9ee044"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261211-hearing-australia"
+  },
+  {
+   "id": "EV-20261211-poland-biznes-gov-pl",
+   "title": "Poland's business portal biznes.gov.pl attacked; data of about 5,000 users may be taken",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-poland-ministry-of-development-and-technology",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Ministry of Development and Technology (Poland)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "PL"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "people_affected": {
+     "value": 5000,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "biznes.gov.pl portal",
+     "CEIDG data warehouse (dane.biznes.gov.pl)"
+    ],
+    "data_types": [
+     "names",
+     "email addresses",
+     "PESEL numbers",
+     "access tokens"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Poland's Ministry of Development and Technology detected a cyberattack on the government business portal biznes.gov.pl on December 11, 2026. It said on December 18 that names, email addresses and PESEL numbers of about 5,000 users of the CEIDG data warehouse application may have been obtained, with access tokens. The security agency ABW and the data protection office were notified.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Ministry of Development and Technology (Poland)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Poland's Ministry of Development and Technology said on December 18, 2026 that a cyberattack on biznes.gov.pl detected on December 11 may have let unauthorised parties obtain the names, email addresses and PESEL numbers of about 5,000 people, held in encrypted form in an access token for the data warehouse application, that the portal's main e-services were available again, and that it informed the Internal Security Agency, filed a preliminary report with the data protection office and notified affected users, as CyberDefence24 reports.",
+     "sources": [
+      "SRC-44d5e4f8d9"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "PC Format",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "PC Format reports that a notice on Biznes.gov.pl confirms an incident detected on December 11, 2026 in the CEIDG data warehouse (dane.biznes.gov.pl), in which personal data including PESEL numbers and a token to the data warehouse may have reached unauthorised hands.",
+     "sources": [
+      "SRC-494674f030"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C3",
+     "speaker": "Ministry of Development and Technology (Poland)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Biznesowa.tv reports that the ministry said on December 11, 2026 that it had identified and stopped a cyberattack on biznes.gov.pl, shut the portal down as a precaution and informed the Internal Security Agency, and that the service was restarted in stages from December 12.",
+     "sources": [
+      "SRC-8298b717a8"
+     ],
+     "date": "2026-12-17"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261211-poland-biznes-gov-pl"
   },
   {
    "id": "EV-20261211-queensland-parliament",
@@ -36634,6 +37959,160 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261211-spain-ont"
+  },
+  {
+   "id": "EV-20261211-tasmanian-government",
+   "title": "Tasmanian Government isolates internal system after attack; sites later taken offline",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "precautionary_takedown",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-tasmanian-government",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Tasmanian Government",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-17",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Department of Treasury and Finance website",
+     "Natural Resources and Environment Tasmania website",
+     "Parks and Wildlife Service website"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event specifically.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "The Tasmanian Government isolated an internal IT system after a cyber attack on the night of December 11, 2026; ministers said services were not disrupted and the system held no personal information. On December 17 the Treasury, environment department and parks websites were taken offline for part of the morning as a precaution after suspicious activity; no compromise was found.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Tasmanian Government ministers",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Pulse Tasmania reports that the Tasmanian Government isolated an internal IT system, which it did not name, after a cyber attack on the night of Friday December 11, 2026; Minister Felix Ellis said services were not disrupted, Premier Jeremy Rockliff said the system held no personal information and Minister Kerry Vincent said no data was in the attacked system.",
+     "sources": [
+      "SRC-31a2d28a56"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C2",
+     "speaker": "Felix Ellis, Tasmanian Minister for Science and the Digital Economy",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Minister Felix Ellis said the Treasury and Natural Resources and Environment Tasmania websites were taken offline on December 17, 2026 as a precaution after cyber security software detected suspicious activity, and that investigations found no evidence of compromise of departmental systems or unauthorised access to data; Pulse Tasmania reports the Treasury and Parks and Wildlife Service sites were back by 10:45 that morning, and a recap of ABC News's report says the sites were restored after the investigation.",
+     "sources": [
+      "SRC-31a2d28a56",
+      "SRC-a83a7b2249"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C3",
+     "speaker": "Tasmania Legal Aid",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Pulse Tasmania reports that Tasmania Legal Aid suspended its eLodge system on December 14, 2026 after unauthorised access attempts and found no evidence of compromise or data breach, and that Minister Ellis said that incident was separate.",
+     "sources": [
+      "SRC-31a2d28a56"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C4",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261211-tasmanian-government"
   },
   {
    "id": "EV-20261211-universal-store",
@@ -44452,6 +45931,112 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261219-libya-telecom-and-technology"
   },
   {
+   "id": "EV-20261219-red-es",
+   "title": "Spain's public digital agency Red.es reports unauthorised access to some systems",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-red-es",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Red.es",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-19",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The statement gives no detail of the access.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Red.es, the Spanish public entity that manages the .es domain registry, said on December 19, 2026 that it detected and stopped unauthorised access to some of its systems by an external actor. It said no exfiltration of personal data had been detected, that affected services were being recovered, and that it notified police, the data protection agency and CCN-CERT.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Red.es",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Red.es said in a statement published on December 19, 2026 that it detected unauthorised access to certain of its technology systems by an external actor, activated its response and containment protocols and stopped the access, that no exfiltration of personal data had been detected so far, that it was working on the secure recovery of the affected services, and that it reported the facts to the National Police, the Spanish Data Protection Agency and CCN-CERT. It gave no date for the access and named no system.",
+     "sources": [
+      "SRC-9a49cd18c8"
+     ],
+     "date": "2026-12-19"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261219-red-es"
+  },
+  {
    "id": "EV-20261219-w3c",
    "title": "W3C says attacker used a flaw in its HTML validator to reach internal systems",
    "status": "published",
@@ -44952,6 +46537,257 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-caixa-geral-de-depositos"
+  },
+  {
+   "id": "EV-20261221-diputacion-de-badajoz",
+   "title": "Badajoz provincial council suspends IT services to municipalities after cyberattack",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-diputacion-de-badajoz",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Diputación de Badajoz",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "provincial"
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "IT services the provincial council provides to the province's municipalities and associated bodies"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "The Provincial Council of Badajoz said on December 21, 2026 that it had suffered a cyberattack and, as a strictly preventive measure, suspended all the IT services it provides to the province's municipalities and associated bodies. It said no service had been found directly affected, that services would return progressively, and gave no date for recovery.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Diputación de Badajoz",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Provincial Council of Badajoz said in a statement on December 21, 2026 that it had suffered a cyberattack, that its technical services were assessing the scope, that no service had been found directly affected so far, and that it had temporarily suspended, as a strictly preventive measure, all the IT services it provides to the municipalities of the province and their associated bodies; it gave no date for a return to normal, as La Portada de Extremadura reports.",
+     "sources": [
+      "SRC-6f2c945412"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Escudo Digital",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Escudo Digital reports on the morning of December 22, 2026 that the cyberattack forced the council to suspend all the IT services it provides to municipalities and that the recovery of services will be progressive.",
+     "sources": [
+      "SRC-65f844a705"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-diputacion-de-badajoz"
+  },
+  {
+   "id": "EV-20261221-spain-dgt",
+   "title": "Spain's traffic authority DGT limits its app and online services after a cyberattack",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-spain-dgt",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Dirección General de Tráfico (Spain)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "miDGT mobile app",
+     "DGT electronic office (sede electrónica)"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The DGT's statement does not describe the attack.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Spain's Directorate-General for Traffic (DGT) said on December 21, 2026 that a cybersecurity incident would limit some services for days. Access to the miDGT app and its electronic office was affected. It said it took exceptional measures to protect systems and citizens' data and was working with the National Cryptologic Centre. It did not say whether data was taken.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Dirección General de Tráfico",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The DGT said on its X account on December 21, 2026 that a cybersecurity incident would leave certain services limited in the coming days because of exceptional measures taken to protect its systems and citizens' information, that it was working with the National Cryptologic Centre and the central government's cybersecurity operations centre, and that services would return gradually as each was verified; it did not describe the attack or say whether data was compromised, as Xataka reports.",
+     "sources": [
+      "SRC-1bab4469e0"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "ElNacional.cat",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "ElNacional.cat reports that the DGT suffered a cyberattack that forced it to interrupt some services, mainly user access to the miDGT app and the electronic office, and that the DGT said restoration would be progressive.",
+     "sources": [
+      "SRC-fa8b9a95c6"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-spain-dgt"
   }
  ]
 }

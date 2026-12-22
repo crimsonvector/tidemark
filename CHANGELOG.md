@@ -2,6 +2,23 @@
 
 ## 2026-12-22
 
+- Added: EV-20260324-correctional-services-department-hong-kong, Hong Kong prison service says hacker reached system holding data of 6,800 staff
+- Added: EV-20260630-west-publishing, Thomson Reuters unit says files were taken from court case system used in 11 US states
+- Added: EV-20260824-digdir, Denial-of-service attack disrupts Norway's ID-porten and Altinn for more than a day
+- Added: EV-20261005-servicio-extremeno-de-salud, Extremadura health service detects mass access to clinical data of 18,416 patients
+- Added: EV-20261030-norad, Norway's aid agency Norad shuts grants portal after attackers reach data on 20,614 users
+- Added: EV-20261109-korea-ministry-of-the-interior-and-safety, Hackers reach about 300 accounts on South Korea's government work email system
+- Added: EV-20261110-epuap, Poland restricts access to its ePUAP government platform for nine days after an attack
+- Added: EV-20261210-swedish-police-authority, Supplier of Swedish police register of tracking hunters hit by suspected ransomware
+- Added: EV-20261211-hearing-australia, Hearing Australia investigates a cyber security incident
+- Added: EV-20261211-poland-biznes-gov-pl, Poland's business portal biznes.gov.pl attacked; data of about 5,000 users may be taken
+- Added: EV-20261211-tasmanian-government, Tasmanian Government isolates internal system after attack; sites later taken offline
+- Added: EV-20261219-red-es, Spain's public digital agency Red.es reports unauthorised access to some systems
+- Added: EV-20261221-diputacion-de-badajoz, Badajoz provincial council suspends IT services to municipalities after cyberattack
+- Added: EV-20261221-spain-dgt, Spain's traffic authority DGT limits its app and online services after a cyberattack
+
+## 2026-12-22
+
 - Added: EV-20261119-nestle, Nestlé confirms unauthorised access to company data; Turkish notice counts 122,540 people
 - Added: EV-20261208-cgi, CGI takes hosted Advantage systems offline, disrupting payroll in seven US states
 - Added: EV-20261214-acer-e-enabling-service-business, Acer IT services unit AEB says ticketing platform it runs for clients was breached

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T20:09:57Z",
+  "generated": "2026-12-22T21:01:34Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 342,
+   "events": 356,
    "campaigns": 13,
-   "entities": 346,
+   "entities": 361,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 652
+   "sources": 678
   }
  },
  "sources": [
@@ -419,6 +419,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0bec892b85",
+   "url": "https://www.euskadi.eus/gobierno-vasco/-/noticia/2026/acceso-no-autorizado-informacion-clinica-del-servicio-extremeno-salud/",
+   "title": "Acceso no autorizado a información clínica del Servicio Extremeño de Salud",
+   "publisher": "Basque Government",
+   "author": null,
+   "published": "2026-11-12",
+   "tier": "B",
+   "language": "es",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -944,6 +957,19 @@
    "via": null
   },
   {
+   "id": "SRC-1bab4469e0",
+   "url": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan",
+   "title": "La DGT sufre un ciberataque y tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan",
+   "publisher": "Xataka",
+   "author": "Rubén Andrés",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-1bef5550a8",
    "url": "https://cordcuttersnews.com/massive-cyberattack-that-hit-comcast-dish-spectrum-is-still-causing-issues-even-as-systems-come-back-online/",
    "title": "Massive Cyberattack That Hit Comcast, DISH, Spectrum Is Still Causing Issues Even as Systems Come Back Online",
@@ -979,6 +1005,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-1d15b4e770",
+   "url": "https://samorzad.pap.pl/kategoria/e-urzad/udaremniono-cyberatak-na-epuap-trwa-przerwa-w-dostepie-do-systemu",
+   "title": "Udaremniono cyberatak na ePUAP. Trwa przerwa w dostępie do systemu",
+   "publisher": "PAP",
+   "author": null,
+   "published": "2026-11-12",
+   "tier": "B",
+   "language": "pl",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -1854,6 +1893,19 @@
    "via": null
   },
   {
+   "id": "SRC-31a2d28a56",
+   "url": "https://pulsetasmania.com.au/news/tasmanian-treasury-and-parks-websites-offline-days-after-government-cyber-attacks/",
+   "title": "Tasmanian Treasury and Parks websites offline days after government cyber attacks",
+   "publisher": "Pulse Tasmania",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-327e15915e",
    "url": "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/",
    "title": "Officials: CT unemployment system to be back online next week",
@@ -1997,6 +2049,19 @@
    "via": null
   },
   {
+   "id": "SRC-356de6cf20",
+   "url": "https://www.tv2.no/nyheter/pa-vei-opp-igjen-etter-angrep/19154717/",
+   "title": "Offentlige tjenester: På vei opp igjen etter angrep",
+   "publisher": "TV 2",
+   "author": null,
+   "published": "2026-08-24",
+   "tier": "C",
+   "language": "no",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-357568c3b7",
    "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/allstate-reports-suspected-ai-driven-cyberattacks-were-behind-major-service-disruptions/",
    "title": "Allstate reports suspected AI-driven cyberattacks were behind major service disruptions",
@@ -2123,6 +2188,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-384f0182ff",
+   "url": "https://www.wyocourts.gov/news/wyoming-judicial-branch-releases-information-regarding-cybersecurity-breach/",
+   "title": "Wyoming Judicial Branch releases information regarding cybersecurity breach",
+   "publisher": "Wyoming Judicial Branch",
+   "author": null,
+   "published": "2026-09-02",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -2530,6 +2608,19 @@
    "via": null
   },
   {
+   "id": "SRC-44d5e4f8d9",
+   "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-danebiznesgovpl-mogly-wyciec-dane-5-tys-osob",
+   "title": "Cyberatak na dane.biznes.gov.pl. Mogły wyciec dane 5 tys. osób",
+   "publisher": "CyberDefence24",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "C",
+   "language": "pl",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4667871d85",
    "url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/",
    "title": "Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society Sectors (Cairn)",
@@ -2656,6 +2747,19 @@
    "tier": "C",
    "language": "pt",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-494674f030",
+   "url": "https://pcformat.pl/wyciek-z-hurtowni-danych-ceidg/",
+   "title": "Wyciek z Hurtowni Danych CEIDG potwierdzony. Naruszono poufność m.in. numerów PESEL oraz imion i nazwisk",
+   "publisher": "PC Format",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "C",
+   "language": "pl",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3037,6 +3141,19 @@
    "via": null
   },
   {
+   "id": "SRC-548d47e03a",
+   "url": "https://www.khan.co.kr/article/202611161539001/",
+   "title": "행안부 “행정기관 300여 이메일 계정에 비정상 접속···해킹 원인 등 합동점검”",
+   "publisher": "Kyunghyang Shinmun",
+   "author": null,
+   "published": "2026-11-16",
+   "tier": "C",
+   "language": "ko",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-54b8ce12ee",
    "url": "https://www.ruv.is/english/2026-11-20-serious-cyberattack-thought-backed-by-wealthy-operators-493411",
    "title": "Serious cyberattack thought backed by wealthy operators",
@@ -3254,6 +3371,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-5d1c03beac",
+   "url": "https://jagareforbundet.se/aktuellt/forbundsnyheter/2026/12/polisen-dataregister-for-eftersoksjagare-utsatt-for-dataintrang/",
+   "title": "Polisens dataregister för eftersöksjägare utsatt för dataintrång",
+   "publisher": "Svenska Jägareförbundet",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "C",
+   "language": "sv",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3527,6 +3657,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-65f844a705",
+   "url": "https://www.escudodigital.com/ciberseguridad/ciberataque-diputacion-badajoz-servicios-informaticos-ayuntamientos.html",
+   "title": "Un ciberataque deja sin servicios informáticos a los ayuntamientos de Badajoz",
+   "publisher": "Escudo Digital",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3869,6 +4012,19 @@
    "via": null
   },
   {
+   "id": "SRC-6f2c945412",
+   "url": "https://www.laportadadeextremadura.com/badajoz/provincia-badajoz-portada-extremadura/la-diputacion-de-badajoz-sufre-un-ciberataque-y-suspende-todos-los-servicios-informaticos-que-presta-a-los-ayuntamientos_10611_102.html",
+   "title": "La Diputación de Badajoz sufre un ciberataque y suspende todos los servicios informáticos que presta a los ayuntamientos",
+   "publisher": "La Portada de Extremadura",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-6f343a1357",
    "url": "https://www.ibtimes.co.uk/fincen-investigates-unauthorised-access-filing-deadlines-1834803",
    "title": "US Treasury's FinCEN Investigates Unauthorised Access and Extends Filing Deadlines",
@@ -4012,6 +4168,19 @@
    "via": null
   },
   {
+   "id": "SRC-72c1a15333",
+   "url": "https://tvn24.pl/biznes/tech/epuap-ponownie-dziala-oswiadczenie-ministerstwa-cyfryzacji-st9346800",
+   "title": "ePUAP ponownie działa. Oświadczenie Ministerstwa Cyfryzacji",
+   "publisher": "TVN24",
+   "author": "Alicja Skiba",
+   "published": "2026-11-19",
+   "tier": "C",
+   "language": "pl",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-730697588b",
    "url": "https://www.nestle.com/ask-nestle/our-company/answers/cyber-security-incident",
    "title": "Cyber security incident",
@@ -4142,6 +4311,19 @@
    "via": null
   },
   {
+   "id": "SRC-77444a270e",
+   "url": "https://www.helpnetsecurity.com/2026/11/05/norad-grants-portal-breach/",
+   "title": "Cyberattack on Norway's aid agency may have swept up all user data",
+   "publisher": "Help Net Security",
+   "author": null,
+   "published": "2026-11-05",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-77bee18a29",
    "url": "https://www.insurancebusinessmag.com/ca/news/cyber/criminal-group-leaked-albertans-sins-and-health-numbers-in-government-hack-province-says-601646.aspx",
    "title": "Criminal group leaked Albertans' SINs and health numbers in government hack, province says",
@@ -4151,6 +4333,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-77c7935142",
+   "url": "https://thehackernews.com/2026/09/thomson-reuters-court-software-breach.html",
+   "title": "Thomson Reuters Court Software Breach May Have Exposed SSNs and Sealed Data",
+   "publisher": "The Hacker News",
+   "author": "Swati Khandelwal",
+   "published": "2026-09-03",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -4480,6 +4675,19 @@
    "via": null
   },
   {
+   "id": "SRC-81ff9ee044",
+   "url": "https://www.hearing.com.au/news-and-articles/cyber-security-statement_december-2026",
+   "title": "Hearing Australia Cyber Security Incident",
+   "publisher": "Hearing Australia",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-8296361204",
    "url": "https://halborn.com/blog/post/month-in-review-top-defi-hacks-of-april-2026",
    "title": "Month in Review: Top DeFi Hacks of April 2026",
@@ -4489,6 +4697,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-8298b717a8",
+   "url": "https://biznesowa.tv/cyberatak-biznes-gov-pl-wyciek-pesel-tokeny-api-hurtownia-danych/",
+   "title": "Cyberatak na biznes.gov.pl: wyciekły PESEL-e i tokeny API użytkowników Hurtowni Danych",
+   "publisher": "Biznesowa.tv",
+   "author": "Ireneusz Połeć",
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "pl",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -4649,6 +4870,20 @@
    "via": null
   },
   {
+   "id": "SRC-861d723171",
+   "url": "https://www.digi.no/artikler/digdir-om-dataangrep-mot-offentlige-tjenester-forverring-av-situasjonen/576202",
+   "title": "Digdir om dataangrep mot offentlige tjenester: Løsningene er per nå stabile",
+   "publisher": "Digi.no",
+   "author": null,
+   "published": "2026-08-25",
+   "tier": "C",
+   "language": "no",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null,
+   "origin": "NTB"
+  },
+  {
    "id": "SRC-862bf14a26",
    "url": "https://www.benefitscanada.com/benefits/health-benefits/pacific-blue-cross-investigating-cyberattack/",
    "title": "Pacific Blue Cross investigating cyberattack",
@@ -4722,6 +4957,19 @@
    "published": "2026-12-16",
    "tier": "A",
    "language": "tr",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-886a2a7d59",
+   "url": "https://www.ddaily.co.kr/page/view/2026111614134758383",
+   "title": "행정기관 업무용 이메일 해킹…300여 개 계정 비정상 접속",
+   "publisher": "Digital Daily",
+   "author": "황진현",
+   "published": "2026-11-16",
+   "tier": "C",
+   "language": "ko",
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
@@ -5170,6 +5418,19 @@
    "via": null
   },
   {
+   "id": "SRC-94d777147a",
+   "url": "https://polisen.se/aktuellt/nyheter/nationell/2026/december/misstankt-ransomwareattack-hos-en-av-polisens-systemleverantorer/",
+   "title": "Misstänkt ransomwareattack hos en av polisens systemleverantörer",
+   "publisher": "Polisen",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "A",
+   "language": "sv",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-94f3991039",
    "url": "https://www.esecurityplanet.com/threats/news-hong-kong-hkicpa-data-breach-apac/",
    "title": "Hong Kong Accounting Body Breach Exposes Data of 110,000 People",
@@ -5283,6 +5544,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-9a49cd18c8",
+   "url": "https://www.red.es/es/actualidad/noticias/comunicado_institucional",
+   "title": "Comunicado institucional",
+   "publisher": "Red.es",
+   "author": null,
+   "published": "2026-12-19",
+   "tier": "A",
+   "language": "es",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -5716,6 +5990,20 @@
    "via": null
   },
   {
+   "id": "SRC-a83a7b2249",
+   "url": "https://www.yourlifechoices.com.au/government/fresh-cyber-security-scare-forces-several-government-websites-offline/",
+   "title": "Fresh cyber security scare forces several government websites offline",
+   "publisher": "YourLifeChoices",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null,
+   "origin": "ABC News (Australia)"
+  },
+  {
    "id": "SRC-a8629318d5",
    "url": "https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
@@ -6074,6 +6362,19 @@
    "author": "Luís Rijo",
    "published": "2026-12-12",
    "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-afde9e1b67",
+   "url": "https://www.info.gov.hk/gia/general/202603/27/P2026032700918.htm",
+   "title": "CSD announces IT system security incident",
+   "publisher": "Hong Kong SAR Government",
+   "author": null,
+   "published": "2026-03-27",
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-22",
    "machine_written": false,
@@ -8176,6 +8477,19 @@
    "via": null
   },
   {
+   "id": "SRC-f4fe2a9198",
+   "url": "https://www.incibe.es/index.php/incibe-cert/publicaciones/bitacora-de-seguridad/acceso-no-autorizado-informacion-clinica-del-servicio-extremeno-de-salud",
+   "title": "Acceso no autorizado a información clínica del Servicio Extremeño de Salud",
+   "publisher": "INCIBE-CERT",
+   "author": null,
+   "published": "2026-11-05",
+   "tier": "A",
+   "language": "es",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-f5f5f6f64a",
    "url": "https://ia.acs.org.au/article/2026/origin-energy-reveals-full-bank-account-numbers-exposed.html",
    "title": "Origin Energy reveals full bank account numbers exposed",
@@ -8280,6 +8594,19 @@
    "via": null
   },
   {
+   "id": "SRC-f8f7dcf0b1",
+   "url": "https://www.norad.no/en/news/news/2026/norad-beklager-sikkerhetsbrudd-i-tilskuddsportalen/",
+   "title": "Norad apologises for security breach in its grants portal",
+   "publisher": "Norad",
+   "author": null,
+   "published": "2026-11-18",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-f928112c12",
    "url": "https://www.infosecurity-magazine.com/news/rakuten-securities-breach-15/",
    "title": "Rakuten Securities Breach Could Impact 15 Million Customers",
@@ -8314,6 +8641,19 @@
    "published": "2026-12-11",
    "tier": "A",
    "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-fa8b9a95c6",
+   "url": "https://www.elnacional.cat/es/sociedad/dgt-sufre-ciberataque-interrumpe-temporalmente-sus-servicios_1743570_102.html",
+   "title": "La DGT sufre un ciberataque e interrumpe temporalmente sus servicios",
+   "publisher": "ElNacional.cat",
+   "author": "Guillem Barrera",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "es",
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
