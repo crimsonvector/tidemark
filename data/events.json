@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T17:17:09Z",
+  "generated": "2026-12-22T17:59:19Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 336,
+   "events": 338,
    "campaigns": 13,
-   "entities": 338,
+   "entities": 340,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 636
+   "sources": 639
   }
  },
  "events": [
@@ -24783,6 +24783,149 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261124-fincen"
   },
   {
+   "id": "EV-20261124-james-cook-university",
+   "title": "James Cook University says intruders accessed student and staff data in Singapore",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-james-cook-university",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "James Cook University",
+     "kind": "education",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU",
+    "SG"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "contact details",
+     "residential addresses",
+     "passport numbers",
+     "NRIC and FIN numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "James Cook University, the victim, said in its statement of December 10, 2026 that the activity involved automated database queries with patterns consistent with the use of an AI agent; two outlets report the statement. Its later notice does not mention AI, and no tool, model or operator is named, so the L3 test is not met.",
+    "claims": [
+     "#C2",
+     "#C3"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "James Cook University detected unauthorised activity on several systems in Australia and Singapore on November 24, 2026. It said on December 10 that personal data of current and former students in Singapore was accessed, through automated database queries it described as consistent with the use of an AI agent. Staff records were later found affected. No count is stated.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "James Cook University Singapore",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "James Cook University Singapore said in a notice dated December 18, 2026 that the university detected unauthorised activity involving several of its systems in Australia and Singapore on November 24, isolated the affected systems and engaged CyberCX, that names, contact details, residential addresses and identification numbers such as passport, NRIC and FIN numbers of some current and former students were accessed, that the investigation completed on December 16 found historical staff records were also accessed, and that there is no evidence of a bulk download.",
+     "sources": [
+      "SRC-ac678608d5"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "James Cook University",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "James Cook University said in a statement on December 10, 2026 that investigations showed the activity involved extensive automated database queries with \"patterns consistent with the use of an artificial intelligence (AI) agent\", that it had not found evidence that the data was downloaded, and that it notified Singapore's Personal Data Protection Commission and Cyber Security Agency, as AsiaOne reports.",
+     "sources": [
+      "SRC-feeac05761"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C3",
+     "speaker": "James Cook University",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Online Citizen reports the same statement, saying the university describes the incident as bearing the hallmarks of an AI agent and that it could not be certain the data remained within its control.",
+     "sources": [
+      "SRC-1f615a1b8e"
+     ],
+     "date": "2026-12-10"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261124-james-cook-university"
+  },
+  {
    "id": "EV-20261124-leisure-and-cultural-services-department-hong-kong",
    "title": "Hong Kong's Urbtix ticketing system hacked; data of about 1.3 million users exposed",
    "status": "published",
@@ -35280,6 +35423,160 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261210-korea-press-arbitration-commission"
+  },
+  {
+   "id": "EV-20261210-queensland-government",
+   "title": "Queensland takes Blue Card system and other sites offline to patch a Microsoft flaw",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "precautionary_takedown",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-queensland-government",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Queensland Government",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Blue Card System",
+     "QCase portal",
+     "Powerlink website",
+     "Queensland Homelessness Information Platform",
+     "Department of Education website"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event: it is a precautionary takedown for patching, and no source reports exploitation of these systems.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "The Queensland Government took several websites and services offline from December 10, 2026 as a precaution while it applied Microsoft security updates. Its updates of December 12 to 14 list the Powerlink website, the QCase portal, the Blue Card System and a homelessness information platform as offline. No source reports that the flaw was exploited on these systems.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Queensland Government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Queensland Government said in updates of December 12 to 14, 2026 that its agencies were responding to recently identified critical Microsoft security vulnerabilities affecting organisations globally and that some websites and services were offline as a precaution, including the Powerlink website, the QCase portal, the Blue Card System and the Queensland Homelessness Information Platform; Blue Card Services continued to receive notifications and could suspend or revoke cards.",
+     "sources": [
+      "SRC-36f408f6e9"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Queensland Government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Queensland Government said recommended updates from the software company were under way on state systems and could cause temporary interruptions to online services, and that there was no evidence the Department of Justice incident related to a critical vulnerability in Microsoft's .NET framework; the Department of Education's website was down for maintenance on December 10, 2026 to mitigate risks, as ABC News reports.",
+     "sources": [
+      "SRC-bd217aa460"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C3",
+     "speaker": "Insurance Business Australia",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Insurance Business reports that Queensland state school websites were taken down as a precaution while Microsoft patches were applied and identifies the .NET Framework flaw as CVE-2026-142748.",
+     "sources": [
+      "SRC-c86de4549b"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C4",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261210-queensland-government"
   },
   {
    "id": "EV-20261210-unnamed-financial-company-group-ib",

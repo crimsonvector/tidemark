@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--e2d9a884-50bf-50fa-ad96-ed4908cf001a",
+ "id": "bundle--4ea8e638-674d-5130-afe3-0a712cbd5509",
  "objects": [
   {
    "type": "identity",
@@ -2430,6 +2430,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--7742e9be-1a89-5940-995b-49ff67337916",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "James Cook University",
+   "identity_class": "organization",
+   "sectors": [
+    "education_research"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--6a7d98e5-0b20-5ff4-b74c-fdef9decb54b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -3924,6 +3940,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Queensland Department of Transport and Main Roads",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--6f183f9b-8959-538c-af8a-0b069d9415e0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Queensland Government",
    "identity_class": "organization",
    "sectors": [
     "government"
@@ -19298,6 +19330,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--b4abb8bd-b06e-588d-88f8-c62282f293e9",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "James Cook University says intruders accessed student and staff data in Singapore",
+   "description": "James Cook University detected unauthorised activity on several systems in Australia and Singapore on November 24, 2026. It said on December 10 that personal data of current and former students in Singapore was accessed, through automated database queries it described as consistent with the use of an AI agent. Staff records were later found affected. No count is stated.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261124-james-cook-university",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261124-james-cook-university"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4f790844-0601-5f6f-8d67-f4693b18a5a2",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "James Cook University Singapore (asserts)",
+   "content": "James Cook University Singapore said in a notice dated December 18, 2026 that the university detected unauthorised activity involving several of its systems in Australia and Singapore on November 24, isolated the affected systems and engaged CyberCX, that names, contact details, residential addresses and identification numbers such as passport, NRIC and FIN numbers of some current and former students were accessed, that the investigation completed on December 16 found historical staff records were also accessed, and that there is no evidence of a bulk download.",
+   "authors": [
+    "James Cook University Singapore"
+   ],
+   "object_refs": [
+    "incident--b4abb8bd-b06e-588d-88f8-c62282f293e9"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8eea2559-dc3f-5099-a4fb-a3ac17185e6a",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "James Cook University (asserts)",
+   "content": "James Cook University said in a statement on December 10, 2026 that investigations showed the activity involved extensive automated database queries with \"patterns consistent with the use of an artificial intelligence (AI) agent\", that it had not found evidence that the data was downloaded, and that it notified Singapore's Personal Data Protection Commission and Cyber Security Agency, as AsiaOne reports.",
+   "authors": [
+    "James Cook University"
+   ],
+   "object_refs": [
+    "incident--b4abb8bd-b06e-588d-88f8-c62282f293e9"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2ec09a20-e614-54e6-ba7d-bf7a0de68758",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "James Cook University (asserts)",
+   "content": "The Online Citizen reports the same statement, saying the university describes the incident as bearing the hallmarks of an AI agent and that it could not be certain the data remained within its control.",
+   "authors": [
+    "James Cook University"
+   ],
+   "object_refs": [
+    "incident--b4abb8bd-b06e-588d-88f8-c62282f293e9"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--872f6a03-4715-5658-8ba0-44130c90a043",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -25631,6 +25746,108 @@
    ],
    "object_refs": [
     "incident--afb4d357-27fb-5acf-82cb-df818efb798c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--acc76bed-402c-5ad8-bb94-99ab4debb19e",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Queensland takes Blue Card system and other sites offline to patch a Microsoft flaw",
+   "description": "The Queensland Government took several websites and services offline from December 10, 2026 as a precaution while it applied Microsoft security updates. Its updates of December 12 to 14 list the Powerlink website, the QCase portal, the Blue Card System and a homelessness information platform as offline. No source reports that the flaw was exploited on these systems.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261210-queensland-government",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261210-queensland-government"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "precautionary_takedown",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b6d564a5-bbc9-5c68-9fd2-27e13a09e3ea",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Queensland Government (asserts)",
+   "content": "The Queensland Government said in updates of December 12 to 14, 2026 that its agencies were responding to recently identified critical Microsoft security vulnerabilities affecting organisations globally and that some websites and services were offline as a precaution, including the Powerlink website, the QCase portal, the Blue Card System and the Queensland Homelessness Information Platform; Blue Card Services continued to receive notifications and could suspend or revoke cards.",
+   "authors": [
+    "Queensland Government"
+   ],
+   "object_refs": [
+    "incident--acc76bed-402c-5ad8-bb94-99ab4debb19e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--58e3728c-83a3-5d6e-a9ca-f594476869e1",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Queensland Government (asserts)",
+   "content": "The Queensland Government said recommended updates from the software company were under way on state systems and could cause temporary interruptions to online services, and that there was no evidence the Department of Justice incident related to a critical vulnerability in Microsoft's .NET framework; the Department of Education's website was down for maintenance on December 10, 2026 to mitigate risks, as ABC News reports.",
+   "authors": [
+    "Queensland Government"
+   ],
+   "object_refs": [
+    "incident--acc76bed-402c-5ad8-bb94-99ab4debb19e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d47690ea-9f05-5abb-9e05-5eee1d5d2144",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Insurance Business Australia (asserts)",
+   "content": "Insurance Business reports that Queensland state school websites were taken down as a precaution while Microsoft patches were applied and identifies the .NET Framework flaw as CVE-2026-142748.",
+   "authors": [
+    "Insurance Business Australia"
+   ],
+   "object_refs": [
+    "incident--acc76bed-402c-5ad8-bb94-99ab4debb19e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3967f549-00aa-5644-ab33-a059db679f95",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
+   ],
+   "object_refs": [
+    "incident--acc76bed-402c-5ad8-bb94-99ab4debb19e"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -34808,6 +35025,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--717e14ad-278a-54fc-a4fe-b64c8956692f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b4abb8bd-b06e-588d-88f8-c62282f293e9",
+   "target_ref": "identity--7742e9be-1a89-5940-995b-49ff67337916",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--2fa7a2f1-dd9d-5c80-a38a-677980ecba42",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -35978,6 +36209,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--afb4d357-27fb-5acf-82cb-df818efb798c",
    "target_ref": "identity--423079cf-e829-5e3c-b3dc-10e2687da6c5",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--f41c3f0c-c619-528e-a608-9a2e10b25c76",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--acc76bed-402c-5ad8-bb94-99ab4debb19e",
+   "target_ref": "identity--6f183f9b-8959-538c-af8a-0b069d9415e0",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

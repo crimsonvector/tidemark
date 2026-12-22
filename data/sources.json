@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T17:17:04Z",
+  "generated": "2026-12-22T17:59:14Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 336,
+   "events": 338,
    "campaigns": 13,
-   "entities": 338,
+   "entities": 340,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 636
+   "sources": 639
   }
  },
  "sources": [
@@ -1004,6 +1004,19 @@
    "published": "2026-12-07",
    "tier": "C",
    "language": "ja",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-1f615a1b8e",
+   "url": "https://news.theonlinecitizen.com/2026/12/10/james-cook-university-says-student-data-accessed-in-singapore-cyberattack-showing-signs-of-ai-agent-use",
+   "title": "James Cook University says student data accessed in Singapore cyberattack showing signs of AI agent use",
+   "publisher": "The Online Citizen",
+   "author": null,
+   "published": "2026-12-10",
+   "tier": "C",
+   "language": "en",
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
@@ -5794,6 +5807,19 @@
    "via": null
   },
   {
+   "id": "SRC-ac678608d5",
+   "url": "https://www.jcu.edu.sg/personal-data-breach-notice",
+   "title": "Personal Data Breach Notice",
+   "publisher": "James Cook University Singapore",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ace9b07793",
    "url": "https://tecnoblog.net/noticias/alerta-vazamento-na-caixa-expoe-dados-de-76-milhoes-de-clientes/",
    "title": "Alerta: vazamento na Caixa expoe dados de 7,6 milhoes de clientes",
@@ -8277,6 +8303,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-feeac05761",
+   "url": "https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students",
+   "title": "James Cook University Singapore hit by cyber incident; personal data of current and former students accessed",
+   "publisher": "AsiaOne",
+   "author": "Swetha Sundararajan",
+   "published": "2026-12-10",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },

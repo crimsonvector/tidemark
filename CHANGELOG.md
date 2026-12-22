@@ -2,6 +2,11 @@
 
 ## 2026-12-22
 
+- Added: EV-20261124-james-cook-university, James Cook University says intruders accessed student and staff data in Singapore
+- Added: EV-20261210-queensland-government, Queensland takes Blue Card system and other sites offline to patch a Microsoft flaw
+
+## 2026-12-22
+
 - Added: EV-20261118-pricerite, Pricerite reports a breach affecting about 1.34 million members to privacy regulator
 - Added: EV-20261126-quality-healthcare-medical-services, Quality HealthCare database accessed; Hong Kong regulator says 300,000 may be affected
 - Added: EV-20261211-queensland-parliament, Queensland Parliament takes its website offline to counter a sustained cyberattack
