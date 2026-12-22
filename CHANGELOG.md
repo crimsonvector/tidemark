@@ -2,6 +2,13 @@
 
 ## 2026-12-22
 
+- Added: EV-20260928-times-mobility, Times Car confirms breach of about 6.6 million accounts, with licence images exposed
+- Added: EV-20261001-monogatari-corporation, Yakiniku King operator reports leak of about 10.79 million customer records
+- Added: EV-20261106-nitori-holdings, Nitori says up to 37.62 million customer records may have leaked
+- Added: EV-20261118-mitsui-fudosan, Mitsui Shopping Park app breach leaks data on about 3.12 million point members
+
+## 2026-12-22
+
 - Added: EV-20260109-illinois-department-of-human-services, Illinois Department of Human Services reports health data breach of 705,017 people
 - Added: EV-20260116-minnesota-department-of-human-services, Minnesota Department of Human Services reports health data breach of 303,965 people
 - Added: EV-20260128-wound-technology-network, Wound Technology Network reports a health data breach affecting 139,830 people

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:58:13Z",
+  "generated": "2026-12-22T13:04:20Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 294,
+   "events": 298,
    "campaigns": 13,
-   "entities": 297,
+   "entities": 301,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 534
+   "sources": 543
   }
  },
  "entities": [
@@ -2422,6 +2422,37 @@
    "ticker": null
   },
   {
+   "id": "ORG-mitsui-fudosan",
+   "name": "Mitsui Fudosan",
+   "aliases": [
+    "Mitsui Shopping Park",
+    "Mitsui Fudosan Retail Management",
+    "LaLaport"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": true,
+   "ticker": "8801"
+  },
+  {
+   "id": "ORG-monogatari-corporation",
+   "name": "Monogatari Corporation",
+   "aliases": [
+    "Yakiniku King",
+    "Monogatari Corp"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-mpowerhealth",
    "name": "MPOWERHealth",
    "aliases": [
@@ -2590,6 +2621,21 @@
    "country": "AU",
    "public_company": true,
    "ticker": "NCK"
+  },
+  {
+   "id": "ORG-nitori-holdings",
+   "name": "Nitori Holdings",
+   "aliases": [
+    "Nitori",
+    "Nitori Net"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": true,
+   "ticker": "9843"
   },
   {
    "id": "ORG-nojima",
@@ -3565,6 +3611,23 @@
    "naics": null,
    "country": "ZZ",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-times-mobility",
+   "name": "Times Mobility (Times Car)",
+   "aliases": [
+    "Times Car",
+    "Times Business Service",
+    "Times Mobility",
+    "Park24"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "JP",
+   "public_company": false,
    "ticker": null
   },
   {

@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--ed9ece17-baaf-5653-81b4-0fd8e35ed739",
+ "id": "bundle--966e79c4-ad97-5651-9a81-68052cd4ac1f",
  "objects": [
   {
    "type": "identity",
@@ -2782,6 +2782,38 @@
   },
   {
    "type": "identity",
+   "id": "identity--e2f934cc-c161-55d3-8218-bbec02de1dee",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Mitsui Fudosan",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--b9f8aba2-2c0d-5e71-b5fe-2dd85787267e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Monogatari Corporation",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--7facb3b3-c2d6-51e5-b545-f2e31bbe0b10",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2964,6 +2996,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Nick Scali Limited",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--1163ca1f-d22f-5f7e-9821-c5c98889c1cf",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Nitori Holdings",
    "identity_class": "organization",
    "sectors": [
     "retail_consumer"
@@ -4103,6 +4151,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--2cd58475-49ac-5b0e-a57e-afcf4d2ecb9a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Times Mobility (Times Car)",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -11651,6 +11715,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--30b7f7b8-541b-5be8-897f-8c80ac2c0115",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Times Car confirms breach of about 6.6 million accounts, with licence images exposed",
+   "description": "Times Car, a Japanese car-sharing service run by Times Mobility, confirmed that about 6.6 million accounts of current and former members were compromised in a cyberattack, BleepingComputer reported on September 28, 2026. Hackread reports that 1.6 million identity records with driver's licence images were among the data.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260928-times-mobility",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260928-times-mobility"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--99331fb5-0adb-565d-ba81-92b104d0993c",
+   "spec_version": "2.1",
+   "created": "2026-09-28T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Times Mobility (asserts)",
+   "content": "Times Car confirmed that approximately 6.6 million user accounts were compromised in a cyberattack disclosed late the previous week, and said the intrusion affects current and former Times Car members and current and former members of its Times Business Service corporate program, as reported by BleepingComputer on September 28, 2026.",
+   "authors": [
+    "Times Mobility"
+   ],
+   "object_refs": [
+    "incident--30b7f7b8-541b-5be8-897f-8c80ac2c0115"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d46bf01d-3a2d-5420-ac69-a61113832934",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Times Mobility (asserts)",
+   "content": "Times Mobility said the breach exposed data linked to 6.6 million accounts, including 1.6 million identity records with driver's licence images and documents, as reported by Hackread.",
+   "authors": [
+    "Times Mobility"
+   ],
+   "object_refs": [
+    "incident--30b7f7b8-541b-5be8-897f-8c80ac2c0115"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--78171f24-84fe-5a42-a12d-b9229bcbeeb6",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -11818,6 +11946,69 @@
    ],
    "object_refs": [
     "incident--201273bc-9c3a-5d5f-9ec1-1b344c36bbcc"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--ecbd6df7-4ce9-5c8d-869a-af5e07f4c563",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Yakiniku King operator reports leak of about 10.79 million customer records",
+   "description": "Monogatari Corporation, which runs Japan's Yakiniku King restaurant chain, said in October 2026 that customer data such as email addresses and phone numbers were exposed, the Qatar Tribune reported. Another outlet puts the leak at 10,788,963 records. The company said no misuse of the data had been confirmed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261001-monogatari-corporation",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261001-monogatari-corporation"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a5c2cdd3-a858-5a7e-89cd-2e360a4dd933",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Monogatari Corporation (asserts)",
+   "content": "Monogatari Corp, which runs the Yakiniku King restaurant chain, said customer data such as email addresses and phone numbers were exposed and that no misuse of the data had been confirmed, as reported by the Qatar Tribune, which says the leak hit nearly all users.",
+   "authors": [
+    "Monogatari Corporation"
+   ],
+   "object_refs": [
+    "incident--ecbd6df7-4ce9-5c8d-869a-af5e07f4c563"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d62e9f8a-e49a-56ce-a21b-ada826877b9f",
+   "spec_version": "2.1",
+   "created": "2026-10-16T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "SQ Magazine (asserts)",
+   "content": "SQ Magazine reported on October 16, 2026 that Monogatari Corporation said earlier in October that 10,788,963 records had leaked.",
+   "authors": [
+    "SQ Magazine"
+   ],
+   "object_refs": [
+    "incident--ecbd6df7-4ce9-5c8d-869a-af5e07f4c563"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14797,6 +14988,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--52ab7ab8-3839-5687-81e1-5d6769fb5e09",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Nitori says up to 37.62 million customer records may have leaked",
+   "description": "Nitori Holdings, a Japanese home furnishings retailer, said on November 9, 2026 that up to 37.62 million customer records may have leaked through unauthorized access. It confirmed the access on November 6, and an outside investigation placed the breach between mid and late October. Passwords and credit card information were not compromised.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261106-nitori-holdings",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261106-nitori-holdings"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6d354dcf-d1db-59f3-8794-53283d7c61ab",
+   "spec_version": "2.1",
+   "created": "2026-11-09T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nitori Holdings (asserts)",
+   "content": "Nitori Holdings said on November 9, 2026 that up to 37.62 million customer records may have been leaked through unauthorized access, that it confirmed the access on November 6 and that a third-party investigation found the breach occurred between mid and late October; login passwords and credit card information were not compromised, while email and home addresses were exposed, as reported by Reuters.",
+   "authors": [
+    "Nitori Holdings"
+   ],
+   "object_refs": [
+    "incident--52ab7ab8-3839-5687-81e1-5d6769fb5e09"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6beb0498-5266-5944-bb96-504349405aa1",
+   "spec_version": "2.1",
+   "created": "2026-11-10T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nitori Holdings (asserts)",
+   "content": "Nitori said an attacker accessed a system on its network and that its investigation to date found up to 37.62 million records of personal information held on its servers may have leaked externally, as reported by BleepingComputer on November 10, 2026.",
+   "authors": [
+    "Nitori Holdings"
+   ],
+   "object_refs": [
+    "incident--52ab7ab8-3839-5687-81e1-5d6769fb5e09"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--d5267872-cd9a-5a02-ab30-97724d020794",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -16074,6 +16329,91 @@
    ],
    "object_refs": [
     "incident--32dfbe30-f28a-5d01-91b2-8f2100548324"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--1c6f8f32-5233-5c29-9e8c-68d06d87d4be",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Mitsui Shopping Park app breach leaks data on about 3.12 million point members",
+   "description": "Mitsui Fudosan and its retail management unit announced on November 19, 2026 that unauthorized access to the Mitsui Shopping Park app leaked point member information, and on November 26 put the number at about 3,119,000 members. The app was stopped from November 18 and resumed on November 27. Card information and passwords were not included.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261118-mitsui-fudosan",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261118-mitsui-fudosan"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8acad045-08e5-5ea4-9ba7-e98169436cdf",
+   "spec_version": "2.1",
+   "created": "2026-11-19T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Mitsui Fudosan (asserts)",
+   "content": "Mitsui Fudosan and Mitsui Fudosan Retail Management announced on November 19, 2026 that unauthorized third-party access to the Mitsui Shopping Park App leaked some Mitsui Shopping Park Point member information, including member numbers, names, birth dates, addresses and email addresses, as reported by SmartScope.",
+   "authors": [
+    "Mitsui Fudosan"
+   ],
+   "object_refs": [
+    "incident--1c6f8f32-5233-5c29-9e8c-68d06d87d4be"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--da75af47-17be-5847-989a-7b06cbac6f07",
+   "spec_version": "2.1",
+   "created": "2026-11-26T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Mitsui Fudosan (asserts)",
+   "content": "The two companies announced on November 26, 2026 that information on about 3,119,000 point members leaked, covering member numbers, names, birth dates, addresses, email addresses, phone numbers and gender, that credit card information and passwords are not included, and that the app had been stopped since November 18, as reported by 株式会社一創.",
+   "authors": [
+    "Mitsui Fudosan"
+   ],
+   "object_refs": [
+    "incident--1c6f8f32-5233-5c29-9e8c-68d06d87d4be"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e32098cc-3651-51ec-944e-01612b85dc9a",
+   "spec_version": "2.1",
+   "created": "2026-11-27T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Mitsui Fudosan Retail Management (asserts)",
+   "content": "Mitsui Fudosan Retail Management said the Mitsui Shopping Park app, suspended to address unauthorized access, resumed service at 11:00 a.m. on Friday, November 27.",
+   "authors": [
+    "Mitsui Fudosan Retail Management"
+   ],
+   "object_refs": [
+    "incident--1c6f8f32-5233-5c29-9e8c-68d06d87d4be"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -28569,6 +28909,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--d304c5c3-b0a2-5f7f-97c8-e8de71a87653",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--30b7f7b8-541b-5be8-897f-8c80ac2c0115",
+   "target_ref": "identity--2cd58475-49ac-5b0e-a57e-afcf4d2ecb9a",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--3054bf95-c960-5da6-9d06-89ce70514399",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -28605,6 +28959,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--201273bc-9c3a-5d5f-9ec1-1b344c36bbcc",
    "target_ref": "identity--a66c83c1-d26b-5fb0-a855-0642974e8e8e",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--e008b9da-050b-5652-b77f-bc5e1fdb99f3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ecbd6df7-4ce9-5c8d-869a-af5e07f4c563",
+   "target_ref": "identity--b9f8aba2-2c0d-5e71-b5fe-2dd85787267e",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -29325,6 +29693,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--0d7577c7-e127-5127-90b2-62a9e3dbceed",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--52ab7ab8-3839-5687-81e1-5d6769fb5e09",
+   "target_ref": "identity--1163ca1f-d22f-5f7e-9821-c5c98889c1cf",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--abc3e800-31cc-51fb-8389-45a3abcf18de",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -29585,6 +29967,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--32dfbe30-f28a-5d01-91b2-8f2100548324",
    "target_ref": "identity--0d050ab1-849e-57d9-a367-565064aa8c36",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--308ca41c-593d-5a66-bd16-b4b43f381df0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--1c6f8f32-5233-5c29-9e8c-68d06d87d4be",
+   "target_ref": "identity--e2f934cc-c161-55d3-8218-bbec02de1dee",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

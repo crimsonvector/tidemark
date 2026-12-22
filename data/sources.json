@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:58:13Z",
+  "generated": "2026-12-22T13:04:20Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 294,
+   "events": 298,
    "campaigns": 13,
-   "entities": 297,
+   "entities": 301,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 534
+   "sources": 543
   }
  },
  "sources": [
@@ -377,6 +377,19 @@
    "publisher": "eSecurity Planet",
    "author": null,
    "published": "2026-10-19",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0e3a1d450c",
+   "url": "https://smartscope.blog/en/blog/mitsui-shopping-park-app-unauthorized-access-data-leak-2026/",
+   "title": "Mitsui Shopping Park App: Unauthorized Access and Data Leak of Names and Addresses, Investigation Ongoing",
+   "publisher": "SmartScope",
+   "author": null,
+   "published": null,
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
@@ -913,6 +926,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-24b14edd1b",
+   "url": "https://www.issoh.co.jp/md/tech/20356",
+   "title": "三井ショッピングパークの不正アクセス：約311万9千人の会員情報漏えいと、会員アプリのAPIで確かめる手順【2026年11月】",
+   "publisher": "株式会社一創",
+   "author": null,
+   "published": "2026-11-27",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -1840,6 +1866,19 @@
    "via": null
   },
   {
+   "id": "SRC-3fba102cbb",
+   "url": "https://hackread.com/japanese-car-sharing-site-times-car-data-breach/",
+   "title": "Japanese Car-Sharing Site Times Car Data Breach Affects 6.6 Million Customers",
+   "publisher": "Hackread",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-401d14a531",
    "url": "https://www.cyberdaily.au/security/14616-alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack",
    "title": "Alliance Airlines staff and commercial data stolen in cyber attack",
@@ -2473,6 +2512,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-5637d8b29a",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/09/cyberattack-puts-3762-million-nitori-customer-records-at-risk",
+   "title": "Cyberattack puts 37.62 million Nitori customer records at risk",
+   "publisher": "Reuters (via The Star)",
+   "author": null,
+   "published": "2026-11-09",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -5103,6 +5155,19 @@
    "via": null
   },
   {
+   "id": "SRC-b4cf153889",
+   "url": "https://www.qatar-tribune.com/article/257908/business/yakiniku-king-data-leak-hits-nearly-all-users",
+   "title": "Yakiniku King data leak hits nearly all users",
+   "publisher": "Qatar Tribune",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-b6cf99c337",
    "url": "https://rocket-boys.co.jp/?p=43986",
    "title": "岩井コスモ証券、顧客4,611人の個人情報漏えい-委託先 トレードワークスへの不正アクセスによるサイバー攻撃で",
@@ -5662,6 +5727,19 @@
    "via": null
   },
   {
+   "id": "SRC-cbc01f7577",
+   "url": "https://mitsui-shopping-park.com/en/lalaport/ebina/info/3693418.html",
+   "title": "[Important Announcement] We have resumed Services for the Mitsui Shopping Park app.",
+   "publisher": "Mitsui Fudosan Retail Management",
+   "author": null,
+   "published": null,
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-cd7167aeb0",
    "url": "https://securityaffairs.com/201119/security/burger-king-japan-data-breach-impacted-11-million-customers.html",
    "title": "Burger King Japan Data Breach Impacted 11 Million Customers",
@@ -5684,6 +5762,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-ce4ad91e50",
+   "url": "https://sqmagazine.co.uk/burger-king-japan-breach-11-million-members.md",
+   "title": "Burger King Japan Says Breach May Affect 11.18M Accounts",
+   "publisher": "SQ Magazine",
+   "author": "Sofia Ramirez",
+   "published": "2026-10-16",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -6009,6 +6100,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-de312334c3",
+   "url": "https://bleepingcomputer.com/news/security/japanese-furniture-giant-nitori-says-hackers-stole-376m-customer-records",
+   "title": "Japanese furniture giant Nitori says hackers stole 37.6M customer records",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-11-10",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -6815,6 +6919,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-faaac39294",
+   "url": "https://bleepingcomputer.com/news/security/times-car-confirms-data-breach-affecting-66-million-user-accounts",
+   "title": "Times Car confirms data breach affecting 6.6 million user accounts",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-09-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },

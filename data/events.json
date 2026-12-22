@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:58:19Z",
+  "generated": "2026-12-22T13:04:25Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 294,
+   "events": 298,
    "campaigns": 13,
-   "entities": 297,
+   "entities": 301,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 534
+   "sources": 543
   }
  },
  "events": [
@@ -12701,6 +12701,125 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260925-saber-healthcare-group"
   },
   {
+   "id": "EV-20260928-times-mobility",
+   "title": "Times Car confirms breach of about 6.6 million accounts, with licence images exposed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-times-mobility",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Times Mobility (Times Car)",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-09-28",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "personal information",
+     "driver's licence images",
+     "identity-verification documents"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The reports read name no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Times Car, a Japanese car-sharing service run by Times Mobility, confirmed that about 6.6 million accounts of current and former members were compromised in a cyberattack, BleepingComputer reported on September 28, 2026. Hackread reports that 1.6 million identity records with driver's licence images were among the data.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Times Mobility",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Times Car confirmed that approximately 6.6 million user accounts were compromised in a cyberattack disclosed late the previous week, and said the intrusion affects current and former Times Car members and current and former members of its Times Business Service corporate program, as reported by BleepingComputer on September 28, 2026.",
+     "sources": [
+      "SRC-faaac39294"
+     ],
+     "date": "2026-09-28"
+    },
+    {
+     "id": "C2",
+     "speaker": "Times Mobility",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Times Mobility said the breach exposed data linked to 6.6 million accounts, including 1.6 million identity records with driver's licence images and documents, as reported by Hackread.",
+     "sources": [
+      "SRC-3fba102cbb"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260928-times-mobility"
+  },
+  {
    "id": "EV-20260930-atlantic-digestive-specialists",
    "title": "Atlantic Digestive Specialists reports a health data breach affecting 173,853 people",
    "status": "published",
@@ -13044,6 +13163,123 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261001-denver-health-medical-plan"
+  },
+  {
+   "id": "EV-20261001-monogatari-corporation",
+   "title": "Yakiniku King operator reports leak of about 10.79 million customer records",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-monogatari-corporation",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Monogatari Corporation",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-10-01",
+     "precision": "month",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "email addresses",
+     "phone numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The reports read name no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Monogatari Corporation, which runs Japan's Yakiniku King restaurant chain, said in October 2026 that customer data such as email addresses and phone numbers were exposed, the Qatar Tribune reported. Another outlet puts the leak at 10,788,963 records. The company said no misuse of the data had been confirmed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Monogatari Corporation",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Monogatari Corp, which runs the Yakiniku King restaurant chain, said customer data such as email addresses and phone numbers were exposed and that no misuse of the data had been confirmed, as reported by the Qatar Tribune, which says the leak hit nearly all users.",
+     "sources": [
+      "SRC-b4cf153889"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "SQ Magazine",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "SQ Magazine reported on October 16, 2026 that Monogatari Corporation said earlier in October that 10,788,963 records had leaked.",
+     "sources": [
+      "SRC-ce4ad91e50"
+     ],
+     "date": "2026-10-16"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261001-monogatari-corporation"
   },
   {
    "id": "EV-20261001-radnet",
@@ -18459,6 +18695,142 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261106-caixa-vida-e-previdencia"
   },
   {
+   "id": "EV-20261106-nitori-holdings",
+   "title": "Nitori says up to 37.62 million customer records may have leaked",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-nitori-holdings",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Nitori Holdings",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-15",
+     "precision": "approximate",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-11-06",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "email addresses",
+     "home addresses",
+     "telephone numbers",
+     "dates of birth",
+     "membership details"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Nitori has not said how the attacker gained access and names no attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Nitori Holdings, a Japanese home furnishings retailer, said on November 9, 2026 that up to 37.62 million customer records may have leaked through unauthorized access. It confirmed the access on November 6, and an outside investigation placed the breach between mid and late October. Passwords and credit card information were not compromised.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Nitori Holdings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nitori Holdings said on November 9, 2026 that up to 37.62 million customer records may have been leaked through unauthorized access, that it confirmed the access on November 6 and that a third-party investigation found the breach occurred between mid and late October; login passwords and credit card information were not compromised, while email and home addresses were exposed, as reported by Reuters.",
+     "sources": [
+      "SRC-5637d8b29a"
+     ],
+     "date": "2026-11-09"
+    },
+    {
+     "id": "C2",
+     "speaker": "Nitori Holdings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nitori said an attacker accessed a system on its network and that its investigation to date found up to 37.62 million records of personal information held on its servers may have leaked externally, as reported by BleepingComputer on November 10, 2026.",
+     "sources": [
+      "SRC-de312334c3"
+     ],
+     "date": "2026-11-10"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261106-nitori-holdings"
+  },
+  {
    "id": "EV-20261106-premise-health",
    "title": "Premise Health reports a health data breach affecting 2.76 million people",
    "status": "published",
@@ -20736,6 +21108,162 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261118-metlife"
+  },
+  {
+   "id": "EV-20261118-mitsui-fudosan",
+   "title": "Mitsui Shopping Park app breach leaks data on about 3.12 million point members",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-mitsui-fudosan",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Mitsui Fudosan",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-18",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "restored": {
+     "date": "2026-11-27",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Mitsui Shopping Park app"
+    ],
+    "data_types": [
+     "member numbers",
+     "names",
+     "birth dates",
+     "addresses",
+     "email addresses",
+     "phone numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The companies say the route and method were identified and have not published them.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C2",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Mitsui Fudosan and its retail management unit announced on November 19, 2026 that unauthorized access to the Mitsui Shopping Park app leaked point member information, and on November 26 put the number at about 3,119,000 members. The app was stopped from November 18 and resumed on November 27. Card information and passwords were not included.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Mitsui Fudosan",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Mitsui Fudosan and Mitsui Fudosan Retail Management announced on November 19, 2026 that unauthorized third-party access to the Mitsui Shopping Park App leaked some Mitsui Shopping Park Point member information, including member numbers, names, birth dates, addresses and email addresses, as reported by SmartScope.",
+     "sources": [
+      "SRC-0e3a1d450c"
+     ],
+     "date": "2026-11-19"
+    },
+    {
+     "id": "C2",
+     "speaker": "Mitsui Fudosan",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The two companies announced on November 26, 2026 that information on about 3,119,000 point members leaked, covering member numbers, names, birth dates, addresses, email addresses, phone numbers and gender, that credit card information and passwords are not included, and that the app had been stopped since November 18, as reported by 株式会社一創.",
+     "sources": [
+      "SRC-24b14edd1b"
+     ],
+     "date": "2026-11-26"
+    },
+    {
+     "id": "C3",
+     "speaker": "Mitsui Fudosan Retail Management",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Mitsui Fudosan Retail Management said the Mitsui Shopping Park app, suspended to address unauthorized access, resumed service at 11:00 a.m. on Friday, November 27.",
+     "sources": [
+      "SRC-cbc01f7577"
+     ],
+     "date": "2026-11-27"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261118-mitsui-fudosan"
   },
   {
    "id": "EV-20261119-us-department-of-agriculture",
