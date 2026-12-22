@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-22
+
+- Added: EV-20261202-deutz, Hijacked DEUTZ SerDia update channel pushes credential stealer to over 1,000 devices
+- Added: EV-20261217-advancedmd, AdvancedMD takes its practice software offline over a security concern
+- Added: EV-20261218-carnegie-mellon-university, Carnegie Mellon University takes networks offline after a cyberattack
+- Added: EV-20261219-duke-university, Duke University restricts Fuqua and Duke Stores websites after weekend cyberattacks
+- Added: EV-20261219-libya-telecom-and-technology, Cyberattack on Libya Telecom & Technology servers disrupts government websites
+
 ## 2026-12-21
 
 - Added: EV-20260207-elmet-group, Elmet Group reports a system outage caused by a cybersecurity incident

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T21:21:33Z",
-  "data_cutoff": "2026-12-21",
+  "generated": "2026-12-22T02:49:14Z",
+  "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 196,
+   "events": 201,
    "campaigns": 13,
-   "entities": 199,
+   "entities": 204,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 460
+   "sources": 477
   }
  },
  "entities": [
@@ -73,6 +73,20 @@
    "country": "GB",
    "public_company": true,
    "ticker": "ACSO"
+  },
+  {
+   "id": "ORG-advancedmd",
+   "name": "AdvancedMD",
+   "aliases": [
+    "AdvancedMD, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": false,
+   "ticker": null
   },
   {
    "id": "ORG-aena",
@@ -544,6 +558,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-carnegie-mellon-university",
+   "name": "Carnegie Mellon University",
+   "aliases": [
+    "CMU"
+   ],
+   "kind": "education",
+   "government_level": null,
+   "sector_group": "education_research",
+   "naics": "61",
+   "country": "US",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-chainflip",
    "name": "Chainflip Labs",
    "aliases": [
@@ -734,6 +762,22 @@
    "ticker": null
   },
   {
+   "id": "ORG-deutz",
+   "name": "DEUTZ AG",
+   "aliases": [
+    "DEUTZ",
+    "SerDia",
+    "DEUTZ Update Tool"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "manufacturing_industrial",
+   "naics": null,
+   "country": "DE",
+   "public_company": true,
+   "ticker": "DEZ"
+  },
+  {
    "id": "ORG-doordash",
    "name": "DoorDash",
    "aliases": [],
@@ -771,6 +815,22 @@
    "naics": null,
    "country": "ZZ",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-duke-university",
+   "name": "Duke University",
+   "aliases": [
+    "Duke",
+    "Fuqua School of Business",
+    "Duke Stores"
+   ],
+   "kind": "education",
+   "government_level": null,
+   "sector_group": "education_research",
+   "naics": "61",
+   "country": "US",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -1456,6 +1516,21 @@
    "country": "KR",
    "public_company": true,
    "ticker": "373220"
+  },
+  {
+   "id": "ORG-libya-telecom-and-technology",
+   "name": "Libya Telecom & Technology",
+   "aliases": [
+    "LTT",
+    "Libya Telecommunications and Technology Company"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "LY",
+   "public_company": false,
+   "ticker": null
   },
   {
    "id": "ORG-lighter",

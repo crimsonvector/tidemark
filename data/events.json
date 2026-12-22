@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T21:21:36Z",
-  "data_cutoff": "2026-12-21",
+  "generated": "2026-12-22T02:49:18Z",
+  "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 196,
+   "events": 201,
    "campaigns": 13,
-   "entities": 199,
+   "entities": 204,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 460
+   "sources": 477
   }
  },
  "events": [
@@ -16063,6 +16063,163 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261201-regis-healthcare"
   },
   {
+   "id": "EV-20261202-deutz",
+   "title": "Hijacked DEUTZ SerDia update channel pushes credential stealer to over 1,000 devices",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "supply_chain",
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-deutz",
+     "role": "victim",
+     "identification": "named_by_third_party",
+     "name": "DEUTZ AG",
+     "kind": "company",
+     "sector_group": "manufacturing_industrial",
+     "sector_name": "Manufacturing and industrial",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-02",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-03",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "researcher_report",
+   "impact": {
+    "services": [
+     "SerDia update channel"
+    ],
+    "data_types": [
+     "browser, Windows, SSH, cloud, Git, VPN and remote-access credentials"
+    ]
+   },
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Microsoft Threat Intelligence assesses that the operators used an agentic offensive framework, possibly derived from ARTEX, and holds the ARTEX part with lower confidence, saying naming patterns and rapid script revisions alone do not prove it. No tool record is linked for that reason.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Attributed",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Microsoft Threat Intelligence reported on December 14, 2026 that attackers breached the hosting behind the update channel for SerDia, DEUTZ's engine diagnostic software, and from December 2 pushed credential-stealing scripts to more than 1,000 devices at hundreds of organizations. Microsoft assesses that an agentic offensive framework, possibly derived from ARTEX, was used. DEUTZ says an external provider runs the tool.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Microsoft Threat Intelligence",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Microsoft Threat Intelligence reported on December 14, 2026 that attackers breached the hosting service behind the update channel for SerDia, DEUTZ's engine diagnostic software, and from December 2 used the update tool to push credential-stealing scripts to more than 1,000 devices at hundreds of organizations, as reported by BleepingComputer and CSO Online. Microsoft found no indication that deutz.com itself was affected, as reported by VentureBeat.",
+     "sources": [
+      "SRC-ef66d8a51f",
+      "SRC-4395ec4dcb",
+      "SRC-94b61bddee"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Microsoft Threat Intelligence",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Microsoft assesses that the operators used an agentic offensive framework, possibly derived from ARTEX, and holds the ARTEX attribution with lower confidence, saying that naming patterns and iterative scripts alone do not prove it, as reported by the Cloud Security Alliance; BleepingComputer and Dark Reading report the same assessment.",
+     "sources": [
+      "SRC-ed1c33e5bd",
+      "SRC-ef66d8a51f",
+      "SRC-9dd23986e1"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C3",
+     "speaker": "DEUTZ AG",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "DEUTZ said on December 3, 2026 that the SerDia update tool is operated by an external provider, that the source of the malware was disabled and that the server receiving the data was taken down, as reported by SecNews citing Blackpoint Cyber; VentureBeat reports that DEUTZ says the breach happened at an IT service provider.",
+     "sources": [
+      "SRC-511d498aac",
+      "SRC-94b61bddee"
+     ],
+     "date": "2026-12-03"
+    },
+    {
+     "id": "C4",
+     "speaker": "Field Effect",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Field Effect reported that the malware uploaded collected credentials to the compromised update domain; Microsoft did not confirm that the upload occurred, as reported by VentureBeat.",
+     "sources": [
+      "SRC-94b61bddee"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "manufacturing_industrial"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261202-deutz"
+  },
+  {
    "id": "EV-20261202-employees-retirement-system-of-texas",
    "title": "Employees Retirement System of Texas suspends its member portal after a cyber incident",
    "status": "published",
@@ -25014,6 +25171,148 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261216-origin-energy"
   },
   {
+   "id": "EV-20261217-advancedmd",
+   "title": "AdvancedMD takes its practice software offline over a security concern",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-advancedmd",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "AdvancedMD",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-17",
+     "precision": "approximate",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "electronic health records",
+     "e-prescribing",
+     "telehealth",
+     "patient portals",
+     "scheduling"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "AdvancedMD calls it a security concern and names no attacker or method. A remark in SC Media that such disruptions are often linked to AI hacking tools is the outlet's own and creates no link.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "AdvancedMD, a cloud software provider for medical practices, took its platform offline on December 17, 2026 over what it called a security concern, cutting access to records, e-prescribing, telehealth and patient portals. Reports put its users at 65,000 providers. The company expected to stay offline into December 18 and has not said whether data was accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "AdvancedMD",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "AdvancedMD said it identified errors on December 16, 2026 and then took its systems offline to address a security concern, leaving e-prescribing, telehealth, patient portals and scheduling unavailable, as reported by SC Media.",
+     "sources": [
+      "SRC-1a15d66892"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Crypto Briefing",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Crypto Briefing reports that the disruption began on December 17, 2026, that AdvancedMD paused all sign-ins and described the shutdown as a precaution, that its status page showed all 34 monitored components with major outages, that the platform is used by 65,000 providers, and that the company had not said whether patient or provider data was accessed.",
+     "sources": [
+      "SRC-5dfb2d9448"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "AdvancedMD",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "AdvancedMD said it would likely stay offline through at least midday on December 18, 2026, and the health data network Redox disabled data exchange with it until it was confident that reconnecting was safe, as reported by RuntimeWire.",
+     "sources": [
+      "SRC-546e196401"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261217-advancedmd"
+  },
+  {
    "id": "EV-20261217-ivanti",
    "title": "Ivanti suspends its cloud ITSM service after attackers reach customer credentials",
    "status": "published",
@@ -25880,6 +26179,159 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261218-belgium-fps-finance"
   },
   {
+   "id": "EV-20261218-carnegie-mellon-university",
+   "title": "Carnegie Mellon University takes networks offline after a cyberattack",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-carnegie-mellon-university",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Carnegie Mellon University",
+     "kind": "education",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-18",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Several Carnegie Mellon networks (taken offline)",
+     "Multiple university technology services"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Carnegie Mellon, the victim, says in a campus email that the speed of compromise and spread, the ability to find and exploit very small vulnerabilities and novel persistence mechanisms are strong indicators of an AI-based attack; it names no tool, model or method.",
+    "claims": [
+     "#C2",
+     "#C4"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Carnegie Mellon University told students and staff on December 19, 2026 that a cyberattack which apparently began late the previous week had spread to more systems overnight, and that it believes the attack is AI-based. WPXI reports the university took several networks offline and that multiple services were still unavailable on December 20.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Carnegie Mellon University",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "WPXI reports that a campus-wide email from Carnegie Mellon, sent at about 10:30 on Saturday, December 19, 2026, says a cyberattack that apparently began late the previous week spread to more computer systems overnight from Friday to Saturday despite containment work, and that the attacker appears to be after login information and access to university systems.",
+     "sources": [
+      "SRC-d8431e04af"
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "C2",
+     "speaker": "Carnegie Mellon University",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Carnegie Mellon says in the email that it believes the attack is AI-based, citing the speed of compromise and spread, the ability to find and exploit very small vulnerabilities and novel persistence mechanisms as strong indicators.",
+     "sources": [
+      "SRC-d8431e04af"
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "C3",
+     "speaker": "WPXI",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "WPXI reports that Carnegie Mellon's status page said multiple services remained unavailable on the night of December 20, 2026, after the university took several networks offline to prevent further damage, with no date given for full restoration.",
+     "sources": [
+      "SRC-d8431e04af"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "C4",
+     "speaker": "Carnegie Mellon University",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Carnegie Mellon said it experienced an AI-assisted attack that began the previous week, that it moved quickly to contain the incident and temporarily limited remote access to some campus services, and that it found no evidence that personal information was stolen, as reported by WRAL on December 21, 2026.",
+     "sources": [
+      "SRC-e887534b60"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261218-carnegie-mellon-university"
+  },
+  {
    "id": "EV-20261218-hrd-korea",
    "title": "HRD Korea reports exposure of 80,839 users' data from its NCS and Skills Bank websites",
    "status": "published",
@@ -26031,6 +26483,276 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261218-hrd-korea"
+  },
+  {
+   "id": "EV-20261219-duke-university",
+   "title": "Duke University restricts Fuqua and Duke Stores websites after weekend cyberattacks",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-duke-university",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Duke University",
+     "kind": "education",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-19",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Duke Stores website",
+     "Fuqua School of Business websites and services"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Duke names no attacker, tool or method. Carnegie Mellon, hit the same weekend, told its campus it suspects an AI-assisted attack; no source read ties the two incidents, and WRAL reports that Duke did not say whether AI was involved.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Duke University said on December 20, 2026 that it restricted online access to Duke Stores and the Fuqua School of Business after cyberattacks over the weekend. The store site was reported down from December 19, and Fuqua websites were still closed to the public on December 21. Duke named no attacker.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Duke University",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Duke University said on December 20, 2026 that online access to Duke Stores and the Fuqua School of Business was restricted following cyberattacks over the weekend, that the Duke Stores website remained inaccessible as of 10 p.m. that day with no estimated time to resolution, and that Fuqua-hosted websites and services, including normally public sites, were limited to users on the Duke network or VPN.",
+     "sources": [
+      "SRC-2634ac5286"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "C2",
+     "speaker": "DysruptionHub",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "DysruptionHub reports that Duke's Office of Information Technology first reported the store website disruptions on the evening of Saturday, December 19, 2026.",
+     "sources": [
+      "SRC-330ad79e17"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "Duke University",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Duke officials said on Monday, December 21, 2026 that Fuqua-affiliated websites were still unavailable to the public and that IT security teams expected to restore access when safe, according to a syndicated report carried by Yahoo News; the same report says Duke had warned its community on December 18 of disruptions while critical vulnerabilities were addressed.",
+     "sources": [
+      "SRC-b98ef5d548"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C4",
+     "speaker": "WRAL",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "WRAL reports that the Fuqua and Duke Stores websites stayed offline until Sunday evening, that neither Duke nor Carnegie Mellon, hit the same weekend, identified a responsible party, that Duke did not say whether AI was involved, and that both said they found no evidence that personal information was stolen.",
+     "sources": [
+      "SRC-e887534b60"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261219-duke-university"
+  },
+  {
+   "id": "EV-20261219-libya-telecom-and-technology",
+   "title": "Cyberattack on Libya Telecom & Technology servers disrupts government websites",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-libya-telecom-and-technology",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Libya Telecom & Technology",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "LY"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "government websites hosted on the company's servers"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The joint statement names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Libyan authorities said on December 20, 2026 that a cyberattack the day before on servers of the state-owned Libya Telecom & Technology partially disrupted access to several government websites. The joint statement said the attack hit web hosting servers and that restoration work was continuing. No attacker was identified.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "General Authority for Communications and Informatics, National Information Security and Safety Authority and Libya Telecom & Technology (joint statement)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Libya's General Authority for Communications and Informatics, its National Information Security and Safety Authority and the state-owned Libya Telecom & Technology said in a joint statement on December 20, 2026 that a cyberattack the previous day on servers operated by the company partially disrupted access to several government websites and triggered an emergency response plan, as reported by Reuters and Al Jazeera. Reuters reports that it was not known who carried out the attack or how extensive the disruption was.",
+     "sources": [
+      "SRC-1271dbc2cd",
+      "SRC-e1e1a05111"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "C2",
+     "speaker": "General Authority for Communications and Informatics, National Information Security and Safety Authority and Libya Telecom & Technology (joint statement)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The joint statement said the attack targeted web hosting servers operated by Libya Telecom & Technology and that work to fully restore services was continuing, as reported by Yeni Şafak on December 21, 2026.",
+     "sources": [
+      "SRC-a00f38cd47"
+     ],
+     "date": "2026-12-20"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261219-libya-telecom-and-technology"
   },
   {
    "id": "EV-20261220-australia-department-of-home-affairs",

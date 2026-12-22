@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-21T21:21:33Z",
-  "data_cutoff": "2026-12-21",
+  "generated": "2026-12-22T02:49:14Z",
+  "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 196,
+   "events": 201,
    "campaigns": 13,
-   "entities": 199,
+   "entities": 204,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 460
+   "sources": 477
   }
  },
  "sources": [
@@ -384,6 +384,19 @@
    "via": null
   },
   {
+   "id": "SRC-1271dbc2cd",
+   "url": "https://www.arabnews.com/middle-east/cyberattack-disrupts-libyan-state-websites-3017171",
+   "title": "Cyberattack disrupts Libyan state websites",
+   "publisher": "Reuters (via Arab News)",
+   "author": null,
+   "published": "2026-12-20",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-12a5dc42c8",
    "url": "https://data.fca.org.uk/artefacts/NSM/RNS/768cf9fe-d04e-4044-9d85-cbbaf735c4d1.html",
    "title": "Final results for the 52 weeks to 30 August 2026",
@@ -618,6 +631,19 @@
    "via": null
   },
   {
+   "id": "SRC-1a15d66892",
+   "url": "https://www.scworld.com/brief/advancedmd-experiences-widespread-system-outage-amid-rising-cyberattacks",
+   "title": "AdvancedMD experiences widespread system outage amid rising cyberattacks",
+   "publisher": "SC Media",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-1ad7353ff5",
    "url": "https://americanbanker.com/news/texas-bank-breached-months-after-it-consent-orders-lifted",
    "title": "Texas bank breached months after IT consent orders lifted",
@@ -835,6 +861,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2634ac5286",
+   "url": "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cyberattacks",
+   "title": "Access to Duke Online Resources Restricted Due to Cyberattacks",
+   "publisher": "Duke University (Duke Today)",
+   "author": null,
+   "published": "2026-12-20",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -1320,6 +1359,19 @@
    "via": null
   },
   {
+   "id": "SRC-330ad79e17",
+   "url": "https://dysruptionhub.com/duke-university-cybersecurity-incident/",
+   "title": "Cybersecurity incident disrupts Duke University websites in North Carolina",
+   "publisher": "DysruptionHub",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-33eb1103a8",
    "url": "https://reykjavik.is/en/news/2026/data-safe-and-services-are-returning-normal",
    "title": "Data is safe and services are returning to normal",
@@ -1736,6 +1788,19 @@
    "via": null
   },
   {
+   "id": "SRC-4395ec4dcb",
+   "url": "https://www.csoonline.com/article/4261426/ai-assisted-attack-poisons-german-engine-software-to-hit-hundreds-of-orgs.html",
+   "title": "AI-assisted attack poisons German engine software to hit hundreds of orgs",
+   "publisher": "CSO Online",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-43be2b14e1",
    "url": "https://www.certik.com/blog/resolv-protocol-incident-analysis",
    "title": "Resolv Protocol Incident Analysis",
@@ -2022,6 +2087,19 @@
    "via": null
   },
   {
+   "id": "SRC-511d498aac",
+   "url": "https://www.secnews.gr/en/759107/deutz-serdia-klopi-kodikon/",
+   "title": "Code theft via compromised DEUTZ SerDia update tool",
+   "publisher": "SecNews",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-51866ff6ce",
    "url": "https://www.latintimes.com/cia-odni-nga-osint-system-breach-artex-601863",
    "title": "CIA, ODNI, NGA OSINT system breach: ARTEX link unconfirmed",
@@ -2122,6 +2200,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-546e196401",
+   "url": "https://runtimewire.com/article/advancedmd-expects-security-shutdown-to-last-into-friday-as-redox-cuts",
+   "title": "AdvancedMD expects security shutdown to last into Friday as Redox cuts connections",
+   "publisher": "RuntimeWire",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -2369,6 +2460,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-5dfb2d9448",
+   "url": "https://cryptobriefing.com/advancedmd-healthcare-software-offline-security-concern/",
+   "title": "AdvancedMD takes software used by 65,000 providers offline over a security concern",
+   "publisher": "Crypto Briefing",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3777,6 +3881,19 @@
    "via": null
   },
   {
+   "id": "SRC-94b61bddee",
+   "url": "https://venturebeat.com/security/a-compromised-software-updater-kept-delivering-malware-after-antivirus-quarantined-it-microsoft-suspects-attackers-used-ai-agents",
+   "title": "A compromised software updater kept delivering malware after antivirus quarantined it. Microsoft suspects attackers used AI agents",
+   "publisher": "VentureBeat",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-95d4efdc76",
    "url": "https://www.mobiflip.de/kontist-seit-tagen-offline-das-sind-die-bekannten-details-zum-vorfall/amp/",
    "title": "Kontist seit Tagen offline: Das sind die bekannten Details zum Vorfall",
@@ -3933,6 +4050,19 @@
    "via": null
   },
   {
+   "id": "SRC-9dd23986e1",
+   "url": "https://darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "publisher": "Dark Reading",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-9f7cf41963",
    "url": "https://forklog.com/en/bitquery-hacker-continued-draining-mercado-bitcoin-funds-after-attack-contained/",
    "title": "Bitquery: hacker continued draining Mercado Bitcoin funds after attack contained",
@@ -3942,6 +4072,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a00f38cd47",
+   "url": "https://en.yenisafak.com/technology/cyberattack-partially-disrupts-access-to-libyan-government-websites-3726948",
+   "title": "Cyberattack partially disrupts access to Libyan government websites",
+   "publisher": "Yeni Şafak",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -4557,6 +4700,19 @@
    "via": null
   },
   {
+   "id": "SRC-b98ef5d548",
+   "url": "https://www.yahoo.com/news/us/articles/duke-warned-holiday-cyber-risks-185437850.html",
+   "title": "Duke warned of holiday cyber risks. Now some sites are offline in security incident",
+   "publisher": "Yahoo News (syndicated report)",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-b9a9f13c73",
    "url": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113",
    "title": "Multiple systems offline at State Department amid cybersecurity concerns: Official",
@@ -5168,6 +5324,19 @@
    "via": null
   },
   {
+   "id": "SRC-d8431e04af",
+   "url": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/",
+   "title": "Carnegie Mellon University dealing with suspected AI-powered cyberattack, email shows",
+   "publisher": "WPXI",
+   "author": "Frederick Price",
+   "published": "2026-12-20",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-d92769c53d",
    "url": "https://www.scorechain.com/blog/triple-a-hack-11-8m-treasury-breach-onchain-trace",
    "title": "Triple-A hack explained: tracing the $11.8M stablecoin treasury breach on-chain",
@@ -5346,6 +5515,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e1e1a05111",
+   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services",
+   "title": "Cyberattack targets Libya's government websites, disrupts services",
+   "publisher": "Al Jazeera",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -5545,6 +5727,19 @@
    "via": null
   },
   {
+   "id": "SRC-e887534b60",
+   "url": "https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/",
+   "title": "Duke University online services down amid cyber attack",
+   "publisher": "WRAL",
+   "author": "Bailey Stamos",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-e8e47b70e8",
    "url": "https://guardarian.com/blog/?p=9731",
    "title": "Crypto Hacks in May and June 2026: Biggest Exploits, Losses and Security Lessons",
@@ -5636,6 +5831,19 @@
    "via": null
   },
   {
+   "id": "SRC-ed1c33e5bd",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-deutz-serdia-agentic-supply-chain-20261218/",
+   "title": "DEUTZ SerDia Updater Hijack: Suspected AI-Paced Attack on an Industrial Supply Chain",
+   "publisher": "Cloud Security Alliance",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ed1e2b233e",
    "url": "https://webhosting.today/2026/12/17/polish-hosting-group-cyber_folks-traces-server-break-in-to-ai-tool-artex/",
    "title": "Polish Hosting Group cyber_Folks Traces Server Break-In to AI Tool ARTEX",
@@ -5684,6 +5892,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-ef66d8a51f",
+   "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-12-15",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
