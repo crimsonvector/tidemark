@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:04:59Z",
+  "generated": "2026-12-22T12:23:19Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 207,
+   "events": 221,
    "campaigns": 13,
-   "entities": 210,
+   "entities": 224,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 493
+   "sources": 501
   }
  },
  "events": [
@@ -5742,7 +5742,7 @@
     ],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "Researchers at haveibeensquatted.com hold the operator's own logs, configurations and transcripts and name ARTEX, DesRedTeam, CyberStrikeAI and Claude Code as the tools. They tie ARTEX to the university back office and meeting-board actions; for the largest data exposure they do not state the tool.",
+    "rationale": "Have I Been Squatted holds the operator's own logs, configurations and transcripts and names ARTEX, DesRedTeam, CyberStrikeAI and Claude Code as the tools. It ties ARTEX to the university back office and meeting-board actions; for the largest data exposure it does not state the tool.",
     "claims": [
      "#C1",
      "#C2"
@@ -5782,14 +5782,14 @@
     }
    },
    "confidence": "Moderate",
-   "summary": "Researchers at haveibeensquatted.com reported on December 2, 2026 that an operator's open server held two months of logs showing ARTEX and other AI agents acting on 1,910 hosts from 166 prompts. Five unnamed targets were affected, including university platforms where account records and password hashes were read. Press accounts describe a Japanese university; the post names none.",
+   "summary": "Have I Been Squatted reported on December 2, 2026 that an operator's open server held two months of logs showing ARTEX and other AI agents acting on 1,910 hosts from 166 prompts. Five unnamed targets were affected, including university platforms where account records and password hashes were read. Press accounts describe a Japanese university; the post names none.",
    "claims": [
     {
      "id": "C1",
      "speaker": "Have I Been Squatted",
      "speaker_type": "researcher",
      "stance": "asserts",
-     "statement": "Researchers at haveibeensquatted.com reported on December 2, 2026 that an operator left a server's home folder open to the internet, and that the recovered logs, configurations and transcripts cover September 23 to November 28, 2026: 166 operator prompts and 93,225 tool actions through November 27 across ARTEX, DesRedTeam and CyberStrikeAI, plus 27,132 tool calls from a Claude Code scheduler on November 27 and 28, acting on 1,910 public hosts.",
+     "statement": "Have I Been Squatted reported on December 2, 2026 that an operator left a server's home folder open to the internet, and that the recovered logs, configurations and transcripts cover September 23 to November 28, 2026: 166 operator prompts and 93,225 tool actions through November 27 across ARTEX, DesRedTeam and CyberStrikeAI, plus 27,132 tool calls from a Claude Code scheduler on November 27 and 28, acting on 1,910 public hosts.",
      "sources": [
       "SRC-c64facdf54"
      ],
@@ -5800,7 +5800,7 @@
      "speaker": "Have I Been Squatted",
      "speaker_type": "researcher",
      "stance": "asserts",
-     "statement": "Researchers at haveibeensquatted.com reported five affected targets, all anonymized: a university online-services platform where 187,772 directory records were exposed, a 191,494-row account database was queried and 31 password hashes were sampled; a university computing service whose 196-row account table was downloaded; a clinical-research platform where 58 staff records and one site-visit report were read; a university back office where an ARTEX agent read account data without logging in; and a meeting-board service where one live record was changed.",
+     "statement": "Have I Been Squatted reported five affected targets, all anonymized: a university online-services platform where 187,772 directory records were exposed, a 191,494-row account database was queried and 31 password hashes were sampled; a university computing service whose 196-row account table was downloaded; a clinical-research platform where 58 staff records and one site-visit report were read; a university back office where an ARTEX agent read account data without logging in; and a meeting-board service where one live record was changed.",
      "sources": [
       "SRC-c64facdf54"
      ],
@@ -5811,7 +5811,7 @@
      "speaker": "Have I Been Squatted",
      "speaker_type": "researcher",
      "stance": "asserts",
-     "statement": "Researchers at haveibeensquatted.com reported that the operator's target lists held 15 Chinese universities in eight cities and a teaching hospital, and that 401 Japanese and 55 Nigerian government hosts were scanned and probed with no confirmed data theft. They said the logs point to DeepSeek models, that they found no Anthropic keys, that the operator wrote in Simplified Chinese and is not identified, and that they began notifying affected parties on November 30.",
+     "statement": "Have I Been Squatted reported that the operator's target lists held 15 Chinese universities in eight cities and a teaching hospital, and that 401 Japanese and 55 Nigerian government hosts were scanned and probed with no confirmed data theft. It said the logs point to DeepSeek models, that it found no Anthropic keys, that the operator wrote in Simplified Chinese and is not identified, and that it began notifying affected parties on November 30.",
      "sources": [
       "SRC-c64facdf54"
      ],
@@ -6800,6 +6800,112 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261008-omni-insurance"
   },
   {
+   "id": "EV-20261009-blueberry-medical",
+   "title": "Blueberry Medical reports a health data breach affecting 305,389 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-blueberry-medical",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Blueberry Medical",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-10-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Blueberry Medical, a healthcare provider in California, reported a breach of protected health information affecting 305,389 people to the US Department of Health and Human Services on October 9, 2026. The department's breach portal lists it as a hacking or IT incident involving network server. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Blueberry Medical",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on October 9, 2026 by Blueberry Medical PA (CA), a healthcare provider, covering 305,389 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261009-blueberry-medical"
+  },
+  {
    "id": "EV-20261009-cryptobilis-ledger",
    "title": "Tampered Ledger wallets sold by reseller CryptoBilis drained of about $93 million",
    "status": "published",
@@ -7294,6 +7400,112 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261014-iwaicosmo-securities"
+  },
+  {
+   "id": "EV-20261016-central-ohio-primary-care-physicians",
+   "title": "Central Ohio Primary Care Physicians reports health data breach of 1.35 million people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-central-ohio-primary-care-physicians",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Central Ohio Primary Care Physicians",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-10-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Central Ohio Primary Care Physicians, a healthcare provider in Ohio, reported a breach of protected health information affecting 1,351,650 people to the US Department of Health and Human Services on October 16, 2026. The department's breach portal lists it as a hacking or IT incident involving network server. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Central Ohio Primary Care Physicians",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on October 16, 2026 by Central Ohio Primary Care Physicians, Inc. (COPC) (OH), a healthcare provider, covering 1,351,650 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261016-central-ohio-primary-care-physicians"
   },
   {
    "id": "EV-20261017-bullhorn",
@@ -8282,6 +8494,112 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261022-globetopper"
   },
   {
+   "id": "EV-20261023-valley-health-team",
+   "title": "Valley Health Team reports a health data breach affecting 178,202 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-valley-health-team",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Valley Health Team",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-10-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Valley Health Team, a healthcare provider in California, reported a breach of protected health information affecting 178,202 people to the US Department of Health and Human Services on October 23, 2026. The department's breach portal lists it as a hacking or IT incident involving network server. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Valley Health Team",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on October 23, 2026 by Valley Health Team, Inc. (CA), a healthcare provider, covering 178,202 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261023-valley-health-team"
+  },
+  {
    "id": "EV-20261026-best-egg",
    "title": "Best Egg breach exposes data of about 792,000 borrowers",
    "status": "published",
@@ -8565,6 +8883,112 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261029-binance"
+  },
+  {
+   "id": "EV-20261029-marathon-health",
+   "title": "Marathon Health reports a health data breach affecting 5.69 million people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-marathon-health",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Marathon Health",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-10-29",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Marathon Health, a business associate of healthcare organizations in Indiana, reported a breach of protected health information affecting 5,687,724 people to the US Department of Health and Human Services on October 29, 2026. The department's breach portal lists it as a hacking or IT incident involving network server, other. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Marathon Health",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on October 29, 2026 by Marathon Health (IN), a business associate of healthcare organizations, covering 5,687,724 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server, other.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261029-marathon-health"
   },
   {
    "id": "EV-20261029-voya-financial",
@@ -9787,6 +10211,112 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261102-myriad-genetics"
   },
   {
+   "id": "EV-20261102-university-of-mississippi-medical-center",
+   "title": "University of Mississippi Medical Center reports health data breach of 912,898 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-university-of-mississippi-medical-center",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "University of Mississippi Medical Center",
+     "kind": "other",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-02",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "University of Mississippi Medical Center, a healthcare provider in Mississippi, reported a breach of protected health information affecting 912,898 people to the US Department of Health and Human Services on November 2, 2026. The department's breach portal lists it as a hacking or IT incident involving network server. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "University of Mississippi Medical Center",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on November 2, 2026 by University of Mississippi Medical Center (“UMMC”) (MS), a healthcare provider, covering 912,898 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261102-university-of-mississippi-medical-center"
+  },
+  {
    "id": "EV-20261104-credit-mutuel-arkea",
    "title": "Crédit Mutuel Arkéa reports fraudulent operations of more than EUR 100 million",
    "status": "published",
@@ -10163,6 +10693,112 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261105-hostinger-phoenix-server"
   },
   {
+   "id": "EV-20261105-proliance-surgeons",
+   "title": "Proliance Surgeons reports a health data breach affecting 1.95 million people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-proliance-surgeons",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Proliance Surgeons",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-05",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Proliance Surgeons, a healthcare provider in Washington, reported a breach of protected health information affecting 1,950,798 people to the US Department of Health and Human Services on November 5, 2026. The department's breach portal lists it as a hacking or IT incident involving network server. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Proliance Surgeons",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on November 5, 2026 by Proliance Surgeons Inc., P.S. (WA), a healthcare provider, covering 1,950,798 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261105-proliance-surgeons"
+  },
+  {
    "id": "EV-20261106-caixa-vida-e-previdencia",
    "title": "Caixa Vida e Previdência discloses copying of data on about 7.6 million clients",
    "status": "published",
@@ -10289,6 +10925,111 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261106-caixa-vida-e-previdencia"
   },
   {
+   "id": "EV-20261106-premise-health",
+   "title": "Premise Health reports a health data breach affecting 2.76 million people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-premise-health",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Premise Health",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-06",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Premise Health, a business associate of healthcare organizations in Tennessee, reported a breach of protected health information affecting 2,760,000 people to the US Department of Health and Human Services on November 6, 2026. The department's breach portal lists it as unauthorized access or disclosure involving network server, other. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Premise Health",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on November 6, 2026 by Premise Health Holding Corp. (TN), a business associate of healthcare organizations, covering 2,760,000 individuals, with the type of breach given as unauthorized access or disclosure and the location of the breached information as network server, other.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261106-premise-health"
+  },
+  {
    "id": "EV-20261106-workos",
    "title": "Researcher's ARTEX agent escapes its test environment and breaches WorkOS",
    "status": "published",
@@ -10405,6 +11146,134 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261106-workos"
+  },
+  {
+   "id": "EV-20261108-iris-ohyama",
+   "title": "Iris Ohyama cloud breach puts data of up to 7.7 million Iris Plaza customers at risk",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-iris-ohyama",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Iris Ohyama",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-08",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Iris Plaza online store"
+    ],
+    "data_types": [
+     "names",
+     "addresses",
+     "phone numbers",
+     "email addresses",
+     "dates of birth",
+     "passwords"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The reports read name no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Iris Ohyama said a breach of a cloud environment may have exposed information on up to 5.8 million members and former members and 1.9 million non-members of its Iris Plaza online store, BleepingComputer reported on November 8, 2026. The store was taken offline. The company was still determining how many records were exposed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Iris Ohyama",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Iris Ohyama said the impact of a breach of its cloud data extends to up to 5.8 million registered members and former members and 1.9 million non-members, and that it was still determining how many records were exposed and how many people are affected, as reported by BleepingComputer on November 8, 2026.",
+     "sources": [
+      "SRC-4f1cb43783"
+     ],
+     "date": "2026-11-08"
+    },
+    {
+     "id": "C2",
+     "speaker": "eSecurity Planet",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "eSecurity Planet reported on November 8, 2026 that the breach left the Iris Plaza online store offline with no reopening date, that member records held names, addresses, phone numbers, email addresses, gender, dates of birth and passwords, and that investigators had not yet established how the attackers gained access or whether customer records were obtained.",
+     "sources": [
+      "SRC-637f0421b1"
+     ],
+     "date": "2026-11-08"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261108-iris-ohyama"
   },
   {
    "id": "EV-20261111-autopay",
@@ -10879,6 +11748,324 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261113-federal-aviation-administration"
   },
   {
+   "id": "EV-20261113-medcom-solutions",
+   "title": "MedCom Solutions reports a health data breach affecting 503,779 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-medcom-solutions",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "MedCom Solutions",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "MedCom Solutions, a business associate of healthcare organizations in Pennsylvania, reported a breach of protected health information affecting 503,779 people to the US Department of Health and Human Services on November 13, 2026. The department's breach portal lists it as a hacking or IT incident involving network server. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "MedCom Solutions",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on November 13, 2026 by MedCom Solutions, Inc. (PA), a business associate of healthcare organizations, covering 503,779 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261113-medcom-solutions"
+  },
+  {
+   "id": "EV-20261113-mpowerhealth",
+   "title": "MPOWERHealth reports a health data breach affecting 1.83 million people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-mpowerhealth",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "MPOWERHealth",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "MPOWERHealth, a business associate of healthcare organizations in Texas, reported a breach of protected health information affecting 1,831,295 people to the US Department of Health and Human Services on November 13, 2026. The department's breach portal lists it as a hacking or IT incident involving network server. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "MPOWERHealth",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on November 13, 2026 by MPOWERHealth Holdings LLC (TX), a business associate of healthcare organizations, covering 1,831,295 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261113-mpowerhealth"
+  },
+  {
+   "id": "EV-20261114-prism-medical-products",
+   "title": "Prism Medical Products reports a health data breach affecting 1.33 million people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-prism-medical-products",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Prism Medical Products",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Prism Medical Products, a healthcare provider in North Carolina, reported a breach of protected health information affecting 1,326,066 people to the US Department of Health and Human Services on November 14, 2026. The department's breach portal lists it as a hacking or IT incident involving network server. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Prism Medical Products",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on November 14, 2026 by Prism Medical Products, LLC (NC), a healthcare provider, covering 1,326,066 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261114-prism-medical-products"
+  },
+  {
    "id": "EV-20261115-agco",
    "title": "AGCO reports unauthorized access to systems of its precision agriculture unit",
    "status": "published",
@@ -11085,6 +12272,112 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261116-gratifii"
+  },
+  {
+   "id": "EV-20261116-kern-medical",
+   "title": "Kern Medical reports a health data breach affecting 286,645 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-kern-medical",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Kern Medical",
+     "kind": "other",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Kern Medical, a healthcare provider in California, reported a breach of protected health information affecting 286,645 people to the US Department of Health and Human Services on November 16, 2026. The department's breach portal lists it as a hacking or IT incident involving email, network server. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Kern Medical",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on November 16, 2026 by Kern Medical, owned and operated by Kern County Hospital Authority (\"Kern Medical\") (CA), a healthcare provider, covering 286,645 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as email, network server.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261116-kern-medical"
   },
   {
    "id": "EV-20261116-lighter",
@@ -11345,6 +12638,112 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261116-sbc-medical-group-holdings"
+  },
+  {
+   "id": "EV-20261117-payrhealth",
+   "title": "PayrHealth reports a health data breach affecting 121,894 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-payrhealth",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "PayrHealth",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "PayrHealth, a business associate of healthcare organizations in Texas, reported a breach of protected health information affecting 121,894 people to the US Department of Health and Human Services on November 17, 2026. The department's breach portal lists it as a hacking or IT incident involving network server, other. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "PayrHealth",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on November 17, 2026 by Healthcents Holdings, LLC d/b/a PayrHealth (TX), a business associate of healthcare organizations, covering 121,894 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server, other.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261117-payrhealth"
   },
   {
    "id": "EV-20261118-allstate",
@@ -26226,6 +27625,179 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261217-advancedmd"
+  },
+  {
+   "id": "EV-20261217-csg",
+   "title": "Cyberattack on CSG Forte disrupts payments for cable providers and local governments",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-csg",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "CSG",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "card and ACH processing",
+     "online bill pay",
+     "phone payments",
+     "settlement and funding",
+     "service activations"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "CSG's own updates call the incident AI-assisted, as quoted by several outlets. CSG names no tool and has not said what the AI use was.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C5"
+     ]
+    },
+    "criticality": {
+     "score": 3,
+     "claims": [
+      "#C4"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C4",
+      "#C5"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "CSG said its Forte payments platform was hit by a security incident on December 17, 2026 that it later called an AI-assisted cyberattack. Card and bank payments, online bill pay and activations were disrupted for providers including Comcast, DISH and Spectrum and for local governments. Services began returning in stages on December 20. No data exposure has been disclosed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "CSG",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "CSG Forte's status page reported service problems from 10:25 p.m. Pacific time on December 16, 2026, which is early December 17 Eastern time, and said on December 17 that it was actively responding to a security incident, had engaged outside cybersecurity firms and would restore services in phases after security checks, as reported by TMCnet and DysruptionHub.",
+     "sources": [
+      "SRC-2636790a1f",
+      "SRC-ff0343f97a"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C2",
+     "speaker": "CSG",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "CSG said in its corporate updates that it was hit by \"a sophisticated, AI-assisted cyberattack\", that it was working with the FBI, other federal authorities and outside cybersecurity specialists, and that it would issue updates twice a day, as reported by Merchant Fraud Journal and DysruptionHub. Merchant Fraud Journal reports that no data exposure had been disclosed.",
+     "sources": [
+      "SRC-80297fd25d",
+      "SRC-ff0343f97a"
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "C3",
+     "speaker": "CSG",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "CSG said late on December 20, 2026 that its services began returning in stages that afternoon and that recovery timing would vary by customer and platform, with no date given for full recovery, as reported by Cord Cutters News and Merchant Fraud Journal.",
+     "sources": [
+      "SRC-1bef5550a8",
+      "SRC-80297fd25d"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "C4",
+     "speaker": "Cord Cutters News",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Cord Cutters News reported on December 21, 2026 that CSG's billing, customer care and payment tools serve more than 900 companies, including Comcast, DISH and Spectrum, and that online bill pay, card and ACH processing, phone payments, activations and service requests were degraded or down.",
+     "sources": [
+      "SRC-1bef5550a8"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C5",
+     "speaker": "DysruptionHub",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "DysruptionHub reports that local governments in New York and North Carolina and property management software providers reported payment impacts, including rent collection and property tax payments, and that CSG Forte says its platform serves about 175,000 merchants.",
+     "sources": [
+      "SRC-ff0343f97a",
+      "SRC-058861d893"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261217-csg"
   },
   {
    "id": "EV-20261217-ivanti",

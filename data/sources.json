@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:04:55Z",
+  "generated": "2026-12-22T12:23:14Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 207,
+   "events": 221,
    "campaigns": 13,
-   "entities": 210,
+   "entities": 224,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 493
+   "sources": 501
   }
  },
  "sources": [
@@ -107,6 +107,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-058861d893",
+   "url": "https://dysruptionhub.com/csg-forte-cyber-government-payments/",
+   "title": "CSG Forte cybersecurity incident disrupts rent and government payments",
+   "publisher": "DysruptionHub",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -670,6 +683,19 @@
    "via": null
   },
   {
+   "id": "SRC-1bef5550a8",
+   "url": "https://cordcuttersnews.com/massive-cyberattack-that-hit-comcast-dish-spectrum-is-still-causing-issues-even-as-systems-come-back-online/",
+   "title": "Massive Cyberattack That Hit Comcast, DISH, Spectrum Is Still Causing Issues Even as Systems Come Back Online",
+   "publisher": "Cord Cutters News",
+   "author": "Luke Bouma",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-1bf9282a3b",
    "url": "https://www.sec.gov/Archives/edgar/data/0001074902/000143774926039360/lcnb20261209_8k.htm",
    "title": "LCNB Corp., Form 8-K, Item 8.01 (dated Dec 10, 2026)",
@@ -898,6 +924,19 @@
    "author": null,
    "published": "2026-12-20",
    "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2636790a1f",
+   "url": "https://insight.tmcnet.com/insight/csg-cyberattack-disrupts-billing-systems-for-comcast-and-dish-8f4a05",
+   "title": "CSG Cyberattack Disrupts Billing Systems for Comcast and DISH",
+   "publisher": "TMCnet",
+   "author": null,
+   "published": null,
+   "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
    "machine_written": false,
@@ -2100,6 +2139,19 @@
    "via": null
   },
   {
+   "id": "SRC-4f1cb43783",
+   "url": "https://bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers",
+   "title": "Iris Ohyama data cloud breach exposes info of 7.7 million customers",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-11-08",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4f22125ffd",
    "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
    "title": "ReEmployCT Cyberattack Recovery",
@@ -2672,6 +2724,19 @@
    "via": null
   },
   {
+   "id": "SRC-637f0421b1",
+   "url": "https://www.esecurityplanet.com/news/news-iris-plaza-cloud-data-breach-apac-japan/",
+   "title": "Japan's Iris Plaza Breach Puts 7.7M at Risk as Store Stays Offline",
+   "publisher": "eSecurity Planet",
+   "author": null,
+   "published": "2026-11-08",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-638c29cfaf",
    "url": "https://techcentral.co.za/insurers-easyequities-cyberattack-forensics-delay/289054/",
    "title": "Insurers tied EasyEquities' hands after cyberattack",
@@ -3032,6 +3097,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-7003f7c703",
+   "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+   "title": "Breach Portal: Cases Currently Under Investigation",
+   "publisher": "U.S. Department of Health and Human Services, Office for Civil Rights",
+   "author": null,
+   "published": null,
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3474,6 +3552,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-80297fd25d",
+   "url": "https://www.merchantfraudjournal.com/csg-forte-outage-cyberattack/",
+   "title": "CSG Forte Outage: Card and ACH Payments Down After Hack",
+   "publisher": "Merchant Fraud Journal",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -6425,6 +6516,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-ff0343f97a",
+   "url": "https://dysruptionhub.com/incidents/profiles/csg-forte-2026-01/",
+   "title": "CSG Forte payment processing security incident",
+   "publisher": "DysruptionHub",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   }

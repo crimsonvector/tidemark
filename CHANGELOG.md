@@ -2,6 +2,23 @@
 
 ## 2026-12-22
 
+- Added: EV-20261009-blueberry-medical, Blueberry Medical reports a health data breach affecting 305,389 people
+- Added: EV-20261016-central-ohio-primary-care-physicians, Central Ohio Primary Care Physicians reports health data breach of 1.35 million people
+- Added: EV-20261023-valley-health-team, Valley Health Team reports a health data breach affecting 178,202 people
+- Added: EV-20261029-marathon-health, Marathon Health reports a health data breach affecting 5.69 million people
+- Added: EV-20261102-university-of-mississippi-medical-center, University of Mississippi Medical Center reports health data breach of 912,898 people
+- Added: EV-20261105-proliance-surgeons, Proliance Surgeons reports a health data breach affecting 1.95 million people
+- Added: EV-20261106-premise-health, Premise Health reports a health data breach affecting 2.76 million people
+- Added: EV-20261108-iris-ohyama, Iris Ohyama cloud breach puts data of up to 7.7 million Iris Plaza customers at risk
+- Added: EV-20261113-medcom-solutions, MedCom Solutions reports a health data breach affecting 503,779 people
+- Added: EV-20261113-mpowerhealth, MPOWERHealth reports a health data breach affecting 1.83 million people
+- Added: EV-20261114-prism-medical-products, Prism Medical Products reports a health data breach affecting 1.33 million people
+- Added: EV-20261116-kern-medical, Kern Medical reports a health data breach affecting 286,645 people
+- Added: EV-20261117-payrhealth, PayrHealth reports a health data breach affecting 121,894 people
+- Added: EV-20261217-csg, Cyberattack on CSG Forte disrupts payments for cable providers and local governments
+
+## 2026-12-22
+
 - Added: EV-20260923-unnamed-university-platforms-have-i-been-squatted, Exposed attacker server shows ARTEX agents taking account data from unnamed universities
 
 ## 2026-12-22

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:04:55Z",
+  "generated": "2026-12-22T12:23:14Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 207,
+   "events": 221,
    "campaigns": 13,
-   "entities": 210,
+   "entities": 224,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 493
+   "sources": 501
   }
  },
  "entities": [
@@ -506,6 +506,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-blueberry-medical",
+   "name": "Blueberry Medical",
+   "aliases": [
+    "Blueberry Medical PA"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-bonkdao",
    "name": "BonkDAO",
    "aliases": [
@@ -600,6 +614,20 @@
    "naics": "61",
    "country": "US",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-central-ohio-primary-care-physicians",
+   "name": "Central Ohio Primary Care Physicians",
+   "aliases": [
+    "COPC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -760,6 +788,22 @@
    "naics": "44",
    "country": "ZZ",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-csg",
+   "name": "CSG",
+   "aliases": [
+    "CSG Systems International",
+    "CSG Forte",
+    "Forte Payment Systems"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -1351,6 +1395,21 @@
    "ticker": "IOS"
   },
   {
+   "id": "ORG-iris-ohyama",
+   "name": "Iris Ohyama",
+   "aliases": [
+    "Iris Plaza",
+    "Iris Ohyama Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-ivanti",
    "name": "Ivanti",
    "aliases": [
@@ -1420,6 +1479,20 @@
    "government_level": "state",
    "sector_group": "government",
    "naics": "92",
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-kern-medical",
+   "name": "Kern Medical",
+   "aliases": [
+    "Kern County Hospital Authority"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
    "country": "US",
    "public_company": null,
    "ticker": null
@@ -1654,6 +1727,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-marathon-health",
+   "name": "Marathon Health",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-mcphersons",
    "name": "McPherson's Limited",
    "aliases": [
@@ -1666,6 +1751,20 @@
    "country": "AU",
    "public_company": true,
    "ticker": "MCP"
+  },
+  {
+   "id": "ORG-medcom-solutions",
+   "name": "MedCom Solutions",
+   "aliases": [
+    "MedCom Solutions, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-medicare-life",
@@ -1729,6 +1828,20 @@
    "kind": "government",
    "government_level": "state",
    "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-mpowerhealth",
+   "name": "MPOWERHealth",
+   "aliases": [
+    "MPOWERHealth Holdings LLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
    "naics": null,
    "country": "US",
    "public_company": null,
@@ -2013,6 +2126,20 @@
    "ticker": "PARK"
   },
   {
+   "id": "ORG-payrhealth",
+   "name": "PayrHealth",
+   "aliases": [
+    "Healthcents Holdings, LLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-peninsula-energy",
    "name": "Peninsula Energy",
    "aliases": [
@@ -2028,6 +2155,20 @@
    "ticker": "PEN"
   },
   {
+   "id": "ORG-premise-health",
+   "name": "Premise Health",
+   "aliases": [
+    "Premise Health Holding Corp."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-principal-financial-group",
    "name": "Principal Financial Group",
    "aliases": [],
@@ -2038,6 +2179,34 @@
    "country": "US",
    "public_company": true,
    "ticker": "PFG"
+  },
+  {
+   "id": "ORG-prism-medical-products",
+   "name": "Prism Medical Products",
+   "aliases": [
+    "Prism Medical Products, LLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-proliance-surgeons",
+   "name": "Proliance Surgeons",
+   "aliases": [
+    "Proliance Surgeons Inc., P.S."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-prudential-financial",
@@ -2650,6 +2819,20 @@
    "ticker": "UNI"
   },
   {
+   "id": "ORG-university-of-mississippi-medical-center",
+   "name": "University of Mississippi Medical Center",
+   "aliases": [
+    "UMMC"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-unnamed-financial-company-group-ib",
    "name": "Unnamed financial company (Group-IB case)",
    "aliases": [],
@@ -2792,6 +2975,20 @@
    "government_level": "national",
    "sector_group": "government",
    "naics": "92",
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-valley-health-team",
+   "name": "Valley Health Team",
+   "aliases": [
+    "Valley Health Team, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
    "country": "US",
    "public_company": null,
    "ticker": null
