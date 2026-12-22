@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T14:19:23Z",
+  "generated": "2026-12-22T15:31:19Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 315,
+   "events": 318,
    "campaigns": 13,
-   "entities": 318,
+   "entities": 320,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 591
+   "sources": 600
   }
  },
  "sources": [
@@ -371,6 +371,19 @@
    "via": null
   },
   {
+   "id": "SRC-0ce6deb6e0",
+   "url": "https://www.mlex.com/mlex/articles/2549697",
+   "title": "Hong Kong's Chow Sang Sang says customer, employee data accessed in cyberbreach",
+   "publisher": "MLex",
+   "author": null,
+   "published": "2026-11-13",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-0d23d00b03",
    "url": "https://en.ara.cat/economy/redsys-the-network-that-banks-use-detects-fraud-attempt-500-000-cards_1_5943387.html",
    "title": "Redsys, the network that banks use, detects a fraud attempt on 500,000 cards",
@@ -653,6 +666,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-15b213a40d",
+   "url": "https://bezprawnik.pl/wyciek-z-mydr/",
+   "title": "Wyciek z MyDr uruchomił falę kontroli UODO. Za incydent zapłacą przychodnie, nie dostawca oprogramowania",
+   "publisher": "Bezprawnik",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "pl",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -1589,6 +1615,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-30c7c8fb98",
+   "url": "https://rapaport.com/news/jeweler-chow-sang-sang-reports-data-breach/",
+   "title": "Jeweler Chow Sang Sang Reports Data Breach",
+   "publisher": "Rapaport",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3465,6 +3504,19 @@
    "via": null
   },
   {
+   "id": "SRC-6eaafa8142",
+   "url": "https://spidersweb.pl/2026/08/mydr-wyciek-kiedy-szczegoly.html",
+   "title": "Dane milionów Polaków wyciekły. Szef firmy przeprasza, a rząd każe czekać",
+   "publisher": "Spider's Web",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "pl",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-6f19a947aa",
    "url": "https://www.chinadailyhk.com/article/644297",
    "title": "Cyberattacks hit eClass platform, recycling contractor in HK",
@@ -3578,6 +3630,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-71e34c3545",
+   "url": "https://www.mp.pl/pacjent/aktualnosci/446416,doszlo-do-wycieku-danych-blisko-19-mln-polakow",
+   "title": "Doszło do wycieku danych blisko 19 mln Polaków",
+   "publisher": "Medycyna Praktyczna",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "pl",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -5207,6 +5272,19 @@
    "via": null
   },
   {
+   "id": "SRC-a8f73be1aa",
+   "url": "https://www.thestandard.com.hk/news/article/349863/Suspected-SmartPLAY-data-breach-may-affect-90000-users",
+   "title": "Suspected SmartPLAY data breach may affect 90000 users",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-a914696891",
    "url": "https://beinsure.com/news/new-allstate-outages-disrupt-insurance-sales/",
    "title": "New Allstate outages disrupt insurance sales",
@@ -5410,6 +5488,19 @@
    "published": null,
    "tier": "C",
    "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-ae6a59ffcd",
+   "url": "https://imagazine.pl/2026/08/11/wyciek-danych-medycznych-mydr-pesel-hakerzy/",
+   "title": "Gigantyczny wyciek danych medycznych. Hakerzy twierdzą, że mają 18 milionów numerów PESEL",
+   "publisher": "iMagazine",
+   "author": null,
+   "published": "2026-08-11",
+   "tier": "C",
+   "language": "pl",
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
@@ -5892,6 +5983,19 @@
    "published": "2026-12-12",
    "tier": "C",
    "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c29aa6fa89",
+   "url": "https://www.rmf24.pl/fakty/polska/news-wyciekly-dane-19-mln-polakow-z-mydr-to-musi-zrobic-twoja-prz,nIdn,1013629",
+   "title": "Wyciekły dane 19 mln Polaków z MyDr. To musi zrobić Twoja przychodnia",
+   "publisher": "RMF24",
+   "author": null,
+   "published": "2026-08-13",
+   "tier": "C",
+   "language": "pl",
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
@@ -7364,6 +7468,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f2bd290ff8",
+   "url": "https://www.marketing-interactive.com/hk-retailers-sogo-and-chow-sang-sang-hit-by-data-breaches",
+   "title": "HK retailers Sogo and Chow Sang Sang hit by separate data breaches",
+   "publisher": "Marketing-Interactive",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },

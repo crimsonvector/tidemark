@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--c845d5e8-889d-5b0d-9b38-2579eb6c8049",
+ "id": "bundle--d9752fe6-038b-565e-8c7d-bfc56c799832",
  "objects": [
   {
    "type": "identity",
@@ -1015,6 +1015,22 @@
    "identity_class": "organization",
    "sectors": [
     "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--249010b1-f3ba-5bc9-9e27-8194f1df81c5",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Chow Sang Sang Holdings International",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2983,6 +2999,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--0cd8fb11-e281-5af9-b4bd-3d37a5cb0b58",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "MyDr",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -10509,6 +10541,109 @@
   },
   {
    "type": "incident",
+   "id": "incident--6b41a710-908c-5d7c-a964-b0024b0b97a7",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Polish medical records vendor MyDr breached; data of up to 18.8 million people in scope",
+   "description": "Poland's Ministry of Digital Affairs confirmed on August 12, 2026 a cyberattack on MyDr, a vendor of electronic medical records software. By the ministry's figures the breach could cover up to 18.8 million people and more than 12,000 medical providers. The company's chief executive said it was not yet certain that data of all those people was taken.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260811-mydr",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260811-mydr"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e55a3923-3b82-5d87-93d3-ec4ce16043c3",
+   "spec_version": "2.1",
+   "created": "2026-08-12T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ministry of Digital Affairs (Poland) (asserts)",
+   "content": "Poland's Ministry of Digital Affairs confirmed on Wednesday, August 12, 2026 a cyberattack on the company MyDr, as reported by RMF24 on August 13, which says data of 19 million people leaked and that each medical provider has 72 hours to notify the data protection authority once MyDr tells it which patients are affected.",
+   "authors": [
+    "Ministry of Digital Affairs (Poland)"
+   ],
+   "object_refs": [
+    "incident--6b41a710-908c-5d7c-a964-b0024b0b97a7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--866e05d7-801c-537e-909d-86cfa2fb72de",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ministry of Digital Affairs (Poland) (asserts)",
+   "content": "By the ministry's figures the leak at MyDr, a software vendor for more than ten thousand practices, could cover up to 18.8 million people and more than 12,000 medical entities, as reported by Bezprawnik, which says the data protection authority added a round of inspections because of it; Medycyna Praktyczna reports that data of nearly 19 million patients of 12,000 providers leaked.",
+   "authors": [
+    "Ministry of Digital Affairs (Poland)"
+   ],
+   "object_refs": [
+    "incident--6b41a710-908c-5d7c-a964-b0024b0b97a7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--760bbe8b-1dd8-5b93-8907-befa1d10ced7",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "MyDr (asserts)",
+   "content": "The head of MyDr said in a statement that it is not yet certain whether data of all 18 million people was stolen, read or published, as reported by Spider's Web.",
+   "authors": [
+    "MyDr"
+   ],
+   "object_refs": [
+    "incident--6b41a710-908c-5d7c-a964-b0024b0b97a7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fe743f43-1362-5bab-82eb-43c514a15042",
+   "spec_version": "2.1",
+   "created": "2026-08-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Unnamed claimants (asserts)",
+   "content": "People presenting themselves as the perpetrators claim to hold data covering about 18 million national identity numbers, as reported by iMagazine on August 11, 2026.",
+   "authors": [
+    "Unnamed claimants"
+   ],
+   "object_refs": [
+    "incident--6b41a710-908c-5d7c-a964-b0024b0b97a7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--69b0e94d-49ae-5602-8983-3a08daadc113",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -15258,7 +15393,7 @@
    "id": "incident--b4e2ff26-997a-50b8-8cbc-05f35aefcbf5",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -15273,7 +15408,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "fraud"
@@ -15284,7 +15419,7 @@
    "id": "note--6989b00e-acfa-5967-ab72-56f38b0c99ea",
    "spec_version": "2.1",
    "created": "2026-11-04T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Crédit Mutuel Arkéa (asserts)",
    "content": "Crédit Mutuel Arkéa says it was the victim of an attack that allowed fraudulent operations, that the incident is under control and that it poses no threat to its solvency.",
@@ -15303,7 +15438,7 @@
    "id": "note--6dfc438e-116e-55b2-aa18-659d23dd0247",
    "spec_version": "2.1",
    "created": "2026-11-06T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Boursorama (asserts)",
    "content": "Boursorama reports that Crédit Mutuel Arkéa has recovered part of the more than EUR 100 million taken.",
@@ -15322,7 +15457,7 @@
    "id": "note--9e807f0c-6518-5bff-99af-7c637cb92730",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Paris public prosecutor's office (asserts)",
    "content": "The Paris public prosecutor's office confirmed that investigators are assessing potential losses of EUR 220 million, a figure that may be revised, and that nine people were placed under formal investigation in Paris on December 18, 2026, five of them held in pretrial detention, as reported by Beinsure on December 21, 2026.",
@@ -15341,10 +15476,29 @@
    "id": "note--96e7d925-39f5-5c8e-9ba1-9d0ac14547d4",
    "spec_version": "2.1",
    "created": "2026-12-14T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Anneli Tuominen, ECB Supervisory Board (asserts)",
    "content": "Anneli Tuominen, a member of the ECB's Supervisory Board, called the attack on Crédit Mutuel Arkéa one of the worst in recent times in an interview conducted on December 14 and published by the ECB on December 21, 2026. The loss figure of EUR 118 million was put to her by the interviewers and she did not confirm it.",
+   "authors": [
+    "Anneli Tuominen, ECB Supervisory Board"
+   ],
+   "object_refs": [
+    "incident--b4e2ff26-997a-50b8-8cbc-05f35aefcbf5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8094c104-0e86-5252-acfe-075f5185e9a8",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anneli Tuominen, ECB Supervisory Board (asserts)",
+   "content": "Anneli Tuominen, a member of the ECB's Supervisory Board, said in an interview conducted on December 14 and published by the ECB on December 21, 2026 that cyber incidents reported to the ECB by banks doubled in 2026, from 45 to 90, with a spike in the second half of the year, and that the latest attacks combine cyber expertise, AI and crypto-assets. She does not say AI was used against this bank.",
    "authors": [
     "Anneli Tuominen, ECB Supervisory Board"
    ],
@@ -16009,6 +16163,89 @@
    ],
    "object_refs": [
     "incident--fdb44ce0-5826-5a48-8f9c-2edd6b0c420b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--a64d488a-42e4-5e01-b53b-c6025bc6d492",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Chow Sang Sang reports unauthorized access to customer and employee data in a filing",
+   "description": "Chow Sang Sang, a Hong Kong-listed jewellery retailer, said on November 12, 2026 that it detected unauthorized access to its systems on November 9, involving its membership system and official e-commerce channels. Customer and employee data was accessed and may have been extracted. The company told the police and the privacy commissioner's office and is notifying those affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261109-chow-sang-sang",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261109-chow-sang-sang"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2a3d9c12-58ce-58fc-958e-3f5a61e98f19",
+   "spec_version": "2.1",
+   "created": "2026-11-13T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Chow Sang Sang Holdings International (asserts)",
+   "content": "Chow Sang Sang said it first detected the breach on November 9, 2026, that initial investigations showed the data accessed included its membership system and official e-commerce channels, that certain customer and employee information was accessed and may have been extracted, subject to verification, and that it reported the incident to the Hong Kong police and the privacy commissioner's office, as reported by Rapaport.",
+   "authors": [
+    "Chow Sang Sang Holdings International"
+   ],
+   "object_refs": [
+    "incident--a64d488a-42e4-5e01-b53b-c6025bc6d492"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--072b613d-d887-5a86-916f-502eab646c14",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Chow Sang Sang Holdings International (asserts)",
+   "content": "The company's statement says potentially affected customer records include names, contact numbers, email addresses, partial order details and the last four digits of credit card numbers, and that it has taken steps to contain all unauthorised access, as reported by Marketing-Interactive.",
+   "authors": [
+    "Chow Sang Sang Holdings International"
+   ],
+   "object_refs": [
+    "incident--a64d488a-42e4-5e01-b53b-c6025bc6d492"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--afc083c1-161c-5528-a721-ff641c77dafd",
+   "spec_version": "2.1",
+   "created": "2026-11-13T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Chow Sang Sang Holdings International (asserts)",
+   "content": "Chow Sang Sang said late on Thursday, November 12, 2026 that it detected unauthorized access to its systems on Monday with potential extraction of customer and employee personal data, and that it is notifying affected customers and employees while the investigation continues, as summarized by MLex from the company's official statement.",
+   "authors": [
+    "Chow Sang Sang Holdings International"
+   ],
+   "object_refs": [
+    "incident--a64d488a-42e4-5e01-b53b-c6025bc6d492"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -19026,6 +19263,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--ff75fb74-d29e-55c5-9c12-ad9b3ebce4c5",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Hong Kong's SmartPLAY sports booking system breach may affect about 90,000 people",
+   "description": "Hong Kong's privacy commissioner's office said on November 27, 2026 that a suspected breach of SmartPLAY, the Leisure and Cultural Services Department's sports booking system, may affect about 90,000 people. Users had reported receiving verification-code emails they had not requested. One outlet says the accounts are legacy ones and hold dates of birth, phone numbers and addresses.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261127-leisure-and-cultural-services-department-hong-kong",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261127-leisure-and-cultural-services-department-hong-kong"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--81b25bd2-9524-5803-93b9-0c9292ab8719",
+   "spec_version": "2.1",
+   "created": "2026-11-27T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (asserts)",
+   "content": "Hong Kong's Office of the Privacy Commissioner for Personal Data said on Friday, November 27, 2026 that it had received a data breach notification that day and that preliminary findings suggested a suspected breach of the Leisure and Cultural Services Department's SmartPLAY booking system may affect around 90,000 people; the incident came to light after users reported receiving emails with verification codes without having used the system, as reported by The Standard.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--ff75fb74-d29e-55c5-9c12-ad9b3ebce4c5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2e50efbc-61d2-5da5-846c-fa0b2ede5e4c",
+   "spec_version": "2.1",
+   "created": "2026-11-28T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Dimsum Daily (asserts)",
+   "content": "Dimsum Daily reported on November 28, 2026 that SmartPLAY exposed about 90,000 legacy Leisure Link accounts, including dates of birth, phone numbers, addresses, gender and email addresses.",
+   "authors": [
+    "Dimsum Daily"
+   ],
+   "object_refs": [
+    "incident--ff75fb74-d29e-55c5-9c12-ad9b3ebce4c5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--604a1381-5aa9-5368-9832-124f6c338999",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -20131,7 +20432,7 @@
    "id": "incident--92671586-78b1-58ed-bd57-e1c14f582f13",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -20146,7 +20447,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach",
@@ -20159,7 +20460,7 @@
    "id": "note--f9ac2671-b367-5902-9331-0c658c393a57",
    "spec_version": "2.1",
    "created": "2026-12-02T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "BRED Banque Populaire (asserts)",
    "content": "BRED Banque Populaire said on December 2, 2026 that it had been the target the day before of an attack that caused a data leak, that it had suspended access to its online banking portal and mobile app as a precaution, and that no fraudulent operation had been identified; it told AFP that the theft concerned fewer than 3% of its customers, as reported by Tout sur mes finances.",
@@ -20178,7 +20479,7 @@
    "id": "note--73effb98-ef17-5433-a8d0-0cabb0df3574",
    "spec_version": "2.1",
    "created": "2026-12-02T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Tout sur mes finances (asserts)",
    "content": "Tout sur mes finances reports that the bank has 1.7 million customers, which puts the share stated by the bank at fewer than about 51,000 people.",
@@ -20197,12 +20498,31 @@
    "id": "note--556cee8e-254f-54b5-9bd3-8c6ec6af39ea",
    "spec_version": "2.1",
    "created": "2026-12-03T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "BRED Banque Populaire (asserts)",
    "content": "BRED Banque Populaire said on December 3, 2026 that customers could again reach its online banking portal and mobile app, as reported by eSecurity Planet; its customer notice says the exposed information was personal identity data and, for some customers, their IBAN, as reported by Clubic.",
    "authors": [
     "BRED Banque Populaire"
+   ],
+   "object_refs": [
+    "incident--92671586-78b1-58ed-bd57-e1c14f582f13"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1e1d3048-38b3-51e9-a978-0db46445ea2c",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anneli Tuominen, ECB Supervisory Board (asserts)",
+   "content": "Anneli Tuominen, a member of the ECB's Supervisory Board, said in an interview conducted on December 14 and published by the ECB on December 21, 2026 that cyber incidents reported to the ECB by banks doubled in 2026, from 45 to 90, with a spike in the second half of the year, and that the latest attacks combine cyber expertise, AI and crypto-assets. She does not say AI was used against this bank.",
+   "authors": [
+    "Anneli Tuominen, ECB Supervisory Board"
    ],
    "object_refs": [
     "incident--92671586-78b1-58ed-bd57-e1c14f582f13"
@@ -30301,6 +30621,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--d7406366-487e-50bd-bcbc-66d5de5facac",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--6b41a710-908c-5d7c-a964-b0024b0b97a7",
+   "target_ref": "identity--0cd8fb11-e281-5af9-b4bd-3d37a5cb0b58",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--4ce64ecd-f641-5b9c-83d0-0685021967e3",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -31617,6 +31951,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--5f2c8625-e4b4-5fbe-8e55-cf47d5d5a381",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a64d488a-42e4-5e01-b53b-c6025bc6d492",
+   "target_ref": "identity--249010b1-f3ba-5bc9-9e27-8194f1df81c5",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--2a6a20d5-abb5-5476-810a-ef8c7d1c1db3",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -32199,6 +32547,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--2a6da54d-622b-5651-8e0c-fc85d06ef9ed",
    "target_ref": "identity--bd59c2d4-0ec4-50e3-a38a-c3b91c4c0ee1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--c9585911-e785-5db3-a465-37e674f498ce",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ff75fb74-d29e-55c5-9c12-ad9b3ebce4c5",
+   "target_ref": "identity--79ac43fc-0d56-5205-a3da-fa294b8bdd50",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T14:19:27Z",
+  "generated": "2026-12-22T15:31:25Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 315,
+   "events": 318,
    "campaigns": 13,
-   "entities": 318,
+   "entities": 320,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 591
+   "sources": 600
   }
  },
  "events": [
@@ -9795,6 +9795,151 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260810-boston-healthcare-for-the-homeless-program"
   },
   {
+   "id": "EV-20260811-mydr",
+   "title": "Polish medical records vendor MyDr breached; data of up to 18.8 million people in scope",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-mydr",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "MyDr",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "PL"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-08-11",
+     "precision": "on_or_before",
+     "claims": [
+      "#C4"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "national identity numbers",
+     "patient records",
+     "prescription and medication data"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. The ministry and the company name no attacker; the press relays a third party's attribution to a named account.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Poland's Ministry of Digital Affairs confirmed on August 12, 2026 a cyberattack on MyDr, a vendor of electronic medical records software. By the ministry's figures the breach could cover up to 18.8 million people and more than 12,000 medical providers. The company's chief executive said it was not yet certain that data of all those people was taken.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Ministry of Digital Affairs (Poland)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Poland's Ministry of Digital Affairs confirmed on Wednesday, August 12, 2026 a cyberattack on the company MyDr, as reported by RMF24 on August 13, which says data of 19 million people leaked and that each medical provider has 72 hours to notify the data protection authority once MyDr tells it which patients are affected.",
+     "sources": [
+      "SRC-c29aa6fa89"
+     ],
+     "date": "2026-08-12"
+    },
+    {
+     "id": "C2",
+     "speaker": "Ministry of Digital Affairs (Poland)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "By the ministry's figures the leak at MyDr, a software vendor for more than ten thousand practices, could cover up to 18.8 million people and more than 12,000 medical entities, as reported by Bezprawnik, which says the data protection authority added a round of inspections because of it; Medycyna Praktyczna reports that data of nearly 19 million patients of 12,000 providers leaked.",
+     "sources": [
+      "SRC-15b213a40d",
+      "SRC-71e34c3545"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "MyDr",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The head of MyDr said in a statement that it is not yet certain whether data of all 18 million people was stolen, read or published, as reported by Spider's Web.",
+     "sources": [
+      "SRC-6eaafa8142"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C4",
+     "speaker": "Unnamed claimants",
+     "speaker_type": "claimant",
+     "stance": "asserts",
+     "statement": "People presenting themselves as the perpetrators claim to hold data covering about 18 million national identity numbers, as reported by iMagazine on August 11, 2026.",
+     "sources": [
+      "SRC-ae6a59ffcd"
+     ],
+     "date": "2026-08-11"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260811-mydr"
+  },
+  {
    "id": "EV-20260813-nick-scali",
    "title": "Nick Scali takes systems offline while it investigates a security incident",
    "status": "published",
@@ -18701,15 +18846,19 @@
     "data_types": []
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "An ECB supervisor ties the 2026 rise in attacks on banks reporting to the ECB, with its spike in the second half of the year, to attacks that combine cyber expertise, AI and crypto-assets. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C5"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -18782,11 +18931,22 @@
       "SRC-6d3c83faee"
      ],
      "date": "2026-12-14"
+    },
+    {
+     "id": "C5",
+     "speaker": "Anneli Tuominen, ECB Supervisory Board",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Anneli Tuominen, a member of the ECB's Supervisory Board, said in an interview conducted on December 14 and published by the ECB on December 21, 2026 that cyber incidents reported to the ECB by banks doubled in 2026, from 45 to 90, with a spike in the second half of the year, and that the latest attacks combine cyber expertise, AI and crypto-assets. She does not say AI was used against this bank.",
+     "sources": [
+      "SRC-6d3c83faee"
+     ],
+     "date": "2026-12-14"
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "finance_insurance"
    ],
@@ -20038,6 +20198,144 @@
     "retail_consumer"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261108-iris-ohyama"
+  },
+  {
+   "id": "EV-20261109-chow-sang-sang",
+   "title": "Chow Sang Sang reports unauthorized access to customer and employee data in a filing",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-chow-sang-sang",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Chow Sang Sang Holdings International",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-12",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "contact numbers",
+     "email addresses",
+     "partial order details",
+     "last four digits of card numbers",
+     "employee data"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. The company names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Chow Sang Sang, a Hong Kong-listed jewellery retailer, said on November 12, 2026 that it detected unauthorized access to its systems on November 9, involving its membership system and official e-commerce channels. Customer and employee data was accessed and may have been extracted. The company told the police and the privacy commissioner's office and is notifying those affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Chow Sang Sang Holdings International",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Chow Sang Sang said it first detected the breach on November 9, 2026, that initial investigations showed the data accessed included its membership system and official e-commerce channels, that certain customer and employee information was accessed and may have been extracted, subject to verification, and that it reported the incident to the Hong Kong police and the privacy commissioner's office, as reported by Rapaport.",
+     "sources": [
+      "SRC-30c7c8fb98"
+     ],
+     "date": "2026-11-13"
+    },
+    {
+     "id": "C2",
+     "speaker": "Chow Sang Sang Holdings International",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The company's statement says potentially affected customer records include names, contact numbers, email addresses, partial order details and the last four digits of credit card numbers, and that it has taken steps to contain all unauthorised access, as reported by Marketing-Interactive.",
+     "sources": [
+      "SRC-f2bd290ff8"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "Chow Sang Sang Holdings International",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Chow Sang Sang said late on Thursday, November 12, 2026 that it detected unauthorized access to its systems on Monday with potential extraction of customer and employee personal data, and that it is notifying affected customers and employees while the investigation continues, as summarized by MLex from the company's official statement.",
+     "sources": [
+      "SRC-0ce6deb6e0"
+     ],
+     "date": "2026-11-13"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261109-chow-sang-sang"
   },
   {
    "id": "EV-20261111-autopay",
@@ -25136,6 +25434,129 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261127-kinatico"
   },
   {
+   "id": "EV-20261127-leisure-and-cultural-services-department-hong-kong",
+   "title": "Hong Kong's SmartPLAY sports booking system breach may affect about 90,000 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-leisure-and-cultural-services-department-hong-kong",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Leisure and Cultural Services Department (Hong Kong)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "provincial"
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [
+     "SmartPLAY booking system"
+    ],
+    "data_types": [
+     "dates of birth",
+     "phone numbers",
+     "addresses",
+     "gender",
+     "email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. Neither the department nor the regulator names an attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hong Kong's privacy commissioner's office said on November 27, 2026 that a suspected breach of SmartPLAY, the Leisure and Cultural Services Department's sports booking system, may affect about 90,000 people. Users had reported receiving verification-code emails they had not requested. One outlet says the accounts are legacy ones and hold dates of birth, phone numbers and addresses.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's Office of the Privacy Commissioner for Personal Data said on Friday, November 27, 2026 that it had received a data breach notification that day and that preliminary findings suggested a suspected breach of the Leisure and Cultural Services Department's SmartPLAY booking system may affect around 90,000 people; the incident came to light after users reported receiving emails with verification codes without having used the system, as reported by The Standard.",
+     "sources": [
+      "SRC-a8f73be1aa"
+     ],
+     "date": "2026-11-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "Dimsum Daily",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Dimsum Daily reported on November 28, 2026 that SmartPLAY exposed about 90,000 legacy Leisure Link accounts, including dates of birth, phone numbers, addresses, gender and email addresses.",
+     "sources": [
+      "SRC-168e92bcd1"
+     ],
+     "date": "2026-11-28"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261127-leisure-and-cultural-services-department-hong-kong"
+  },
+  {
    "id": "EV-20261127-redsys",
    "title": "Redsys reports a possible theft of card data in online payments",
    "status": "published",
@@ -26957,15 +27378,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported. The bank names no attacker or method.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "An ECB supervisor ties the 2026 rise in attacks on banks reporting to the ECB, with its spike in the second half of the year, to attacks that combine cyber expertise, AI and crypto-assets. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -27039,11 +27464,22 @@
       "SRC-8d754f653d"
      ],
      "date": "2026-12-03"
+    },
+    {
+     "id": "C4",
+     "speaker": "Anneli Tuominen, ECB Supervisory Board",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Anneli Tuominen, a member of the ECB's Supervisory Board, said in an interview conducted on December 14 and published by the ECB on December 21, 2026 that cyber incidents reported to the ECB by banks doubled in 2026, from 45 to 90, with a spike in the second half of the year, and that the latest attacks combine cyber expertise, AI and crypto-assets. She does not say AI was used against this bank.",
+     "sources": [
+      "SRC-6d3c83faee"
+     ],
+     "date": "2026-12-14"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "finance_insurance"
    ],

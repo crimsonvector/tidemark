@@ -2,6 +2,14 @@
 
 ## 2026-12-22
 
+- Added: EV-20260811-mydr, Polish medical records vendor MyDr breached; data of up to 18.8 million people in scope
+- Added: EV-20261109-chow-sang-sang, Chow Sang Sang reports unauthorized access to customer and employee data in a filing
+- Added: EV-20261127-leisure-and-cultural-services-department-hong-kong, Hong Kong's SmartPLAY sports booking system breach may affect about 90,000 people
+- Updated: EV-20261104-credit-mutuel-arkea, Crédit Mutuel Arkéa reports fraudulent operations of more than EUR 100 million
+- Updated: EV-20261201-bred-banque-populaire, BRED Banque Populaire suspends online banking after an attack that leaked client data
+
+## 2026-12-22
+
 - Added: EV-20260703-singapore-land-authority, Singapore Land Authority says vendor test environment breach exposed about 70,000 people
 - Added: EV-20260927-fakturownia, Polish invoicing service Fakturownia says a large part of its database was copied
 - Added: EV-20261105-sogo-hong-kong, Sogo Hong Kong membership system breach may affect about 820,000 members

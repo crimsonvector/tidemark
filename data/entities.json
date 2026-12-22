@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T14:19:23Z",
+  "generated": "2026-12-22T15:31:19Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 315,
+   "events": 318,
    "campaigns": 13,
-   "entities": 318,
+   "entities": 320,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 591
+   "sources": 600
   }
  },
  "entities": [
@@ -892,6 +892,21 @@
    "country": "SG",
    "public_company": false,
    "ticker": null
+  },
+  {
+   "id": "ORG-chow-sang-sang",
+   "name": "Chow Sang Sang Holdings International",
+   "aliases": [
+    "Chow Sang Sang",
+    "周生生"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "HK",
+   "public_company": true,
+   "ticker": "116"
   },
   {
    "id": "ORG-cia-odni-nga-osint-system",
@@ -2612,6 +2627,20 @@
    "country": "DE",
    "public_company": true,
    "ticker": "MUV2"
+  },
+  {
+   "id": "ORG-mydr",
+   "name": "MyDr",
+   "aliases": [
+    "MyDr EDM"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "PL",
+   "public_company": false,
+   "ticker": null
   },
   {
    "id": "ORG-myriad-genetics",
