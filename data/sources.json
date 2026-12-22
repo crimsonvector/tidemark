@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T16:44:51Z",
+  "generated": "2026-12-22T17:03:13Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 324,
+   "events": 328,
    "campaigns": 13,
-   "entities": 326,
+   "entities": 330,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 617
+   "sources": 625
   }
  },
  "sources": [
@@ -29,6 +29,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-006d13eb48",
+   "url": "https://www.dimsumdaily.hk/data-breach-at-construction-industry-council-app-exposes-personal-details-of-around-500000-registered-workers/",
+   "title": "Data breach at Construction Industry Council app exposes personal details of around 500,000 registered workers",
+   "publisher": "Dimsum Daily",
+   "author": "Edward Zhang",
+   "published": "2026-11-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -801,6 +814,19 @@
    "via": null
   },
   {
+   "id": "SRC-172b1c5dce",
+   "url": "https://police.act.gov.au/news/2026-media-releases/december/online-reporting-services-taken-offline-in-precautionary-measure",
+   "title": "Online reporting services taken offline in precautionary measure",
+   "publisher": "ACT Policing",
+   "author": null,
+   "published": "2026-12-16",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-1768695a9e",
    "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
    "title": "Allstate blames service disruptions on AI-driven cyberattacks",
@@ -1057,6 +1083,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2213abdfeb",
+   "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077tgskq4ffnhr.pdf",
+   "title": "Wesfarmers cyber security update",
+   "publisher": "Wesfarmers (ASX release)",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -1633,6 +1672,19 @@
    "via": null
   },
   {
+   "id": "SRC-2f2e61f3cc",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1879600-20261128.htm",
+   "title": "建造業議會程式被未經授權存取 或涉50萬工人姓名及電話等資料",
+   "publisher": "RTHK",
+   "author": null,
+   "published": "2026-11-28",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-2f508ccbed",
    "url": "https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident",
    "title": "Update for October 30th, 2026 Data Security Incident",
@@ -1919,6 +1971,19 @@
    "via": null
   },
   {
+   "id": "SRC-35c3db9249",
+   "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1557804/latest-news",
+   "title": "私隱公署接獲永明金融資料外洩通報 涉11萬客戶資料 包括小量客戶銀行帳戶號碼",
+   "publisher": "AASTOCKS",
+   "author": null,
+   "published": "2026-12-02",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-35e4bfb243",
    "url": "https://www.cryptotimes.io/2026/05/29/manta-incubated-superfortune-hit-by-15m-multisig-exploit-gua-token-plunges/",
    "title": "Manta-incubated SUPERFORTUNE hit by $15M multisig exploit, GUA token plunges",
@@ -2006,6 +2071,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-397b73a863",
+   "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach",
+   "title": "Notice regarding Bunnings data breach",
+   "publisher": "Bunnings",
+   "author": null,
+   "published": "2026-12-10",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3739,6 +3817,19 @@
    "via": null
   },
   {
+   "id": "SRC-70768d7db3",
+   "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1880107-20261202.htm",
+   "title": "私隐公署接获永明金融资料外泄通报 约11万名客户资料或受影响",
+   "publisher": "RTHK",
+   "author": null,
+   "published": "2026-12-02",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-7179997f14",
    "url": "https://socradar.io/blog/global-nemesiis-pandemic/",
    "title": "Global NemesIIS (CVE-2026-142748) campaign",
@@ -4684,6 +4775,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-8e715da86d",
+   "url": "https://www.cyberdaily.au/security/14606-afp-takes-act-reporting-services-offline",
+   "title": "AFP takes ACT reporting services offline",
+   "publisher": "Cyber Daily",
+   "author": "David Hollingworth",
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },

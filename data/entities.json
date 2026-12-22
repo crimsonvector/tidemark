@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T16:44:51Z",
+  "generated": "2026-12-22T17:03:13Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 324,
+   "events": 328,
    "campaigns": 13,
-   "entities": 326,
+   "entities": 330,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 617
+   "sources": 625
   }
  },
  "entities": [
@@ -115,6 +115,20 @@
    "country": "GB",
    "public_company": true,
    "ticker": "ACSO"
+  },
+  {
+   "id": "ORG-act-policing",
+   "name": "ACT Policing",
+   "aliases": [
+    "Australian Federal Police, ACT Policing"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "AU",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-adapthealth",
@@ -779,6 +793,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-bunnings",
+   "name": "Bunnings Group",
+   "aliases": [
+    "Bunnings",
+    "Bunnings Warehouse"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "AU",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-burger-king-japan",
    "name": "Burger King Japan",
    "aliases": [
@@ -1052,6 +1081,21 @@
    "naics": null,
    "country": "US",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-construction-industry-council-hong-kong",
+   "name": "Construction Industry Council (Hong Kong)",
+   "aliases": [
+    "CIC",
+    "建造業議會"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "HK",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -3780,6 +3824,21 @@
    "sector_group": "finance_insurance",
    "naics": "52",
    "country": "ZZ",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-sun-life-hong-kong",
+   "name": "Sun Life Hong Kong Limited",
+   "aliases": [
+    "Sun Life Hong Kong",
+    "香港永明金融"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "HK",
    "public_company": false,
    "ticker": null
   },

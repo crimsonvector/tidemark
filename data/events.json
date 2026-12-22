@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T16:44:57Z",
+  "generated": "2026-12-22T17:03:19Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 324,
+   "events": 328,
    "campaigns": 13,
-   "entities": 326,
+   "entities": 330,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 617
+   "sources": 625
   }
  },
  "events": [
@@ -25434,6 +25434,140 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261126-uk-department-for-work-and-pensions"
   },
   {
+   "id": "EV-20261127-construction-industry-council-hong-kong",
+   "title": "Hong Kong construction council app breach may expose about 500,000 workers' data",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-construction-industry-council-hong-kong",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Construction Industry Council (Hong Kong)",
+     "kind": "other",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-28",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "CIC APP mobile application"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "gender",
+     "telephone numbers",
+     "identity document numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. The council names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hong Kong's Construction Industry Council said on November 28, 2026 that it detected suspicious activity on the server of its CIC APP the day before and found unauthorised access to personal data. About 500,000 registered workers may be affected: names, dates of birth, gender, phone numbers and identity document numbers. The app was suspended. No financial data was involved.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Construction Industry Council (Hong Kong)",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Construction Industry Council said on November 28, 2026 that it detected suspicious activity on the server of its CIC APP on November 27 and found unauthorised access to personal data, that preliminary investigation shows data of about 500,000 registered workers may be involved, including names, dates of birth, gender, telephone numbers and identity document numbers, and that no financial data is involved, as RTHK and Dimsum Daily report.",
+     "sources": [
+      "SRC-2f2e61f3cc",
+      "SRC-006d13eb48"
+     ],
+     "date": "2026-11-28"
+    },
+    {
+     "id": "C2",
+     "speaker": "Construction Industry Council (Hong Kong)",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The council said it suspended the app at once, engaged independent cybersecurity forensic specialists, reported the case to the police and notified the privacy commissioner's office and the Digital Policy Office, and that its other systems and the site entry card system were unaffected, as RTHK and Dimsum Daily report.",
+     "sources": [
+      "SRC-2f2e61f3cc",
+      "SRC-006d13eb48"
+     ],
+     "date": "2026-11-28"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "other"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261127-construction-industry-council-hong-kong"
+  },
+  {
    "id": "EV-20261127-kinatico",
    "title": "Kinatico takes its Cited platform offline after unauthorized access to data of 320 people",
    "status": "published",
@@ -27354,6 +27488,138 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261130-state-bar-of-texas"
+  },
+  {
+   "id": "EV-20261130-sun-life-hong-kong",
+   "title": "Sun Life Hong Kong system accessed; about 110,000 customers may be affected",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-sun-life-hong-kong",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Sun Life Hong Kong Limited",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-02",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "policy information",
+     "insurance broker information",
+     "email addresses",
+     "phone numbers",
+     "health data including diagnoses and claim amounts",
+     "addresses",
+     "bank account numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. Neither the company nor the regulator names an attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Sun Life Hong Kong said it identified on November 30, 2026 unauthorised access to one of its systems, limited to its life and health business. The privacy commissioner's office said on December 2 that about 110,000 customers may be affected, including health data of about 800 and a few addresses and bank account numbers. Pension accounts were not affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Sun Life Hong Kong",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Sun Life Hong Kong said it identified an information security incident on Monday, November 30, 2026 involving unauthorised access to one of its systems, through which some client information may have been accessed, and that the incident involves only its life and health business, with Mandatory Provident Fund accounts and clients unaffected, as RTHK reports.",
+     "sources": [
+      "SRC-70768d7db3"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's privacy commissioner's office said on December 2, 2026 that it was notified the day before and that preliminary information shows personal data of about 110,000 customers may be affected: names, some policy information and broker information of about 82,000; names, email addresses and phone numbers of about 27,000 customers and insurance advisers; health data of about 800, including diagnoses, dates and claim amounts; and addresses and bank account numbers of a small number. The office has opened an investigation, as RTHK and AASTOCKS report.",
+     "sources": [
+      "SRC-70768d7db3",
+      "SRC-35c3db9249"
+     ],
+     "date": "2026-12-02"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261130-sun-life-hong-kong"
   },
   {
    "id": "EV-20261130-texas-workforce-commission",
@@ -32711,6 +32977,161 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261209-athene-holding"
+  },
+  {
+   "id": "EV-20261209-bunnings",
+   "title": "Bunnings says a system flaw exposed data of about 70,000 customers and suppliers",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-bunnings",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Bunnings Group",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU",
+    "NZ"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "email addresses",
+     "telephone numbers",
+     "addresses",
+     "order information"
+    ]
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Bunnings, the hardware retailer owned by Wesfarmers, said it identified on December 9, 2026 that a criminal had accessed names, email addresses and phone numbers of about 70,000 customers and suppliers in Australia and New Zealand through a system vulnerability. On December 14 Wesfarmers told the ASX that online order platforms were also accessed; that count is not yet stated.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Bunnings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bunnings said in a notice published on December 10, 2026 that it identified on December 9 an incident in which a criminal accessed personal information of about 70,000 customers and suppliers, limited to names, email addresses and telephone numbers, through a system vulnerability related to accounts on its Australian and New Zealand consumer and trade websites, its Retail and PowerPass app and limited supplier systems, and that it remediated the vulnerability with no disruption to its services.",
+     "sources": [
+      "SRC-397b73a863"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C2",
+     "speaker": "Bunnings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bunnings said no passwords, dates of birth, credit card details or transaction information were compromised and that it notified the Office of the Australian Information Commissioner, the Australian Signals Directorate and New Zealand's Office of the Privacy Commissioner.",
+     "sources": [
+      "SRC-397b73a863"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C3",
+     "speaker": "Wesfarmers",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Wesfarmers said in an ASX announcement on December 14, 2026 that Bunnings' continuing investigation into the incident reported on December 10 identified further unauthorised access, to the e-commerce platforms that process online orders in Australia and New Zealand, involving names, addresses, email addresses, phone numbers and order information; that the incidents involve different systems but appear to share a root cause, since remediated; and that the number of customers affected is still being confirmed.",
+     "sources": [
+      "SRC-2213abdfeb"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C4",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261209-bunnings"
   },
   {
    "id": "EV-20261209-gakken-holdings",
@@ -39277,6 +39698,141 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261215-trend-micro"
+  },
+  {
+   "id": "EV-20261216-act-policing",
+   "title": "ACT Policing suspends online crime reporting as a precaution against cyber threats",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "precautionary_takedown",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-act-policing",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "ACT Policing",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "ACT Policing online crime reporting"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. No incident or breach is confirmed. The Australian Federal Police describes the suspension as a precaution against cybersecurity threats.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "The Australian Federal Police suspended all ACT Policing online crime reporting functions on the evening of December 16, 2026, as a precaution against cybersecurity threats, while it carries out assurance work with technology providers. No incident or breach is confirmed. Reports by phone and at police stations continued. NSW Police had taken its own portals offline earlier that day.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "ACT Policing",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "ACT Policing said on December 16, 2026 that it suspended online community crime reporting services, covering all its online reporting functions, as a precautionary measure against cybersecurity threats, that the Australian Federal Police is undertaking assurance work in consultation with technology providers, that services will resume once security assurances are complete and that crime can still be reported by phone or at a police station.",
+     "sources": [
+      "SRC-172b1c5dce"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "iTnews",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "iTnews reported on the morning of December 17, 2026 that the Australian Federal Police had announced the suspension the night before and that the services would resume once security assurances were complete, and that NSW Police had also disabled online services as a precaution amid a wave of incidents at government entities.",
+     "sources": [
+      "SRC-c289819678"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C3",
+     "speaker": "Australian Federal Police",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Australian Federal Police said on the evening of December 16, 2026 that the impacted services include all ACT Policing Report A Crime functions, as Cyber Daily reports.",
+     "sources": [
+      "SRC-8e715da86d"
+     ],
+     "date": "2026-12-16"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261216-act-policing"
   },
   {
    "id": "EV-20261216-corrective-services-nsw",

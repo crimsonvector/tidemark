@@ -2,6 +2,13 @@
 
 ## 2026-12-22
 
+- Added: EV-20261127-construction-industry-council-hong-kong, Hong Kong construction council app breach may expose about 500,000 workers' data
+- Added: EV-20261130-sun-life-hong-kong, Sun Life Hong Kong system accessed; about 110,000 customers may be affected
+- Added: EV-20261209-bunnings, Bunnings says a system flaw exposed data of about 70,000 customers and suppliers
+- Added: EV-20261216-act-policing, ACT Policing suspends online crime reporting as a precaution against cyber threats
+
+## 2026-12-22
+
 - Added: EV-20261118-aeon-credit-service-asia, AEON Credit Service (Asia) online services down for three days after unauthorised access
 - Added: EV-20261127-octopus-cards, Octopus says about 600,000 payment payee records were accessed in a cyberattack
 - Added: EV-20261201-monash-ivf, Monash IVF says patient health and financial data was stolen and later published online

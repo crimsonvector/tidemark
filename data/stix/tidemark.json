@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--54f8a229-4c11-5cd4-95db-c1111c86306d",
+ "id": "bundle--f730e169-ccf6-57da-a9b5-3d7668809315",
  "objects": [
   {
    "type": "identity",
@@ -119,6 +119,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--50bbd51e-1386-5ab7-9d61-8681eca19bcc",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "ACT Policing",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -894,6 +910,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--17c976a5-fd89-5f12-bb57-efbc3d2c95ce",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Bunnings Group",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--84073295-a245-54a6-ad64-15fdae639426",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1207,6 +1239,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--bbd41e26-f2ec-5cfa-bd61-c98e30790207",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Construction Industry Council (Hong Kong)",
+   "identity_class": "organization",
+   "sectors": [
+    "other"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -4324,6 +4372,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Step Finance",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--859e95ea-2fc6-59d1-8216-ad261b788684",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Sun Life Hong Kong Limited",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -19378,6 +19442,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--2f46269f-36a5-514f-98d1-092d16d76090",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Hong Kong construction council app breach may expose about 500,000 workers' data",
+   "description": "Hong Kong's Construction Industry Council said on November 28, 2026 that it detected suspicious activity on the server of its CIC APP the day before and found unauthorised access to personal data. About 500,000 registered workers may be affected: names, dates of birth, gender, phone numbers and identity document numbers. The app was suspended. No financial data was involved.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261127-construction-industry-council-hong-kong",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261127-construction-industry-council-hong-kong"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8b19eba8-dc28-5a8f-acea-7943464bc220",
+   "spec_version": "2.1",
+   "created": "2026-11-28T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Construction Industry Council (Hong Kong) (asserts)",
+   "content": "The Construction Industry Council said on November 28, 2026 that it detected suspicious activity on the server of its CIC APP on November 27 and found unauthorised access to personal data, that preliminary investigation shows data of about 500,000 registered workers may be involved, including names, dates of birth, gender, telephone numbers and identity document numbers, and that no financial data is involved, as RTHK and Dimsum Daily report.",
+   "authors": [
+    "Construction Industry Council (Hong Kong)"
+   ],
+   "object_refs": [
+    "incident--2f46269f-36a5-514f-98d1-092d16d76090"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b226610b-b51e-5a13-811c-34e3e9c7ab23",
+   "spec_version": "2.1",
+   "created": "2026-11-28T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Construction Industry Council (Hong Kong) (asserts)",
+   "content": "The council said it suspended the app at once, engaged independent cybersecurity forensic specialists, reported the case to the police and notified the privacy commissioner's office and the Digital Policy Office, and that its other systems and the site entry card system were unaffected, as RTHK and Dimsum Daily report.",
+   "authors": [
+    "Construction Industry Council (Hong Kong)"
+   ],
+   "object_refs": [
+    "incident--2f46269f-36a5-514f-98d1-092d16d76090"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--2a6da54d-622b-5651-8e0c-fc85d06ef9ed",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -20538,6 +20666,70 @@
    ],
    "object_refs": [
     "incident--4e020231-5d43-5f5c-81c0-85b0350e7e97"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--b0e94f49-91e7-5c40-b1d9-a926f77ba553",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Sun Life Hong Kong system accessed; about 110,000 customers may be affected",
+   "description": "Sun Life Hong Kong said it identified on November 30, 2026 unauthorised access to one of its systems, limited to its life and health business. The privacy commissioner's office said on December 2 that about 110,000 customers may be affected, including health data of about 800 and a few addresses and bank account numbers. Pension accounts were not affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261130-sun-life-hong-kong",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261130-sun-life-hong-kong"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8163d525-24b4-585c-9dae-f692559b8bdf",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sun Life Hong Kong (asserts)",
+   "content": "Sun Life Hong Kong said it identified an information security incident on Monday, November 30, 2026 involving unauthorised access to one of its systems, through which some client information may have been accessed, and that the incident involves only its life and health business, with Mandatory Provident Fund accounts and clients unaffected, as RTHK reports.",
+   "authors": [
+    "Sun Life Hong Kong"
+   ],
+   "object_refs": [
+    "incident--b0e94f49-91e7-5c40-b1d9-a926f77ba553"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--62e96d37-a50e-5e0a-b7fb-f51a6b0d9392",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (asserts)",
+   "content": "Hong Kong's privacy commissioner's office said on December 2, 2026 that it was notified the day before and that preliminary information shows personal data of about 110,000 customers may be affected: names, some policy information and broker information of about 82,000; names, email addresses and phone numbers of about 27,000 customers and insurance advisers; health data of about 800, including diagnoses, dates and claim amounts; and addresses and bank account numbers of a small number. The office has opened an investigation, as RTHK and AASTOCKS report.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--b0e94f49-91e7-5c40-b1d9-a926f77ba553"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -23799,6 +23991,108 @@
    ],
    "object_refs": [
     "incident--ffeff71d-fb0b-501f-8556-dd181d760cfb"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--cb1162aa-1c07-5886-8822-93accca057af",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Bunnings says a system flaw exposed data of about 70,000 customers and suppliers",
+   "description": "Bunnings, the hardware retailer owned by Wesfarmers, said it identified on December 9, 2026 that a criminal had accessed names, email addresses and phone numbers of about 70,000 customers and suppliers in Australia and New Zealand through a system vulnerability. On December 14 Wesfarmers told the ASX that online order platforms were also accessed; that count is not yet stated.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261209-bunnings",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261209-bunnings"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ae853bad-8960-5e40-8346-a0bce02c327a",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bunnings (asserts)",
+   "content": "Bunnings said in a notice published on December 10, 2026 that it identified on December 9 an incident in which a criminal accessed personal information of about 70,000 customers and suppliers, limited to names, email addresses and telephone numbers, through a system vulnerability related to accounts on its Australian and New Zealand consumer and trade websites, its Retail and PowerPass app and limited supplier systems, and that it remediated the vulnerability with no disruption to its services.",
+   "authors": [
+    "Bunnings"
+   ],
+   "object_refs": [
+    "incident--cb1162aa-1c07-5886-8822-93accca057af"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6fd11057-4214-5cf5-802f-72e95901e8b4",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bunnings (asserts)",
+   "content": "Bunnings said no passwords, dates of birth, credit card details or transaction information were compromised and that it notified the Office of the Australian Information Commissioner, the Australian Signals Directorate and New Zealand's Office of the Privacy Commissioner.",
+   "authors": [
+    "Bunnings"
+   ],
+   "object_refs": [
+    "incident--cb1162aa-1c07-5886-8822-93accca057af"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4409715d-60db-50a9-a13d-c6ccce62d05e",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Wesfarmers (asserts)",
+   "content": "Wesfarmers said in an ASX announcement on December 14, 2026 that Bunnings' continuing investigation into the incident reported on December 10 identified further unauthorised access, to the e-commerce platforms that process online orders in Australia and New Zealand, involving names, addresses, email addresses, phone numbers and order information; that the incidents involve different systems but appear to share a root cause, since remediated; and that the number of customers affected is still being confirmed.",
+   "authors": [
+    "Wesfarmers"
+   ],
+   "object_refs": [
+    "incident--cb1162aa-1c07-5886-8822-93accca057af"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7158f75a-d7aa-50eb-8487-3229e1cc84a2",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
+   ],
+   "object_refs": [
+    "incident--cb1162aa-1c07-5886-8822-93accca057af"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -28142,6 +28436,89 @@
    ],
    "object_refs": [
     "incident--fe6efd8b-0bb2-5a97-9485-56863ff30391"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--66543a0d-e3d5-58b6-a1bf-659da805db36",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "ACT Policing suspends online crime reporting as a precaution against cyber threats",
+   "description": "The Australian Federal Police suspended all ACT Policing online crime reporting functions on the evening of December 16, 2026, as a precaution against cybersecurity threats, while it carries out assurance work with technology providers. No incident or breach is confirmed. Reports by phone and at police stations continued. NSW Police had taken its own portals offline earlier that day.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261216-act-policing",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261216-act-policing"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "precautionary_takedown",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8ae1a3bc-46c3-5298-9acf-d02d0373fb42",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "ACT Policing (asserts)",
+   "content": "ACT Policing said on December 16, 2026 that it suspended online community crime reporting services, covering all its online reporting functions, as a precautionary measure against cybersecurity threats, that the Australian Federal Police is undertaking assurance work in consultation with technology providers, that services will resume once security assurances are complete and that crime can still be reported by phone or at a police station.",
+   "authors": [
+    "ACT Policing"
+   ],
+   "object_refs": [
+    "incident--66543a0d-e3d5-58b6-a1bf-659da805db36"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--22e0f510-1c2b-5c18-b131-32d4bfce2356",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "iTnews (asserts)",
+   "content": "iTnews reported on the morning of December 17, 2026 that the Australian Federal Police had announced the suspension the night before and that the services would resume once security assurances were complete, and that NSW Police had also disabled online services as a precaution amid a wave of incidents at government entities.",
+   "authors": [
+    "iTnews"
+   ],
+   "object_refs": [
+    "incident--66543a0d-e3d5-58b6-a1bf-659da805db36"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f4854054-4775-5920-9e26-79398716b080",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Australian Federal Police (asserts)",
+   "content": "The Australian Federal Police said on the evening of December 16, 2026 that the impacted services include all ACT Policing Report A Crime functions, as Cyber Daily reports.",
+   "authors": [
+    "Australian Federal Police"
+   ],
+   "object_refs": [
+    "incident--66543a0d-e3d5-58b6-a1bf-659da805db36"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -33491,6 +33868,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--de1dcacb-db3c-508f-9d1e-2d233af17888",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--2f46269f-36a5-514f-98d1-092d16d76090",
+   "target_ref": "identity--bbd41e26-f2ec-5cfa-bd61-c98e30790207",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--aee53469-dc3d-53da-98cf-eb32e67a1214",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -33695,6 +34086,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--4e020231-5d43-5f5c-81c0-85b0350e7e97",
    "target_ref": "identity--93d33e62-4f6c-5dd0-ad34-c4292f90cf18",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--83533a20-5600-5b2d-87ca-98c88bd24330",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b0e94f49-91e7-5c40-b1d9-a926f77ba553",
+   "target_ref": "identity--859e95ea-2fc6-59d1-8216-ad261b788684",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -34297,6 +34702,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--ffeff71d-fb0b-501f-8556-dd181d760cfb",
    "target_ref": "identity--d737a9ad-5a28-57e8-bb28-f2f25e68d0af",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--2cf0cdaa-9317-5e39-99e8-713aee54f373",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--cb1162aa-1c07-5886-8822-93accca057af",
+   "target_ref": "identity--17c976a5-fd89-5f12-bb57-efbc3d2c95ce",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -35249,6 +35668,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--fe6efd8b-0bb2-5a97-9485-56863ff30391",
    "target_ref": "campaign--2becb1ea-6076-52aa-a34f-18e6e57a0e8e",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--cd6b1af9-dc1e-51aa-833b-f17369992b52",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--66543a0d-e3d5-58b6-a1bf-659da805db36",
+   "target_ref": "identity--50bbd51e-1386-5ab7-9d61-8681eca19bcc",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
