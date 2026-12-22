@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T02:49:14Z",
+  "generated": "2026-12-22T11:31:32Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 201,
+   "events": 206,
    "campaigns": 13,
-   "entities": 204,
+   "entities": 209,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 477
+   "sources": 491
   }
  },
  "entities": [
@@ -45,6 +45,22 @@
    "country": "US",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-abbott-cancer-diagnostics",
+   "name": "Abbott Cancer Diagnostics (formerly Exact Sciences)",
+   "aliases": [
+    "Exact Sciences",
+    "Exact Sciences Corporation",
+    "Abbott's Cancer Diagnostics business"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "NYSE: ABT"
   },
   {
    "id": "ORG-abrigo",
@@ -371,6 +387,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-bank-of-maharashtra",
+   "name": "Bank of Maharashtra",
+   "aliases": [
+    "BoM",
+    "Mahabank"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "IN",
+   "public_company": true,
+   "ticker": "NSE: MAHABANK"
+  },
+  {
    "id": "ORG-banks-in-ghana",
    "name": "Banks in Ghana (GCB, Fidelity Bank Ghana, Stanbic, Access Bank, First Atlantic and others)",
    "aliases": [],
@@ -582,6 +613,21 @@
    "sector_group": "finance_insurance",
    "naics": "52",
    "country": "ZZ",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-changi-airport-group",
+   "name": "Changi Airport Group",
+   "aliases": [
+    "CAG",
+    "Changi Airport"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "SG",
    "public_company": false,
    "ticker": null
   },
@@ -1560,6 +1606,22 @@
    "ticker": null
   },
   {
+   "id": "ORG-lotte-on",
+   "name": "Lotte ON",
+   "aliases": [
+    "Lotte On",
+    "Lotte E-commerce",
+    "롯데온"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "KR",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-luxembourg-igss",
    "name": "Inspection générale de la sécurité sociale (IGSS)",
    "aliases": [
@@ -2146,6 +2208,20 @@
    "country": "US",
    "public_company": true,
    "ticker": "RVLV"
+  },
+  {
+   "id": "ORG-revspring",
+   "name": "RevSpring",
+   "aliases": [
+    "RevSpring, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": false,
+   "ticker": null
   },
   {
    "id": "ORG-reykjavik-city",

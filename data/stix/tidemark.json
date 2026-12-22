@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--10e04b0d-2333-53b1-b34b-c0d9b7a587e3",
+ "id": "bundle--b42d2b26-4ba2-54e7-88e2-a326226a3f1d",
  "objects": [
   {
    "type": "identity",
@@ -39,6 +39,22 @@
    "identity_class": "organization",
    "sectors": [
     "other"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--e5585abf-5635-5347-a6db-ff5fb8844800",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Abbott Cancer Diagnostics (formerly Exact Sciences)",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -414,6 +430,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--73843b10-6f03-5b2c-a40b-08ce26ba7e7b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Bank of Maharashtra",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--53eccb79-ce0d-5324-a386-c5fdd4c11c5a",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -663,6 +695,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--809f7388-0a66-5c22-9105-b47246240448",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Changi Airport Group",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1790,6 +1838,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--f4796e61-c01f-5bb2-8630-3ba1ad08983e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Lotte ON",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--95ba0220-5bf3-59ad-ab13-7c5fbba43589",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2455,6 +2519,22 @@
    "identity_class": "organization",
    "sectors": [
     "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--9a3d14a2-10fc-5511-96da-3b2a3741b428",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "RevSpring",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3716,13 +3796,13 @@
    "id": "campaign--8468a154-a15b-53a1-b173-8580cd90d4cd",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
    "name": "VAPOR PANDA ARTEX intrusions in 14 countries",
-   "description": "CrowdStrike reports that VAPOR PANDA, which it describes as China-nexus, used ARTEX against more than 200 organizations in at least 14 countries over 11 days from October 17, 2026, with post-exploitation confirmed at nine. BleepingComputer reports about 200 organizations hit in automated attacks.",
+   "description": "CrowdStrike reports that VAPOR PANDA, which it describes as China-nexus, used ARTEX from October 17, 2026 against more than 200 organizations in at least 14 countries, and in a December 10 update counts about 290 organizations in nearly 60 countries and territories, with the campaign continuing into November and the framework running mainly on DeepSeek models.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -4853,6 +4933,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--f8658452-c9fb-59f5-b0e0-eb251384752e",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "RevSpring reports breach of a bill pay support tool affecting about 2.2 million people",
+   "description": "RevSpring, which runs an online bill pay platform used by health care providers, says an unauthorized person used one of its support tools between May 15 and June 1, 2026 to reach patient information including Social Security numbers. It reported the breach to HHS as affecting 2,231,237 people.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260515-revspring",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260515-revspring"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--bc7df441-7cd2-5984-97fb-eb2eed6f3cbf",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "RevSpring (asserts)",
+   "content": "RevSpring states in its notification letter filed with the California Attorney General that it discovered on August 17, 2026 that an unauthorized person may have used a RevSpring support tool between May 15 and June 1, 2026 to obtain information about patients of its bill pay platform, including names, contact details, dates of birth, Social Security numbers and locations of service, and that no card or bank account numbers or treatment details were involved.",
+   "authors": [
+    "RevSpring"
+   ],
+   "object_refs": [
+    "incident--f8658452-c9fb-59f5-b0e0-eb251384752e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7a4af320-e36b-5cd8-bb00-6b913193190f",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "RevSpring (asserts)",
+   "content": "RevSpring reported the breach to the HHS Office for Civil Rights as involving the electronic protected health information of 2,231,237 individuals and notified regulators in early November 2026, as reported by The HIPAA Journal.",
+   "authors": [
+    "RevSpring"
+   ],
+   "object_refs": [
+    "incident--f8658452-c9fb-59f5-b0e0-eb251384752e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--c8cbcca7-7a55-5c58-a38b-708d4941124f",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -5406,6 +5550,108 @@
    ],
    "object_refs": [
     "incident--2eddc9f6-ca7c-51ce-a159-dcdaa6d88af3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--a5a7b980-e046-5113-b087-230262e35df4",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Abbott Cancer Diagnostics, formerly Exact Sciences, notifies patients of June data breach",
+   "description": "Abbott's Cancer Diagnostics business, formerly Exact Sciences, says an unauthorized third party accessed some of its systems from about June 19, 2026, found on July 8, exposing names, Social Security numbers and medical information. A Texas Attorney General listing counts about 1.3 million Texans; trackers' total of 14.5 million is unverified.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260619-abbott-cancer-diagnostics",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260619-abbott-cancer-diagnostics"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--57646a6c-3e58-5332-b4a3-df20e1365fc1",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Abbott Cancer Diagnostics (asserts)",
+   "content": "Abbott's Cancer Diagnostics business, formerly Exact Sciences, states in its notification letter filed with the California Attorney General that an unauthorized third party gained access to certain of its systems beginning on or about June 19, 2026, that it discovered this on July 8, 2026 and completed its review on November 23, 2026, and that the data involved names and Social Security numbers and may include contact details, dates of birth, financial and medical information.",
+   "authors": [
+    "Abbott Cancer Diagnostics"
+   ],
+   "object_refs": [
+    "incident--a5a7b980-e046-5113-b087-230262e35df4"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2fa59910-e8b6-553a-9a4d-c228b120aac7",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Abbott (asserts)",
+   "content": "Abbott said in early August 2026 that attackers used voice phishing to access its systems and that no file-encrypting malware was involved, after a first disclosure on July 16, 2026, and announced on December 11, 2026 that it was notifying affected people, as reported by SecurityWeek.",
+   "authors": [
+    "Abbott"
+   ],
+   "object_refs": [
+    "incident--a5a7b980-e046-5113-b087-230262e35df4"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a6615128-1ccb-5ad4-82b2-2c22579ce4db",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Texas Attorney General's Office (asserts)",
+   "content": "A breach notification published by the Texas Attorney General's Office in the week of December 14, 2026 lists about 1.3 million affected Texas residents, as reported by SecurityWeek.",
+   "authors": [
+    "Texas Attorney General's Office"
+   ],
+   "object_refs": [
+    "incident--a5a7b980-e046-5113-b087-230262e35df4"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--88849a80-4b76-5608-ac6c-af83ce00226e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "SecurityWeek (asserts)",
+   "content": "SecurityWeek reports that breach trackers citing regulatory data count 14,458,982 affected individuals, a total it says does not appear in the Texas listing and that it could not verify, and that the breach notification service HIBP counted about 11 million distinct email addresses in the data in August 2026.",
+   "authors": [
+    "SecurityWeek"
+   ],
+   "object_refs": [
+    "incident--a5a7b980-e046-5113-b087-230262e35df4"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14314,7 +14560,7 @@
    "id": "incident--466b62b6-4519-57f9-8843-2dd52d3e74de",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14341,7 +14587,7 @@
    "id": "note--b25e0ff8-0569-56bb-b8b9-e7409e4c8913",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Associated Press (asserts)",
    "content": "The Associated Press reports that an official in an affected state said attacks since December 4 have hit at least 17 states' unemployment systems, that at least seven took portals offline, and that the official called them artificial intelligence attacks.",
@@ -14360,7 +14606,7 @@
    "id": "note--8a4b59ad-5e42-5f0a-a2fc-cb5e095c07f6",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "The Washington Post (asserts)",
    "content": "The Washington Post reports that Texas, New Jersey, Kansas, Wisconsin and Maryland took unemployment sites offline.",
@@ -14379,12 +14625,50 @@
    "id": "note--0422e768-a4aa-5161-a853-37fc68c84631",
    "spec_version": "2.1",
    "created": "2026-12-13T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Mississippi Department of Employment Security (asserts)",
    "content": "The Mississippi Department of Employment Security says it identified a coordinated cyberattack on its unemployment insurance system, part of broader activity affecting unemployment systems across the country, took the system offline on December 13, 2026 as a precaution, and had not identified a data breach.",
    "authors": [
     "Mississippi Department of Employment Security"
+   ],
+   "object_refs": [
+    "incident--466b62b6-4519-57f9-8843-2dd52d3e74de"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c0443e87-4762-5b2a-8396-2e16edf55a5e",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Connecticut Department of Labor (asserts)",
+   "content": "The Connecticut Department of Labor says it shut down the ReEmployCT unemployment system on Sunday, December 13, 2026 after a cyberattack, that some filers' information was exposed and those filers will be notified, that payments resumed first for claims filed December 11 to 13, and that it expected to relaunch the system on December 22, 2026.",
+   "authors": [
+    "Connecticut Department of Labor"
+   ],
+   "object_refs": [
+    "incident--466b62b6-4519-57f9-8843-2dd52d3e74de"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b30a4d58-f41c-562c-88ed-b196cafe0b62",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CT Mirror (asserts)",
+   "content": "CT Mirror reports that the Connecticut Department of Labor took ReEmployCT offline after detecting fraudulent activity, that roughly 66,000 accounts, about 3 percent of current and former accounts, may be affected, that the perpetrators had not been identified though states believe the attackers used artificial intelligence, and that national reports count at least 17 states affected.",
+   "authors": [
+    "CT Mirror"
    ],
    "object_refs": [
     "incident--466b62b6-4519-57f9-8843-2dd52d3e74de"
@@ -14676,6 +14960,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--44a44db4-4b52-5804-bd97-5d25891926b0",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Lotte ON says data of about 7.14 million members leaked after unauthorized logins",
+   "description": "Lotte ON, the online shopping platform of South Korea's Lotte group, said on December 10, 2026 that data of about 7.14 million individual members leaked after unauthorized logins through abnormal external system calls on December 5. It reported the incident to KISA and the Personal Information Protection Commission and asked police to investigate.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261205-lotte-on",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261205-lotte-on"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cef5c90b-faaf-5701-ac71-4c9d8221267c",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Lotte ON (asserts)",
+   "content": "Lotte ON said on December 10, 2026 that about 7.14 million individual members were affected by a leak detected at around 10 a.m. on Saturday, December 5, that about 3.36 million had only connecting information exposed and about 3.78 million also had membership details such as names, phone numbers and refund account details exposed, and that it reported the incident to KISA, as reported by The Korea Herald.",
+   "authors": [
+    "Lotte ON"
+   ],
+   "object_refs": [
+    "incident--44a44db4-4b52-5804-bd97-5d25891926b0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d0ef1a57-596f-5d39-a562-954b3db94fae",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Lotte ON (asserts)",
+   "content": "Lotte ON said that unauthorized logins through abnormal external system calls occurred at about 10 a.m. on December 5, 2026, that it became aware of the incident around December 7, that it reported it to KISA and the Personal Information Protection Commission and asked police to investigate, and that it listed every data item that may have leaked because it could not identify each customer's exact items, as reported by SBS Biz.",
+   "authors": [
+    "Lotte ON"
+   ],
+   "object_refs": [
+    "incident--44a44db4-4b52-5804-bd97-5d25891926b0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--610dc13e-40b9-5991-a1fd-21e35fedb222",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -14733,6 +15081,70 @@
    ],
    "object_refs": [
     "incident--610dc13e-40b9-5991-a1fd-21e35fedb222"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--93836d2c-dbe7-55cb-8462-8a0f2f4c459d",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Changi Airport Group says passport data of about 1.7 million passengers was accessed",
+   "description": "Changi Airport Group said on December 10, 2026 that it detected unauthorized access on December 6 to a cloud computing environment hosting support systems, and that personal data tied to flight bookings, including passport information of about 1.7 million passengers, was accessed. It said critical airport systems and flights were not affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261206-changi-airport-group",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261206-changi-airport-group"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--085a5454-7e82-597c-9642-48d72428f3ba",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Changi Airport Group (asserts)",
+   "content": "Changi Airport Group said on December 10, 2026 that it detected unauthorized access on December 6 to one of its cloud-based computing environments that hosts support systems, that personal data linked to flight bookings of about 1.7 million passengers, including passport information, was exfiltrated, that card and banking details were not compromised, that no critical airport systems were affected, and that the authorities had been informed, as reported by Mothership.",
+   "authors": [
+    "Changi Airport Group"
+   ],
+   "object_refs": [
+    "incident--93836d2c-dbe7-55cb-8462-8a0f2f4c459d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6b969059-a1bf-5090-a10f-be91cd9c02ea",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Changi Airport Group (asserts)",
+   "content": "Changi Airport Group said it was investigating unauthorized access, detected on December 6, 2026, to personal data tied to flight bookings of about 1.7 million passengers, including passport information, and that flight operations continued as normal, as reported by Reuters.",
+   "authors": [
+    "Changi Airport Group"
+   ],
+   "object_refs": [
+    "incident--93836d2c-dbe7-55cb-8462-8a0f2f4c459d"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17492,6 +17904,108 @@
    ],
    "object_refs": [
     "incident--b875ebdb-ad49-5c8b-bd84-738d240c5398"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--8413bbb5-6150-5ce7-8e21-3d7680f01969",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Bank of Maharashtra loses about Rs 92.5 crore in cyber fraud through its OTP system",
+   "description": "Pune police say attackers compromised Bank of Maharashtra's one-time password system between December 14 and 17, 2026 and siphoned about Rs 92.5 crore, mostly from a Maharashtra government road scheme account, with a BCCI account also hit. The bank disclosed a cyber security incident to the stock exchanges.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261214-bank-of-maharashtra",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261214-bank-of-maharashtra"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "fraud",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4f3d41c3-104c-561c-92a6-6a978cce60d0",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "News On AIR (asserts)",
+   "content": "News On AIR reports that cybercriminals allegedly siphoned more than Rs 92.5 crore from corporate accounts at Bank of Maharashtra by tampering with its cyber security systems and OTP mechanism, nearly Rs 88 crore of it from an account linked to the Chief Minister Gram Sadak Yojana, that police count over 1,000 transactions across 57 banks, and that an FIR has been registered.",
+   "authors": [
+    "News On AIR"
+   ],
+   "object_refs": [
+    "incident--8413bbb5-6150-5ce7-8e21-3d7680f01969"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--aa30a55f-0cc8-5eb9-9e0a-fc27329c964a",
+   "spec_version": "2.1",
+   "created": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Pune Police (asserts)",
+   "content": "Pune police commissioner Amitesh Kumar said attackers infiltrated the banking network and compromised the OTP system between December 14 and 17, 2026, that two major accounts were defrauded of about Rs 92.5 crore, and that a case was registered at the cyber police station on a complaint by bank officials, as reported by Moneylife citing The Indian Express.",
+   "authors": [
+    "Pune Police"
+   ],
+   "object_refs": [
+    "incident--8413bbb5-6150-5ce7-8e21-3d7680f01969"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--bae29bf3-305b-5a99-8f22-556a76e1fe08",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bank of Maharashtra (asserts)",
+   "content": "Bank of Maharashtra disclosed a cyber security incident to the BSE and NSE under Regulation 30 of SEBI's listing rules without giving details and said it was expected to have no material impact on its operations or business continuity, as reported by Moneylife.",
+   "authors": [
+    "Bank of Maharashtra"
+   ],
+   "object_refs": [
+    "incident--8413bbb5-6150-5ce7-8e21-3d7680f01969"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--dfd26e47-afc2-5f71-9c0c-7fd6c8abe316",
+   "spec_version": "2.1",
+   "created": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Board of Control for Cricket in India (asserts)",
+   "content": "The Board of Control for Cricket in India said the bank reversed the entire Rs 3.92 crore debited from its account, so it suffered no loss, as reported by Moneylife.",
+   "authors": [
+    "Board of Control for Cricket in India"
+   ],
+   "object_refs": [
+    "incident--8413bbb5-6150-5ce7-8e21-3d7680f01969"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -20860,6 +21374,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--3e56c16d-85d5-590a-8f0a-887378a1f21f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--f8658452-c9fb-59f5-b0e0-eb251384752e",
+   "target_ref": "identity--9a3d14a2-10fc-5511-96da-3b2a3741b428",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--19126301-e362-51b5-a52d-636b4de0f28b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -20952,6 +21480,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--2eddc9f6-ca7c-51ce-a159-dcdaa6d88af3",
    "target_ref": "identity--4f3a9c7d-580c-580a-85e5-c018401ae38f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--8c5d5133-aa80-56fe-9a50-a8e91c778d7b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a5a7b980-e046-5113-b087-230262e35df4",
+   "target_ref": "identity--e5585abf-5635-5347-a6db-ff5fb8844800",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -22848,6 +23390,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--99a57fcf-0305-5ffe-9913-1c32259f8136",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--44a44db4-4b52-5804-bd97-5d25891926b0",
+   "target_ref": "identity--f4796e61-c01f-5bb2-8630-3ba1ad08983e",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--bf965dcd-e365-5355-a696-26062b22568b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -22856,6 +23412,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--610dc13e-40b9-5991-a1fd-21e35fedb222",
    "target_ref": "identity--26ce808d-c82e-52dd-b5c2-4c3d38a8f496",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--b5291daa-3862-5263-b656-f1b9e134f1f2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--93836d2c-dbe7-55cb-8462-8a0f2f4c459d",
+   "target_ref": "identity--809f7388-0a66-5c22-9105-b47246240448",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -23458,6 +24028,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--b875ebdb-ad49-5c8b-bd84-738d240c5398",
    "target_ref": "identity--a61f509f-92ae-5dca-b992-7f71619f4520",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--3e1e7507-efa3-5b05-bffd-49ac5ae2c418",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--8413bbb5-6150-5ce7-8e21-3d7680f01969",
+   "target_ref": "identity--73843b10-6f03-5b2c-a40b-08ce26ba7e7b",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

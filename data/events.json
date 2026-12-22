@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T02:49:18Z",
+  "generated": "2026-12-22T11:31:38Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 201,
+   "events": 206,
    "campaigns": 13,
-   "entities": 204,
+   "entities": 209,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 477
+   "sources": 491
   }
  },
  "events": [
@@ -1982,6 +1982,149 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260512-hon-hai-precision-industry"
   },
   {
+   "id": "EV-20260515-revspring",
+   "title": "RevSpring reports breach of a bill pay support tool affecting about 2.2 million people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "intrusion"
+   ],
+   "entities": [
+    {
+     "entity": "ORG-revspring",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "RevSpring",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-05-15",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-08-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-01",
+     "precision": "month",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "people_affected": {
+     "value": 2231237,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "services": [
+     "online bill pay platform used by health care providers"
+    ],
+    "data_types": [
+     "names",
+     "addresses",
+     "phone numbers",
+     "email addresses",
+     "dates of birth",
+     "Social Security numbers",
+     "locations of service"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI or names an attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "RevSpring, which runs an online bill pay platform used by health care providers, says an unauthorized person used one of its support tools between May 15 and June 1, 2026 to reach patient information including Social Security numbers. It reported the breach to HHS as affecting 2,231,237 people.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "RevSpring",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "RevSpring states in its notification letter filed with the California Attorney General that it discovered on August 17, 2026 that an unauthorized person may have used a RevSpring support tool between May 15 and June 1, 2026 to obtain information about patients of its bill pay platform, including names, contact details, dates of birth, Social Security numbers and locations of service, and that no card or bank account numbers or treatment details were involved.",
+     "sources": [
+      "SRC-515a462ad9"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "RevSpring",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "RevSpring reported the breach to the HHS Office for Civil Rights as involving the electronic protected health information of 2,231,237 individuals and notified regulators in early November 2026, as reported by The HIPAA Journal.",
+     "sources": [
+      "SRC-247428494b"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260515-revspring"
+  },
+  {
    "id": "EV-20260515-thorchain",
    "title": "THORChain halts trading after about $10.7 million is taken from one of its vaults",
    "status": "published",
@@ -2884,6 +3027,169 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260609-humanity-protocol"
+  },
+  {
+   "id": "EV-20260619-abbott-cancer-diagnostics",
+   "title": "Abbott Cancer Diagnostics, formerly Exact Sciences, notifies patients of June data breach",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "intrusion"
+   ],
+   "entities": [
+    {
+     "entity": "ORG-abbott-cancer-diagnostics",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Abbott Cancer Diagnostics (formerly Exact Sciences)",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-06-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-07-08",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-07-16",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "min": 1300000,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "names",
+     "Social Security numbers",
+     "dates of birth",
+     "contact information",
+     "financial information",
+     "medical information",
+     "health insurance information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read reports AI use. Abbott, as reported by SecurityWeek, says attackers used voice phishing to get in.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Abbott's Cancer Diagnostics business, formerly Exact Sciences, says an unauthorized third party accessed some of its systems from about June 19, 2026, found on July 8, exposing names, Social Security numbers and medical information. A Texas Attorney General listing counts about 1.3 million Texans; trackers' total of 14.5 million is unverified.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Abbott Cancer Diagnostics",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Abbott's Cancer Diagnostics business, formerly Exact Sciences, states in its notification letter filed with the California Attorney General that an unauthorized third party gained access to certain of its systems beginning on or about June 19, 2026, that it discovered this on July 8, 2026 and completed its review on November 23, 2026, and that the data involved names and Social Security numbers and may include contact details, dates of birth, financial and medical information.",
+     "sources": [
+      "SRC-d90163c79f"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Abbott",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Abbott said in early August 2026 that attackers used voice phishing to access its systems and that no file-encrypting malware was involved, after a first disclosure on July 16, 2026, and announced on December 11, 2026 that it was notifying affected people, as reported by SecurityWeek.",
+     "sources": [
+      "SRC-2a4d769c13"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C3",
+     "speaker": "Texas Attorney General's Office",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "A breach notification published by the Texas Attorney General's Office in the week of December 14, 2026 lists about 1.3 million affected Texas residents, as reported by SecurityWeek.",
+     "sources": [
+      "SRC-2a4d769c13"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C4",
+     "speaker": "SecurityWeek",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "SecurityWeek reports that breach trackers citing regulatory data count 14,458,982 affected individuals, a total it says does not appear in the Texas listing and that it could not verify, and that the breach notification service HIBP counted about 11 million distinct email addresses in the data in August 2026.",
+     "sources": [
+      "SRC-2a4d769c13"
+     ],
+     "date": "2026-12-17"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260619-abbott-cancer-diagnostics"
   },
   {
    "id": "EV-20260706-bonkdao",
@@ -18009,10 +18315,32 @@
       "SRC-ef950eaefa"
      ],
      "date": "2026-12-13"
+    },
+    {
+     "id": "C4",
+     "speaker": "Connecticut Department of Labor",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Connecticut Department of Labor says it shut down the ReEmployCT unemployment system on Sunday, December 13, 2026 after a cyberattack, that some filers' information was exposed and those filers will be notified, that payments resumed first for claims filed December 11 to 13, and that it expected to relaunch the system on December 22, 2026.",
+     "sources": [
+      "SRC-4f22125ffd"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C5",
+     "speaker": "CT Mirror",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "CT Mirror reports that the Connecticut Department of Labor took ReEmployCT offline after detecting fraudulent activity, that roughly 66,000 accounts, about 3 percent of current and former accounts, may be affected, that the perpetrators had not been identified though states believe the attackers used artificial intelligence, and that national reports count at least 17 states affected.",
+     "sources": [
+      "SRC-327e15915e"
+     ],
+     "date": "2026-12-17"
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-21",
+   "last_updated": "2026-12-22",
    "sector_groups": [
     "government"
    ],
@@ -18380,6 +18708,150 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261205-hashicorp"
   },
   {
+   "id": "EV-20261205-lotte-on",
+   "title": "Lotte ON says data of about 7.14 million members leaked after unauthorized logins",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "intrusion"
+   ],
+   "entities": [
+    {
+     "entity": "ORG-lotte-on",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Lotte ON",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "KR"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-05",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 7140000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "membership numbers",
+     "names",
+     "mobile phone numbers",
+     "email addresses",
+     "login IDs",
+     "dates of birth",
+     "gender",
+     "refund account details",
+     "delivery addresses",
+     "building entrance passwords",
+     "order histories",
+     "connecting information (CI)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI. Lotte ON describes unauthorized logins through abnormal external system calls and names no attacker or tool.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Lotte ON, the online shopping platform of South Korea's Lotte group, said on December 10, 2026 that data of about 7.14 million individual members leaked after unauthorized logins through abnormal external system calls on December 5. It reported the incident to KISA and the Personal Information Protection Commission and asked police to investigate.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Lotte ON",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Lotte ON said on December 10, 2026 that about 7.14 million individual members were affected by a leak detected at around 10 a.m. on Saturday, December 5, that about 3.36 million had only connecting information exposed and about 3.78 million also had membership details such as names, phone numbers and refund account details exposed, and that it reported the incident to KISA, as reported by The Korea Herald.",
+     "sources": [
+      "SRC-6359985c16"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C2",
+     "speaker": "Lotte ON",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Lotte ON said that unauthorized logins through abnormal external system calls occurred at about 10 a.m. on December 5, 2026, that it became aware of the incident around December 7, that it reported it to KISA and the Personal Information Protection Commission and asked police to investigate, and that it listed every data item that may have leaked because it could not identify each customer's exact items, as reported by SBS Biz.",
+     "sources": [
+      "SRC-a758990545"
+     ],
+     "date": "2026-12-10"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261205-lotte-on"
+  },
+  {
    "id": "EV-20261205-standard-chartered",
    "title": "Standard Chartered suspends online and mobile banking in a dozen markets",
    "status": "published",
@@ -18507,6 +18979,146 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261205-standard-chartered"
+  },
+  {
+   "id": "EV-20261206-changi-airport-group",
+   "title": "Changi Airport Group says passport data of about 1.7 million passengers was accessed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "intrusion"
+   ],
+   "entities": [
+    {
+     "entity": "ORG-changi-airport-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Changi Airport Group",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "SG"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-06",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-06",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 1700000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "passport information",
+     "flight booking data"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read ties AI to this event. Reuters places the breach amid wider anxiety over AI-powered intrusions without saying this attack used AI.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Changi Airport Group said on December 10, 2026 that it detected unauthorized access on December 6 to a cloud computing environment hosting support systems, and that personal data tied to flight bookings, including passport information of about 1.7 million passengers, was accessed. It said critical airport systems and flights were not affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Changi Airport Group",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Changi Airport Group said on December 10, 2026 that it detected unauthorized access on December 6 to one of its cloud-based computing environments that hosts support systems, that personal data linked to flight bookings of about 1.7 million passengers, including passport information, was exfiltrated, that card and banking details were not compromised, that no critical airport systems were affected, and that the authorities had been informed, as reported by Mothership.",
+     "sources": [
+      "SRC-748660f2fb"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C2",
+     "speaker": "Changi Airport Group",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Changi Airport Group said it was investigating unauthorized access, detected on December 6, 2026, to personal data tied to flight bookings of about 1.7 million passengers, including passport information, and that flight operations continued as normal, as reported by Reuters.",
+     "sources": [
+      "SRC-702a206697"
+     ],
+     "date": "2026-12-10"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261206-changi-airport-group"
   },
   {
    "id": "EV-20261206-french-social-ministries",
@@ -23031,6 +23643,150 @@
     "energy_utilities_transport"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261214-alliance-aviation"
+  },
+  {
+   "id": "EV-20261214-bank-of-maharashtra",
+   "title": "Bank of Maharashtra loses about Rs 92.5 crore in cyber fraud through its OTP system",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "fraud",
+    "intrusion"
+   ],
+   "entities": [
+    {
+     "entity": "ORG-bank-of-maharashtra",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Bank of Maharashtra",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "IN"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-19",
+     "precision": "approximate",
+     "claims": [
+      "#C2",
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "corporate account transfers"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI. Police describe a compromise of the bank's network and one-time password system.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Pune police say attackers compromised Bank of Maharashtra's one-time password system between December 14 and 17, 2026 and siphoned about Rs 92.5 crore, mostly from a Maharashtra government road scheme account, with a BCCI account also hit. The bank disclosed a cyber security incident to the stock exchanges.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "News On AIR",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "News On AIR reports that cybercriminals allegedly siphoned more than Rs 92.5 crore from corporate accounts at Bank of Maharashtra by tampering with its cyber security systems and OTP mechanism, nearly Rs 88 crore of it from an account linked to the Chief Minister Gram Sadak Yojana, that police count over 1,000 transactions across 57 banks, and that an FIR has been registered.",
+     "sources": [
+      "SRC-7d90be58e2"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "C2",
+     "speaker": "Pune Police",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Pune police commissioner Amitesh Kumar said attackers infiltrated the banking network and compromised the OTP system between December 14 and 17, 2026, that two major accounts were defrauded of about Rs 92.5 crore, and that a case was registered at the cyber police station on a complaint by bank officials, as reported by Moneylife citing The Indian Express.",
+     "sources": [
+      "SRC-de7d6d2651"
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "C3",
+     "speaker": "Bank of Maharashtra",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bank of Maharashtra disclosed a cyber security incident to the BSE and NSE under Regulation 30 of SEBI's listing rules without giving details and said it was expected to have no material impact on its operations or business continuity, as reported by Moneylife.",
+     "sources": [
+      "SRC-de7d6d2651"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "C4",
+     "speaker": "Board of Control for Cricket in India",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "The Board of Control for Cricket in India said the bank reversed the entire Rs 3.92 crore debited from its account, so it suffered no loss, as reported by Moneylife.",
+     "sources": [
+      "SRC-de7d6d2651"
+     ],
+     "date": "2026-12-20"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261214-bank-of-maharashtra"
   },
   {
    "id": "EV-20261214-kentucky-state-government",

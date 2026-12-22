@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T02:49:14Z",
+  "generated": "2026-12-22T11:31:32Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 201,
+   "events": 206,
    "campaigns": 13,
-   "entities": 204,
+   "entities": 209,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 477
+   "sources": 491
   }
  },
  "sources": [
@@ -250,6 +250,19 @@
    "tier": "A",
    "language": "fr",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0a67cc1710",
+   "url": "https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
+   "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
+   "publisher": "Okta",
+   "author": "Alex Tilley, Brett Winterford, Katie Nickels",
+   "published": "2026-12-17",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -787,6 +800,19 @@
    "via": null
   },
   {
+   "id": "SRC-247428494b",
+   "url": "https://www.hipaajournal.com/revspring-data-breach/",
+   "title": "RevSpring data breach",
+   "publisher": "The HIPAA Journal",
+   "author": "Steve Alder",
+   "published": "2026-12-14",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-249e92c458",
    "url": "https://ia.acs.org.au/article/2026/nab-defends-offshoring-it-roles-after-major-outage.html",
    "title": "NAB defends offshoring IT roles after major outage",
@@ -1030,6 +1056,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2a4d769c13",
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "publisher": "SecurityWeek",
+   "author": "Eduard Kovacs",
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -1329,6 +1368,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-327e15915e",
+   "url": "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/",
+   "title": "Officials: CT unemployment system to be back online next week",
+   "publisher": "CT Mirror",
+   "author": "P.R. Lockhart",
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -2048,6 +2100,19 @@
    "via": null
   },
   {
+   "id": "SRC-4f22125ffd",
+   "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+   "title": "ReEmployCT Cyberattack Recovery",
+   "publisher": "Connecticut Department of Labor",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4f41acef27",
    "url": "https://cyprus-mail.com/2026/12/17/australia-warns-against-panic-buying-as-woolworths-cyberattack-disrupts-christmas-supplies",
    "title": "Australia warns against panic buying as Woolworths cyberattack disrupts Christmas supplies",
@@ -2094,6 +2159,19 @@
    "author": null,
    "published": null,
    "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-515a462ad9",
+   "url": "https://oag.ca.gov/system/files/RevSpring_California%20Notification.pdf",
+   "title": "RevSpring, California notification letter (California Attorney General breach list)",
+   "publisher": "RevSpring (California Attorney General)",
+   "author": null,
+   "published": null,
+   "tier": "A",
    "language": "en",
    "accessed": "2026-12-22",
    "machine_written": false,
@@ -2568,6 +2646,19 @@
    "via": null
   },
   {
+   "id": "SRC-6359985c16",
+   "url": "https://www.koreaherald.com/article/10965995",
+   "title": "Lotte On suffers data leak of 7.14 million members",
+   "publisher": "The Korea Herald",
+   "author": "Kan Hyeong-woo",
+   "published": "2026-12-10",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-638c29cfaf",
    "url": "https://techcentral.co.za/insurers-easyequities-cyberattack-forensics-delay/289054/",
    "title": "Insurers tied EasyEquities' hands after cyberattack",
@@ -2932,6 +3023,19 @@
    "via": null
   },
   {
+   "id": "SRC-702a206697",
+   "url": "https://www.businessinsurance.com/singapores-changi-airport-investigates-breach-of-1-7-million-passengers-data/",
+   "title": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data",
+   "publisher": "Reuters (via Business Insurance)",
+   "author": null,
+   "published": "2026-12-10",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-7179997f14",
    "url": "https://socradar.io/blog/global-nemesiis-pandemic/",
    "title": "Global NemesIIS (CVE-2026-142748) campaign",
@@ -3006,6 +3110,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-748660f2fb",
+   "url": "https://mothership.sg/2026/12/changi-airport-group-cybersecurity/",
+   "title": "Changi Airport Group hit by cybersecurity breach: 1.7 million passengers' passport info stolen",
+   "publisher": "Mothership",
+   "author": "Belmont Lay",
+   "published": "2026-12-10",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3279,6 +3396,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-7d90be58e2",
+   "url": "https://newsonair.gov.in/over-%e2%82%b992-5-crore-siphoned-off-from-bank-of-maharashtra-accounts-in-major-cyber-fraud-involving-57-banks/",
+   "title": "Over Rs 92.5 crore siphoned off from Bank of Maharashtra accounts in major cyber fraud involving 57 banks",
+   "publisher": "News On AIR",
+   "author": null,
+   "published": "2026-12-20",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -4267,6 +4397,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a758990545",
+   "url": "https://biz.sbs.co.kr/article/20000352038",
+   "title": "롯데온, 714만명 개인정보 유출…홈페이지·문자 공지",
+   "publisher": "SBS Biz",
+   "author": "Lee Jeong-min",
+   "published": "2026-12-10",
+   "tier": "C",
+   "language": "ko",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -5337,6 +5480,19 @@
    "via": null
   },
   {
+   "id": "SRC-d90163c79f",
+   "url": "https://oag.ca.gov/system/files/Exact%20Sciences%20-%20Template%20Notification%20Letter.pdf",
+   "title": "Exact Sciences, template notification letter (California Attorney General breach list)",
+   "publisher": "Abbott's Cancer Diagnostics business (California Attorney General)",
+   "author": null,
+   "published": null,
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-d92769c53d",
    "url": "https://www.scorechain.com/blog/triple-a-hack-11-8m-treasury-breach-onchain-trace",
    "title": "Triple-A hack explained: tracing the $11.8M stablecoin treasury breach on-chain",
@@ -5437,6 +5593,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-de7d6d2651",
+   "url": "https://www.moneylife.in/article/bank-of-maharashtra-otp-system-breached-925-crore-siphoned-from-accounts-including-bcci-and-state-road-scheme/82514.html",
+   "title": "Bank of Maharashtra OTP System Breached, Rs 92.5 Crore Siphoned From Accounts Including BCCI and State Road Scheme",
+   "publisher": "Moneylife",
+   "author": "Moneylife Digital Team",
+   "published": "2026-12-20",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -5671,6 +5840,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e63d28d1fa",
+   "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+   "title": "New Details Emerge on VAPOR PANDA's Ongoing Global ARTEX Campaign",
+   "publisher": "CrowdStrike",
+   "author": "CrowdStrike Counter Adversary Operations",
+   "published": "2026-12-10",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },

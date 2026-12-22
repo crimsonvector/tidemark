@@ -2,6 +2,15 @@
 
 ## 2026-12-22
 
+- Added: EV-20260515-revspring, RevSpring reports breach of a bill pay support tool affecting about 2.2 million people
+- Added: EV-20260619-abbott-cancer-diagnostics, Abbott Cancer Diagnostics, formerly Exact Sciences, notifies patients of June data breach
+- Added: EV-20261205-lotte-on, Lotte ON says data of about 7.14 million members leaked after unauthorized logins
+- Added: EV-20261206-changi-airport-group, Changi Airport Group says passport data of about 1.7 million passengers was accessed
+- Added: EV-20261214-bank-of-maharashtra, Bank of Maharashtra loses about Rs 92.5 crore in cyber fraud through its OTP system
+- Updated: EV-20261204-us-state-unemployment-systems, Attacks hit unemployment systems in at least 17 US states
+
+## 2026-12-22
+
 - Added: EV-20261202-deutz, Hijacked DEUTZ SerDia update channel pushes credential stealer to over 1,000 devices
 - Added: EV-20261217-advancedmd, AdvancedMD takes its practice software offline over a security concern
 - Added: EV-20261218-carnegie-mellon-university, Carnegie Mellon University takes networks offline after a cyberattack

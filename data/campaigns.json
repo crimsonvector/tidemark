@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T02:49:14Z",
+  "generated": "2026-12-22T11:31:32Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 201,
+   "events": 206,
    "campaigns": 13,
-   "entities": 204,
+   "entities": 209,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 477
+   "sources": 491
   }
  },
  "campaigns": [
@@ -1099,9 +1099,10 @@
     ],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "CrowdStrike publishes its research tying ARTEX to the intrusions; SentinelOne's overview repeats it.",
+    "rationale": "CrowdStrike publishes its research tying ARTEX to the intrusions, and in its December update cites recovered agent transcripts from an ARTEX host; SentinelOne's overview repeats the first report.",
     "claims": [
-     "#C3"
+     "#C3",
+     "#C4"
     ],
     "level_name": "Evidenced",
     "tool_names": [
@@ -1109,13 +1110,14 @@
     ]
    },
    "scale": {
-    "min": 200,
+    "value": 290,
+    "min": null,
     "max": null,
     "claims": [
-     "#C1"
+     "#C4"
     ]
    },
-   "summary": "CrowdStrike reports that VAPOR PANDA, which it describes as China-nexus, used ARTEX against more than 200 organizations in at least 14 countries over 11 days from October 17, 2026, with post-exploitation confirmed at nine. BleepingComputer reports about 200 organizations hit in automated attacks.",
+   "summary": "CrowdStrike reports that VAPOR PANDA, which it describes as China-nexus, used ARTEX from October 17, 2026 against more than 200 organizations in at least 14 countries, and in a December 10 update counts about 290 organizations in nearly 60 countries and territories, with the campaign continuing into November and the framework running mainly on DeepSeek models.",
    "claims": [
     {
      "id": "C1",
@@ -1149,10 +1151,32 @@
       "SRC-24c51dd9f7"
      ],
      "date": "2026-10-29"
+    },
+    {
+     "id": "C4",
+     "speaker": "CrowdStrike Counter Adversary Operations",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "CrowdStrike reports on December 10, 2026 that VAPOR PANDA has used ARTEX to target approximately 290 organizations in nearly 60 countries and territories, that the campaign continued into November 2026, that the framework ran mainly on DeepSeek models with a second subscription model for planning, and that transcripts recovered from one ARTEX host show at least 357,953 model calls across 9,068 agent sessions.",
+     "sources": [
+      "SRC-e63d28d1fa"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C5",
+     "speaker": "Okta",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Okta reports on December 17, 2026 that an activity cluster it tracks as O-UNC-103, which it assesses is likely aligned with the interests of the People's Republic of China, uses agentic offensive frameworks including ARTEX against semiconductor, media, regulatory and other targets, and says some of its tactics and infrastructure resemble CrowdStrike's reporting on VAPOR PANDA but that it cannot attribute the cluster to any entity.",
+     "sources": [
+      "SRC-0a67cc1710"
+     ],
+     "date": "2026-12-17"
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
    "members": []
   }
  ]
