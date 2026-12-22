@@ -6,7 +6,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T15:31:25Z",
+  "generated": "2026-12-22T15:47:46Z",
   "data_cutoff": "2026-12-22",
   "counts": {
    "events": 318,
@@ -15,7 +15,7 @@
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 600
+   "sources": 602
   }
  },
  "events": [
@@ -27100,15 +27100,19 @@
     "data_types": []
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Maryland's governor, in his own statement, ties the December 2026 attacks on state unemployment insurance systems to AI. Texas took its unemployment sites offline in the same days. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -27158,10 +27162,22 @@
       "SRC-54550cf5f9"
      ],
      "date": "2026-12-10"
+    },
+    {
+     "id": "C3",
+     "speaker": "Wes Moore, Governor of Maryland",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Maryland Governor Wes Moore reported \"coordinated AI-driven cybersecurity incidents\" in several states, in a statement on the attacks on state unemployment insurance systems, as reported by AFP on December 12, 2026. He did not speak about Texas.",
+     "sources": [
+      "SRC-9196649957"
+     ],
+     "date": "2026-12-11"
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "government"
    ],
@@ -31715,15 +31731,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported. Megaport names no attacker, tool or entry point.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -31788,11 +31808,22 @@
       "SRC-cfd313c4a4"
      ],
      "date": "2026-12-09"
+    },
+    {
+     "id": "C4",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
     }
    ],
    "first_seen": "2026-12-19",
-   "last_updated": "2026-12-19",
-   "last_verified": "2026-12-19",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "technology_telecom"
    ],
@@ -32509,15 +32540,19 @@
     "data_types": []
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -32560,11 +32595,22 @@
       "SRC-40ab0d5f7c"
      ],
      "date": "2026-12-10"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "retail_consumer"
    ],
@@ -32621,15 +32667,19 @@
     "data_types": []
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported. The bank describes a distributed denial-of-service attack and names no attacker.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -32702,11 +32752,22 @@
       "SRC-a73944eaf1"
      ],
      "date": "2026-12-09"
+    },
+    {
+     "id": "C4",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "finance_insurance"
    ],
@@ -32762,15 +32823,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported. The state attributes the incident to phishing and human error.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -32822,11 +32887,22 @@
       "SRC-a4e3e1a0b0"
      ],
      "date": "2026-12-15"
+    },
+    {
+     "id": "C3",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "government"
    ],
@@ -33158,15 +33234,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this incident; the department names no attacker or method.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -33231,11 +33311,22 @@
       "SRC-10a3f47f09"
      ],
      "date": "2026-12-14"
+    },
+    {
+     "id": "C4",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "government"
    ],
@@ -34290,15 +34381,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -34341,11 +34436,22 @@
       "SRC-15526ec5cd"
      ],
      "date": "2026-12-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "retail_consumer"
    ],
@@ -34400,15 +34506,19 @@
     "data_types": []
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -34453,11 +34563,22 @@
       "SRC-6b33ded3aa"
      ],
      "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "finance_insurance"
    ],
@@ -36270,15 +36391,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -36320,11 +36445,22 @@
       "SRC-6fa43c38bb"
      ],
      "date": "2026-12-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -38082,15 +38218,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C4"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -38155,11 +38295,22 @@
       "SRC-2d38379924"
      ],
      "date": "2026-12-15"
+    },
+    {
+     "id": "C4",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
     }
    ],
    "first_seen": "2026-12-20",
-   "last_updated": "2026-12-20",
-   "last_verified": "2026-12-20",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "education_research"
    ],

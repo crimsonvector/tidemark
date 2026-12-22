@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--d9752fe6-038b-565e-8c7d-bfc56c799832",
+ "id": "bundle--7e23e336-fa71-56e6-8555-695061c28c60",
  "objects": [
   {
    "type": "identity",
@@ -20267,7 +20267,7 @@
    "id": "incident--cb8d3f48-d583-5c37-a6be-db822c8328e0",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -20282,7 +20282,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "outage"
@@ -20293,7 +20293,7 @@
    "id": "note--5bc4acf1-0de3-55ba-bad1-aa0f84709bd0",
    "spec_version": "2.1",
    "created": "2026-12-08T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "BleepingComputer (asserts)",
    "content": "BleepingComputer reports that Texas Workforce Commission unemployment systems were down for days under an emergency maintenance notice amid claimant reports of account hijacking.",
@@ -20312,12 +20312,31 @@
    "id": "note--5e7d2eec-386e-592d-be59-9414058015a1",
    "spec_version": "2.1",
    "created": "2026-12-10T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Texas Workforce Commission (asserts)",
    "content": "The Texas Workforce Commission confirms a cyber incident and says it is doing emergency maintenance on its benefits and unemployment tax systems.",
    "authors": [
     "Texas Workforce Commission"
+   ],
+   "object_refs": [
+    "incident--cb8d3f48-d583-5c37-a6be-db822c8328e0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7357b1b1-1d4c-5d8e-877c-d7d6ae48276d",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Wes Moore, Governor of Maryland (asserts)",
+   "content": "Maryland Governor Wes Moore reported \"coordinated AI-driven cybersecurity incidents\" in several states, in a statement on the attacks on state unemployment insurance systems, as reported by AFP on December 12, 2026. He did not speak about Texas.",
+   "authors": [
+    "Wes Moore, Governor of Maryland"
    ],
    "object_refs": [
     "incident--cb8d3f48-d583-5c37-a6be-db822c8328e0"
@@ -23015,7 +23034,7 @@
    "id": "incident--a9825b69-97f2-5738-9658-34d2554b2a31",
    "spec_version": "2.1",
    "created": "2026-12-19T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -23030,7 +23049,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach",
@@ -23042,7 +23061,7 @@
    "id": "note--2b8fd2ff-73ed-5aad-9937-4c2f1c1fcefd",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Megaport (asserts)",
    "content": "Megaport says it is investigating a cyber security incident involving infrastructure in its Latitude.sh compute environment, that a back-office database with limited customer information appears to have been accessed, and that of about 13,000 of more than 16,000 active customer servers analysed, 20 physical servers were accessed and 5 compromised.",
@@ -23061,7 +23080,7 @@
    "id": "note--971703be-6d50-5a76-8d28-7394ab2a2d4d",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Megaport (asserts)",
    "content": "Megaport says it temporarily restricted access to the Latitude.sh API and control plane, suspended access to virtual machines (about 0.3% of November Compute revenue), notified affected customers and the Australian Cyber Security Centre, and does not expect a material impact on operations or financial performance.",
@@ -23080,12 +23099,31 @@
    "id": "note--d2f438a9-28a7-533f-825c-96e79de383ed",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "BleepingComputer (asserts)",
    "content": "BleepingComputer reports, citing the Latitude.sh status page, that as of 05:47 UTC on December 9, 2026 the API and customer portal were back online with limited functionality and virtual machine restoration had not started.",
    "authors": [
     "BleepingComputer"
+   ],
+   "object_refs": [
+    "incident--a9825b69-97f2-5738-9658-34d2554b2a31"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0bef2e0e-b97f-5194-a0c1-08c87f594ec2",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
    ],
    "object_refs": [
     "incident--a9825b69-97f2-5738-9658-34d2554b2a31"
@@ -23478,7 +23516,7 @@
    "id": "incident--d5f248a5-2a56-5752-ab9b-70629b85f6f3",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -23493,7 +23531,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "outage"
@@ -23504,7 +23542,7 @@
    "id": "note--77c07250-d64f-53d8-b42f-315ebdd0ae70",
    "spec_version": "2.1",
    "created": "2026-12-10T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "McPherson's (asserts)",
    "content": "McPherson's said in an ASX announcement on December 10, 2026 that it had been subject to a cyber security incident involving unauthorized access to its IT systems, detected on December 9, that the incident prevented it from fulfilling orders placed from that date, that the incident was contained and restoration was under way, and that the financial impact, if any, was not yet determined.",
@@ -23519,11 +23557,30 @@
    ]
   },
   {
+   "type": "note",
+   "id": "note--17a941d2-9eb0-5d13-91dc-6aee7008b8ca",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
+   ],
+   "object_refs": [
+    "incident--d5f248a5-2a56-5752-ab9b-70629b85f6f3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
    "type": "incident",
    "id": "incident--258393d2-9d09-5377-adb9-d8efb4fe0796",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -23538,7 +23595,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "ddos",
     "outage"
@@ -23549,7 +23606,7 @@
    "id": "note--3d5d0adc-fd1b-58bc-ac70-159c6701961e",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "National Australia Bank (asserts)",
    "content": "National Australia Bank said in a statement late on December 9, 2026 that customers experienced disruption to internet and app banking from about 4:45pm AEDT that day, that the outage was caused by a distributed denial-of-service attack, that services had been restored, and that there was no evidence customer accounts or data were compromised, as reported by AAP.",
@@ -23568,7 +23625,7 @@
    "id": "note--b495a854-2d1a-55e5-96f2-508b3d1d8f36",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Information Age (asserts)",
    "content": "Information Age reports that online banking services were progressively restored on Wednesday night, and that the bank's annual general meeting on Thursday morning took place a few hours after services were restored.",
@@ -23587,7 +23644,7 @@
    "id": "note--fa293ab8-fae7-5c4a-82ab-95e1a343e5c6",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Cyber Daily (asserts)",
    "content": "Cyber Daily reported on December 9, 2026 that customers nationwide had trouble connecting to internet banking and the app, and that the bank confirmed a distributed denial-of-service attack and said it was not an attempt to steal data.",
@@ -23602,11 +23659,30 @@
    ]
   },
   {
+   "type": "note",
+   "id": "note--5adfdf5a-d473-5351-8076-00e85ccc676d",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
+   ],
+   "object_refs": [
+    "incident--258393d2-9d09-5377-adb9-d8efb4fe0796"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
    "type": "incident",
    "id": "incident--500ee2e6-f95f-5b17-8914-38e9c1e7d30d",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -23621,7 +23697,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -23632,7 +23708,7 @@
    "id": "note--f5afaf61-bffe-55c9-aafc-b28f0becf742",
    "spec_version": "2.1",
    "created": "2026-12-10T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Queensland Government (asserts)",
    "content": "Minister Steve Minnikin said on December 10, 2026 that a cyber incident targeted the Department of Justice, that early investigations found it followed a phishing scam and human error rather than a system breach, and that the Premier had convened the state's security cabinet.",
@@ -23651,12 +23727,31 @@
    "id": "note--9da54c3b-d5e9-58dd-9f20-6265bcbef03e",
    "spec_version": "2.1",
    "created": "2026-12-15T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Queensland Government (asserts)",
    "content": "eSecurity Planet reports, citing ABC News, that Minister Minnikin says about 11,300 justice department documents were accessed without authorization on December 9 after a caller posing as IT support on Microsoft Teams targeted seven employees, and that by December 13 investigators had analysed 81% of them and found 12 with confidential information.",
    "authors": [
     "Queensland Government"
+   ],
+   "object_refs": [
+    "incident--500ee2e6-f95f-5b17-8914-38e9c1e7d30d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--66f1bc12-c1dc-55dc-a826-328acd286d26",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
    ],
    "object_refs": [
     "incident--500ee2e6-f95f-5b17-8914-38e9c1e7d30d"
@@ -23836,7 +23931,7 @@
    "id": "incident--1bb51a44-b72b-54b7-9dcf-12f2eaf9fa5b",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -23851,7 +23946,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -23862,7 +23957,7 @@
    "id": "note--658bbf7f-a372-5917-baf1-57a4894bbc48",
    "spec_version": "2.1",
    "created": "2026-12-11T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Attorney-General's Department (Australia) (asserts)",
    "content": "The Federal Circuit and Family Court says the Attorney-General's Department advised on December 11, 2026 that a cyber security incident affected the Family Dispute Resolution Practitioner Register the department administers, and that the department handles inquiries.",
@@ -23881,7 +23976,7 @@
    "id": "note--021bf1f4-c17d-5a56-b38d-e981ee424901",
    "spec_version": "2.1",
    "created": "2026-12-11T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Attorney-General's Department (Australia) (asserts)",
    "content": "The department says it is responding to a cyber incident involving unauthorised access to personal information held in the Family Dispute Resolution Register.",
@@ -23900,12 +23995,31 @@
    "id": "note--6e2fcd44-0e8e-53cb-9497-81cfc01ee4ae",
    "spec_version": "2.1",
    "created": "2026-12-14T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Lawyers Weekly (asserts)",
    "content": "Lawyers Weekly reports the department revealed the incident on December 10, 2026 and that the public-facing register holds information on 2,500 family dispute resolution practitioners.",
    "authors": [
     "Lawyers Weekly"
+   ],
+   "object_refs": [
+    "incident--1bb51a44-b72b-54b7-9dcf-12f2eaf9fa5b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6892c9f4-558b-5898-a4cf-008008702d7c",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
    ],
    "object_refs": [
     "incident--1bb51a44-b72b-54b7-9dcf-12f2eaf9fa5b"
@@ -24538,7 +24652,7 @@
    "id": "incident--9c74278a-7b7e-5801-af97-5c8a7b6e67df",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -24553,7 +24667,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -24564,7 +24678,7 @@
    "id": "note--5305c4b3-11f2-5d3c-b7c1-7add1806aedf",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Universal Store Holdings (asserts)",
    "content": "Universal Store Holdings said in an ASX announcement on December 16, 2026 that on December 11 it became aware that an unauthorized external party had gained access to a database containing customer and team member personal information, that it was still determining the nature and extent of the information involved, that stores and online channels were trading as normal, and that it had notified the OAIC and the Australian Cyber Security Centre.",
@@ -24579,11 +24693,30 @@
    ]
   },
   {
+   "type": "note",
+   "id": "note--ef6253e3-3f51-5434-9988-0ddc078421a4",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
+   ],
+   "object_refs": [
+    "incident--9c74278a-7b7e-5801-af97-5c8a7b6e67df"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
    "type": "incident",
    "id": "incident--634bd250-b790-5b2b-8f0f-225db7ea6cc2",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -24598,7 +24731,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "outage"
    ]
@@ -24608,12 +24741,31 @@
    "id": "note--5ad838c0-bf36-5a05-a3c8-cd42b812b4c6",
    "spec_version": "2.1",
    "created": "2026-12-14T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Australian Finance Group (asserts)",
    "content": "Australian Finance Group said in an ASX release on December 14, 2026 that it had identified suspicious activity affecting BrokerEngine, the platform subscribed mortgage brokers use to manage loan applications, that it became aware of the activity on December 12 and took the affected system offline, that it expected the platform to remain offline for the rest of the week, that it had found no evidence so far that personal data was accessed or removed, and that it had notified the Australian Cyber Security Centre.",
    "authors": [
     "Australian Finance Group"
+   ],
+   "object_refs": [
+    "incident--634bd250-b790-5b2b-8f0f-225db7ea6cc2"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cede1fe9-a380-5dd0-9de5-225f6a2e0289",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
    ],
    "object_refs": [
     "incident--634bd250-b790-5b2b-8f0f-225db7ea6cc2"
@@ -25828,7 +25980,7 @@
    "id": "incident--b875ebdb-ad49-5c8b-bd84-738d240c5398",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -25843,7 +25995,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -25854,12 +26006,31 @@
    "id": "note--141d5ffa-03af-5274-8a5a-bf72b32d7538",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Alliance Aviation Services (asserts)",
    "content": "Alliance Aviation Services said in an ASX announcement on December 16, 2026 that it was investigating a cyber security incident it became aware of on December 14, that the affected data was limited to a small amount of employee, former employee and contractor personal information and commercial data, that no passenger or client data had been identified as accessed, that aircraft operations and flight safety systems were unaffected, and that it had notified the Australian Cyber Security Centre, as reported by Cyber Daily and StockWire X.",
    "authors": [
     "Alliance Aviation Services"
+   ],
+   "object_refs": [
+    "incident--b875ebdb-ad49-5c8b-bd84-738d240c5398"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4b457ba0-27d2-5f0f-bbae-e3c2b05ac58c",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
    ],
    "object_refs": [
     "incident--b875ebdb-ad49-5c8b-bd84-738d240c5398"
@@ -27112,7 +27283,7 @@
    "id": "incident--278ab1cc-3686-5c20-b3d1-5020d1ba7520",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
-   "modified": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -27127,7 +27298,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach"
@@ -27138,7 +27309,7 @@
    "id": "note--171fa35b-89c2-572b-a6db-d40dca610b62",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "TAFE NSW (asserts)",
    "content": "A TAFE NSW spokesperson said an internal IT system was accessed without authorisation, that some students' and staff members' email addresses and user IDs were affected, and that TAFE notified the NSW Privacy Commissioner and affected people, as Information Age reports.",
@@ -27157,7 +27328,7 @@
    "id": "note--242f2570-f257-510c-b1c0-6aa4eed43e42",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Information Age (ACS) (asserts)",
    "content": "Information Age reports that TAFE and Tertiary Education Minister Steve Whan reportedly confirmed about 1,600 people were affected and that none of the accessed data appeared to have been downloaded.",
@@ -27176,12 +27347,31 @@
    "id": "note--40e1feca-03c3-5be5-9f91-3f04fa2233af",
    "spec_version": "2.1",
    "created": "2026-12-15T00:00:00.000Z",
-   "modified": "2026-12-20T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "AAP (asserts)",
    "content": "AAP reports that TAFE NSW disclosed unauthorised access to student and staff information.",
    "authors": [
     "AAP"
+   ],
+   "object_refs": [
+    "incident--278ab1cc-3686-5c20-b3d1-5020d1ba7520"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--25709802-ba23-500e-b394-292bcc66448b",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthony Albanese, Prime Minister of Australia (asserts)",
+   "content": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+   "authors": [
+    "Anthony Albanese, Prime Minister of Australia"
    ],
    "object_refs": [
     "incident--278ab1cc-3686-5c20-b3d1-5020d1ba7520"

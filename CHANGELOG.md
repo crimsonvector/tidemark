@@ -2,6 +2,19 @@
 
 ## 2026-12-22
 
+- Updated: EV-20261130-texas-workforce-commission, Texas Workforce Commission confirms a cyber incident after its benefits portals go offline
+- Updated: EV-20261208-latitude-sh, Megaport's Latitude.sh suspends virtual machines after 20 customer servers are accessed
+- Updated: EV-20261209-mcphersons, McPherson's cannot fulfil orders after unauthorized access to its IT systems
+- Updated: EV-20261209-national-australia-bank, NAB internet and app banking disrupted for hours by a denial-of-service attack
+- Updated: EV-20261209-queensland-department-of-justice, Queensland Department of Justice documents accessed after a fake IT support call
+- Updated: EV-20261210-australia-attorney-generals-department, Australia's Attorney-General's Department reports access to its family dispute register
+- Updated: EV-20261211-universal-store, Universal Store says a database of customer and staff information was accessed
+- Updated: EV-20261212-australian-finance-group, Australian Finance Group takes its BrokerEngine platform offline after suspicious activity
+- Updated: EV-20261214-alliance-aviation, Alliance Aviation reports access to employee, contractor and commercial data
+- Updated: EV-20261215-tafe-nsw, TAFE NSW reports unauthorised access to student and staff details in an internal IT system
+
+## 2026-12-22
+
 - Added: EV-20260811-mydr, Polish medical records vendor MyDr breached; data of up to 18.8 million people in scope
 - Added: EV-20261109-chow-sang-sang, Chow Sang Sang reports unauthorized access to customer and employee data in a filing
 - Added: EV-20261127-leisure-and-cultural-services-department-hong-kong, Hong Kong's SmartPLAY sports booking system breach may affect about 90,000 people
