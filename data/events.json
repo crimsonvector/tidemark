@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T13:13:04Z",
+  "generated": "2026-12-22T13:58:00Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 302,
+   "events": 309,
    "campaigns": 13,
-   "entities": 305,
+   "entities": 312,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 557
+   "sources": 577
   }
  },
  "events": [
@@ -2225,6 +2225,147 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260322-resolv-labs"
+  },
+  {
+   "id": "EV-20260323-shun-hing-group",
+   "title": "Shun Hing Group breach may involve data of more than 920,000 customers in Hong Kong",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-shun-hing-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Shun Hing Group",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-03-23",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-04-01",
+     "precision": "month",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "addresses",
+     "phone numbers",
+     "email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Neither the company nor the regulator names an attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hong Kong's privacy commissioner's office said in July 2026 that a breach Shun Hing Group reported on March 23 may involve personal data of more than 920,000 customers, and that data of as many as 1.05 million people had been maliciously encrypted. The appliance distributor said in April that a cyberattack caused unauthorized access and damage to its systems.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's Office of the Privacy Commissioner for Personal Data said Shun Hing Group reported a data breach to it on March 23, 2026 and that the breach may involve personal data of about 920,000 customers, including names, addresses, phone numbers and email addresses, as reported by The Standard.",
+     "sources": [
+      "SRC-cc62dfb506"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The office said it had opened an investigation and that the latest information from the company suggested personal data of as many as 1.05 million people, mostly customers, had been maliciously encrypted, as reported by the South China Morning Post; Marketing-Interactive reports the same statement, with about 921,000 individuals possibly exposed.",
+     "sources": [
+      "SRC-e173982acd",
+      "SRC-858eab79c5"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "Shun Hing Group",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Shun Hing Group said in a statement issued in April 2026 that it had detected unauthorised access and damage to its computer systems caused by a cyberattack, had filed a police report and had engaged independent cybersecurity experts, as reported by the South China Morning Post.",
+     "sources": [
+      "SRC-e173982acd"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260323-shun-hing-group"
   },
   {
    "id": "EV-20260324-coastal-carolina-health-care",
@@ -13874,6 +14015,151 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261002-burger-king-japan"
   },
   {
+   "id": "EV-20261002-daiwa-securities",
+   "title": "Daiwa Securities says contractor breach may have exposed data on about 110,000 customers",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-daiwa-securities",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Daiwa Securities",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-02",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "detected": {
+     "date": "2026-10-03",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-05",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "email addresses",
+     "securities account numbers",
+     "inquiry contents"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. Neither Daiwa nor the reports read name an attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Daiwa Securities said on October 5, 2026 that unauthorized access to a server of Scala Communications, the contractor whose service it uses to manage customer inquiries, may have leaked information on about 110,000 customers, including names, email addresses and securities account numbers. The access took place on October 2 and 3. Daiwa says its own systems were not accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Daiwa Securities",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Daiwa Securities said on October 5, 2026 that unauthorized access to a server of Scala Communications, which provides the service it uses to manage inquiries from customers, left signs that customer information had been accessed and taken, and that no unauthorized access to Daiwa's own systems had been found, as reported by INTERNET Watch.",
+     "sources": [
+      "SRC-d61582cba0"
+     ],
+     "date": "2026-10-05"
+    },
+    {
+     "id": "C2",
+     "speaker": "Daiwa Securities Group",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Daiwa Securities Group said on October 5, 2026 that about 220,000 items of information may have leaked after unauthorized access to a contractor's server on October 2 and 3, of which about 110,000 include personal information such as names, email addresses and securities account numbers, and that the information cannot be used to trade, as reported by Kyodo News.",
+     "sources": [
+      "SRC-da1b41cca7"
+     ],
+     "date": "2026-10-05"
+    },
+    {
+     "id": "C3",
+     "speaker": "Daiwa Securities",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The access ran from about 20:33 on October 2 to about 08:01 on October 3, 2026, Daiwa was told by the contractor on October 3, and no unauthorized trading or publication of the information had been found as of October 5, as reported by Rocket Boys.",
+     "sources": [
+      "SRC-2a39e7c271"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261002-daiwa-securities"
+  },
+  {
    "id": "EV-20261002-ofx-group",
    "title": "OFX Group reports unauthorized access to data including some client data",
    "status": "published",
@@ -22008,6 +22294,186 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261120-bell-financial-group"
   },
   {
+   "id": "EV-20261120-kepco",
+   "title": "KEPCO confirms breach of customer and procurement systems affecting about 1.52 million",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-kepco",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Korea Electric Power Corporation (KEPCO)",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "KR"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-19",
+     "precision": "on_or_before",
+     "claims": [
+      "#C4"
+     ]
+    },
+    "detected": {
+     "date": "2026-11-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "KEPCO ON customer platform",
+     "SRM electronic procurement system"
+    ],
+    "data_types": [
+     "names",
+     "resident registration numbers",
+     "bank account and card numbers",
+     "billing information",
+     "phone numbers",
+     "email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "KEPCO, the victim, said the breach involved advanced technologies such as AI and named no tool. A forum claimant is unverified and the regulator has not attributed the breach.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Korea Electric Power Corporation said on November 22, 2026 that information on about 1.52 million people leaked from its KEPCO ON customer platform and its electronic procurement system, a leak it confirmed on November 20. The data include resident registration numbers and bank and card numbers of 650,487 customers. The company said the breach involved advanced technologies such as AI.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Korea Electric Power Corporation",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "KEPCO said on November 22, 2026 that it confirmed on November 20 a leak of information from two systems: the KEPCO ON customer platform, covering 650,487 electricity customers and 12 categories including resident registration numbers, bank account and card numbers and billing information, and the SRM electronic procurement system, covering 869,761 people (426,827 corporate representatives and 442,934 employees), about 1.52 million in total, as reported by The Kyunghyang Shinmun.",
+     "sources": [
+      "SRC-e4410251e5"
+     ],
+     "date": "2026-11-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Korea Electric Power Corporation",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "KEPCO said a threat actor breached its internal network, that the breach involved \"advanced technologies such as AI\", and that it blocked access from external addresses and suspended the affected services, as reported by BleepingComputer on November 23, 2026; it gave no details of how the attacker got in.",
+     "sources": [
+      "SRC-539662308b"
+     ],
+     "date": "2026-11-23"
+    },
+    {
+     "id": "C3",
+     "speaker": "Korea Electric Power Corporation",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "KEPCO believes outside attackers entered the two systems and took the information, and plans to rebuild its security framework to respond to new AI-based hacking, as reported by The Kyunghyang Shinmun; the National Intelligence Service and the energy ministry's cyber safety center are investigating with outside experts.",
+     "sources": [
+      "SRC-e4410251e5"
+     ],
+     "date": "2026-11-22"
+    },
+    {
+     "id": "C4",
+     "speaker": "Personal Information Protection Commission",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "South Korea's Personal Information Protection Commission confirmed that KEPCO received an email on November 19, 2026 from a hacker claiming data theft, as reported by BleepingComputer; the commission has not attributed the breach to the forum account that claimed it, SecurityWeek reported.",
+     "sources": [
+      "SRC-539662308b",
+      "SRC-421f4ebe98"
+     ],
+     "date": "2026-11-23"
+    },
+    {
+     "id": "C5",
+     "speaker": "Noiem",
+     "speaker_type": "claimant",
+     "stance": "asserts",
+     "statement": "An account using the name Noiem claimed the attack on a hacker forum and said it held user data, supplier records and bidding and contract documents, as reported by BleepingComputer, which says the attribution is unconfirmed.",
+     "sources": [
+      "SRC-539662308b"
+     ],
+     "date": "2026-11-23"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261120-kepco"
+  },
+  {
    "id": "EV-20261120-peninsula-energy",
    "title": "Peninsula Energy shuts its Lance uranium operation after a control-system incident",
    "status": "published",
@@ -26317,6 +26783,156 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261201-regis-healthcare"
+  },
+  {
+   "id": "EV-20261201-tokyu-recreation",
+   "title": "109 Cinemas operator reports likely leak of 1.7 million member records; theatres closed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-tokyu-recreation",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Tokyu Recreation (109 Cinemas)",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-01",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-02",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "109 Cinemas website and online ticket sales",
+     "109 Cinemas theatres"
+    ],
+    "data_types": [
+     "member numbers and login IDs",
+     "names",
+     "dates of birth",
+     "addresses",
+     "phone numbers",
+     "email addresses",
+     "passwords"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The operator names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Tokyu Recreation, operator of Japan's 109 Cinemas chain, confirmed unauthorized access to the chain's website on December 1, 2026 and stopped all web services. Its second report on December 5 said about 1.7 million Cinema Point member records, passwords included, had likely leaked. All theatres were closed through December 9.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Tokyu Recreation",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Tokyu Recreation said in a second report on December 5, 2026 that about 1.7 million Cinema Point card member records had likely leaked, covering member numbers and login IDs, names, dates of birth, gender, addresses, phone numbers, email addresses and passwords, with no card or payment information; it confirmed unauthorized access to the 109 Cinemas website on December 1, stopped all web services, announced on December 2 a possible leak of up to 91,364 records, stopped new ticket sales at theatres from December 4 and closed all theatres through December 9, as reported by Impress Watch.",
+     "sources": [
+      "SRC-3c56da0cd2"
+     ],
+     "date": "2026-12-05"
+    },
+    {
+     "id": "C2",
+     "speaker": "Tokyu Recreation",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The company published the second report at 16:00 on December 5, 2026, said it detected the access in the early hours of December 1, and said all theatres would also stay closed on December 8 and 9 because the investigation and safety checks needed more time, as reported by ビジネス+IT.",
+     "sources": [
+      "SRC-5f596a45db"
+     ],
+     "date": "2026-12-05"
+    },
+    {
+     "id": "C3",
+     "speaker": "Tokyu Recreation",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The company also held back ticket sales for screenings from December 10 and said it would announce later how it would operate from that date, as reported by テクノエッジ.",
+     "sources": [
+      "SRC-1ee6cc7c82"
+     ],
+     "date": "2026-12-07"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261201-tokyu-recreation"
   },
   {
    "id": "EV-20261202-deutz",
@@ -31274,6 +31890,139 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261209-uk-atomic-energy-authority"
   },
   {
+   "id": "EV-20261209-wai-yuen-tong-medicine",
+   "title": "Wai Yuen Tong Medicine reports membership database breach affecting about 427,000 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-wai-yuen-tong-medicine",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Wai Yuen Tong Medicine Holdings",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "gender",
+     "age",
+     "dates of birth",
+     "phone numbers",
+     "email addresses",
+     "addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The regulator points to a possible middleware flaw; no attacker is named.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Wai Yuen Tong Medicine Holdings said in a Hong Kong stock exchange filing on December 11, 2026 that its subsidiary found a breach of its membership programme database during a security check on December 9. Hong Kong's privacy commissioner's office put the number of people at 427,019. The company said medical records and payment data were not involved.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Wai Yuen Tong Medicine Holdings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Wai Yuen Tong Medicine Holdings said in a filing to the Hong Kong Stock Exchange on December 11, 2026 that its subsidiary Wai Yuen Tong Medicine Limited uncovered a breach during an internal information security check on December 9, that the membership programme database holds names, gender, age, phone numbers, email addresses and addresses, that medical records, card information and payment data were not involved, and that it reported the case to the police and the privacy commissioner's office, as reported by The Standard.",
+     "sources": [
+      "SRC-c290842284"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C2",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's Office of the Privacy Commissioner for Personal Data said it received the company's breach notification on December 11, 2026, that 427,019 people may be affected, that preliminary information pointed to a possible middleware flaw and that it had opened an investigation, as reported by The Standard; the South China Morning Post reports the office's figure as about 427,000.",
+     "sources": [
+      "SRC-c290842284",
+      "SRC-3e9f9c3ac5"
+     ],
+     "date": "2026-12-11"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261209-wai-yuen-tong-medicine"
+  },
+  {
    "id": "EV-20261210-australia-attorney-generals-department",
    "title": "Australia's Attorney-General's Department reports access to its family dispute register",
    "status": "published",
@@ -32697,8 +33446,10 @@
      "claims": []
     },
     "reach": {
-     "score": null,
-     "claims": []
+     "score": 2,
+     "claims": [
+      "#C4"
+     ]
     },
     "criticality": {
      "score": 2,
@@ -32719,7 +33470,7 @@
     }
    },
    "confidence": "High",
-   "summary": "The Government of Alberta says an unauthorized party accessed government systems and published some of the information online, which may include names, dates of birth, addresses, health care numbers and social insurance numbers. The province says the Canadian Centre for Cyber Security alerted it on December 12, 2026 and that a criminal group was responsible.",
+   "summary": "The Government of Alberta says an unauthorized party accessed government systems and published some of the information online, which may include names, dates of birth, addresses, health care numbers and social insurance numbers. Its provisional estimate is about 350,000 people. The province says the Canadian Centre for Cyber Security alerted it on December 12, 2026.",
    "claims": [
     {
      "id": "C1",
@@ -32753,11 +33504,33 @@
       "SRC-9caaadc080"
      ],
      "date": "2026-12-16"
+    },
+    {
+     "id": "C4",
+     "speaker": "Government of Alberta",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Government of Alberta says about 350,000 people are affected, a provisional estimate that may rise or fall as its review continues and duplicate records are found, and that affected people will be contacted by mail and offered credit monitoring and identity theft protection; the page was last updated on December 21, 2026.",
+     "sources": [
+      "SRC-b85fbf10e6"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C5",
+     "speaker": "Government of Alberta",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Alberta government says about 350,000 people could be affected by the breach, which exposed health card and social insurance numbers, as reported by The Canadian Press on December 19, 2026; a senior official said the breach happened on Saturday, December 12.",
+     "sources": [
+      "SRC-f1a69a8b87"
+     ],
+     "date": "2026-12-19"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
    "sector_groups": [
     "government"
    ],
@@ -32887,6 +33660,176 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261212-onamae-rental-server"
+  },
+  {
+   "id": "EV-20261212-open-government-products",
+   "title": "Singapore's Parking.sg admin portal breached with ARTEX; 47,820 parking records read",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-open-government-products",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Open Government Products (Singapore)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "SG"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-12",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-12",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Parking.sg admin portal"
+    ],
+    "data_types": [
+     "vehicle licence plate numbers",
+     "parking locations and times",
+     "amounts paid"
+    ]
+   },
+   "ai_link": {
+    "level": 5,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Open Government Products, the victim and a government agency, lists ARTEX in its own technical account as the tool used in the attack.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Confirmed",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Open Government Products said an unauthorized party read 47,820 parking session records through the internal admin portal of Singapore's Parking.sg on December 12, 2026. Its technical account of December 15 says the party signed up through a misconfigured login method and lists ARTEX as the tool used. No names, contact details or card details were accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Open Government Products",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Open Government Products said an internal Parking.sg portal used by government agency officers was accessed without authorisation between 7:47 PM and 8:00 PM on December 12, 2026, that 47,820 parking session records were accessed, covering the licence plate number, where and when the vehicle was parked and the amount paid, and that no names, phone numbers, identity numbers or card details were accessed and the app kept working.",
+     "sources": [
+      "SRC-de6f8799b4"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Open Government Products",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Open Government Products said the threat actor scanned its APIs from 12:11 on December 12, 2026, had authenticated access from 19:47, was blocked at 20:07 and lost its token at 20:53; that it created an account through a passwordless login method left open to sign-up and read data through endpoints that checked only that a token was valid; that the records cover 38,679 vehicle numbers; that the admin portal stays offline until an internal review ends; and that it published its statement at 20:30 on December 14.",
+     "sources": [
+      "SRC-2f91a778f4"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C3",
+     "speaker": "Open Government Products",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Open Government Products lists in the indicators of compromise of its technical account the tool \"ARTEX, an openly available AI tool that automates penetration testing\", says the same threat actor also targeted other products of the agency without reaching another internal portal, and says it will make AI penetration testing tools part of regular testing for all its products, including the tool used in this attack.",
+     "sources": [
+      "SRC-2f91a778f4"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C4",
+     "speaker": "iThome",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "iThome reported on December 16, 2026 that the agency's technical report lists ARTEX among the indicators of compromise as the tool the attacker used, and that the incident involved a login misconfiguration and missing authorization checks on six read-only API endpoints.",
+     "sources": [
+      "SRC-d11a6a7a49"
+     ],
+     "date": "2026-12-16"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261212-open-government-products"
   },
   {
    "id": "EV-20261213-cyber-folks",
@@ -35464,6 +36407,126 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261215-alwaysdata"
+  },
+  {
+   "id": "EV-20261215-environmental-protection-department-hong-kong",
+   "title": "Hong Kong recycling facility's donation system hacked; data on about 6,700 people exposed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-environmental-protection-department-hong-kong",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Environmental Protection Department (Hong Kong)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "provincial"
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-15",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "WEEE·PARK appliance donation application system"
+    ],
+    "data_types": [
+     "personal data of applicants"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The department names no attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hong Kong's Environmental Protection Department said on December 15, 2026 that hackers illegally accessed the appliance donation application system of WEEE·PARK, the government's facility for recycling electrical and electronic waste, which a contractor operates. Personal data of about 5,400 applicants may have been exposed; one outlet puts the total at about 6,700 people.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Environmental Protection Department",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Environmental Protection Department announced on December 15, 2026 that hackers illegally accessed the appliance donation system of the recycling facility WEEE·PARK, potentially exposing the personal data of about 5,400 applicants, as reported by The Standard.",
+     "sources": [
+      "SRC-077abd07cc"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C2",
+     "speaker": "Environmental Protection Department",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The department said hackers had illegally accessed an appliance donation application system operated by the contractor of WEEE·PARK, as reported by China Daily, which puts the number of people whose personal data was exposed at about 6,700.",
+     "sources": [
+      "SRC-6f19a947aa"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261215-environmental-protection-department-hong-kong"
   },
   {
    "id": "EV-20261215-legal-aid-nsw",

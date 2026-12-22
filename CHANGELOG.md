@@ -2,6 +2,17 @@
 
 ## 2026-12-22
 
+- Added: EV-20260323-shun-hing-group, Shun Hing Group breach may involve data of more than 920,000 customers in Hong Kong
+- Added: EV-20261002-daiwa-securities, Daiwa Securities says contractor breach may have exposed data on about 110,000 customers
+- Added: EV-20261120-kepco, KEPCO confirms breach of customer and procurement systems affecting about 1.52 million
+- Added: EV-20261201-tokyu-recreation, 109 Cinemas operator reports likely leak of 1.7 million member records; theatres closed
+- Added: EV-20261209-wai-yuen-tong-medicine, Wai Yuen Tong Medicine reports membership database breach affecting about 427,000 people
+- Added: EV-20261212-open-government-products, Singapore's Parking.sg admin portal breached with ARTEX; 47,820 parking records read
+- Added: EV-20261215-environmental-protection-department-hong-kong, Hong Kong recycling facility's donation system hacked; data on about 6,700 people exposed
+- Updated: EV-20261212-government-of-alberta, Alberta government confirms breach exposing social insurance and health card numbers
+
+## 2026-12-22
+
 - Added: EV-20261104-hong-kong-metropolitan-university, Hong Kong Metropolitan University breach may affect more than 670,000 people
 - Added: EV-20261203-water-supplies-department-hong-kong, Hong Kong Water Supplies Department suspends five online services after intrusion
 - Added: EV-20261204-hkicpa, Hong Kong accountants' institute says hackers accessed data on about 110,000 members

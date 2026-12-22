@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T13:12:59Z",
+  "generated": "2026-12-22T13:57:56Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 302,
+   "events": 309,
    "campaigns": 13,
-   "entities": 305,
+   "entities": 312,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 557
+   "sources": 577
   }
  },
  "entities": [
@@ -1113,6 +1113,21 @@
    "ticker": "7458"
   },
   {
+   "id": "ORG-daiwa-securities",
+   "name": "Daiwa Securities",
+   "aliases": [
+    "Daiwa Securities Group",
+    "大和証券"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-dc-department-of-health-care-finance",
    "name": "DC Department of Health Care Finance",
    "aliases": [
@@ -1295,6 +1310,21 @@
    "naics": null,
    "country": "US",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-environmental-protection-department-hong-kong",
+   "name": "Environmental Protection Department (Hong Kong)",
+   "aliases": [
+    "EPD",
+    "WEEE·PARK"
+   ],
+   "kind": "government",
+   "government_level": "provincial",
+   "sector_group": "government",
+   "naics": null,
+   "country": "HK",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -1998,6 +2028,22 @@
    "country": "US",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-kepco",
+   "name": "Korea Electric Power Corporation (KEPCO)",
+   "aliases": [
+    "KEPCO",
+    "Korea Electric Power",
+    "KEPCO ON"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "KR",
+   "public_company": true,
+   "ticker": "015760"
   },
   {
    "id": "ORG-kern-medical",
@@ -2802,6 +2848,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-open-government-products",
+   "name": "Open Government Products (Singapore)",
+   "aliases": [
+    "OGP",
+    "Parking.sg"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "SG",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-openloop-health",
    "name": "OpenLoop Health",
    "aliases": [
@@ -3401,6 +3462,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-shun-hing-group",
+   "name": "Shun Hing Group",
+   "aliases": [
+    "Shun Hing Electronic Trading",
+    "PanaShop"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "HK",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-sony-life-insurance",
    "name": "Sony Life Insurance",
    "aliases": [],
@@ -3668,6 +3744,22 @@
    "kind": "company",
    "government_level": null,
    "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "JP",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-tokyu-recreation",
+   "name": "Tokyu Recreation (109 Cinemas)",
+   "aliases": [
+    "109 Cinemas",
+    "109シネマズ",
+    "東急レクリエーション"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
    "naics": null,
    "country": "JP",
    "public_company": false,
@@ -4096,6 +4188,21 @@
    "naics": null,
    "country": "ZZ",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-wai-yuen-tong-medicine",
+   "name": "Wai Yuen Tong Medicine Holdings",
+   "aliases": [
+    "Wai Yuen Tong Medicine Limited",
+    "Wai Yuen Tong"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "HK",
+   "public_company": true,
    "ticker": null
   },
   {

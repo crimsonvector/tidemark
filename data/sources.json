@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T13:12:59Z",
+  "generated": "2026-12-22T13:57:56Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 302,
+   "events": 309,
    "campaigns": 13,
-   "entities": 305,
+   "entities": 312,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 557
+   "sources": 577
   }
  },
  "sources": [
@@ -211,6 +211,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-077abd07cc",
+   "url": "https://www.thestandard.com.hk/news/article/351396/Hackers-breach-WEEEPARK-appliance-donation-system-exposing-data-of-5400-applicants",
+   "title": "Hackers breach WEEEPARK appliance donation system exposing data of 5400 applicants",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -826,6 +839,19 @@
    "via": null
   },
   {
+   "id": "SRC-1ee6cc7c82",
+   "url": "https://www.techno-edge.net/article/2026/12/07/5917.html",
+   "title": "109シネマズの会員情報約170万件が漏えいの可能性、パスワードも対象 12月8日と9日は全劇場を休館",
+   "publisher": "テクノエッジ",
+   "author": null,
+   "published": "2026-12-07",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-202750cc64",
    "url": "https://www.ers.texas.gov/",
    "title": "ERS home page banner (viewed in browser Dec 8)",
@@ -1216,6 +1242,19 @@
    "via": null
   },
   {
+   "id": "SRC-2a39e7c271",
+   "url": "https://rocket-boys.co.jp/?p=42476",
+   "title": "大和証券、委託先への不正アクセスで約11万人の顧客情報漏洩の可能性―氏名・メールアドレス・口座番号など",
+   "publisher": "Rocket Boys",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-2a4d769c13",
    "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
@@ -1472,6 +1511,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-18",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2f91a778f4",
+   "url": "https://opengovsg.substack.com/p/parkingsg-security-incident-how-did",
+   "title": "Parking.sg security incident: How did it actually happen?",
+   "publisher": "Open Government Products",
+   "author": null,
+   "published": "2026-12-15",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -1853,6 +1905,19 @@
    "via": null
   },
   {
+   "id": "SRC-3c56da0cd2",
+   "url": "https://www.watch.impress.co.jp/docs/news/2162284.html",
+   "title": "109シネマズ、個人情報170万件漏えいの可能性 12月9日まで全劇場休館",
+   "publisher": "Impress Watch",
+   "author": null,
+   "published": "2026-12-06",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-3c8325b99d",
    "url": "https://nsx.com.na/update-on-cybersecurity-incident/",
    "title": "Update on cybersecurity incident (PSG Financial Services SENS announcement)",
@@ -1927,6 +1992,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-3e9f9c3ac5",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377803/data-427000-people-could-be-exposed-wai-yuen-tong-medicine-cyberattack",
+   "title": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
+   "publisher": "South China Morning Post",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -2018,6 +2096,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-421f4ebe98",
+   "url": "https://securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco",
+   "title": "1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO",
+   "publisher": "SecurityWeek",
+   "author": "Ionut Arghire",
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -2477,6 +2568,19 @@
    "via": null
   },
   {
+   "id": "SRC-539662308b",
+   "url": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
+   "title": "South Korea's power giant KEPCO confirms data breach impacting 1.5 million",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-11-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-54116b6a1a",
    "url": "https://biz.sbs.co.kr/amp/article/20000350098",
    "title": "Hanwha Life: 288 people's data leaked in external attack; homepage access suspended",
@@ -2863,6 +2967,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-5f596a45db",
+   "url": "https://www.sbbit.jp/article/cont1/189052",
+   "title": "109シネマズ会員情報約170万件が漏えいか パスワードも対象、全劇場は8~9日も休館",
+   "publisher": "ビジネス+IT",
+   "author": null,
+   "published": "2026-12-05",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3263,6 +3380,19 @@
    "publisher": "CPO Magazine",
    "author": null,
    "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6f19a947aa",
+   "url": "https://www.chinadailyhk.com/article/644297",
+   "title": "Cyberattacks hit eClass platform, recycling contractor in HK",
+   "publisher": "China Daily Hong Kong",
+   "author": "Gang Wen",
+   "published": "2026-12-15",
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
@@ -3916,6 +4046,19 @@
    "tier": "B",
    "language": "es",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-858eab79c5",
+   "url": "https://www.marketing-interactive.com/shun-hing-data-breach-impacts-over-920000-customers",
+   "title": "Shun Hing Group data breach impacts over 920,000 customers",
+   "publisher": "Marketing-Interactive",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -5597,6 +5740,19 @@
    "via": null
   },
   {
+   "id": "SRC-c290842284",
+   "url": "https://www.thestandard.com.hk/news/article/351153/Wai-Yuen-Tong-data-breach-may-affect-more-than-427000-people",
+   "title": "Wai Yuen Tong data breach may affect more than 427000 people",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": "2026-12-12",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-c34d971ee1",
    "url": "https://www.galaxy.com/insights/research/ostium-left-an-opening-for-exploiters-and-24m-went-out-the-door",
    "title": "Ostium Left an Opening for Exploiters and $24m Went Out the Door",
@@ -5883,6 +6039,19 @@
    "via": null
   },
   {
+   "id": "SRC-cc62dfb506",
+   "url": "https://www.thestandard.com.hk/news/article/336257/Shun-Hing-Group-faces-data-breach-affecting-over-920000-customers-privacy-watchdog-investigates",
+   "title": "Shun Hing Group faces data breach affecting over 920000 customers privacy watchdog investigates",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-cd7167aeb0",
    "url": "https://securityaffairs.com/201119/security/burger-king-japan-data-breach-impacted-11-million-customers.html",
    "title": "Burger King Japan Data Breach Impacted 11 Million Customers",
@@ -5983,6 +6152,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-16",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-d11a6a7a49",
+   "url": "https://www.ithome.com.tw/news/181390",
+   "title": "新加坡政府停車管理系統遭人利用ARTEX攻擊,揭露登入設定與API授權兩大缺失,未來將全面導入AI滲透測試",
+   "publisher": "iThome",
+   "author": "羅正漢",
+   "published": "2026-12-16",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -6104,6 +6286,19 @@
    "via": null
   },
   {
+   "id": "SRC-d61582cba0",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2145818.html",
+   "title": "大和証券、問い合わせ管理サービスへの不正アクセスで約11万人の利用者情報漏えいの可能性",
+   "publisher": "INTERNET Watch",
+   "author": null,
+   "published": "2026-10-05",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-d68317b027",
    "url": "https://www.connaissancedesenergies.org/afp/deux-groupes-energetiques-polonais-touches-par-des-cyberattaques-261217",
    "title": "Deux groupes énergétiques polonais touchés par des cyberattaques",
@@ -6195,6 +6390,20 @@
    "via": null
   },
   {
+   "id": "SRC-da1b41cca7",
+   "url": "https://kumanichi.com/articles/2043152",
+   "title": "大和証、22万件漏えいか 不正アクセス、個人情報も",
+   "publisher": "Kyodo News (via Kumamoto Nichinichi Shimbun)",
+   "author": null,
+   "published": "2026-10-05",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null,
+   "origin": "Kyodo News"
+  },
+  {
    "id": "SRC-da4ab6eccd",
    "url": "https://www.ketv.com/article/omaha-douglas-county-cyberattack-outage-services/74722891",
    "title": "Several offices, systems across Omaha and Douglas County still down after cyberattack",
@@ -6273,6 +6482,19 @@
    "via": null
   },
   {
+   "id": "SRC-de6f8799b4",
+   "url": "https://ask.gov.sg/parkingsg/questions/f5xntzbeejaqqt7oajqgqltm",
+   "title": "Parking.sg security incident: What happened and what it means for you",
+   "publisher": "Open Government Products",
+   "author": null,
+   "published": null,
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-de7d6d2651",
    "url": "https://www.moneylife.in/article/bank-of-maharashtra-otp-system-breached-925-crore-siphoned-from-accounts-including-bcci-and-state-road-scheme/82514.html",
    "title": "Bank of Maharashtra OTP System Breached, Rs 92.5 Crore Siphoned From Accounts Including BCCI and State Road Scheme",
@@ -6347,6 +6569,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e173982acd",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3359218/cyberattack-hong-kongs-shun-hing-group-affects-data-1-million-people",
+   "title": "Cyberattack on Hong Kong's Shun Hing Group affects data of 1 million people",
+   "publisher": "South China Morning Post",
+   "author": "Jeffie Lam",
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -6464,6 +6699,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e4410251e5",
+   "url": "https://www.khan.co.kr/en/article/202611221920007",
+   "title": "Korea Electric Power also hacked… Resident registration numbers, bank and card numbers of 650,000 leaked",
+   "publisher": "The Kyunghyang Shinmun",
+   "author": "Song Yoon-Kyung",
+   "published": "2026-11-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -6908,6 +7156,20 @@
    "accessed": "2026-12-19",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-f1a69a8b87",
+   "url": "https://www.cp24.com/news/canada/2026/12/19/alberta-data-breach-may-affect-personal-info-for-350000-people/",
+   "title": "Alberta data breach may affect personal info for 350,000 people",
+   "publisher": "The Canadian Press (via CP24)",
+   "author": null,
+   "published": "2026-12-19",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null,
+   "origin": "The Canadian Press"
   },
   {
    "id": "SRC-f2603dc5ae",

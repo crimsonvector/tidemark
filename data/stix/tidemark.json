@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--7a955355-3aa5-5252-a48c-c51aeb12ea48",
+ "id": "bundle--1987bb1c-ca6b-5099-800c-70d2e72dfe84",
  "objects": [
   {
    "type": "identity",
@@ -1278,6 +1278,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--8723e464-b9ba-5f08-9824-51a746b63bfd",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Daiwa Securities",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--5ef4adae-fab2-52fb-83e0-54a98606dfe9",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1476,6 +1492,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Employees Retirement System of Texas",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--a415be98-e625-5832-8511-2afb388e3638",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Environmental Protection Department (Hong Kong)",
    "identity_class": "organization",
    "sectors": [
     "government"
@@ -2279,6 +2311,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--510ab145-3b9f-55be-b96d-c1ee51cdb23a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Korea Electric Power Corporation (KEPCO)",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3214,6 +3262,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--2020f7f3-fb1e-59cc-870a-7808dc004d56",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Open Government Products (Singapore)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--1e9fc74b-556e-57e2-bf55-ff110a31a0ab",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -3902,6 +3966,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--f9e44d22-fb7e-5971-ad08-dea91d06c742",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Shun Hing Group",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--21683478-5487-5fb1-83a8-24bc92997cab",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4215,6 +4295,22 @@
    "identity_class": "organization",
    "sectors": [
     "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--9f7ab964-682e-5072-9bfb-ab6dc92d4978",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Tokyu Recreation (109 Cinemas)",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -4711,6 +4807,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--53942154-7692-5a24-892e-756c343d96c7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Wai Yuen Tong Medicine Holdings",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -6374,6 +6486,89 @@
    ],
    "object_refs": [
     "incident--5d8f6294-c210-56c1-b097-1af3b01e1369"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--651eb958-d902-5385-bda2-9e908caf6514",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Shun Hing Group breach may involve data of more than 920,000 customers in Hong Kong",
+   "description": "Hong Kong's privacy commissioner's office said in July 2026 that a breach Shun Hing Group reported on March 23 may involve personal data of more than 920,000 customers, and that data of as many as 1.05 million people had been maliciously encrypted. The appliance distributor said in April that a cyberattack caused unauthorized access and damage to its systems.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260323-shun-hing-group",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260323-shun-hing-group"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e044afcb-52bb-5718-9ff9-b676dd7aa63d",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (asserts)",
+   "content": "Hong Kong's Office of the Privacy Commissioner for Personal Data said Shun Hing Group reported a data breach to it on March 23, 2026 and that the breach may involve personal data of about 920,000 customers, including names, addresses, phone numbers and email addresses, as reported by The Standard.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--651eb958-d902-5385-bda2-9e908caf6514"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d8663ef9-dbf2-5220-9c4e-eb49bef0eaa7",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (asserts)",
+   "content": "The office said it had opened an investigation and that the latest information from the company suggested personal data of as many as 1.05 million people, mostly customers, had been maliciously encrypted, as reported by the South China Morning Post; Marketing-Interactive reports the same statement, with about 921,000 individuals possibly exposed.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--651eb958-d902-5385-bda2-9e908caf6514"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--28478184-5b8b-5338-8f72-73a764cdd83e",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Shun Hing Group (asserts)",
+   "content": "Shun Hing Group said in a statement issued in April 2026 that it had detected unauthorised access and damage to its computer systems caused by a cyberattack, had filed a police report and had engaged independent cybersecurity experts, as reported by the South China Morning Post.",
+   "authors": [
+    "Shun Hing Group"
+   ],
+   "object_refs": [
+    "incident--651eb958-d902-5385-bda2-9e908caf6514"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -12435,6 +12630,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--84e3a935-bf29-5be8-af49-b5512654e85b",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Daiwa Securities says contractor breach may have exposed data on about 110,000 customers",
+   "description": "Daiwa Securities said on October 5, 2026 that unauthorized access to a server of Scala Communications, the contractor whose service it uses to manage customer inquiries, may have leaked information on about 110,000 customers, including names, email addresses and securities account numbers. The access took place on October 2 and 3. Daiwa says its own systems were not accessed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261002-daiwa-securities",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261002-daiwa-securities"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--445cdb8f-b9d2-54bc-a48f-04197c4aa873",
+   "spec_version": "2.1",
+   "created": "2026-10-05T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Daiwa Securities (asserts)",
+   "content": "Daiwa Securities said on October 5, 2026 that unauthorized access to a server of Scala Communications, which provides the service it uses to manage inquiries from customers, left signs that customer information had been accessed and taken, and that no unauthorized access to Daiwa's own systems had been found, as reported by INTERNET Watch.",
+   "authors": [
+    "Daiwa Securities"
+   ],
+   "object_refs": [
+    "incident--84e3a935-bf29-5be8-af49-b5512654e85b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1dcd7047-b096-5dcf-92a2-b3119f68f0d0",
+   "spec_version": "2.1",
+   "created": "2026-10-05T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Daiwa Securities Group (asserts)",
+   "content": "Daiwa Securities Group said on October 5, 2026 that about 220,000 items of information may have leaked after unauthorized access to a contractor's server on October 2 and 3, of which about 110,000 include personal information such as names, email addresses and securities account numbers, and that the information cannot be used to trade, as reported by Kyodo News.",
+   "authors": [
+    "Daiwa Securities Group"
+   ],
+   "object_refs": [
+    "incident--84e3a935-bf29-5be8-af49-b5512654e85b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7c885dcb-115f-5a0d-a265-eab761c426b8",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Daiwa Securities (asserts)",
+   "content": "The access ran from about 20:33 on October 2 to about 08:01 on October 3, 2026, Daiwa was told by the contractor on October 3, and no unauthorized trading or publication of the information had been found as of October 5, as reported by Rocket Boys.",
+   "authors": [
+    "Daiwa Securities"
+   ],
+   "object_refs": [
+    "incident--84e3a935-bf29-5be8-af49-b5512654e85b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--498160c7-ea62-5d1c-a2de-31ffac109eeb",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -17035,6 +17313,128 @@
   },
   {
    "type": "incident",
+   "id": "incident--4e435554-3ff3-59a6-a2d7-91fe9443c9e7",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "KEPCO confirms breach of customer and procurement systems affecting about 1.52 million",
+   "description": "Korea Electric Power Corporation said on November 22, 2026 that information on about 1.52 million people leaked from its KEPCO ON customer platform and its electronic procurement system, a leak it confirmed on November 20. The data include resident registration numbers and bank and card numbers of 650,487 customers. The company said the breach involved advanced technologies such as AI.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261120-kepco",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261120-kepco"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6f08c03c-126c-5d06-8a06-dd9f660cd4da",
+   "spec_version": "2.1",
+   "created": "2026-11-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Korea Electric Power Corporation (asserts)",
+   "content": "KEPCO said on November 22, 2026 that it confirmed on November 20 a leak of information from two systems: the KEPCO ON customer platform, covering 650,487 electricity customers and 12 categories including resident registration numbers, bank account and card numbers and billing information, and the SRM electronic procurement system, covering 869,761 people (426,827 corporate representatives and 442,934 employees), about 1.52 million in total, as reported by The Kyunghyang Shinmun.",
+   "authors": [
+    "Korea Electric Power Corporation"
+   ],
+   "object_refs": [
+    "incident--4e435554-3ff3-59a6-a2d7-91fe9443c9e7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--36e6f35b-0433-5f2a-a69d-6c6dc77e02fe",
+   "spec_version": "2.1",
+   "created": "2026-11-23T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Korea Electric Power Corporation (asserts)",
+   "content": "KEPCO said a threat actor breached its internal network, that the breach involved \"advanced technologies such as AI\", and that it blocked access from external addresses and suspended the affected services, as reported by BleepingComputer on November 23, 2026; it gave no details of how the attacker got in.",
+   "authors": [
+    "Korea Electric Power Corporation"
+   ],
+   "object_refs": [
+    "incident--4e435554-3ff3-59a6-a2d7-91fe9443c9e7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ddfd63c8-e9ac-555a-be05-dcd2c673ac7b",
+   "spec_version": "2.1",
+   "created": "2026-11-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Korea Electric Power Corporation (asserts)",
+   "content": "KEPCO believes outside attackers entered the two systems and took the information, and plans to rebuild its security framework to respond to new AI-based hacking, as reported by The Kyunghyang Shinmun; the National Intelligence Service and the energy ministry's cyber safety center are investigating with outside experts.",
+   "authors": [
+    "Korea Electric Power Corporation"
+   ],
+   "object_refs": [
+    "incident--4e435554-3ff3-59a6-a2d7-91fe9443c9e7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9136dcc1-cbaa-508b-bb70-242a4851a4cd",
+   "spec_version": "2.1",
+   "created": "2026-11-23T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Personal Information Protection Commission (asserts)",
+   "content": "South Korea's Personal Information Protection Commission confirmed that KEPCO received an email on November 19, 2026 from a hacker claiming data theft, as reported by BleepingComputer; the commission has not attributed the breach to the forum account that claimed it, SecurityWeek reported.",
+   "authors": [
+    "Personal Information Protection Commission"
+   ],
+   "object_refs": [
+    "incident--4e435554-3ff3-59a6-a2d7-91fe9443c9e7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--39ae6ebb-3229-55e3-acaa-bbf22db9b653",
+   "spec_version": "2.1",
+   "created": "2026-11-23T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Noiem (asserts)",
+   "content": "An account using the name Noiem claimed the attack on a hacker forum and said it held user data, supplier records and bidding and contract documents, as reported by BleepingComputer, which says the attribution is unconfirmed.",
+   "authors": [
+    "Noiem"
+   ],
+   "object_refs": [
+    "incident--4e435554-3ff3-59a6-a2d7-91fe9443c9e7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--e674e626-f21f-567c-87ec-71e87b9f7c96",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -19598,6 +19998,91 @@
    ],
    "object_refs": [
     "incident--f1d0a5a0-d309-5f61-9825-8bc003ee4155"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--2b3e114e-6d70-5318-938a-216ec98cb650",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "109 Cinemas operator reports likely leak of 1.7 million member records; theatres closed",
+   "description": "Tokyu Recreation, operator of Japan's 109 Cinemas chain, confirmed unauthorized access to the chain's website on December 1, 2026 and stopped all web services. Its second report on December 5 said about 1.7 million Cinema Point member records, passwords included, had likely leaked. All theatres were closed through December 9.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261201-tokyu-recreation",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261201-tokyu-recreation"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4406a102-151c-5dda-9c6b-fab484ac35ad",
+   "spec_version": "2.1",
+   "created": "2026-12-05T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Tokyu Recreation (asserts)",
+   "content": "Tokyu Recreation said in a second report on December 5, 2026 that about 1.7 million Cinema Point card member records had likely leaked, covering member numbers and login IDs, names, dates of birth, gender, addresses, phone numbers, email addresses and passwords, with no card or payment information; it confirmed unauthorized access to the 109 Cinemas website on December 1, stopped all web services, announced on December 2 a possible leak of up to 91,364 records, stopped new ticket sales at theatres from December 4 and closed all theatres through December 9, as reported by Impress Watch.",
+   "authors": [
+    "Tokyu Recreation"
+   ],
+   "object_refs": [
+    "incident--2b3e114e-6d70-5318-938a-216ec98cb650"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1fa5dd18-2408-518b-9fc3-b52297cf6dd2",
+   "spec_version": "2.1",
+   "created": "2026-12-05T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Tokyu Recreation (asserts)",
+   "content": "The company published the second report at 16:00 on December 5, 2026, said it detected the access in the early hours of December 1, and said all theatres would also stay closed on December 8 and 9 because the investigation and safety checks needed more time, as reported by ビジネス+IT.",
+   "authors": [
+    "Tokyu Recreation"
+   ],
+   "object_refs": [
+    "incident--2b3e114e-6d70-5318-938a-216ec98cb650"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e42bbcea-1191-5845-b758-63cf628f77b6",
+   "spec_version": "2.1",
+   "created": "2026-12-07T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Tokyu Recreation (asserts)",
+   "content": "The company also held back ticket sales for screenings from December 10 and said it would announce later how it would operate from that date, as reported by テクノエッジ.",
+   "authors": [
+    "Tokyu Recreation"
+   ],
+   "object_refs": [
+    "incident--2b3e114e-6d70-5318-938a-216ec98cb650"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -22509,6 +22994,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--31867eee-63ce-5c5a-8141-aeed5dcd4bf1",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Wai Yuen Tong Medicine reports membership database breach affecting about 427,000 people",
+   "description": "Wai Yuen Tong Medicine Holdings said in a Hong Kong stock exchange filing on December 11, 2026 that its subsidiary found a breach of its membership programme database during a security check on December 9. Hong Kong's privacy commissioner's office put the number of people at 427,019. The company said medical records and payment data were not involved.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261209-wai-yuen-tong-medicine",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261209-wai-yuen-tong-medicine"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9ca8e2f3-fc5a-52ac-b3d4-4bc195c41ac0",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Wai Yuen Tong Medicine Holdings (asserts)",
+   "content": "Wai Yuen Tong Medicine Holdings said in a filing to the Hong Kong Stock Exchange on December 11, 2026 that its subsidiary Wai Yuen Tong Medicine Limited uncovered a breach during an internal information security check on December 9, that the membership programme database holds names, gender, age, phone numbers, email addresses and addresses, that medical records, card information and payment data were not involved, and that it reported the case to the police and the privacy commissioner's office, as reported by The Standard.",
+   "authors": [
+    "Wai Yuen Tong Medicine Holdings"
+   ],
+   "object_refs": [
+    "incident--31867eee-63ce-5c5a-8141-aeed5dcd4bf1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f80550a6-45af-5cda-9b22-6d9563d222c4",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of the Privacy Commissioner for Personal Data (asserts)",
+   "content": "Hong Kong's Office of the Privacy Commissioner for Personal Data said it received the company's breach notification on December 11, 2026, that 427,019 people may be affected, that preliminary information pointed to a possible middleware flaw and that it had opened an investigation, as reported by The Standard; the South China Morning Post reports the office's figure as about 427,000.",
+   "authors": [
+    "Office of the Privacy Commissioner for Personal Data"
+   ],
+   "object_refs": [
+    "incident--31867eee-63ce-5c5a-8141-aeed5dcd4bf1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--1bb51a44-b72b-54b7-9dcf-12f2eaf9fa5b",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -23303,13 +23852,13 @@
    "id": "incident--3fb1fa87-6150-5f10-9ea2-b94b219e7cac",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
    "name": "Alberta government confirms breach exposing social insurance and health card numbers",
-   "description": "The Government of Alberta says an unauthorized party accessed government systems and published some of the information online, which may include names, dates of birth, addresses, health care numbers and social insurance numbers. The province says the Canadian Centre for Cyber Security alerted it on December 12, 2026 and that a criminal group was responsible.",
+   "description": "The Government of Alberta says an unauthorized party accessed government systems and published some of the information online, which may include names, dates of birth, addresses, health care numbers and social insurance numbers. Its provisional estimate is about 350,000 people. The province says the Canadian Centre for Cyber Security alerted it on December 12, 2026.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -23329,7 +23878,7 @@
    "id": "note--59517e68-5211-5a91-9a24-09ac2f84d3fe",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Government of Alberta (asserts)",
    "content": "The Government of Alberta says someone gained access to government systems without permission and released information online, that it may include names, dates of birth, addresses, Alberta health care numbers and social insurance numbers, that it is working with the Canadian Centre for Cyber Security and has informed the Information and Privacy Commissioner, and that some online services may be briefly unavailable.",
@@ -23348,7 +23897,7 @@
    "id": "note--e6f83430-cea0-58f8-b40b-0bde4ad21b7c",
    "spec_version": "2.1",
    "created": "2026-12-18T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Government of Alberta (asserts)",
    "content": "Insurance Business reports the province says a criminal group carried out the attack and published personal information of an unknown number of Albertans, that the Canadian Centre for Cyber Security alerted it on December 12, that no ransom has been asked and that the RCMP and a local police service were notified.",
@@ -23367,10 +23916,48 @@
    "id": "note--44bb1659-65d8-5126-85a6-9273012f617c",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Government of Alberta (asserts)",
    "content": "BetaKit reports that Technology and Innovation Minister Nate Glubish confirmed on December 16, 2026 that attackers accessed some personal information of Albertans, after saying on December 14 there was no evidence of a breach.",
+   "authors": [
+    "Government of Alberta"
+   ],
+   "object_refs": [
+    "incident--3fb1fa87-6150-5f10-9ea2-b94b219e7cac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b2ab2de3-bcf5-5d5b-bc96-e84f8a499538",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Government of Alberta (asserts)",
+   "content": "The Government of Alberta says about 350,000 people are affected, a provisional estimate that may rise or fall as its review continues and duplicate records are found, and that affected people will be contacted by mail and offered credit monitoring and identity theft protection; the page was last updated on December 21, 2026.",
+   "authors": [
+    "Government of Alberta"
+   ],
+   "object_refs": [
+    "incident--3fb1fa87-6150-5f10-9ea2-b94b219e7cac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b754cedd-92b4-5494-b8be-6a82ee5cd3c3",
+   "spec_version": "2.1",
+   "created": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Government of Alberta (asserts)",
+   "content": "The Alberta government says about 350,000 people could be affected by the breach, which exposed health card and social insurance numbers, as reported by The Canadian Press on December 19, 2026; a senior official said the breach happened on Saturday, December 12.",
    "authors": [
     "Government of Alberta"
    ],
@@ -23440,6 +24027,109 @@
    ],
    "object_refs": [
     "incident--58ba56e7-cffa-5fc5-be49-ef634f020db8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--0f178321-c4cb-55d5-9511-cb5ad1e94ae8",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Singapore's Parking.sg admin portal breached with ARTEX; 47,820 parking records read",
+   "description": "Open Government Products said an unauthorized party read 47,820 parking session records through the internal admin portal of Singapore's Parking.sg on December 12, 2026. Its technical account of December 15 says the party signed up through a misconfigured login method and lists ARTEX as the tool used. No names, contact details or card details were accessed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261212-open-government-products",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261212-open-government-products"
+    }
+   ],
+   "labels": [
+    "ai-link-l5",
+    "lane-A",
+    "intrusion",
+    "data_breach",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--41535493-0213-561e-bafe-ba6afae2603d",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Open Government Products (asserts)",
+   "content": "Open Government Products said an internal Parking.sg portal used by government agency officers was accessed without authorisation between 7:47 PM and 8:00 PM on December 12, 2026, that 47,820 parking session records were accessed, covering the licence plate number, where and when the vehicle was parked and the amount paid, and that no names, phone numbers, identity numbers or card details were accessed and the app kept working.",
+   "authors": [
+    "Open Government Products"
+   ],
+   "object_refs": [
+    "incident--0f178321-c4cb-55d5-9511-cb5ad1e94ae8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--be2415fe-8256-55ea-93d5-b28fe4fc6b31",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Open Government Products (asserts)",
+   "content": "Open Government Products said the threat actor scanned its APIs from 12:11 on December 12, 2026, had authenticated access from 19:47, was blocked at 20:07 and lost its token at 20:53; that it created an account through a passwordless login method left open to sign-up and read data through endpoints that checked only that a token was valid; that the records cover 38,679 vehicle numbers; that the admin portal stays offline until an internal review ends; and that it published its statement at 20:30 on December 14.",
+   "authors": [
+    "Open Government Products"
+   ],
+   "object_refs": [
+    "incident--0f178321-c4cb-55d5-9511-cb5ad1e94ae8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c99de8e9-9f3b-51ad-aee8-60a2a445a04b",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Open Government Products (asserts)",
+   "content": "Open Government Products lists in the indicators of compromise of its technical account the tool \"ARTEX, an openly available AI tool that automates penetration testing\", says the same threat actor also targeted other products of the agency without reaching another internal portal, and says it will make AI penetration testing tools part of regular testing for all its products, including the tool used in this attack.",
+   "authors": [
+    "Open Government Products"
+   ],
+   "object_refs": [
+    "incident--0f178321-c4cb-55d5-9511-cb5ad1e94ae8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--83ae1851-33d3-5a9e-a68d-378f1d8ab583",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "iThome (asserts)",
+   "content": "iThome reported on December 16, 2026 that the agency's technical report lists ARTEX among the indicators of compromise as the tool the attacker used, and that the incident involved a login misconfiguration and missing authorization checks on six read-only API endpoints.",
+   "authors": [
+    "iThome"
+   ],
+   "object_refs": [
+    "incident--0f178321-c4cb-55d5-9511-cb5ad1e94ae8"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -25300,6 +25990,71 @@
    ],
    "object_refs": [
     "incident--baaac798-39a6-529e-ba1a-65e49f940491"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--91885f97-540c-54a0-b480-16c7854dfd45",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Hong Kong recycling facility's donation system hacked; data on about 6,700 people exposed",
+   "description": "Hong Kong's Environmental Protection Department said on December 15, 2026 that hackers illegally accessed the appliance donation application system of WEEE·PARK, the government's facility for recycling electrical and electronic waste, which a contractor operates. Personal data of about 5,400 applicants may have been exposed; one outlet puts the total at about 6,700 people.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261215-environmental-protection-department-hong-kong",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261215-environmental-protection-department-hong-kong"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--349337ad-b076-529f-b577-654610a9e38e",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Environmental Protection Department (asserts)",
+   "content": "The Environmental Protection Department announced on December 15, 2026 that hackers illegally accessed the appliance donation system of the recycling facility WEEE·PARK, potentially exposing the personal data of about 5,400 applicants, as reported by The Standard.",
+   "authors": [
+    "Environmental Protection Department"
+   ],
+   "object_refs": [
+    "incident--91885f97-540c-54a0-b480-16c7854dfd45"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3038321b-0e1c-5838-bed0-30f987fe5228",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Environmental Protection Department (asserts)",
+   "content": "The department said hackers had illegally accessed an appliance donation application system operated by the contractor of WEEE·PARK, as reported by China Daily, which puts the number of people whose personal data was exposed at about 6,700.",
+   "authors": [
+    "Environmental Protection Department"
+   ],
+   "object_refs": [
+    "incident--91885f97-540c-54a0-b480-16c7854dfd45"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -28095,6 +28850,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--bf20a8fd-b557-52f5-ae9c-c653d28cd53a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--651eb958-d902-5385-bda2-9e908caf6514",
+   "target_ref": "identity--f9e44d22-fb7e-5971-ad08-dea91d06c742",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--eeb20187-1e84-5d2c-8d42-1159a47663a8",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -29537,6 +30306,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--768d2e92-6b56-58ea-8ebe-73da5be55de4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--84e3a935-bf29-5be8-af49-b5512654e85b",
+   "target_ref": "identity--8723e464-b9ba-5f08-9824-51a746b63bfd",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--102b65bd-ea71-538d-8ef0-4daa1208659e",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -30545,6 +31328,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--d2808cb4-84cd-52a4-8091-98811614030d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--4e435554-3ff3-59a6-a2d7-91fe9443c9e7",
+   "target_ref": "identity--510ab145-3b9f-55be-b96d-c1ee51cdb23a",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--fea97dc7-644c-50aa-bb65-85118c06db1a",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -31043,6 +31840,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--f1d0a5a0-d309-5f61-9825-8bc003ee4155",
    "target_ref": "identity--abcd5a6e-9b19-5194-a88a-bc57266250b4",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--9c168fc8-0a24-5652-a02e-82fce163f030",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--2b3e114e-6d70-5318-938a-216ec98cb650",
+   "target_ref": "identity--9f7ab964-682e-5072-9bfb-ab6dc92d4978",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -31651,6 +32462,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--c5727af0-5ec7-5334-a705-3cfd09fa5bc0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--31867eee-63ce-5c5a-8141-aeed5dcd4bf1",
+   "target_ref": "identity--53942154-7692-5a24-892e-756c343d96c7",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--d2d0e33a-42b5-54c2-81d3-eeab33a69b15",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -31841,6 +32666,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--58ba56e7-cffa-5fc5-be49-ef634f020db8",
    "target_ref": "identity--3cf2f2d5-0814-5825-9bc7-20847913e962",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--b4962a35-e1e8-5d46-b4f8-708b29fdda5a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--0f178321-c4cb-55d5-9511-cb5ad1e94ae8",
+   "target_ref": "identity--2020f7f3-fb1e-59cc-870a-7808dc004d56",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--2b457b37-fce1-596a-8f87-40f5ebdd282b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--0f178321-c4cb-55d5-9511-cb5ad1e94ae8",
+   "target_ref": "tool--e53a1762-696e-5fe1-9767-1d63052e2d17",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -32303,6 +33156,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--baaac798-39a6-529e-ba1a-65e49f940491",
    "target_ref": "identity--1e02bb42-2388-53a9-97c7-6c697214b251",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--931a4784-ab59-5ba0-b053-6265dfc72a2d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--91885f97-540c-54a0-b480-16c7854dfd45",
+   "target_ref": "identity--a415be98-e625-5832-8511-2afb388e3638",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
