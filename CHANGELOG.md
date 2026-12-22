@@ -2,6 +2,59 @@
 
 ## 2026-12-22
 
+- Added: EV-20260116-insightin-health, Insightin Health reports a health data breach affecting 1.95 million people
+- Added: EV-20260206-trizetto-provider-solutions, TriZetto Provider Solutions reports a health data breach affecting 3.43 million people
+- Added: EV-20260222-qualderm-partners, QualDerm Partners reports a health data breach affecting 2.95 million people
+- Added: EV-20260226-altamed-health-services, AltaMed Health Services reports a health data breach affecting 1.85 million people
+- Added: EV-20260227-ippc, IPPC reports a health data breach affecting 133,862 people
+- Added: EV-20260306-north-texas-behavioral-health-authority, North Texas Behavioral Health Authority reports health data breach of 285,086 people
+- Added: EV-20260317-openloop-health, OpenLoop Health reports a health data breach affecting 716,000 people
+- Added: EV-20260318-navia-benefit-solutions, Navia Benefit Solutions reports a health data breach affecting 2.15 million people
+- Added: EV-20260324-coastal-carolina-health-care, Coastal Carolina Health Care reports a health data breach affecting 110,304 people
+- Added: EV-20260330-nacogdoches-memorial-hospital, Nacogdoches Memorial Hospital reports a health data breach affecting 2.51 million people
+- Added: EV-20260417-innovative-scientific-solutions, Innovative Scientific Solutions reports a health data breach affecting 143,842 people
+- Added: EV-20260424-florida-physician-specialists, Florida Physician Specialists reports a health data breach affecting 276,498 people
+- Added: EV-20260501-tving, Government probe finds 39.54 million Tving accounts and source code leaked
+- Added: EV-20260501-western-orthopaedics, Western Orthopaedics reports a health data breach affecting 113,330 people
+- Added: EV-20260521-radiology-associates-of-richmond, Radiology Associates of Richmond reports a health data breach affecting 266,183 people
+- Added: EV-20260522-acadia-healthcare, Acadia Healthcare reports a health data breach affecting 601,807 people
+- Added: EV-20260529-networking-technology, Networking Technology reports a health data breach affecting 353,844 people
+- Added: EV-20260605-xsolis, Xsolis reports a health data breach affecting 1.40 million people
+- Added: EV-20260618-centers-lab-nj, Centers Lab NJ reports a health data breach affecting 542,377 people
+- Added: EV-20260623-anatomic-and-clinical-laboratory-associates, Anatomic and Clinical Laboratory Associates reports health data breach of 169,626 people
+- Added: EV-20260625-operation-par, Operation PAR reports a health data breach affecting 145,714 people
+- Added: EV-20260626-mcbs, MCBS reports a health data breach affecting 1.26 million people
+- Added: EV-20260701-lake-region-healthcare, Lake Region Healthcare reports a health data breach affecting 167,617 people
+- Added: EV-20260701-surge-access-dental-partners, Surge Access Dental Partners reports a health data breach affecting 453,910 people
+- Added: EV-20260713-madera-community-hospital, Madera Community Hospital reports a health data breach affecting 150,810 people
+- Added: EV-20260716-dentaquest, DentaQuest reports a health data breach affecting 15.00 million people
+- Added: EV-20260716-lifespan-physician-group-of-massachusetts, Lifespan Physician Group of Massachusetts reports health data breach of 311,760 people
+- Added: EV-20260717-one-medical, One Medical reports a health data breach affecting 153,174 people
+- Added: EV-20260721-unlimited-technology-systems, Unlimited Technology Systems reports a health data breach affecting 3.80 million people
+- Added: EV-20260724-carecloud, CareCloud reports a health data breach affecting 3.76 million people
+- Added: EV-20260729-zhealth, zHealth reports a health data breach affecting 118,563 people
+- Added: EV-20260731-aesto, Aesto reports a health data breach affecting 9.54 million people
+- Added: EV-20260807-american-addiction-centers, American Addiction Centers reports a health data breach affecting 327,754 people
+- Added: EV-20260810-boston-healthcare-for-the-homeless-program, Boston Healthcare for the Homeless Program reports health data breach of 201,260 people
+- Added: EV-20260814-adapthealth, AdaptHealth reports a health data breach affecting 4.12 million people
+- Added: EV-20260814-baylor-genetics, Baylor Genetics reports a health data breach affecting 2.81 million people
+- Added: EV-20260821-premier-medical-group-of-the-hudson-valley, Premier Medical Group of the Hudson Valley reports health data breach of 282,075 people
+- Added: EV-20260911-helpfeel, Gyazo upload server flaw exploited to take 23.6 million user records
+- Added: EV-20260914-clover-health, Clover Health reports a health data breach affecting 138,677 people
+- Added: EV-20260914-paradigm-healthcare-services, Paradigm Healthcare Services reports a health data breach affecting 970,403 people
+- Added: EV-20260915-tarter-krinsky-drogin, Tarter Krinsky & Drogin reports a health data breach affecting 196,645 people
+- Added: EV-20260916-angmar-management-services, AngMar Management Services reports a health data breach affecting 126,196 people
+- Added: EV-20260917-gastroenterology-hepatology-of-central-new-york, Gastroenterology & Hepatology of Central New York: health data breach of 123,112 people
+- Added: EV-20260918-call-on-doc, Call-on-Doc reports a health data breach affecting 648,535 people
+- Added: EV-20260921-ridgeway-pharmacy, Ridgeway Pharmacy reports a health data breach affecting 258,920 people
+- Added: EV-20260925-saber-healthcare-group, Saber Healthcare Group reports a health data breach affecting 282,727 people
+- Added: EV-20260930-atlantic-digestive-specialists, Atlantic Digestive Specialists reports a health data breach affecting 173,853 people
+- Added: EV-20261001-daiichi-kosho, Malware at contractor Nippon Columbia may have exposed 8.7 million Daiichi Kosho records
+- Added: EV-20261002-burger-king-japan, Burger King Japan app member system breach exposes 11.18 million records
+- Added: EV-20261003-irhythm-technologies, iRhythm Technologies reports a health data breach affecting 8.18 million people
+
+## 2026-12-22
+
 - Added: EV-20260709-digital-agency-japan, Japan's Digital Agency says VPN flaw breach may have leaked data on 246,000 personnel
 - Added: EV-20260907-gangnam-unni, Gangnam Unni breach exposes consultation records and photos of about 220,000 users
 - Added: EV-20261111-rakuten-securities, Rakuten Securities test environment breach leaks 4.41 million customer records

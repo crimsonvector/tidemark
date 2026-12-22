@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:36:02Z",
+  "generated": "2026-12-22T12:52:13Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 229,
+   "events": 279,
    "campaigns": 13,
-   "entities": 232,
+   "entities": 282,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 522
+   "sources": 534
   }
  },
  "sources": [
@@ -68,6 +68,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0330e7d78b",
+   "url": "https://www.infosecurity-magazine.com/news/karaoke-giant-data-breach-eight/",
+   "title": "Karaoke Giant Reveals Data Breach Impacting Eight Million",
+   "publisher": "Infosecurity Magazine",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -354,6 +367,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0e19056923",
+   "url": "https://www.esecurityplanet.com/threats/news-burger-king-japan-data-breach-11-million-records-apac/",
+   "title": "Burger King Japan Confirms Data Breach Exposing 11.18 Million Customer Records",
+   "publisher": "eSecurity Planet",
+   "author": null,
+   "published": "2026-10-19",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3699,6 +3725,19 @@
    "via": null
   },
   {
+   "id": "SRC-830afdb672",
+   "url": "https://bleepingcomputer.com/news/security/gyazo-server-flaw-exploited-to-steal-236-million-user-records",
+   "title": "Gyazo server flaw exploited to steal 23.6 million user records",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-09-18",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-83a6638601",
    "url": "https://timesbrasil.com.br/brasil/tesouro-nacional-confirma-vazamento-de-dados-de-30-mil-cadastros-e-4-mil-chaves-pix/",
    "title": "Tesouro Nacional confirma vazamento de dados de 30 mil cadastros e 4 mil chaves Pix",
@@ -4466,6 +4505,19 @@
    "via": null
   },
   {
+   "id": "SRC-9f12f81a54",
+   "url": "https://www.koreatimes.co.kr/business/companies/20260903/nearly-40-mil-tving-accounts-compromised-in-massive-data-breach-probe",
+   "title": "Nearly 40 mil. Tving accounts compromised in massive data breach: probe",
+   "publisher": "The Korea Times",
+   "author": null,
+   "published": "2026-09-03",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-9f7cf41963",
    "url": "https://forklog.com/en/bitquery-hacker-continued-draining-mercado-bitcoin-funds-after-attack-contained/",
    "title": "Bitquery: hacker continued draining Mercado Bitcoin funds after attack contained",
@@ -4657,6 +4709,19 @@
    "tier": "B",
    "language": "ru",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a5d48cbbad",
+   "url": "https://www.securityweek.com/23-million-user-records-compromised-in-gyazo-data-breach/",
+   "title": "23 Million User Records Compromised in Gyazo Data Breach",
+   "publisher": "SecurityWeek",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -5519,6 +5584,19 @@
    "via": null
   },
   {
+   "id": "SRC-c77121d526",
+   "url": "https://bleepingcomputer.com/news/security/burger-king-japan-data-breach-exposes-11-million-customer-records",
+   "title": "Burger King Japan data breach exposes 11 million customer records",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-10-16",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-c93eaa0560",
    "url": "https://cyprus-mail.com/2026/12/18/us-state-department-takes-systems-offline-over-suspected-cyberattack",
    "title": "US State Department takes systems offline over suspected cyberattack",
@@ -5580,6 +5658,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-cd7167aeb0",
+   "url": "https://securityaffairs.com/201119/security/burger-king-japan-data-breach-impacted-11-million-customers.html",
+   "title": "Burger King Japan Data Breach Impacted 11 Million Customers",
+   "publisher": "Security Affairs",
+   "author": "Pierluigi Paganini",
+   "published": "2026-10-16",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -6299,6 +6390,19 @@
    "via": null
   },
   {
+   "id": "SRC-e97a81b14c",
+   "url": "https://bleepingcomputer.com/news/security/nippon-columbia-malware-incident-exposes-86-million-karaoke-fan-records",
+   "title": "Nippon Columbia malware incident exposes 8.6 million karaoke fan records",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-10-11",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-e9f6f05f07",
    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
    "title": "Trend Micro discloses data breach after NemesIIS attacks",
@@ -6312,6 +6416,19 @@
    "via": null
   },
   {
+   "id": "SRC-eaa9d75223",
+   "url": "https://www.cpomagazine.com/cyber-security/data-breach-at-japanese-karaoke-system-maker-daiichi-kosho-affects-more-than-8-7-million-people/",
+   "title": "Data Breach at Japanese Karaoke System Maker Daiichi Kosho Affects More Than 8.7 Million People",
+   "publisher": "CPO Magazine",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-eab1047369",
    "url": "https://thepaypers.com/fraud-and-fincrime/news/european-commission-confirms-ai-generated-cyberattack",
    "title": "European Commission confirms AI-generated cyberattack",
@@ -6321,6 +6438,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-18",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-eaf60ceb7c",
+   "url": "https://helpnetsecurity.com/2026/09/21/helpfeel-gyazo-data-breach",
+   "title": "Hackers exploit Gyazo server flaw to steal 23.6 million user records",
+   "publisher": "Help Net Security",
+   "author": null,
+   "published": "2026-09-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -6637,6 +6767,19 @@
    "via": null
   },
   {
+   "id": "SRC-f82bc74840",
+   "url": "https://www.khan.co.kr/en/article/202609031700007",
+   "title": "39.54 million Tving accounts impacted… 70 categories including personal data and payment history were compromised",
+   "publisher": "Kyunghyang Shinmun",
+   "author": "Se-hoon Kim",
+   "published": "2026-09-03",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-f8c294085f",
    "url": "https://runtimewire.com/article/aarp-takes-member-accounts-offline-cites-ai-and-skips-the-details",
    "title": "AARP cites AI as it takes member services offline for security",
@@ -6711,6 +6854,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-fc6d423c6d",
+   "url": "https://en.fnnews.com/news/202609031222311898",
+   "title": "[Breaking] TVING Leaks 39.54 Million User Accounts... Developer's Access Key Compromised",
+   "publisher": "The Financial News",
+   "author": null,
+   "published": "2026-09-03",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },

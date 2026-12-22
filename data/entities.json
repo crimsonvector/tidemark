@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T12:36:02Z",
+  "generated": "2026-12-22T12:52:13Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 229,
+   "events": 279,
    "campaigns": 13,
-   "entities": 232,
+   "entities": 282,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 522
+   "sources": 534
   }
  },
  "entities": [
@@ -77,6 +77,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-acadia-healthcare",
+   "name": "Acadia Healthcare",
+   "aliases": [
+    "Acadia Healthcare Company, Inc"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-accesso-technology-group",
    "name": "accesso Technology Group plc",
    "aliases": [
@@ -89,6 +103,20 @@
    "country": "GB",
    "public_company": true,
    "ticker": "ACSO"
+  },
+  {
+   "id": "ORG-adapthealth",
+   "name": "AdaptHealth",
+   "aliases": [
+    "AdaptHealth, LLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-advancedmd",
@@ -117,6 +145,21 @@
    "country": "ES",
    "public_company": true,
    "ticker": "AENA"
+  },
+  {
+   "id": "ORG-aesto",
+   "name": "Aesto",
+   "aliases": [
+    "Aesto Health",
+    "Aesto, LLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-afx-trade",
@@ -187,6 +230,20 @@
    "ticker": "ALQ"
   },
   {
+   "id": "ORG-altamed-health-services",
+   "name": "AltaMed Health Services",
+   "aliases": [
+    "AltaMed Health Services Corporation"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-alwaysdata",
    "name": "alwaysdata",
    "aliases": [
@@ -215,6 +272,18 @@
    "ticker": "AMS"
   },
   {
+   "id": "ORG-american-addiction-centers",
+   "name": "American Addiction Centers",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-american-bar-association",
    "name": "American Bar Association",
    "aliases": [
@@ -223,6 +292,32 @@
    "kind": "nonprofit",
    "government_level": null,
    "sector_group": "other",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-anatomic-and-clinical-laboratory-associates",
+   "name": "Anatomic and Clinical Laboratory Associates",
+   "aliases": [
+    "Anatomic and Clinical Laboratory Associates, P.C."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-angmar-management-services",
+   "name": "AngMar Management Services",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
    "naics": null,
    "country": "US",
    "public_company": null,
@@ -285,6 +380,20 @@
    "sector_group": "finance_insurance",
    "naics": null,
    "country": "BM",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-atlantic-digestive-specialists",
+   "name": "Atlantic Digestive Specialists",
+   "aliases": [
+    "Atlantic Digestive Specialists, PLLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
    "public_company": null,
    "ticker": null
   },
@@ -456,6 +565,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-baylor-genetics",
+   "name": "Baylor Genetics",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-beget",
    "name": "Beget",
    "aliases": [
@@ -564,6 +685,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-boston-healthcare-for-the-homeless-program",
+   "name": "Boston Healthcare for the Homeless Program",
+   "aliases": [],
+   "kind": "nonprofit",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-bred-banque-populaire",
    "name": "BRED Banque Populaire",
    "aliases": [
@@ -605,6 +738,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-burger-king-japan",
+   "name": "Burger King Japan",
+   "aliases": [
+    "BK Japan",
+    "BK Japan Holdings"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-caixa-geral-de-depositos",
    "name": "Caixa Geral de Depósitos",
    "aliases": [
@@ -633,6 +781,34 @@
    "ticker": null
   },
   {
+   "id": "ORG-call-on-doc",
+   "name": "Call-on-Doc",
+   "aliases": [
+    "Call-on-Doc, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-carecloud",
+   "name": "CareCloud",
+   "aliases": [
+    "CareCloud, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-carnegie-mellon-university",
    "name": "Carnegie Mellon University",
    "aliases": [
@@ -644,6 +820,20 @@
    "naics": "61",
    "country": "US",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-centers-lab-nj",
+   "name": "Centers Lab NJ",
+   "aliases": [
+    "Centers Lab NJ LLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -711,6 +901,32 @@
    "government_level": "local",
    "sector_group": "government",
    "naics": "92",
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-clover-health",
+   "name": "Clover Health",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-coastal-carolina-health-care",
+   "name": "Coastal Carolina Health Care",
+   "aliases": [
+    "Coastal Carolina Health Care, PA"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
    "country": "US",
    "public_company": null,
    "ticker": null
@@ -867,6 +1083,22 @@
    "ticker": null
   },
   {
+   "id": "ORG-daiichi-kosho",
+   "name": "Daiichi Kosho",
+   "aliases": [
+    "Big Echo",
+    "DK Dining",
+    "Daiichikosho"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": true,
+   "ticker": "7458"
+  },
+  {
    "id": "ORG-deloitte-us",
    "name": "Deloitte (US)",
    "aliases": [
@@ -879,6 +1111,20 @@
    "naics": null,
    "country": "US",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-dentaquest",
+   "name": "DentaQuest",
+   "aliases": [
+    "DentaQuest, LLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -1083,6 +1329,18 @@
    "ticker": "FLT"
   },
   {
+   "id": "ORG-florida-physician-specialists",
+   "name": "Florida Physician Specialists",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-france-dg-tresor",
    "name": "Direction générale du Trésor (France)",
    "aliases": [
@@ -1152,6 +1410,20 @@
    "country": "JP",
    "public_company": true,
    "ticker": "9470"
+  },
+  {
+   "id": "ORG-gastroenterology-hepatology-of-central-new-york",
+   "name": "Gastroenterology & Hepatology of Central New York",
+   "aliases": [
+    "Gastroenterology & Hepatology of Central New York, P.C."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-general-insurance-association-of-japan",
@@ -1319,6 +1591,22 @@
    "ticker": null
   },
   {
+   "id": "ORG-helpfeel",
+   "name": "Helpfeel (Gyazo)",
+   "aliases": [
+    "Gyazo",
+    "Helpfeel",
+    "Helpfeel Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-helsana",
    "name": "Helsana",
    "aliases": [],
@@ -1432,6 +1720,34 @@
    "ticker": null
   },
   {
+   "id": "ORG-innovative-scientific-solutions",
+   "name": "Innovative Scientific Solutions",
+   "aliases": [
+    "Innovative Scientific Solutions, LLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-insightin-health",
+   "name": "Insightin Health",
+   "aliases": [
+    "Insightin Health, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-interac",
    "name": "Interac",
    "aliases": [],
@@ -1471,6 +1787,35 @@
    "country": "DE",
    "public_company": true,
    "ticker": "IOS"
+  },
+  {
+   "id": "ORG-ippc",
+   "name": "IPPC",
+   "aliases": [
+    "IPPC Inc., IPPC of New York LLC, and Innovative Pharmacy LLC (collectively “IPPC”)",
+    "Innovative Pharmacy"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-irhythm-technologies",
+   "name": "iRhythm Technologies",
+   "aliases": [
+    "iRhythm Technologies, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-iris-ohyama",
@@ -1662,6 +2007,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-lake-region-healthcare",
+   "name": "Lake Region Healthcare",
+   "aliases": [],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-lcnb",
    "name": "LCNB Corp.",
    "aliases": [
@@ -1730,6 +2087,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-lifespan-physician-group-of-massachusetts",
+   "name": "Lifespan Physician Group of Massachusetts",
+   "aliases": [
+    "Lifespan Physician Group of Massachusetts, Inc. d/b/a Brown Health Medical Group-MA"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-lighter",
    "name": "Lighter",
    "aliases": [],
@@ -1788,6 +2159,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-madera-community-hospital",
+   "name": "Madera Community Hospital",
+   "aliases": [],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-manchester-airports-group",
    "name": "Manchester Airports Group",
    "aliases": [
@@ -1808,6 +2191,20 @@
    "id": "ORG-marathon-health",
    "name": "Marathon Health",
    "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-mcbs",
+   "name": "MCBS",
+   "aliases": [
+    "MCBS, LLC"
+   ],
    "kind": "company",
    "government_level": null,
    "sector_group": "health",
@@ -1968,6 +2365,20 @@
    "ticker": "MYGN"
   },
   {
+   "id": "ORG-nacogdoches-memorial-hospital",
+   "name": "Nacogdoches Memorial Hospital",
+   "aliases": [
+    "Nacogdoches Memorial Hospital n"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-national-australia-bank",
    "name": "National Australia Bank",
    "aliases": [
@@ -1980,6 +2391,34 @@
    "country": "AU",
    "public_company": true,
    "ticker": "NAB"
+  },
+  {
+   "id": "ORG-navia-benefit-solutions",
+   "name": "Navia Benefit Solutions",
+   "aliases": [
+    "Navia Benefit Solutions, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-networking-technology",
+   "name": "Networking Technology",
+   "aliases": [
+    "Networking Technology, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-nevada-health-link",
@@ -2055,6 +2494,18 @@
    "ticker": "7419"
   },
   {
+   "id": "ORG-north-texas-behavioral-health-authority",
+   "name": "North Texas Behavioral Health Authority",
+   "aliases": [],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-nova-scotia-government",
    "name": "Government of Nova Scotia",
    "aliases": [
@@ -2122,6 +2573,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-one-medical",
+   "name": "One Medical",
+   "aliases": [
+    "One Medical Group, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-ontop",
    "name": "Ontop",
    "aliases": [
@@ -2133,6 +2598,34 @@
    "naics": "52",
    "country": "US",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-openloop-health",
+   "name": "OpenLoop Health",
+   "aliases": [
+    "OpenLoop Health, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-operation-par",
+   "name": "Operation PAR",
+   "aliases": [
+    "Operation PAR, Inc."
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -2222,6 +2715,18 @@
    "ticker": "7532"
   },
   {
+   "id": "ORG-paradigm-healthcare-services",
+   "name": "Paradigm Healthcare Services",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-park-dental-partners",
    "name": "Park Dental Partners",
    "aliases": [
@@ -2263,6 +2768,20 @@
    "country": "AU",
    "public_company": true,
    "ticker": "PEN"
+  },
+  {
+   "id": "ORG-premier-medical-group-of-the-hudson-valley",
+   "name": "Premier Medical Group of the Hudson Valley",
+   "aliases": [
+    "Premier Medical Group of the Hudson Valley P.C."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-premise-health",
@@ -2346,6 +2865,20 @@
    "ticker": "JSE: KST"
   },
   {
+   "id": "ORG-qualderm-partners",
+   "name": "QualDerm Partners",
+   "aliases": [
+    "QualDerm Partners, LLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-queensland-department-of-justice",
    "name": "Department of Justice (Queensland)",
    "aliases": [
@@ -2373,6 +2906,18 @@
    "country": "US",
    "public_company": true,
    "ticker": "NYSE: DGX"
+  },
+  {
+   "id": "ORG-radiology-associates-of-richmond",
+   "name": "Radiology Associates of Richmond",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-radnet",
@@ -2546,6 +3091,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-ridgeway-pharmacy",
+   "name": "Ridgeway Pharmacy",
+   "aliases": [
+    "Ridgeway Pharmacy, Ltd"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-ryanair",
    "name": "Ryanair",
    "aliases": [
@@ -2558,6 +3117,18 @@
    "country": "IE",
    "public_company": true,
    "ticker": "RYA"
+  },
+  {
+   "id": "ORG-saber-healthcare-group",
+   "name": "Saber Healthcare Group",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-san-diego-superior-court",
@@ -2710,6 +3281,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-surge-access-dental-partners",
+   "name": "Surge Access Dental Partners",
+   "aliases": [
+    "Surge Access Dental Partners, LP"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-swapnet",
    "name": "SwapNet",
    "aliases": [],
@@ -2745,6 +3330,20 @@
    "sector_group": "education_research",
    "naics": null,
    "country": "AU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-tarter-krinsky-drogin",
+   "name": "Tarter Krinsky & Drogin",
+   "aliases": [
+    "Tarter Krinsky & Drogin LLP"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
    "public_company": null,
    "ticker": null
   },
@@ -2872,6 +3471,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-trizetto-provider-solutions",
+   "name": "TriZetto Provider Solutions",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-truebit",
    "name": "Truebit",
    "aliases": [
@@ -2898,6 +3509,21 @@
    "naics": null,
    "country": "US",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-tving",
+   "name": "Tving",
+   "aliases": [
+    "TVING",
+    "CJ ENM"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "KR",
+   "public_company": false,
    "ticker": null
   },
   {
@@ -2949,6 +3575,20 @@
     "UMMC"
    ],
    "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-unlimited-technology-systems",
+   "name": "Unlimited Technology Systems",
+   "aliases": [
+    "Unlimited Technology Systems, LLC"
+   ],
+   "kind": "company",
    "government_level": null,
    "sector_group": "health",
    "naics": null,
@@ -3203,6 +3843,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-western-orthopaedics",
+   "name": "Western Orthopaedics",
+   "aliases": [
+    "Western Orthopaedics, P.C."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-woolworths-group",
    "name": "Woolworths Group",
    "aliases": [],
@@ -3221,6 +3875,20 @@
    "kind": "company",
    "government_level": null,
    "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-xsolis",
+   "name": "Xsolis",
+   "aliases": [
+    "Xsolis, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
    "naics": null,
    "country": "US",
    "public_company": null,
@@ -3253,6 +3921,20 @@
    "country": "GB",
    "public_company": true,
    "ticker": "ZPHR"
+  },
+  {
+   "id": "ORG-zhealth",
+   "name": "zHealth",
+   "aliases": [
+    "zHealth, Inc."
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   }
  ]
 }
