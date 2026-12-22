@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T15:47:46Z",
+  "generated": "2026-12-22T16:44:57Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 318,
+   "events": 324,
    "campaigns": 13,
-   "entities": 320,
+   "entities": 326,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 602
+   "sources": 617
   }
  },
  "events": [
@@ -22079,6 +22079,162 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261117-payrhealth"
   },
   {
+   "id": "EV-20261118-aeon-credit-service-asia",
+   "title": "AEON Credit Service (Asia) online services down for three days after unauthorised access",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_suspected",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-aeon-credit-service-asia",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "AEON Credit Service (Asia) Company Limited",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-18",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "restored": {
+     "date": "2026-11-21",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "online services",
+     "mobile app",
+     "e-statements",
+     "app-based transaction verification"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. The company names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "AEON Credit Service (Asia), a Hong Kong-listed consumer lender, confirmed on November 21, 2026 that its systems had been accessed without authorisation. Its online services and mobile app were under maintenance from the evening of November 18 until November 21. It later set card-not-present limits to zero for affected cardholders and offered replacement cards. No count of customers is stated.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "AEON Credit Service (Asia)",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "AEON Credit Service (Asia) said in a notice on its website on Saturday, November 21, 2026 that it recently detected unauthorized access to its system, took steps to contain the incident, engaged an independent cybersecurity and digital forensics specialist and has no evidence that customer data was misused, as The Standard reports.",
+     "sources": [
+      "SRC-859ad04ff8"
+     ],
+     "date": "2026-11-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "The Standard (Hong Kong)",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Standard reports that the lender's online services and mobile app were placed under system maintenance from Wednesday evening, November 18, 2026, until services resumed on Saturday, leaving cardholders unable to view e-statements, check account details or complete app-based online transaction verification.",
+     "sources": [
+      "SRC-859ad04ff8"
+     ],
+     "date": "2026-11-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "AEON Credit Service (Asia)",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "AEON Credit Service (Asia) announced that on November 18, 2026 it detected exceptional response delays and timeouts in some customer-facing systems and then identified unauthorised access to its backend systems, that the systems have resumed normal operation, that it notified potentially affected customers, adjusted card transaction limits and replaced potentially affected cards, that it reported the incident to the privacy commissioner's office and the police, and that it has received no reports of loss, as AASTOCKS reports.",
+     "sources": [
+      "SRC-0d468f712a"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C4",
+     "speaker": "AEON Credit Service (Asia)",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "AEON Credit Service (Asia) said on Friday, November 27, 2026 that it set card-not-present transaction limits to HK$0 for affected cardholders and is issuing free replacement cards with new card numbers, as the South China Morning Post reports.",
+     "sources": [
+      "SRC-092988ce45"
+     ],
+     "date": "2026-11-27"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261118-aeon-credit-service-asia"
+  },
+  {
    "id": "EV-20261118-allstate",
    "title": "Allstate takes applications offline after attacks beginning November 18",
    "status": "published",
@@ -25557,6 +25713,151 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261127-leisure-and-cultural-services-department-hong-kong"
   },
   {
+   "id": "EV-20261127-octopus-cards",
+   "title": "Octopus says about 600,000 payment payee records were accessed in a cyberattack",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-octopus-cards",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Octopus Cards Limited",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Octopus Wallet transfers to bank accounts by mobile phone number"
+    ],
+    "data_types": [
+     "payee names",
+     "mobile phone numbers",
+     "names of banks or stored value facility operators",
+     "customer names and photographs",
+     "identity document copies",
+     "merchant contact details"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. The company names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Octopus Cards Limited, operator of Hong Kong's stored-value payment card, said it detected a cyberattack on November 27, 2026, first putting about 7,500 customers and 22,000 merchants in scope. On December 2 it said about 600,000 payee records were accessed through its Faster Payment System connection, with about 700 identity document copies. No account numbers, passwords or funds were involved.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Octopus Cards Limited",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Octopus said on Friday, November 27, 2026 that it detected a cyberattack on its systems that morning and estimated that personal information of about 7,500 customers and 22,000 merchants could be affected, including customers' names, photographs and automatic add-value details such as bank codes and top-up amounts, with no credit card or bank account details included, as the South China Morning Post reports.",
+     "sources": [
+      "SRC-092988ce45"
+     ],
+     "date": "2026-11-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "Octopus Cards Limited",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Octopus said on Wednesday, December 2, 2026 that about 600,000 payee records were accessed through its connection to the Faster Payment System, holding payees' names, mobile phone numbers and the names of their banks or stored value facility operators, together with nearly 700 copies of identity documents from Personalised Octopus applications and about 100 partial fare subsidy records without personal data, as China Daily and The Standard report.",
+     "sources": [
+      "SRC-2d02da427d",
+      "SRC-d7ccea9326"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C3",
+     "speaker": "Octopus Cards Limited",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Octopus said the data did not include bank account numbers, credit card information, login details or passwords, that no funds were transferred and no customer loss has been identified, that transfers from the Octopus Wallet to bank accounts by mobile phone number may be temporarily affected for some users, and that it engaged two independent cybersecurity firms and updated the privacy commissioner's office, as China Daily reports.",
+     "sources": [
+      "SRC-2d02da427d"
+     ],
+     "date": "2026-12-02"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261127-octopus-cards"
+  },
+  {
    "id": "EV-20261127-redsys",
    "title": "Redsys reports a possible theft of card data in online payments",
    "status": "published",
@@ -27625,6 +27926,179 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261201-fukoku-mutual-life"
+  },
+  {
+   "id": "EV-20261201-monash-ivf",
+   "title": "Monash IVF says patient health and financial data was stolen and later published online",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-monash-ivf",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Monash IVF Group",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-01",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-04",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "health and treatment information",
+     "names",
+     "contact details",
+     "dates of birth",
+     "Medicare numbers and other government identifiers",
+     "bank and financial details"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. The company names no attacker. A researcher quoted by ABC News describes the extortion group's method as social engineering by a person on a phone call.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Monash IVF, an ASX-listed fertility provider, said on December 4, 2026 that it identified unauthorised access to its data on December 1 and 2, through a social engineering attempt and a website vulnerability. Health, treatment, identity and financial data was copied. On December 13 it said the stolen data had been published online. It obtained a court injunction.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Monash IVF Group",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Monash IVF said on December 4, 2026, in a statement also announced to the ASX, that it identified unauthorised access to certain data sets between December 1 and 2 through a social engineering attempt and a separate website vulnerability, that the data includes health and treatment information for some people and names, contact details, dates of birth, government identifiers including Medicare numbers and bank details for others, and that its clinics, laboratories and day hospitals continued to operate as normal.",
+     "sources": [
+      "SRC-67a01e92f8",
+      "SRC-259f757ded"
+     ],
+     "date": "2026-12-04"
+    },
+    {
+     "id": "C2",
+     "speaker": "Monash IVF Group",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Monash IVF said on December 8, 2026 that 53 patients were confirmed to have affected financial information, mainly bank accounts, that health, treatment and other personal information was accessed and copied for some individuals, and that the incident was contained with no evidence of ongoing activity.",
+     "sources": [
+      "SRC-67a01e92f8"
+     ],
+     "date": "2026-12-08"
+    },
+    {
+     "id": "C3",
+     "speaker": "Monash IVF Group",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Monash IVF said on December 11, 2026 that it obtained an interim injunction from the Supreme Court of NSW to protect the information taken, and on December 13 that the stolen data had been published online by cybercriminals, alongside data of several other Australian organisations.",
+     "sources": [
+      "SRC-67a01e92f8"
+     ],
+     "date": "2026-12-13"
+    },
+    {
+     "id": "C4",
+     "speaker": "2027 Dataleaks",
+     "speaker_type": "claimant",
+     "stance": "asserts",
+     "statement": "A group calling itself 2027 Dataleaks listed Monash IVF among ten Australian health organisations given ransom deadlines and claims to hold 18,395 client identifiers and details of 2,076 donors, as ABC News reports; the figures are the group's own.",
+     "sources": [
+      "SRC-46f48c7736"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C5",
+     "speaker": "Evan Vougdis, NSB Cyber",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Evan Vougdis of NSB Cyber described the group's method as basic social engineering carried out by a person on a phone call, in contrast to AI-enabled attacks, as ABC News reports.",
+     "sources": [
+      "SRC-46f48c7736"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C6",
+     "speaker": "Business News Australia",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Business News Australia reports that trading in Monash IVF shares was halted on December 3, 2026 at the company's request, ahead of its announcement to the ASX the next day.",
+     "sources": [
+      "SRC-259f757ded"
+     ],
+     "date": "2026-12-04"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261201-monash-ivf"
   },
   {
    "id": "EV-20261201-prudential-financial",
@@ -31974,6 +32448,154 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261208-ontop"
   },
   {
+   "id": "EV-20261208-prince-philip-dental-hospital",
+   "title": "Prince Philip Dental Hospital suspends online booking after access to patient data",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-prince-philip-dental-hospital",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Prince Philip Dental Hospital",
+     "kind": "other",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-08",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-12",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "online appointment booking system"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "first five characters of identity document numbers",
+     "phone numbers",
+     "email addresses",
+     "emergency contacts' names and phone numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event. Neither the hospital nor the regulator names an attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hong Kong's Prince Philip Dental Hospital found unauthorised activity in its online appointment system on December 8, 2026, cut the system off from the internet and suspended online booking. The privacy commissioner's office said the breach may affect about 32,157 people: 21,813 patients and 10,344 emergency contacts. No clinical records or payment data were involved, and dental services continued.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Prince Philip Dental Hospital",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Prince Philip Dental Hospital said in a notice on its website that it found unauthorised activity in its patient appointment system on the evening of Tuesday, December 8, 2026, that it cut the system's connection to the internet and suspended online booking, that the system is developed and maintained by an outside contractor, that no clinical data, medical records or payment data are involved and that services continue with first appointments booked in person or by email, as Ming Pao and unwire.hk report.",
+     "sources": [
+      "SRC-d68168040c",
+      "SRC-0c1f937fc2"
+     ],
+     "date": "2026-12-12"
+    },
+    {
+     "id": "C2",
+     "speaker": "Office of the Privacy Commissioner for Personal Data",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Hong Kong's privacy commissioner's office said in reply to press enquiries on December 12, 2026 that it was notified on December 8 and that preliminary information shows the breach may affect about 32,157 people: 21,813 patients, whose names, dates of birth, first five characters of identity document numbers, phone numbers and email addresses are involved, and 10,344 emergency contacts, whose names and phone numbers are involved; the office has begun a compliance check, as Ming Pao reports.",
+     "sources": [
+      "SRC-d68168040c"
+     ],
+     "date": "2026-12-12"
+    },
+    {
+     "id": "C3",
+     "speaker": "Prince Philip Dental Hospital",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The hospital said it reported the incident to the police, the electronic health record office under the Health Bureau, the Digital Policy Office and the privacy commissioner's office, and is notifying the people affected, as Ming Pao reports.",
+     "sources": [
+      "SRC-d68168040c"
+     ],
+     "date": "2026-12-12"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261208-prince-philip-dental-hospital"
+  },
+  {
    "id": "EV-20261209-athene-holding",
    "title": "Athene detects unauthorized activity and takes some systems offline",
    "status": "published",
@@ -36202,6 +36824,136 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261213-us-doj-alert-system"
   },
   {
+   "id": "EV-20261214-1bill",
+   "title": "Origin Energy takes subsidiary 1Bill offline after unauthorised access to customer systems",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-1bill",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "1Bill",
+     "kind": "company",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "1Bill customer app and systems"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event, and no tool is named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Origin Energy told the ASX on December 14, 2026 that its security testing found unauthorised access to the customer systems of 1Bill, a wholly owned bill management and utility connection business. 1Bill's systems were taken offline as a precaution. The data affected and the number of customers are not yet stated. Origin reported no specific threat to its own systems.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Origin Energy",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Origin Energy said in an ASX release on December 14, 2026 that its security testing identified unauthorised access to the customer systems of 1Bill, a wholly owned subsidiary that runs its own app and systems for household bill management and utility connection and comparison, that 1Bill's systems were taken offline as a precaution and that the extent of the access and the data affected are still being established.",
+     "sources": [
+      "SRC-06d4a89c54"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Origin Energy",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Origin Energy said there is no evidence of any specific threat to Origin systems, that it notified the Australian Cyber Security Centre and that it will engage with the Office of the Australian Information Commissioner.",
+     "sources": [
+      "SRC-06d4a89c54"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C3",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4, among them the one Origin announced on December 14. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "other"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261214-1bill"
+  },
+  {
    "id": "EV-20261214-aena",
    "title": "Spanish airport operator Aena reports data taken from document repositories",
    "status": "published",
@@ -38525,6 +39277,185 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261215-trend-micro"
+  },
+  {
+   "id": "EV-20261216-corrective-services-nsw",
+   "title": "Corrective Services NSW says about 550,000 offender records may have been compromised",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-corrective-services-nsw",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Corrective Services NSW",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Just Connect visits and appointments system"
+    ],
+    "data_types": [
+     "information on current and former offenders"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "initial_access"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The NSW Minister for Corrections, speaking about this breach on December 16, 2026, said an AI hack bot went through an unsecured site; two outlets report the remark. His written statement does not mention AI, and no tool, model or operator is named, so the L3 test is not met.",
+    "claims": [
+     "#C5",
+     "#C6"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C7"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "NSW Corrections Minister Anoulack Chanthivong said on December 16, 2026 that unauthorised access to the Just Connect system exposed information on current and former offenders, with about 550,000 unique records possibly compromised. He told reporters an AI hack bot got in through an unsecured interface. The system is back online with the affected elements disabled.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Anoulack Chanthivong",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "NSW Minister for Corrections Anoulack Chanthivong said on December 16, 2026 that unauthorised access to Corrective Services NSW's Just Connect system involved information on current and former offenders, that initial investigations indicate about 550,000 unique records may have been compromised, a figure that does not necessarily equal the number of people, and that no visitor, victim or staff information was compromised, as Cyber Daily reports.",
+     "sources": [
+      "SRC-97060cc348"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anoulack Chanthivong",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Anoulack Chanthivong said the Just Connect system, used to arrange visits and appointments across correctional centres, was taken offline and is back online with the system elements involved in the breach disabled, as Cyber Daily reports.",
+     "sources": [
+      "SRC-97060cc348"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C3",
+     "speaker": "Cyber Daily",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Cyber Daily reports that Cyber Security NSW declared a major cyber incident and is coordinating the whole-of-government response with Corrective Services NSW and the Department of Communities and Justice.",
+     "sources": [
+      "SRC-97060cc348"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C4",
+     "speaker": "Anoulack Chanthivong",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Minister for Corrections said in a statement published by the NSW Government on December 16, 2026 that the affected system was taken offline immediately, that there is no indication that residential addresses or third-party service provider information was accessed or that the incident poses a risk to victims of crime, and that Cyber Security NSW declared a major cyber incident and is coordinating the response.",
+     "sources": [
+      "SRC-f638b062f7"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C5",
+     "speaker": "Anoulack Chanthivong",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Anoulack Chanthivong told a press conference on December 16, 2026 that access to Just Connect is believed to have been possible through an unsecured API and said: \"So the AI hack bot went through that unsecure site.\" He said some of the information shows where prisoners are in the system and that some of it is out of date, as ABC News reports.",
+     "sources": [
+      "SRC-042c3a2f67"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C6",
+     "speaker": "Anoulack Chanthivong",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Anoulack Chanthivong said in recorded remarks that the incident involved an AI bot and that nearly half a million datasets leaked from a database used to book visits to prisoners, holding names, locations and possibly dates of birth, as The Record reports.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-16"
+    },
+    {
+     "id": "C7",
+     "speaker": "Anoulack Chanthivong",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The minister's statement says the records may include several identification numbers for the same offender and people who have since been released, as iTnews reports from the ministerial release.",
+     "sources": [
+      "SRC-c289819678"
+     ],
+     "date": "2026-12-16"
+    }
+   ],
+   "first_seen": "2026-12-20",
+   "last_updated": "2026-12-22",
+   "last_verified": "2026-12-22",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261216-corrective-services-nsw"
   },
   {
    "id": "EV-20261216-erie-indemnity",

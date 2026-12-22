@@ -2,6 +2,15 @@
 
 ## 2026-12-22
 
+- Added: EV-20261118-aeon-credit-service-asia, AEON Credit Service (Asia) online services down for three days after unauthorised access
+- Added: EV-20261127-octopus-cards, Octopus says about 600,000 payment payee records were accessed in a cyberattack
+- Added: EV-20261201-monash-ivf, Monash IVF says patient health and financial data was stolen and later published online
+- Added: EV-20261208-prince-philip-dental-hospital, Prince Philip Dental Hospital suspends online booking after access to patient data
+- Added: EV-20261214-1bill, Origin Energy takes subsidiary 1Bill offline after unauthorised access to customer systems
+- Added: EV-20261216-corrective-services-nsw, Corrective Services NSW says about 550,000 offender records may have been compromised
+
+## 2026-12-22
+
 - Updated: EV-20261130-texas-workforce-commission, Texas Workforce Commission confirms a cyber incident after its benefits portals go offline
 - Updated: EV-20261208-latitude-sh, Megaport's Latitude.sh suspends virtual machines after 20 customer servers are accessed
 - Updated: EV-20261209-mcphersons, McPherson's cannot fulfil orders after unauthorized access to its IT systems

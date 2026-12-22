@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T15:47:46Z",
+  "generated": "2026-12-22T16:44:51Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 318,
+   "events": 324,
    "campaigns": 13,
-   "entities": 320,
+   "entities": 326,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 602
+   "sources": 617
   }
  },
  "sources": [
@@ -111,6 +111,19 @@
    "via": null
   },
   {
+   "id": "SRC-042c3a2f67",
+   "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080",
+   "title": "Authorities say AI being weaponised by hackers amid spate of cyber attacks in NSW",
+   "publisher": "ABC News (Australia)",
+   "author": "Miriah Davis",
+   "published": "2026-12-16",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-0444c0dec3",
    "url": "https://www.theblock.co/post/406854/crypto-hack-theft-falls-7-in-june-to-76-million-as-humanity-protocol-tops-list-peckshield",
    "title": "Crypto hack theft falls 7% in June to $76 million as Humanity Protocol tops list: PeckShield",
@@ -198,6 +211,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-06d4a89c54",
+   "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077szg01ttlq1v.pdf",
+   "title": "1Bill investigating cyber security incident",
+   "publisher": "Origin Energy",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -306,6 +332,19 @@
    "via": null
   },
   {
+   "id": "SRC-092988ce45",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376062/aeon-sets-cardless-payment-limit-0-customers-affected-cyber-attack",
+   "title": "Hong Kong's Octopus hit by cyberattack, affecting 30,000 users and merchants",
+   "publisher": "South China Morning Post",
+   "author": "Lexi Tian and Roetta Wang",
+   "published": "2026-11-27",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-0a08bbeb68",
    "url": "https://it-trend.jp/news/01-385",
    "title": "学研の共通会員ID「Gakken ID」に不正アクセス、個人情報最大2,625,279件が漏えい",
@@ -371,6 +410,20 @@
    "via": null
   },
   {
+   "id": "SRC-0c1f937fc2",
+   "url": "https://unwire.hk/2026/12/12/prince-philip-dental-hospital-booking-data-breach/tech-secure/",
+   "title": "菲臘牙科醫院預約系統資料外洩 初步涉約 3.2 萬人",
+   "publisher": "unwire.hk",
+   "author": null,
+   "published": "2026-12-12",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null,
+   "origin": "Sing Tao Daily"
+  },
+  {
    "id": "SRC-0ce6deb6e0",
    "url": "https://www.mlex.com/mlex/articles/2549697",
    "title": "Hong Kong's Chow Sang Sang says customer, employee data accessed in cyberbreach",
@@ -406,6 +459,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0d468f712a",
+   "url": "https://www.aastocks.com/en/stocks/news/aafn-con/now.1556903/latest-news",
+   "title": "AEON CREDIT Customer Data Subject to Unusual Access; No Reports of Loss Received",
+   "publisher": "AASTOCKS",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -1112,6 +1178,19 @@
    "via": null
   },
   {
+   "id": "SRC-259f757ded",
+   "url": "https://www.businessnewsaustralia.com/articles/monash-ivf-hit-by-cyber-incident-with-sensitive-patient-health-data-accessed.html",
+   "title": "Monash IVF hit by cyber incident with sensitive patient health data accessed and copied",
+   "publisher": "Business News Australia",
+   "author": null,
+   "published": "2026-12-04",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-262750a940",
    "url": "https://pakobserver.net/bank-of-khyber-customers-lose-rs300-million-in-suspected-cyberattack-as-digital-services-suspended/",
    "title": "Bank of Khyber customers 'lose Rs300 million' in suspected cyberattack (unnamed sources)",
@@ -1459,6 +1538,19 @@
    "tier": "B",
    "language": "is",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2d02da427d",
+   "url": "https://www.chinadailyasia.com/hk/article/643672",
+   "title": "Octopus among HK firms hit by cyberattack, 600,000 records accessed",
+   "publisher": "China Daily Hong Kong",
+   "author": "Wang Zhan",
+   "published": "2026-12-03",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -2317,6 +2409,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-16",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-46f48c7736",
+   "url": "https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078",
+   "title": "Monash IVF hacker threatens to release patient details, amid Australian extortion spree",
+   "publisher": "ABC News (Australia)",
+   "author": "Ange Lavoipierre and Rhiannon Hobbins",
+   "published": "2026-12-10",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -3335,6 +3440,19 @@
    "via": null
   },
   {
+   "id": "SRC-67a01e92f8",
+   "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+   "title": "Update from Monash IVF Group on Cyber Incident",
+   "publisher": "Monash IVF Group",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-67fe83c5c2",
    "url": "https://cointelegraph.com/news/mercado-bitcoin-hack",
    "title": "Mercado Bitcoin wallets show post-hack transfers after $46M theft",
@@ -4232,6 +4350,19 @@
    "via": null
   },
   {
+   "id": "SRC-859ad04ff8",
+   "url": "https://www.thestandard.com.hk/news/article/349236/AEON-Credit-reports-unauthorized-system-access-finds-no-evidence-of-data-misuse",
+   "title": "AEON Credit reports unauthorized system access, finds no evidence of data misuse",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": "2026-11-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-85bc9713a7",
    "url": "https://appleinsider.com/articles/26/05/12/hackers-attack-foxconn-again-apple-doesnt-appear-to-be-at-risk",
    "title": "Hackers attack Foxconn again, Apple doesn't appear to be at risk",
@@ -4775,6 +4906,19 @@
    "tier": "C",
    "language": "de",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-97060cc348",
+   "url": "https://www.cyberdaily.au/security/14608-corrective-services-nsw-visitor-system-impacted-by-data-breach-major-incident-declared",
+   "title": "Corrective Services NSW visitor system impacted by data breach, major incident declared",
+   "publisher": "Cyber Daily",
+   "author": "David Hollingworth",
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-20",
    "machine_written": false,
    "via": null
   },
@@ -6002,6 +6146,19 @@
    "via": null
   },
   {
+   "id": "SRC-c289819678",
+   "url": "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172",
+   "title": "NSW, ACT Police 'take online reporting services offline'",
+   "publisher": "iTnews",
+   "author": "Ry Crozier",
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-c290842284",
    "url": "https://www.thestandard.com.hk/news/article/351153/Wai-Yuen-Tong-data-breach-may-affect-more-than-427000-people",
    "title": "Wai Yuen Tong data breach may affect more than 427000 people",
@@ -6600,6 +6757,19 @@
    "via": null
   },
   {
+   "id": "SRC-d68168040c",
+   "url": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261212/s00001/1797080545285/%E8%8F%B2%E8%87%98%E7%89%99%E7%A7%91%E9%86%AB%E9%99%A2%E7%97%85%E4%BA%BA%E9%A0%90%E7%B4%84%E7%B3%BB%E7%B5%B1%E7%8F%BE%E6%9C%AA%E7%8D%B2%E6%8E%88%E6%AC%8A-%E7%A7%81%E9%9A%B1%E5%85%AC%E7%BD%B2-%E6%88%96%E5%BD%B1%E9%9F%BF%E7%B4%843-2%E8%90%AC%E5%90%8D%E7%97%85%E4%BA%BA%E5%8F%8A%E7%B7%8A%E6%80%A5%E8%81%AF%E7%B5%A1%E4%BA%BA",
+   "title": "菲臘牙科醫院病人預約系統現未獲授權 私隱公署：或影響約3.2萬名病人及緊急聯絡人",
+   "publisher": "Ming Pao",
+   "author": null,
+   "published": "2026-12-12",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-d68317b027",
    "url": "https://www.connaissancedesenergies.org/afp/deux-groupes-energetiques-polonais-touches-par-des-cyberattaques-261217",
    "title": "Deux groupes énergétiques polonais touchés par des cyberattaques",
@@ -6622,6 +6792,19 @@
    "tier": "B",
    "language": "es",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-d7ccea9326",
+   "url": "https://www.thestandard.com.hk/finance/article/350283/Octopus-cyberattack-exposes-600000-FPS-payee-records-700-ID-copies",
+   "title": "Octopus cyberattack exposes 600000 FPS payee records 700 ID copies",
+   "publisher": "The Standard (Hong Kong)",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -7573,6 +7756,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f638b062f7",
+   "url": "https://www.nsw.gov.au/ministerial-releases/corrective-services-nsw-cyber-security-update",
+   "title": "Corrective Services NSW cyber security update",
+   "publisher": "NSW Government",
+   "author": "Minister for Corrections",
+   "published": "2026-12-16",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },

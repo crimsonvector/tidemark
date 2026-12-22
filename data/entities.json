@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T15:47:46Z",
+  "generated": "2026-12-22T16:44:51Z",
   "data_cutoff": "2026-12-22",
   "counts": {
-   "events": 318,
+   "events": 324,
    "campaigns": 13,
-   "entities": 320,
+   "entities": 326,
    "tools": 3,
    "vulnerabilities": 7,
    "observed": 3,
-   "sources": 602
+   "sources": 617
   }
  },
  "entities": [
@@ -31,6 +31,18 @@
    "sector_group": "technology_telecom",
    "naics": "51",
    "country": "IS",
+   "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-1bill",
+   "name": "1Bill",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "AU",
    "public_company": false,
    "ticker": null
   },
@@ -145,6 +157,21 @@
    "country": "ES",
    "public_company": true,
    "ticker": "AENA"
+  },
+  {
+   "id": "ORG-aeon-credit-service-asia",
+   "name": "AEON Credit Service (Asia) Company Limited",
+   "aliases": [
+    "AEON Credit",
+    "AEON Credit Service (Asia)"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "HK",
+   "public_company": true,
+   "ticker": "900"
   },
   {
    "id": "ORG-aesto",
@@ -1024,6 +1051,20 @@
    "sector_group": "technology_telecom",
    "naics": null,
    "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-corrective-services-nsw",
+   "name": "Corrective Services NSW",
+   "aliases": [
+    "CSNSW"
+   ],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "AU",
    "public_company": null,
    "ticker": null
   },
@@ -2572,6 +2613,21 @@
    "ticker": "8801"
   },
   {
+   "id": "ORG-monash-ivf",
+   "name": "Monash IVF Group",
+   "aliases": [
+    "Monash IVF",
+    "Monash IVF Group Limited"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "MVF"
+  },
+  {
    "id": "ORG-monogatari-corporation",
    "name": "Monogatari Corporation",
    "aliases": [
@@ -2868,6 +2924,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-octopus-cards",
+   "name": "Octopus Cards Limited",
+   "aliases": [
+    "Octopus",
+    "八達通"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "HK",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-ofx-group",
    "name": "OFX Group",
    "aliases": [
@@ -3145,6 +3216,20 @@
    "naics": null,
    "country": "US",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-prince-philip-dental-hospital",
+   "name": "Prince Philip Dental Hospital",
+   "aliases": [
+    "菲臘牙科醫院"
+   ],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "HK",
+   "public_company": false,
    "ticker": null
   },
   {
