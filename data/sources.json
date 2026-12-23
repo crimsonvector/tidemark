@@ -6,7 +6,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T18:51:30Z",
+  "generated": "2026-12-23T20:09:54Z",
   "data_cutoff": "2026-12-23",
   "counts": {
    "events": 383,
@@ -15,7 +15,7 @@
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 741
+   "sources": 742
   }
  },
  "sources": [
@@ -7369,6 +7369,19 @@
    "tier": "C",
    "language": "pt",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c13a6588bf",
+   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "publisher": "BleepingComputer",
+   "author": "Sergiu Gatlan",
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },

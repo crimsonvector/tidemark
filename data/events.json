@@ -6,7 +6,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T18:51:41Z",
+  "generated": "2026-12-23T20:09:54Z",
   "data_cutoff": "2026-12-23",
   "counts": {
    "events": 383,
@@ -15,7 +15,7 @@
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 741
+   "sources": 742
   }
  },
  "events": [
@@ -18656,8 +18656,15 @@
    "impact": {
     "services": [],
     "data_types": [
-     "personal information of financial advisors"
-    ]
+     "names",
+     "Social Security numbers"
+    ],
+    "people_affected": {
+     "min": 8400,
+     "claims": [
+      "#C2"
+     ]
+    }
    },
    "ai_link": {
     "level": 0,
@@ -18678,8 +18685,10 @@
      "claims": []
     },
     "reach": {
-     "score": null,
-     "claims": []
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
     },
     "criticality": {
      "score": 2,
@@ -18688,8 +18697,10 @@
      ]
     },
     "data": {
-     "score": null,
-     "claims": []
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
     },
     "consequence": {
      "score": 0,
@@ -18699,7 +18710,7 @@
     }
    },
    "confidence": "High",
-   "summary": "Voya Financial said in a Form 8-K filed on December 21, 2026 that it identified unauthorized access to two online portals on October 29 and that personal information of a significant number of financial advisors was obtained. It said the incident was contained, customer funds stayed secure and operations were not disrupted. It is notifying those affected and state authorities.",
+   "summary": "Voya Financial said in a Form 8-K filed on December 21, 2026 that it identified unauthorized access to two online portals on October 29 and that personal information of a significant number of financial advisors was obtained. State attorney general filings show names and Social Security numbers of more than 8,400 advisors, BleepingComputer reports.",
    "claims": [
     {
      "id": "C1",
@@ -18711,11 +18722,33 @@
       "SRC-37768e0c1f"
      ],
      "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Texas and Massachusetts Attorneys General",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports that filings with the Texas and Massachusetts attorneys general show that the breach exposed the names and Social Security numbers of more than 8,400 financial advisors. The report does not say whether the figure is one filing's count or the two combined.",
+     "sources": [
+      "SRC-c13a6588bf"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C3",
+     "speaker": "BleepingComputer",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports that attackers accessed the two portals in late October 2026, that no group had claimed the attack as of December 23, and that a Voya spokesperson said the company had nothing to add beyond its filing when asked whether customer data was taken or a ransom demanded.",
+     "sources": [
+      "SRC-c13a6588bf"
+     ],
+     "date": "2026-12-23"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
    "sector_groups": [
     "finance_insurance"
    ],

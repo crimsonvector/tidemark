@@ -2,6 +2,10 @@
 
 ## 2026-12-23
 
+- Updated: EV-20261029-voya-financial, Voya Financial reports unauthorized access to two portals exposing advisors' data
+
+## 2026-12-23
+
 - Added: EV-20260629-lits-flexi-parking, Cyberattack on the Flexi Parking platform halts parking payments across Malaysian councils
 - Added: EV-20261116-transport-for-london, Transport for London takes its Oyster photocard website offline after a compromise
 - Added: EV-20261117-korea-post, Korea Post says mail data of about 730,000 people was viewed through its mobile service

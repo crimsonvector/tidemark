@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--a2c9070d-7e8d-5a7d-97b9-dcabb8db6db2",
+ "id": "bundle--78997a2b-ce0a-5f9f-bc55-b143802ec529",
  "objects": [
   {
    "type": "identity",
@@ -16344,13 +16344,13 @@
    "id": "incident--df3d736a-191f-5b92-9cc4-212df7418690",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
    "name": "Voya Financial reports unauthorized access to two portals exposing advisors' data",
-   "description": "Voya Financial said in a Form 8-K filed on December 21, 2026 that it identified unauthorized access to two online portals on October 29 and that personal information of a significant number of financial advisors was obtained. It said the incident was contained, customer funds stayed secure and operations were not disrupted. It is notifying those affected and state authorities.",
+   "description": "Voya Financial said in a Form 8-K filed on December 21, 2026 that it identified unauthorized access to two online portals on October 29 and that personal information of a significant number of financial advisors was obtained. State attorney general filings show names and Social Security numbers of more than 8,400 advisors, BleepingComputer reports.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -16370,12 +16370,50 @@
    "id": "note--724c3ed6-d57d-5df8-a221-2f70bbc835fa",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Voya Financial (asserts)",
    "content": "Voya Financial said in a Form 8-K filed on December 21, 2026 that on October 29, 2026 it identified a cybersecurity incident involving unauthorized access to two online portals, that the incident was contained, that customer funds remained secure and operations were not disrupted, that its investigation had identified a significant number of financial advisors whose personal information was obtained, and that it was notifying those individuals and relevant state authorities and offering credit monitoring.",
    "authors": [
     "Voya Financial"
+   ],
+   "object_refs": [
+    "incident--df3d736a-191f-5b92-9cc4-212df7418690"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--915bb463-e5ff-5790-84de-72c601e7cf27",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Texas and Massachusetts Attorneys General (asserts)",
+   "content": "BleepingComputer reports that filings with the Texas and Massachusetts attorneys general show that the breach exposed the names and Social Security numbers of more than 8,400 financial advisors. The report does not say whether the figure is one filing's count or the two combined.",
+   "authors": [
+    "Texas and Massachusetts Attorneys General"
+   ],
+   "object_refs": [
+    "incident--df3d736a-191f-5b92-9cc4-212df7418690"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9c518807-7758-5d00-a3ee-f3e55bc92af7",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BleepingComputer (asserts)",
+   "content": "BleepingComputer reports that attackers accessed the two portals in late October 2026, that no group had claimed the attack as of December 23, and that a Voya spokesperson said the company had nothing to add beyond its filing when asked whether customer data was taken or a ransom demanded.",
+   "authors": [
+    "BleepingComputer"
    ],
    "object_refs": [
     "incident--df3d736a-191f-5b92-9cc4-212df7418690"
