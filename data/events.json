@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T00:21:34Z",
+  "generated": "2026-12-23T11:34:32Z",
   "data_cutoff": "2026-12-23",
   "counts": {
-   "events": 364,
-   "campaigns": 13,
-   "entities": 369,
+   "events": 375,
+   "campaigns": 14,
+   "entities": 379,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 691
+   "sources": 717
   }
  },
  "events": [
@@ -9962,6 +9962,150 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260807-american-addiction-centers"
   },
   {
+   "id": "EV-20260809-sakura-internet",
+   "title": "Sakura Internet says up to 1.36 million customer accounts may have been exposed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-sakura-internet",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Sakura Internet",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-08-09",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-08-19",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "max": 1360563,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "Sales management system"
+    ],
+    "data_types": [
+     "member IDs",
+     "names",
+     "company and department names",
+     "addresses",
+     "phone numbers",
+     "email addresses",
+     "dates of birth",
+     "gender",
+     "subscribed services",
+     "contract periods",
+     "billing amounts"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI. The company names no attacker and says the incident did not involve ransomware or a ransom demand.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Sakura Internet, a Japanese hosting provider, said in August 2026 that attackers accessed its sales management system around August 9 and that up to 1,360,563 customer accounts, with contact, contract and billing details, may have been exposed. It found no evidence that data was removed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Sakura Internet",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Sakura Internet said that attackers accessed its sales management system, which holds customer contract and membership information, around August 9, 2026, that up to 1,360,563 accounts were potentially compromised, and that the incident was found while investigating a separate breach of its rental server service affecting 583 accounts; a spokesperson said it was not ransomware-related and involved no ransom demand, as BleepingComputer reports.",
+     "sources": [
+      "SRC-c2be289b30"
+     ],
+     "date": "2026-08-19"
+    },
+    {
+     "id": "C2",
+     "speaker": "Sakura Internet",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Sakura Internet said that the data within scope may include member IDs, names, company and department names, addresses, phone numbers, email addresses, birth dates, gender, subscribed services, contract periods and billing amounts, that hashed passwords of 30 accounts may also be affected, and that it found no evidence data was removed, as Bitdefender reports.",
+     "sources": [
+      "SRC-e971961da5"
+     ],
+     "date": "2026-08-20"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260809-sakura-internet"
+  },
+  {
    "id": "EV-20260810-boston-healthcare-for-the-homeless-program",
    "title": "Boston Healthcare for the Homeless Program reports health data breach of 201,260 people",
    "status": "published",
@@ -11264,6 +11408,140 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260830-tectonic"
+  },
+  {
+   "id": "EV-20260901-fbi-recruitment-portal",
+   "title": "FBI recruitment portal breach exposed data of at least 100,000 people, lawmaker says",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-federal-bureau-of-investigation",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Federal Bureau of Investigation",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-09-01",
+     "precision": "month",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-09-01",
+     "precision": "month",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "people_affected": {
+     "min": 100000,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "FBIJobs recruitment portal"
+    ],
+    "data_types": [
+     "personal information",
+     "security clearance investigation files"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI. Representative Raskin says the attackers used a known software flaw the FBI had not fixed; the flaw is not named.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Representative Jamie Raskin said on December 10, 2026 that the FBI told Congress a September breach of its recruitment portal affected at least 100,000 people and exposed personal information including security clearance files. He said the FBI had restored the portal without fixing a known Oracle flaw.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Jamie Raskin, Ranking Member of the House Judiciary Committee",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Representative Jamie Raskin said on December 10, 2026 that the FBI told Congress at least 100,000 people were affected by a September breach of its recruitment portal, which gave cyber-extortionists access to personal information including security clearance files of White House personnel, federal judges, congressional staff and FBI agents, and that the FBI had brought the portal back online without fixing a known flaw for which Oracle had issued a patch.",
+     "sources": [
+      "SRC-0f8ae5bbfe"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C2",
+     "speaker": "Associated Press",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Associated Press reports that a group calling itself ShinyHunters claimed the hack of FBIJobs.gov in September 2026, that the FBI said in September it was investigating claims of theft of sensitive data on agents and applicants, and that Raskin's letter says the total will likely be significantly higher than 100,000.",
+     "sources": [
+      "SRC-d0f2260523"
+     ],
+     "date": "2026-12-11"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260901-fbi-recruitment-portal"
   },
   {
    "id": "EV-20260903-dc-department-of-health-care-finance",
@@ -24053,11 +24331,22 @@
       "SRC-22c162ba89"
      ],
      "date": "2026-12-09"
+    },
+    {
+     "id": "C7",
+     "speaker": "Have I Been Pwned",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Have I Been Pwned said on December 20, 2026 that data published by The Cabal contains over 1 million unique email addresses from almost 1 million employee and external guest accounts, with names, job titles, phone numbers, employers and locations, as BleepingComputer reports; BleepingComputer writes that Nestlé has not confirmed a count.",
+     "sources": [
+      "SRC-968e133791"
+     ],
+     "date": "2026-12-20"
     }
    ],
    "first_seen": "2026-12-22",
-   "last_updated": "2026-12-22",
-   "last_verified": "2026-12-22",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -32483,6 +32772,143 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261204-infomaniak"
   },
   {
+   "id": "EV-20261204-lf-mall",
+   "title": "LF Mall says personal data of 153,376 customers leaked after unauthorized access",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-lf-mall",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "LF Mall",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "KR"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-04",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-07",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 153376,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "login IDs",
+     "encrypted passwords",
+     "names",
+     "dates of birth",
+     "mobile phone numbers",
+     "gender",
+     "email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI; the company describes only an external third party.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "LF, which runs the LF Mall online shop in South Korea, said it confirmed on December 4, 2026 that an outside party accessed its customer data system without authorization. It identified 153,376 affected customers, with data including login IDs, encrypted passwords, names and contact details, and reported to the PIPC and KISA.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "LF",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "LF said that it confirmed on December 4, 2026 that an external third party had accessed its personal information processing system without authorization, that 153,376 customers had been identified so far, that the items vary by customer and include login IDs, encrypted passwords, names, dates of birth, mobile numbers, gender and email addresses, and that it reported to the PIPC, KISA and investigators and notified customers on December 7, as MTN reports.",
+     "sources": [
+      "SRC-5c44b4a877"
+     ],
+     "date": "2026-12-07"
+    },
+    {
+     "id": "C2",
+     "speaker": "The Herald Business",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Herald Business reports on December 12, 2026 that LF Mall disclosed a breach on December 4, before breaches at Lotte On and Pulmuone and a notice by BGF Retail's CU.",
+     "sources": [
+      "SRC-c5ab838055"
+     ],
+     "date": "2026-12-12"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261204-lf-mall"
+  },
+  {
    "id": "EV-20261204-spain-agencia-tributaria",
    "title": "Spanish Tax Agency reports mass unauthorized lookups of taxpayer names by tax ID",
    "status": "published",
@@ -33411,6 +33837,147 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261205-standard-chartered"
+  },
+  {
+   "id": "EV-20261206-cainz",
+   "title": "Cainz says up to 1.76 million member records may have leaked after unauthorized access",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-cainz",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Cainz",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-06",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "max": 1758036,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "services": [
+     "CAINZ Reform renovation consultation site"
+    ],
+    "data_types": [
+     "member numbers",
+     "names",
+     "postal codes",
+     "addresses",
+     "phone numbers",
+     "email addresses",
+     "birth year and month",
+     "gender",
+     "occupation"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI. Cainz describes the attacker only as a third party probing its systems for vulnerabilities.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Cainz, a Japanese retailer, said on December 21, 2026 that unauthorized access between December 6 and 8 may have exposed up to 1,758,036 member records, including those of former members, plus up to 17,344 online shop users. It said no card data or login passwords leaked.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Cainz",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Cainz said in its third report of December 21, 2026 that unauthorized access between December 6 and 8 may have exposed up to 1,758,036 member records, including 132,244 members who left on or after May 17, 2025, plus up to 17,344 online shop users, mostly non-members; that the items vary by record and include names, addresses, phone numbers and email addresses; and that no card data or login passwords leaked, as TechnoEdge reports.",
+     "sources": [
+      "SRC-5359c32284"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Cainz",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Cainz said that it blocked the access route on December 8, 2026, that it judges the attacker to be the same one behind the incident in its first report of December 10, that no misuse had been confirmed, and that it continues to report to the Personal Information Protection Commission, as Business+IT reports.",
+     "sources": [
+      "SRC-b7592cf544"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261206-cainz"
   },
   {
    "id": "EV-20261206-changi-airport-group",
@@ -37555,6 +38122,143 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261211-hearing-australia"
+  },
+  {
+   "id": "EV-20261211-hitomile",
+   "title": "HitoMile reports breach of 1.29 million Kakuyasu shopping accounts",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-hitomile",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "HitoMile",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "gender",
+     "addresses",
+     "phone numbers",
+     "email addresses"
+    ],
+    "people_affected": {
+     "value": 1291116,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The report read names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "HitoMile, a Japanese retailer, disclosed on December 14, 2026 that an unauthorized third party accessed its Kakuyasu Net Shopping platform and extracted personal information belonging to 1,291,116 accounts. It said the intrusion began on the evening of December 11 and was blocked about two hours later.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "HitoMile",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "HitoMile disclosed on December 14, 2026 that an unauthorized third party accessed its Kakuyasu Net Shopping platform and extracted personal information belonging to 1,291,116 accounts; it said the intrusion began at 8:40 p.m. on December 11, was detected at 10:27 p.m. and was blocked by 10:47 p.m., and that a password reset is unnecessary, as reported by eSecurity Planet.",
+     "sources": [
+      "SRC-6eec86747f"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "HitoMile",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "HitoMile said that its Kakuyasu Net Shopping site was accessed without authorization and that customer data of about 1.29 million accounts leaked, including names, dates of birth, gender, addresses, phone numbers and email addresses, as NHK reports on December 14, 2026.",
+     "sources": [
+      "SRC-3670e81099"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261211-hitomile"
   },
   {
    "id": "EV-20261211-poland-biznes-gov-pl",
@@ -44783,6 +45487,163 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261216-pan-pacific-international-holdings"
   },
   {
+   "id": "EV-20261216-sbi-neobanking",
+   "title": "SBI Neobanking suspends banking apps of all 13 client banks after unauthorized access",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage",
+    "supply_chain"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-sbi-neobanking",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "SBI Neobanking",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "impact_began": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Banking apps of 13 client banks built on SBI Neobanking's platform"
+    ],
+    "data_types": [
+     "names",
+     "gender",
+     "dates of birth",
+     "email addresses",
+     "account numbers",
+     "part of transfer-destination details",
+     "client memo fields"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI. SBI Neobanking attributes the intrusion to a vulnerability in the Volt MX development platform that was found in October and not yet fixed at some banks; no CVE is named.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "SBI Neobanking said it detected on December 16, 2026 that a third party entered its development system through a flaw in the Volt MX platform and took log data with customer names and account numbers. On December 18 it stopped the banking apps of all 13 client banks; they were still suspended on December 21.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "SBI Neobanking",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "SBI Neobanking said that it detected on December 16, 2026 that a third party had entered its development management system and taken server log data containing customer information, that new traces of access found early on December 18 led it to stop the banking apps of all 13 client banks at about 8 a.m. that day, and that the root cause was a vulnerability in the Volt MX development platform supplied through SoftBank and developed by HCL, as ITmedia NEWS reports.",
+     "sources": [
+      "SRC-2310e41a1b"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "SBI Neobanking",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "SBI Neobanking said in a notice of December 17, 2026 that names, gender, dates of birth, email addresses, account numbers and part of transfer-destination information leaked, that the fix for the vulnerability had been applied at eight of the 13 client institutions and the intrusion occurred where it had not, and that no unauthorized transfers had been confirmed, as TechnoEdge reports.",
+     "sources": [
+      "SRC-317e7f41a1"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C3",
+     "speaker": "ITmedia NEWS",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "ITmedia NEWS reports that at least six client banks, Yamaguchi Bank, Momiji Bank, Kitakyushu Bank, Ehime Bank, Miyazaki Bank and Nanto Bank, had disclosed impact by December 21, 2026 and that the apps remained suspended with no restart date announced.",
+     "sources": [
+      "SRC-2310e41a1b"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261216-sbi-neobanking"
+  },
+  {
    "id": "EV-20261217-advancedmd",
    "title": "AdvancedMD takes its practice software offline over a security concern",
    "status": "published",
@@ -45096,6 +45957,145 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261217-csg"
+  },
+  {
+   "id": "EV-20261217-hong-shing-securities",
+   "title": "Hong Shing Securities suspends online trading after unauthorized trades on accounts",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "fraud"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-hong-shing-securities",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Hong Shing Securities",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "HK"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Online trading platform",
+     "Mobile trading app"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read ties AI to this event; commentators quoted in the reports speak of attackers' use of AI in general terms.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Hong Shing Securities, a Hong Kong broker, said an unauthorized third party breached its trading system on December 17, 2026 and placed trades on client accounts. It suspended its online platform and app, leaving phone orders, and Hong Kong Exchanges and Clearing confirmed it suspended exchange business from December 18.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Hong Shing Securities",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Hong Shing Securities said that an unauthorized third party breached its trading system on December 17, 2026, that it suspended its online trading platform and mobile app so that clients could place orders only by phone, and that it reported the incident to regulators and law enforcement; Hong Kong Exchanges and Clearing confirmed that the firm suspended its exchange business from December 18, as unwire.hk reports.",
+     "sources": [
+      "SRC-d5ef39e38f"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "Hong Shing Securities",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "A Hong Shing Securities spokesperson told Sing Tao Headline that an unauthorized third party bypassed the authorization verification code to place trades in a short period in thinly traded GEM stocks the firm did not name, that the firm asked regulators to freeze the accounts involved, and that more than half of Hong Kong brokers use the same third-party trading system vendor, which was not named.",
+     "sources": [
+      "SRC-de69147eb5"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "C3",
+     "speaker": "Hong Shing Securities",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Hong Shing Securities' general manager said that unauthorized trades on some accounts would not be booked to clients, who would bear no losses, and that the online platform and app stayed suspended while phone trading continued, as the Central News Agency reports on December 21, 2026, citing RTHK.",
+     "sources": [
+      "SRC-a802b7da36"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261217-hong-shing-securities"
   },
   {
    "id": "EV-20261217-ivanti",
@@ -45964,6 +46964,151 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261218-belgium-fps-finance"
   },
   {
+   "id": "EV-20261218-bpost",
+   "title": "bpost shipping label printing disrupted for days after a cyberattack",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-bpost",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "bpost",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "BE"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "impact_began": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "shipping label printing for post offices",
+     "postal points",
+     "parcel points and online shops"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "bpost says a cyberattack on the evening of December 18, 2026 disrupted shipping label printing for part of its customers; on December 21 it said post offices and parcel points could print labels again and some online shops were restored, while work continued for the rest.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "bpost",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "A bpost spokesperson said bpost was hit by a cyberattack on the evening of Friday, December 18, 2026, which disrupted the printing of shipping labels for part of its customers, as BX1 reports citing Belga.",
+     "sources": [
+      "SRC-374681af31"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "bpost",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "bpost said on December 21, 2026 that post offices, postal points and parcel points could again connect to the label printing system and that service was restored for part of the online shops, while it continued working on the online shops not yet restored, as BX1 reports.",
+     "sources": [
+      "SRC-374681af31"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "Anadolu Agency",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Anadolu Agency reports on December 21, 2026 that bpost kept working over the weekend to restore services disrupted by a cyberattack detected on Friday evening, with no clear timeline, that the disruption affected retailers' ability to process and dispatch orders, and that bpost shares fell more than 5 percent at the Brussels open, citing RTBF for the share move.",
+     "sources": [
+      "SRC-7ae12750c0"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261218-bpost"
+  },
+  {
    "id": "EV-20261218-carnegie-mellon-university",
    "title": "Carnegie Mellon University takes networks offline after a cyberattack",
    "status": "published",
@@ -46268,6 +47413,160 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261218-hrd-korea"
+  },
+  {
+   "id": "EV-20261218-sumitomo-mitsui-trust-bank",
+   "title": "Sumitomo Mitsui Trust Bank says up to 3.77 million customer records may have leaked",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-sumitomo-mitsui-trust-bank",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Sumitomo Mitsui Trust Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "max": 3770000,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "Sumitomo Mitsui Trust Life Guide defined-contribution pension web service and related systems"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "basic pension numbers",
+     "pension benefit amounts",
+     "transfer account numbers",
+     "cash card PINs (850 records)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI or names an attacker; the bank says the cause is still under investigation.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Sumitomo Mitsui Trust Bank said on December 21, 2026 that a third party accessed its Life Guide pension service and related systems, detected on December 18, and that up to about 3.77 million customer records may have leaked, including basic pension numbers and, for 850 records, cash card PINs. The service stayed suspended.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Sumitomo Mitsui Trust Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Sumitomo Mitsui Trust Bank said on December 21, 2026 that it detected unauthorized access by a third party to its Life Guide service and part of related systems on December 18, cut the service off from external networks, confirmed on December 19 that customer information had been viewed, and that up to about 3.77 million records may have leaked: about 3.6 million of defined-contribution pension members and others, and about 170,000 of savings plan applicants, as ITmedia NEWS reports.",
+     "sources": [
+      "SRC-65936f427b"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Sumitomo Mitsui Trust Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Sumitomo Mitsui Trust Bank said the data includes names, dates of birth and basic pension numbers, benefit amounts and transfer account numbers for about 210,000 pension recipients, and cash card PINs for 850 savings plan records; that no asset damage or misuse had been confirmed as of December 21, 2026; and that the service remained suspended with no restart date, as ITmedia NEWS reports.",
+     "sources": [
+      "SRC-65936f427b"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "NHK",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "NHK reports on December 21, 2026 that the system of the bank's Life Guide service, used to check defined-contribution pension balances and switch funds, was accessed without authorization and that personal data of members and others may have leaked.",
+     "sources": [
+      "SRC-d64cbff3bb"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261218-sumitomo-mitsui-trust-bank"
   },
   {
    "id": "EV-20261219-duke-university",
@@ -47148,6 +48447,144 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-caixa-geral-de-depositos"
   },
   {
+   "id": "EV-20261220-state-of-wyoming",
+   "title": "State of Wyoming takes web servers offline after unauthorized activity",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-state-of-wyoming",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "State of Wyoming",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Governor's website",
+     "Secretary of State online services"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read ties AI to this event; the governor's office names no attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "The office of Wyoming Governor Mark Gordon said on December 20, 2026 that the state detected unauthorized activity on a group of state web servers and took them offline as a precaution, leaving the governor's website and several Secretary of State online services unavailable. It said there was no indication that personal information was taken.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Office of Governor Mark Gordon",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The office of Wyoming Governor Mark Gordon said on December 20, 2026 that the state detected unauthorized activity on a group of state web servers early that morning, that cybersecurity teams took the servers offline as a precaution, making the governor's website and several Secretary of State online services temporarily unavailable, and that there was no indication personal information was taken, as reported by Cowboy State Daily.",
+     "sources": [
+      "SRC-6cb64f7eda"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "C2",
+     "speaker": "Kristi Racines",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Wyoming State Auditor Kristi Racines said the shutdown of CGI's payroll and payment system, used by Wyoming and other states, on December 8, 2026 was a separate event, and that the system was again dispensing payments, as reported by Cowboy State Daily.",
+     "sources": [
+      "SRC-6cb64f7eda"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": "C3",
+     "speaker": "Office of Governor Mark Gordon",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The office of Wyoming Governor Mark Gordon said that the state detected unauthorized activity on a group of government web servers on December 20, 2026 and took them offline as a precaution, disrupting the governor's website and several Secretary of State online services, that there was no indication personal information was taken and that the investigation was ongoing, as Intelligent CIO reports.",
+     "sources": [
+      "SRC-4c553de9b7"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261220-state-of-wyoming"
+  },
+  {
    "id": "EV-20261220-yageo",
    "title": "Yageo says it detected a suspected intrusion into some cloud database systems",
    "status": "published",
@@ -47380,6 +48817,154 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-diputacion-de-badajoz"
+  },
+  {
+   "id": "EV-20261221-erkapharm",
+   "title": "Erkapharm pharmacy chains Ozerki and Doctor Stoletov halt sales and online services",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage"
+   ],
+   "outage_cause": "cyber_suspected",
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-erkapharm",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Erkapharm",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "RU"
+   ],
+   "dates": {
+    "impact_began": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2",
+      "#C4"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Pharmacies, websites and mobile apps of the Ozerki, Doctor Stoletov, Samson-Pharma and Superapteka chains"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI or names an attacker.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C1",
+      "#C4"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Pharmacy chains of the Erkapharm group, among them Ozerki and Doctor Stoletov, stopped serving customers and lost their websites and apps on December 21, 2026, citing technical problems. Sources close to Erkapharm told Vademecum it was a cyberattack; the company had not confirmed one, and websites were still down on December 22.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Ozerki and Doctor Stoletov (Erkapharm group)",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Ozerki and Doctor Stoletov said in notices on December 21, 2026 that the work of their website, mobile app and pharmacies was temporarily suspended because of technical problems and that specialists were working to restore services, as Fontanka.ru reports; Fontanka reports that the pharmacies, website and apps were still not working that evening.",
+     "sources": [
+      "SRC-a47c715d8e"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "RBC",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "RBC reports on December 21, 2026 that the Ozerki and Doctor Stoletov websites and apps were unavailable and the pharmacies were not serving customers that evening, and that its correspondent saw the chains' notices citing technical problems.",
+     "sources": [
+      "SRC-f7e7882e70"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "Sources close to Erkapharm cited by Vademecum",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Sources close to Erkapharm told Vademecum that the outage was caused by a cyberattack, as The Record reports on December 22, 2026; The Record writes that Erkapharm had not publicly confirmed a cyberattack and that no group had been identified.",
+     "sources": [
+      "SRC-57db85a035"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C4",
+     "speaker": "The Record",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Record reports that the Doctor Stoletov, Samson-Pharma, Ozerki and Superapteka chains, all owned by Erkapharm, posted identical notices citing technical issues, that stores in Moscow and St. Petersburg stopped serving customers from the morning of December 21, 2026, and that the websites remained inaccessible on December 22.",
+     "sources": [
+      "SRC-57db85a035"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-erkapharm"
   },
   {
    "id": "EV-20261221-spain-dgt",

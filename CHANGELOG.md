@@ -2,6 +2,21 @@
 
 ## 2026-12-23
 
+- Added: EV-20260809-sakura-internet, Sakura Internet says up to 1.36 million customer accounts may have been exposed
+- Added: EV-20260901-fbi-recruitment-portal, FBI recruitment portal breach exposed data of at least 100,000 people, lawmaker says
+- Added: EV-20261204-lf-mall, LF Mall says personal data of 153,376 customers leaked after unauthorized access
+- Added: EV-20261206-cainz, Cainz says up to 1.76 million member records may have leaked after unauthorized access
+- Added: EV-20261211-hitomile, HitoMile reports breach of 1.29 million Kakuyasu shopping accounts
+- Added: EV-20261216-sbi-neobanking, SBI Neobanking suspends banking apps of all 13 client banks after unauthorized access
+- Added: EV-20261217-hong-shing-securities, Hong Shing Securities suspends online trading after unauthorized trades on accounts
+- Added: EV-20261218-bpost, bpost shipping label printing disrupted for days after a cyberattack
+- Added: EV-20261218-sumitomo-mitsui-trust-bank, Sumitomo Mitsui Trust Bank says up to 3.77 million customer records may have leaked
+- Added: EV-20261220-state-of-wyoming, State of Wyoming takes web servers offline after unauthorized activity
+- Added: EV-20261221-erkapharm, Erkapharm pharmacy chains Ozerki and Doctor Stoletov halt sales and online services
+- Updated: EV-20261119-nestle, Nestlé confirms unauthorised access to company data; Turkish notice counts 122,540 people
+
+## 2026-12-23
+
 - Added: EV-20261211-aj-bell, AJ Bell takes online services offline after intruder reaches data on some customers
 - Added: EV-20261214-panion-and-bf-biotech, Panion & BF Biotech says hackers hit some systems and left files unusable
 - Added: EV-20261215-csbc, Taiwan shipbuilder CSBC says its API website was attacked and accessed without permission

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T00:21:26Z",
+  "generated": "2026-12-23T11:34:27Z",
   "data_cutoff": "2026-12-23",
   "counts": {
-   "events": 364,
-   "campaigns": 13,
-   "entities": 369,
+   "events": 375,
+   "campaigns": 14,
+   "entities": 379,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 691
+   "sources": 717
   }
  },
  "entities": [
@@ -783,6 +783,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-bpost",
+   "name": "bpost",
+   "aliases": [
+    "bpost group",
+    "bpostgroup"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": "491",
+   "country": "BE",
+   "public_company": true,
+   "ticker": "Euronext Brussels: BPOST"
+  },
+  {
    "id": "ORG-bred-banque-populaire",
    "name": "BRED Banque Populaire",
    "aliases": [
@@ -851,6 +866,21 @@
    "naics": null,
    "country": "JP",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-cainz",
+   "name": "Cainz",
+   "aliases": [
+    "カインズ",
+    "CAINZ"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -1592,6 +1622,24 @@
    "ticker": "ERIE"
   },
   {
+   "id": "ORG-erkapharm",
+   "name": "Erkapharm",
+   "aliases": [
+    "Эркафарм",
+    "Ozerki",
+    "Doctor Stoletov",
+    "Samson-Pharma",
+    "Superapteka"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "RU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-european-commission",
    "name": "European Commission",
    "aliases": [],
@@ -1622,6 +1670,20 @@
    "name": "Federal Aviation Administration",
    "aliases": [
     "FAA"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-federal-bureau-of-investigation",
+   "name": "Federal Bureau of Investigation",
+   "aliases": [
+    "FBI"
    ],
    "kind": "government",
    "government_level": "national",
@@ -1994,6 +2056,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-hitomile",
+   "name": "HitoMile",
+   "aliases": [
+    "Kakuyasu",
+    "Kakuyasu Net Shopping"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-hkicpa",
    "name": "Hong Kong Institute of Certified Public Accountants",
    "aliases": [
@@ -2034,6 +2111,22 @@
    "naics": null,
    "country": "HK",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-hong-shing-securities",
+   "name": "Hong Shing Securities",
+   "aliases": [
+    "鴻昇證券",
+    "Hung Sing Securities",
+    "鴻昇金融集團"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "HK",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -2537,6 +2630,22 @@
    "naics": null,
    "country": "HK",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-lf-mall",
+   "name": "LF Mall",
+   "aliases": [
+    "LF",
+    "LF몰",
+    "LF Corp"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "KR",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -4009,6 +4118,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-sakura-internet",
+   "name": "Sakura Internet",
+   "aliases": [
+    "さくらインターネット"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-san-diego-superior-court",
    "name": "Superior Court of California, County of San Diego",
    "aliases": [
@@ -4037,6 +4160,21 @@
    "country": "US",
    "public_company": true,
    "ticker": "SBC"
+  },
+  {
+   "id": "ORG-sbi-neobanking",
+   "name": "SBI Neobanking",
+   "aliases": [
+    "SBIネオバンキング",
+    "SBI Neo Banking"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-servicio-extremeno-de-salud",
@@ -4255,6 +4393,21 @@
    "naics": "52",
    "country": "ZZ",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-sumitomo-mitsui-trust-bank",
+   "name": "Sumitomo Mitsui Trust Bank",
+   "aliases": [
+    "三井住友信託銀行",
+    "SMTB"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
    "ticker": null
   },
   {

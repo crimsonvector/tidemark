@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T00:21:26Z",
+  "generated": "2026-12-23T11:34:27Z",
   "data_cutoff": "2026-12-23",
   "counts": {
-   "events": 364,
-   "campaigns": 13,
-   "entities": 369,
+   "events": 375,
+   "campaigns": 14,
+   "entities": 379,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 691
+   "sources": 717
   }
  },
  "sources": [
@@ -567,6 +567,19 @@
    "via": null
   },
   {
+   "id": "SRC-0f8ae5bbfe",
+   "url": "https://democrats-judiciary.house.gov/media-center/press-releases/ranking-member-raskin-demands-fbi-director-patel-testify-before-year-s-end-on-two-fbi-cybersecurity-breaches",
+   "title": "Ranking Member Raskin Demands FBI Director Patel Testify Before Year's End on Two FBI Cybersecurity Breaches",
+   "publisher": "House Judiciary Committee Democrats",
+   "author": null,
+   "published": "2026-12-10",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-0ffde06a15",
    "url": "https://www.esecurityplanet.com/threats/news-avant-data-breach-nearly-11-million/",
    "title": "Avant Data Breach Affects Nearly 11 Million: What to Check",
@@ -1061,6 +1074,19 @@
    "via": null
   },
   {
+   "id": "SRC-1f83abc20c",
+   "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers",
+   "title": "AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers",
+   "publisher": "Hunt.io",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-202750cc64",
    "url": "https://www.ers.texas.gov/",
    "title": "ERS home page banner (viewed in browser Dec 8)",
@@ -1187,6 +1213,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2310e41a1b",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004225/",
+   "title": "SBI系銀行アプリへの不正アクセス、全13行がアプリを停止 開発基盤「Volt MX」に脆弱性",
+   "publisher": "ITmedia NEWS",
+   "author": "梅林日奈子",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -1907,6 +1946,19 @@
    "origin": "Reuters"
   },
   {
+   "id": "SRC-317e7f41a1",
+   "url": "https://www.techno-edge.net/article/2026/12/18/6056.html",
+   "title": "SBI子会社のバンキングアプリに不正アクセス、氏名や口座番号が漏えい 13社に提供、脆弱性の修正が一部で未完了",
+   "publisher": "TechnoEdge",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-31999b92c6",
    "url": "https://news.web.nhk/newsweb/na/nd-20261202de85174",
    "title": "Fukoku Life: customer data of up to 520,000 people may have leaked",
@@ -2193,6 +2245,19 @@
    "via": null
   },
   {
+   "id": "SRC-3670e81099",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91511",
+   "title": "酒類販売「ひとまいる」129万余アカウントの個人情報漏えい",
+   "publisher": "NHK",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-36f408f6e9",
    "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
    "title": "Cyber response",
@@ -2202,6 +2267,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-374681af31",
+   "url": "https://bx1.be/categories/news/cyberattaque-chez-bpost-le-retablissement-de-nos-services-progresse/",
+   "title": "Cyberattaque chez bpost: le rétablissement de nos services progresse",
+   "publisher": "BX1",
+   "author": "Maxime Dieu",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
   },
@@ -2882,6 +2960,19 @@
    "via": null
   },
   {
+   "id": "SRC-4c553de9b7",
+   "url": "https://www.intelligentcio.com/north-america/2026/12/21/wyoming-takes-government-websites-offline-following-cybersecurity-incident/",
+   "title": "Wyoming takes government websites offline following cybersecurity incident",
+   "publisher": "Intelligent CIO",
+   "author": "Mark Bowen",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4d383a7504",
    "url": "https://scmp.com/news/hong-kong/law-and-crime/article/3376954/hong-kong-accountant-institute-hacked-data-110000-current-ex-members-leaked",
    "title": "Hong Kong accountant institute hacked, data of 110,000 current, ex-members leaked",
@@ -3103,6 +3194,19 @@
    "via": null
   },
   {
+   "id": "SRC-5359c32284",
+   "url": "https://www.techno-edge.net/article/2026/12/21/6085.html",
+   "title": "カインズの会員情報が最大175万8036件漏えいのおそれ、氏名や住所に拡大 退会者13万件と非会員のEC利用者も対象",
+   "publisher": "TechnoEdge",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-539662308b",
    "url": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
    "title": "South Korea's power giant KEPCO confirms data breach impacting 1.5 million",
@@ -3285,6 +3389,19 @@
    "via": null
   },
   {
+   "id": "SRC-57db85a035",
+   "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+   "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+   "publisher": "The Record",
+   "author": "Daryna Antoniuk",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-5843ca5650",
    "url": "https://coinpaper.com/39184/hyperliquid-token-crashes-99-8-as-hackers-dump-13-5-m-in-wrapped-monero",
    "title": "Hyperliquid Token Crashes 99.8% as Hackers Dump $13.5M in Wrapped Monero",
@@ -3372,6 +3489,19 @@
    "tier": "B",
    "language": "es",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-5c44b4a877",
+   "url": "https://news.mtn.co.kr/article/2026120715275774031",
+   "title": "LF몰, 고객 15만여명 개인정보 유출…아이디·연락처 등 포함",
+   "publisher": "MTN",
+   "author": "김가현",
+   "published": "2026-12-07",
+   "tier": "C",
+   "language": "ko",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -3671,6 +3801,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-65936f427b",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004263/",
+   "title": "三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も",
+   "publisher": "ITmedia NEWS",
+   "author": "梅林日奈子",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -4034,6 +4177,19 @@
    "published": null,
    "tier": "C",
    "language": "pl",
+   "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6eec86747f",
+   "url": "https://www.esecurityplanet.com/threats/news-hitomile-kakuyasu-data-breach-apac-japan/",
+   "title": "Japan's HitoMile Confirms Breach Affecting 1.29M Shopping Accounts",
+   "publisher": "eSecurity Planet",
+   "author": null,
+   "published": "2026-12-16",
+   "tier": "C",
+   "language": "en",
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
@@ -4490,6 +4646,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-7ae12750c0",
+   "url": "https://www.aa.com.tr/en/science-technology/cyberattacks-hit-major-companies-in-belgium-putting-customer-data-at-risk/4165860",
+   "title": "Cyberattacks hit major companies in Belgium, putting customer data at risk",
+   "publisher": "Anadolu Agency",
+   "author": "Melike Pala",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -5537,6 +5706,19 @@
    "via": null
   },
   {
+   "id": "SRC-968e133791",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "publisher": "BleepingComputer",
+   "author": "Sergiu Gatlan",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-96bcb19ff3",
    "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000625.htm",
    "title": "創新科技及工業局局長在有關加強防範資料外洩及網絡安全記者會開場發言（只有中文）（附圖）",
@@ -5980,6 +6162,19 @@
    "via": null
   },
   {
+   "id": "SRC-a47c715d8e",
+   "url": "https://www.fontanka.ru/2026/12/21/76848360/",
+   "title": "«Озерки» и «Доктор Столетов» не работают. Что говорят в компании",
+   "publisher": "Fontanka.ru",
+   "author": "Konstantin Mityagin",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "ru",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-a4d0b607ed",
    "url": "https://www.takvim.com.tr/guncel/2026/12/22/nestlede-veri-skandali-yaklasik-126-bin-kisi-etkilendi",
    "title": "Nestle'de veri skandalı: Erikli ve Nespresso dahil 4 şirketten 125.990 kişilik ihlal bildirimi",
@@ -6080,6 +6275,19 @@
    "tier": "C",
    "language": "ko",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a802b7da36",
+   "url": "https://www.cna.com.tw/news/acn/202612210128.aspx",
+   "title": "香港金融公司系統遭入侵 股票出現非本人授權交易",
+   "publisher": "Central News Agency",
+   "author": "張謙",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -6644,6 +6852,19 @@
    "via": null
   },
   {
+   "id": "SRC-b7592cf544",
+   "url": "https://www.sbbit.jp/article/cont1/189505",
+   "title": "カインズ、会員情報の漏えい恐れが最大175万8千件に拡大　退会者13万件超も対象に",
+   "publisher": "Business+IT",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-b85fbf10e6",
    "url": "https://www.alberta.ca/cybersecurity-incident",
    "title": "Cybersecurity incident",
@@ -6904,6 +7125,19 @@
    "via": null
   },
   {
+   "id": "SRC-c13c539a86",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "title": "AI agents used in hacking campaign targeting US, European defense industries",
+   "publisher": "The Record",
+   "author": "Daryna Antoniuk",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-c1bd4b4fe1",
    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/27/hong-kong-ticketing-hack-exposes-data-of-13-million-users-as-cyber-breaches-surge",
    "title": "Hong Kong ticketing hack exposes data of 1.3 million users as cyber breaches surge",
@@ -6983,6 +7217,19 @@
    "via": null
   },
   {
+   "id": "SRC-c2be289b30",
+   "url": "https://www.bleepingcomputer.com/news/security/sakura-internet-hack-exposes-data-of-up-to-136-million-accounts/",
+   "title": "Sakura Internet hack exposes data of up to 1.36 million accounts",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-08-19",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-c34d971ee1",
    "url": "https://www.galaxy.com/insights/research/ostium-left-an-opening-for-exploiters-and-24m-went-out-the-door",
    "title": "Ostium Left an Opening for Exploiters and $24m Went Out the Door",
@@ -7057,6 +7304,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c5ab838055",
+   "url": "https://biz.heraldcorp.com/article/10967503",
+   "title": "Data breaches sweep South Korea's retail sector: Pulmuone latest victim after LF Mall, Lotte On, CU",
+   "publisher": "The Herald Business",
+   "author": "Seo Jae-geun",
+   "published": "2026-12-12",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -7440,6 +7700,20 @@
    "via": null
   },
   {
+   "id": "SRC-d0f2260523",
+   "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "publisher": "SecurityWeek",
+   "author": "Associated Press",
+   "published": "2026-12-11",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null,
+   "origin": "Associated Press"
+  },
+  {
    "id": "SRC-d11013726b",
    "url": "https://www.theregister.com/a/5314012",
    "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
@@ -7610,6 +7884,19 @@
    "via": null
   },
   {
+   "id": "SRC-d5ef39e38f",
+   "url": "https://unwire.hk/2026/12/18/first-shanghai-hong-shing-securities-cyber-incidents/tech-secure/",
+   "title": "第一上海及鴻昇證券接連公布保安事故 鴻昇暫只可電話落單",
+   "publisher": "unwire.hk",
+   "author": "森焱",
+   "published": "2026-12-18",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-d61582cba0",
    "url": "https://internet.watch.impress.co.jp/docs/news/2145818.html",
    "title": "大和証券、問い合わせ管理サービスへの不正アクセスで約11万人の利用者情報漏えいの可能性",
@@ -7619,6 +7906,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-d64cbff3bb",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95327",
+   "title": "三井住友信託銀行 確定拠出年金の加入者情報漏えいの可能性",
+   "publisher": "NHK",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -7828,6 +8128,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-de69147eb5",
+   "url": "https://www.stheadline.com/realtime-finance/3649891/",
+   "title": "本港券商集體遭黑客入侵 繞過驗證短時間內狂掃股 更精準大量散貨 鴻昇證券:籲監管周一前凍結賬戶調查",
+   "publisher": "Sing Tao Headline",
+   "author": null,
+   "published": "2026-12-20",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -8257,6 +8570,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e971961da5",
+   "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/sakura-internet-breach-1-36-million-accounts",
+   "title": "Sakura Internet hack may affect 1.36 million accounts",
+   "publisher": "Bitdefender",
+   "author": "Vlad Constantinescu",
+   "published": "2026-08-20",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -8739,6 +9065,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f7e7882e70",
+   "url": "https://www.rbc.ru/rbcfreenews/6b295a2fd21c73da9b0bd245",
+   "title": "Аптеки «Озерки» и «Доктор Столетов» сообщили о техническом сбое",
+   "publisher": "RBC",
+   "author": "Olga Dyachenko; Ivan Nevstruev; Anastasia Serova",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "ru",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
