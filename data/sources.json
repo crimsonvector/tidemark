@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T21:01:34Z",
-  "data_cutoff": "2026-12-22",
+  "generated": "2026-12-23T00:21:26Z",
+  "data_cutoff": "2026-12-23",
   "counts": {
-   "events": 356,
+   "events": 364,
    "campaigns": 13,
-   "entities": 361,
+   "entities": 369,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 678
+   "sources": 691
   }
  },
  "sources": [
@@ -1529,6 +1529,19 @@
    "via": null
   },
   {
+   "id": "SRC-2b05b57481",
+   "url": "https://www.ithome.com.tw/news/181369",
+   "title": "台船API網站遭駭客未經授權存取，緊急暫停對外連線",
+   "publisher": "iThome",
+   "author": null,
+   "published": "2026-12-16",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-2b1ee4c139",
    "url": "https://whnt.com/news/alabama-news/retirement-systems-of-alabama-temporarily-offline-after-detecting-attempted-cyberattack/",
    "title": "Retirement Systems of Alabama temporarily offline after attempted cyberattack",
@@ -1878,6 +1891,20 @@
    "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-3137ea2bbe",
+   "url": "https://wtbx.com/2026/12/21/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records/",
+   "title": "New Zealand's Trade Window says cyber incident exposed 2,443 user records",
+   "publisher": "WTBX",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null,
+   "origin": "Reuters"
   },
   {
    "id": "SRC-31999b92c6",
@@ -2357,6 +2384,19 @@
    "tier": "A",
    "language": "ja",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-3d18828b0d",
+   "url": "https://uk.finance.yahoo.com/news/aj-bell-cyber-attack-everything-160343697.html",
+   "title": "AJ Bell cyber attack: Everything we know about latest investment platform hack",
+   "publisher": "Yahoo Finance UK",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -4688,6 +4728,20 @@
    "via": null
   },
   {
+   "id": "SRC-8281ebe35e",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=83ae5e55-168c-40cd-99ad-36226bb8b54f",
+   "title": "寶齡富錦 公告本公司發生資通安全事件",
+   "publisher": "MoneyDJ",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null,
+   "origin": "Panion & BF Biotech (MOPS filing)"
+  },
+  {
    "id": "SRC-8296361204",
    "url": "https://halborn.com/blog/post/month-in-review-top-defi-hacks-of-april-2026",
    "title": "Month in Review: Top DeFi Hacks of April 2026",
@@ -5327,6 +5381,19 @@
    "origin": "AFP"
   },
   {
+   "id": "SRC-91df96dbb8",
+   "url": "https://kalkine.com.au/news/announcements/tradewindow-discloses-cyber-security-incident-affecting-certificate-of-origin-platform",
+   "title": "TradeWindow Discloses Cyber Security Incident Affecting Certificate of Origin Platform",
+   "publisher": "Kalkine Media",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-925e022405",
    "url": "https://www.gblock.app/articles/arara-email-provider-breach-81-million-2026",
    "title": "Arara email provider breach: 81 million addresses",
@@ -5388,6 +5455,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-9497a1089c",
+   "url": "https://www.ithome.com.tw/news/181476",
+   "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞",
+   "publisher": "iThome",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -5494,6 +5574,20 @@
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-98d443bcfb",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bc2b6725-b8dc-4d36-9914-4c4a44bb7382",
+   "title": "展碁國際 本公司維運之經銷商訂閱CSP服務之系統平台發生資安事件",
+   "publisher": "MoneyDJ",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null,
+   "origin": "WebLink International (MOPS filing)"
   },
   {
    "id": "SRC-98e756b9bb",
@@ -6758,6 +6852,19 @@
    "via": null
   },
   {
+   "id": "SRC-bf51669b1d",
+   "url": "https://infosecu.technews.tw/2026/12/17/pressplay-suffered-a-data-breach",
+   "title": "PressPlay 服務後台遭駭，部分會員個資外洩",
+   "publisher": "TechNews",
+   "author": "陳冠榮",
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-bfe8e9b0ff",
    "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
    "title": "Czech government shuts down IT systems to contain cyberattack",
@@ -7006,6 +7113,20 @@
    "via": null
   },
   {
+   "id": "SRC-c63d41ba1b",
+   "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%8F%B0%E8%88%B9api%E7%B6%B2%E7%AB%99%E9%81%AD%E5%8F%97%E9%A7%AD%E5%AE%A2%E6%94%BB%E6%93%8A-092335377.html",
+   "title": "【公告】台船API網站遭受駭客攻擊",
+   "publisher": "Yahoo Finance Taiwan",
+   "author": null,
+   "published": "2026-12-15",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null,
+   "origin": "CSBC Corporation, Taiwan (MOPS filing)"
+  },
+  {
    "id": "SRC-c64facdf54",
    "url": "https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector",
    "title": "ARTEX threat actor targeting Japan and China's public sector",
@@ -7069,6 +7190,20 @@
    "accessed": "2026-12-17",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-c6cfdb3078",
+   "url": "https://tw.stock.yahoo.com/news/%E5%90%8C%E8%87%B4-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E7%99%BC%E7%94%9F%E8%B3%87%E9%80%9A%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6-111400707.html",
+   "title": "同致 公告本公司發生資通安全事件",
+   "publisher": "Yahoo Finance Taiwan",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null,
+   "origin": "Tung Thih Electronic (MOPS filing)"
   },
   {
    "id": "SRC-c75f432e47",
@@ -7394,6 +7529,20 @@
    "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-d2f30440f2",
+   "url": "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack",
+   "title": "AJ Bell reveals some customer data accessed in cyber attack",
+   "publisher": "ITV News",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null,
+   "origin": "PA Media"
   },
   {
    "id": "SRC-d41aa00b71",
@@ -8203,6 +8352,19 @@
    "via": null
   },
   {
+   "id": "SRC-ebd3125920",
+   "url": "https://ctwant.com/article/512512",
+   "title": "被動元件大廠爆資安事件！今急發重訊：未發現個資外洩",
+   "publisher": "CTWANT",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ebdb5b5767",
    "url": "https://www.halborn.com/blog/post/month-in-review-top-defi-hacks-of-january-2026",
    "title": "Month in Review: Top DeFi Hacks of January 2026",
@@ -8397,6 +8559,19 @@
    "machine_written": false,
    "via": null,
    "origin": "The Canadian Press"
+  },
+  {
+   "id": "SRC-f2188b3658",
+   "url": "https://www.ithome.com.tw/news/181563",
+   "title": "展碁國際、美好證券、同致、國巨揭露資安事故",
+   "publisher": "iThome",
+   "author": "周峻佑",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
   },
   {
    "id": "SRC-f2603dc5ae",

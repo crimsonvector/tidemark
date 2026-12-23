@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T21:01:34Z",
-  "data_cutoff": "2026-12-22",
+  "generated": "2026-12-23T00:21:26Z",
+  "data_cutoff": "2026-12-23",
   "counts": {
-   "events": 356,
+   "events": 364,
    "campaigns": 13,
-   "entities": 361,
+   "entities": 369,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 678
+   "sources": 691
   }
  },
  "entities": [
@@ -244,6 +244,20 @@
    "country": "US",
    "public_company": true,
    "ticker": "AGCO"
+  },
+  {
+   "id": "ORG-aj-bell",
+   "name": "AJ Bell",
+   "aliases": [
+    "AJ Bell plc"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "GB",
+   "public_company": true,
+   "ticker": "AJB"
   },
   {
    "id": "ORG-alliance-aviation-services",
@@ -1196,6 +1210,22 @@
    "country": "ZZ",
    "public_company": false,
    "ticker": null
+  },
+  {
+   "id": "ORG-csbc",
+   "name": "CSBC Corporation, Taiwan",
+   "aliases": [
+    "台船",
+    "台灣國際造船",
+    "CSBC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "manufacturing_industrial",
+   "naics": null,
+   "country": "TW",
+   "public_company": true,
+   "ticker": "2208"
   },
   {
    "id": "ORG-csg",
@@ -2325,6 +2355,23 @@
    "ticker": "KYP"
   },
   {
+   "id": "ORG-kkcompany-technologies",
+   "name": "KKCompany Technologies",
+   "aliases": [
+    "科科科技-KY",
+    "瑞奧股份有限公司",
+    "Ruiao",
+    "PressPlay"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "TW",
+   "public_company": true,
+   "ticker": "6950"
+  },
+  {
    "id": "ORG-klevo-group",
    "name": "Klevo Group",
    "aliases": [
@@ -3347,6 +3394,20 @@
    "country": "JP",
    "public_company": true,
    "ticker": "7532"
+  },
+  {
+   "id": "ORG-panion-and-bf-biotech",
+   "name": "Panion & BF Biotech",
+   "aliases": [
+    "寶齡富錦"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "TW",
+   "public_company": true,
+   "ticker": "1760"
   },
   {
    "id": "ORG-paradigm-healthcare-services",
@@ -4435,6 +4496,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-tradewindow-holdings",
+   "name": "TradeWindow Holdings",
+   "aliases": [
+    "TradeWindow",
+    "Trade Window"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "NZ",
+   "public_company": true,
+   "ticker": "TWL"
+  },
+  {
    "id": "ORG-tradeworks",
    "name": "TradeWorks",
    "aliases": [
@@ -4528,6 +4604,21 @@
    "country": "US",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-tung-thih-electronic",
+   "name": "Tung Thih Electronic",
+   "aliases": [
+    "同致",
+    "同致電子"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "manufacturing_industrial",
+   "naics": null,
+   "country": "TW",
+   "public_company": true,
+   "ticker": "3552"
   },
   {
    "id": "ORG-tving",
@@ -4917,6 +5008,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-weblink-international",
+   "name": "WebLink International",
+   "aliases": [
+    "展碁國際"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "TW",
+   "public_company": true,
+   "ticker": "6776"
+  },
+  {
    "id": "ORG-wellington-it",
    "name": "Wellington IT",
    "aliases": [
@@ -5023,6 +5128,21 @@
    "country": "US",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-yageo",
+   "name": "Yageo",
+   "aliases": [
+    "國巨",
+    "Yageo Corporation"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "manufacturing_industrial",
+   "naics": null,
+   "country": "TW",
+   "public_company": true,
+   "ticker": "2327"
   },
   {
    "id": "ORG-yieldblox",

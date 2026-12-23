@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--3c7d8c2c-5c64-5927-96d6-57ae7f8daf7f",
+ "id": "bundle--8ec0e15d-3f9b-5526-a6c2-f8606be55ab7",
  "objects": [
   {
    "type": "identity",
@@ -263,6 +263,22 @@
    "identity_class": "organization",
    "sectors": [
     "manufacturing_industrial"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--79691fe3-365b-502a-a03c-cee3413fa6e0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "AJ Bell",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1367,6 +1383,22 @@
    "identity_class": "organization",
    "sectors": [
     "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--2adcca41-68b8-550e-9cf8-28984a55afb4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "CSBC Corporation, Taiwan",
+   "identity_class": "organization",
+   "sectors": [
+    "manufacturing_industrial"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2638,6 +2670,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--6099ef34-8b3a-5184-a84f-c536d435bb9c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "KKCompany Technologies",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--a26d4565-6906-5375-98f2-d4268b67052b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -3799,6 +3847,22 @@
    "identity_class": "organization",
    "sectors": [
     "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--e88e9243-4281-539f-8163-ea28628eb265",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Panion & BF Biotech",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5054,6 +5118,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--f3419f19-640b-5bac-b3b2-07ee80bb3d44",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "TradeWindow Holdings",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--c0ff4683-ad0c-5d60-9c1f-f2fed0fb772c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -5159,6 +5239,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--5b287635-bf7d-510f-b18b-598c070f7379",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Tung Thih Electronic",
+   "identity_class": "organization",
+   "sectors": [
+    "manufacturing_industrial"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5614,6 +5710,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--26e38c03-d55d-5431-8574-dc7ee40b7cac",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "WebLink International",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--fedeb3c9-6903-50bd-a48d-2b4b585e517c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -5735,6 +5847,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--24a4edc9-b8e4-561e-a5c7-9e6f97ac9629",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Yageo",
+   "identity_class": "organization",
+   "sectors": [
+    "manufacturing_industrial"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -27147,6 +27275,71 @@
   },
   {
    "type": "incident",
+   "id": "incident--f5d9a818-6192-5ef2-8725-10da7ff36e06",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "AJ Bell takes online services offline after intruder reaches data on some customers",
+   "description": "AJ Bell, the UK investment platform, said on December 14, 2026 that information on a small number of customers was accessible to an unauthorised third party in an incident dated to December 11. It took some online services offline over the weekend and said all were restored. It said customer assets were secure.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261211-aj-bell",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261211-aj-bell"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--04e8fa23-ddfd-5f85-bba6-58347d819f25",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "AJ Bell (asserts)",
+   "content": "AJ Bell said on December 14, 2026 that it had identified a security incident in which information relating to a small number of customers was accessible to an unauthorised third party, that customer assets and investments remained secure, that it took some online services offline over the weekend and all were back, that it was contacting affected customers and that it was working with the Information Commissioner's Office, the Financial Conduct Authority and the National Cyber Security Centre; the hack is understood to have taken place on Friday December 11, as ITV News reports.",
+   "authors": [
+    "AJ Bell"
+   ],
+   "object_refs": [
+    "incident--f5d9a818-6192-5ef2-8725-10da7ff36e06"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--654a2a8c-c3af-579c-a10c-34aa0b7c08d3",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Yahoo Finance UK (asserts)",
+   "content": "Yahoo Finance UK reports that AJ Bell, with about 800,000 customers, said an unauthorised third party gained access to information on a small number of clients on Friday December 11, 2026, and that several online services were taken offline over the weekend before returning.",
+   "authors": [
+    "Yahoo Finance UK"
+   ],
+   "object_refs": [
+    "incident--f5d9a818-6192-5ef2-8725-10da7ff36e06"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--efa33b75-5566-5662-badb-5b9917531f29",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -29872,6 +30065,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--66ac606e-955a-5448-8985-913b6ebb4e36",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Panion & BF Biotech says hackers hit some systems and left files unusable",
+   "description": "Panion & BF Biotech (1760), a Taiwanese drug maker, said in an exchange filing on December 14, 2026 that hackers attacked some information systems that day, leaving some systems and files unusable. It isolated networks and engaged outside experts. Some affected systems hold personal data and internal documents; whether data was accessed or leaked was being investigated.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261214-panion-and-bf-biotech",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261214-panion-and-bf-biotech"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--97003990-a528-58bc-9bb0-0e3504d86408",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Panion & BF Biotech (asserts)",
+   "content": "Panion & BF Biotech (1760) said in a material information filing of December 14, 2026 that it found that day that some information systems had been attacked by hackers over the network, leaving some systems and files unusable, that it started its response, isolated networks and engaged outside security experts, that main operating systems still ran while some internal work was affected, and that some affected systems hold personal data and internal documents, with any improper access or leak still under investigation.",
+   "authors": [
+    "Panion & BF Biotech"
+   ],
+   "object_refs": [
+    "incident--66ac606e-955a-5448-8985-913b6ebb4e36"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--7172097b-b99f-5af7-bbac-3af0c69d51e9",
    "spec_version": "2.1",
    "created": "2026-12-19T00:00:00.000Z",
@@ -30552,6 +30790,50 @@
   },
   {
    "type": "incident",
+   "id": "incident--cafe6cac-00cb-5868-b5a2-40ab192eb727",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Taiwan shipbuilder CSBC says its API website was attacked and accessed without permission",
+   "description": "CSBC Corporation, Taiwan (2208), the shipbuilder, said in an exchange filing on December 15, 2026 that its API website was attacked by hackers and accessed without authorisation. Its security monitoring detected the access; the company suspended the site's external connection and reviewed the system's code. It assessed no material effect on operations or finances.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261215-csbc",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261215-csbc"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9d7393f1-fbec-53fc-bd20-a06b34d4ebc0",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CSBC Corporation, Taiwan (asserts)",
+   "content": "CSBC Corporation, Taiwan (2208) said in a material information filing of December 15, 2026 that it detected a hacker attack on its API website with access without authorisation, that its security operations monitoring detected the access, that its security unit at once suspended the website's external connection, started defence measures and reviewed the system's programs, and that its first assessment found no material effect on operations or finances.",
+   "authors": [
+    "CSBC Corporation, Taiwan"
+   ],
+   "object_refs": [
+    "incident--cafe6cac-00cb-5868-b5a2-40ab192eb727"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--91885f97-540c-54a0-b480-16c7854dfd45",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -30898,6 +31180,70 @@
    ],
    "object_refs": [
     "incident--278ab1cc-3686-5c20-b3d1-5020d1ba7520"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--1312e4b0-7dce-52e5-a7a3-a4be1898480c",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "TradeWindow says intruders accessed 2,443 user records on its certificate platform",
+   "description": "TradeWindow Holdings, a New Zealand trade software company listed on the NZX and ASX, said on December 22, 2026 that unauthorised access to its Origin certificate of origin platform occurred between December 15 and 17. Preliminary findings are 2,443 user records, with email addresses and password hashes, and about 8,200 certificates. It said no financial or card data was accessed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261215-tradewindow-holdings",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261215-tradewindow-holdings"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d0af0ba0-faea-5e00-a307-ac55ab7408cd",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "TradeWindow Holdings (asserts)",
+   "content": "TradeWindow said on December 22, 2026 that a cybersecurity incident affected its trade documentation platform Origin between December 15 and 17, exposing 2,443 user records including customer email addresses and hashed passwords, that the unauthorised access had been contained, that original customer data remained intact and that no customer financial information or card details were accessed, as Reuters reports.",
+   "authors": [
+    "TradeWindow Holdings"
+   ],
+   "object_refs": [
+    "incident--1312e4b0-7dce-52e5-a7a3-a4be1898480c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7ea39039-17eb-5010-ac56-5cd0d6c02cfb",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "TradeWindow Holdings (asserts)",
+   "content": "Kalkine Media reports that the company's announcement says it terminated the access on December 17, 2026, that preliminary findings indicate 2,443 user records and about 8,200 certificates were accessed, and that the platform is used to issue certificates of origin.",
+   "authors": [
+    "TradeWindow Holdings"
+   ],
+   "object_refs": [
+    "incident--1312e4b0-7dce-52e5-a7a3-a4be1898480c"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -31363,6 +31709,70 @@
    ],
    "object_refs": [
     "incident--c7f503ff-d139-5136-b073-b3c92a2439e8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--5e5d9008-aeb4-54bd-be17-3a0aa3fa913b",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "KKCompany says back end of its PressPlay subsidiary was attacked and user data accessed",
+   "description": "KKCompany Technologies (6950) said in an exchange filing on December 17, 2026 that the service back end run by its subsidiary Ruiao, operator of the PressPlay brand, was attacked from outside on December 16 and some users' personal data was accessed without authorisation. The subsidiary blocked the access, suspended affected functions and reported to the authorities. No count is stated.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261216-kkcompany-technologies",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261216-kkcompany-technologies"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--bfaab0f5-cf02-565e-9040-45fc572a978e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "KKCompany Technologies (asserts)",
+   "content": "KKCompany Technologies (6950) said in a material information filing on the morning of December 17, 2026, made for its subsidiary Ruiao Co., Ltd., that the subsidiary's service back end was attacked from outside on December 16 and some users' personal data was accessed without authorisation; the subsidiary blocked the abnormal access path, patched systems, tightened access controls, suspended affected functions, added anti-fraud notices on its website and app and will notify those affected, as iThome and TechNews report.",
+   "authors": [
+    "KKCompany Technologies"
+   ],
+   "object_refs": [
+    "incident--5e5d9008-aeb4-54bd-be17-3a0aa3fa913b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f8dd148a-f0b9-5c56-b23f-d8679c53130c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "TechNews (asserts)",
+   "content": "TechNews reports that Ruiao operates the PressPlay brand, that the incident was reported to the authorities, that PressPlay Academy has more than 1.8 million members in total, and that the filing does not say how many were affected or which data types.",
+   "authors": [
+    "TechNews"
+   ],
+   "object_refs": [
+    "incident--5e5d9008-aeb4-54bd-be17-3a0aa3fa913b"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -33253,6 +33663,50 @@
   },
   {
    "type": "incident",
+   "id": "incident--a1bb46b3-8e4f-5c41-a01c-66dbb3c12d7a",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Yageo says it detected a suspected intrusion into some cloud database systems",
+   "description": "Yageo (2327), the Taiwanese passive component maker, said in an exchange filing on December 22, 2026 that it detected a suspected illegal intrusion into some cloud database systems on December 20. It activated defences and backups and worked with an outside security team. It said the incident was contained, with no personal data leak found and no material operational effect.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261220-yageo",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261220-yageo"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8df6ff07-7113-5b8c-83a3-4c0d7cddd235",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Yageo (asserts)",
+   "content": "Yageo (2327) said in a material information filing early on December 22, 2026 that it detected suspicious activity on December 20 pointing to a suspected illegal intrusion into some cloud database systems, that it activated defences and backup operations and worked with an outside security team, that the incident was under control, and that it had found no leak of personal data and no material effect on operations or finances, as iThome and CTWANT report.",
+   "authors": [
+    "Yageo"
+   ],
+   "object_refs": [
+    "incident--a1bb46b3-8e4f-5c41-a01c-66dbb3c12d7a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--0989c348-7e81-56e4-bb7c-069b963ff6b0",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -33373,6 +33827,96 @@
    ],
    "object_refs": [
     "incident--38454c49-b7f2-5877-90fc-d84a45745860"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--1dcaf91b-dbd2-589d-b41e-2004551a94db",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Tung Thih Electronic cuts external network links after attack on some systems",
+   "description": "Tung Thih Electronic (3552), a Taiwanese maker of automotive electronics, said in an exchange filing on December 21, 2026 that it found some information systems under external attack that day. It cut its external network connection to stop the attack, which left external information services down for a time. Production and shipping continued; whether data leaked was under investigation.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261221-tung-thih-electronic",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261221-tung-thih-electronic"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8bb5575d-53d3-57e2-b52a-e3eaf5ce8ec6",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Tung Thih Electronic (asserts)",
+   "content": "Tung Thih Electronic (3552) said in a material information filing on the evening of December 21, 2026 that it found that day that some information systems were under external network attack and started its incident response, that it cut its external network connection to stop the attack and keep it from spreading, and that it was checking affected systems and the conditions for restoring service; iThome reports that external information services were down for a time, that production and shipping continued and that any data leak was still under investigation.",
+   "authors": [
+    "Tung Thih Electronic"
+   ],
+   "object_refs": [
+    "incident--1dcaf91b-dbd2-589d-b41e-2004551a94db"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--0cf9e008-b5cb-5294-a307-65b9ff7803af",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "WebLink International says platform for reseller cloud subscriptions was attacked",
+   "description": "WebLink International (6776), a Taiwanese IT distributor, said in an exchange filing on December 21, 2026 that the platform it runs to record resellers' cloud solution subscriptions was attacked and part of its database was accessed abnormally. Reseller contact names, emails, phone numbers and subscription details may be involved. It suspended the platform and hired forensic investigators.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261221-weblink-international",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261221-weblink-international"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ed28a144-4d40-526e-98f4-fe5071506768",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "WebLink International (asserts)",
+   "content": "WebLink International (6776) said in a material information filing of December 21, 2026 that the platform it operates to record its resellers' subscriptions to cloud solution (CSP) services was attacked by hackers that day, causing abnormal access to part of the database, possibly including reseller contacts' names, emails and phone numbers and subscription product information but no card or payment data; it disabled abnormal accounts, suspended the platform, shut down the affected host, engaged a third party for forensics and notified affected resellers.",
+   "authors": [
+    "WebLink International"
+   ],
+   "object_refs": [
+    "incident--0cf9e008-b5cb-5294-a307-65b9ff7803af"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -38126,6 +38670,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--7a16aa2d-79f6-5beb-b613-8367628baa62",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--f5d9a818-6192-5ef2-8725-10da7ff36e06",
+   "target_ref": "identity--79691fe3-365b-502a-a03c-cee3413fa6e0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--c81aa8c2-3e10-50fc-ac4b-f6df13d48f23",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -38658,6 +39216,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--74cf87f6-52a8-5817-8a3f-06383f7ea40f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--66ac606e-955a-5448-8985-913b6ebb4e36",
+   "target_ref": "identity--e88e9243-4281-539f-8163-ea28628eb265",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--68dbd3d4-db03-568d-86e0-a39b4fab33cc",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -38868,6 +39440,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--f1e98e58-8271-598a-a9ed-ca8b3007508f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--cafe6cac-00cb-5868-b5a2-40ab192eb727",
+   "target_ref": "identity--2adcca41-68b8-550e-9cf8-28984a55afb4",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--931a4784-ab59-5ba0-b053-6265dfc72a2d",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -38918,6 +39504,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--278ab1cc-3686-5c20-b3d1-5020d1ba7520",
    "target_ref": "identity--f30488c5-417f-5e33-b604-658b75a67df3",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--f52750c0-e43d-5648-bb93-3ea7cfdd7d29",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--1312e4b0-7dce-52e5-a7a3-a4be1898480c",
+   "target_ref": "identity--f3419f19-640b-5bac-b3b2-07ee80bb3d44",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -39002,6 +39602,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--c7f503ff-d139-5136-b073-b3c92a2439e8",
    "target_ref": "identity--1530b009-b167-56aa-9120-5b0bc1d33b17",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--07a9084b-ac84-542d-9cc5-eaf6bed2203a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--5e5d9008-aeb4-54bd-be17-3a0aa3fa913b",
+   "target_ref": "identity--6099ef34-8b3a-5184-a84f-c536d435bb9c",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -39302,6 +39916,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--ccd0aacd-16aa-55b1-8a99-71fce06d99b4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a1bb46b3-8e4f-5c41-a01c-66dbb3c12d7a",
+   "target_ref": "identity--24a4edc9-b8e4-561e-a5c7-9e6f97ac9629",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--94d7630b-df9f-5103-9641-c1541bfbc964",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -39324,6 +39952,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--38454c49-b7f2-5877-90fc-d84a45745860",
    "target_ref": "identity--31904157-7fe2-57d3-a89d-369f88eb6c3b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--4ae947fb-dca1-5cd7-8646-19d0147030bc",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--1dcaf91b-dbd2-589d-b41e-2004551a94db",
+   "target_ref": "identity--5b287635-bf7d-510f-b18b-598c070f7379",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--1ee9bba8-b1d9-54b8-a3e4-b4b545c34343",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--0cf9e008-b5cb-5294-a307-65b9ff7803af",
+   "target_ref": "identity--26e38c03-d55d-5431-8574-dc7ee40b7cac",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

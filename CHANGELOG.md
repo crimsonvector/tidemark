@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-23
+
+- Added: EV-20261211-aj-bell, AJ Bell takes online services offline after intruder reaches data on some customers
+- Added: EV-20261214-panion-and-bf-biotech, Panion & BF Biotech says hackers hit some systems and left files unusable
+- Added: EV-20261215-csbc, Taiwan shipbuilder CSBC says its API website was attacked and accessed without permission
+- Added: EV-20261215-tradewindow-holdings, TradeWindow says intruders accessed 2,443 user records on its certificate platform
+- Added: EV-20261216-kkcompany-technologies, KKCompany says back end of its PressPlay subsidiary was attacked and user data accessed
+- Added: EV-20261220-yageo, Yageo says it detected a suspected intrusion into some cloud database systems
+- Added: EV-20261221-tung-thih-electronic, Tung Thih Electronic cuts external network links after attack on some systems
+- Added: EV-20261221-weblink-international, WebLink International says platform for reseller cloud subscriptions was attacked
+
 ## 2026-12-22
 
 - Added: EV-20260324-correctional-services-department-hong-kong, Hong Kong prison service says hacker reached system holding data of 6,800 staff

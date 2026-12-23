@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-22T21:01:41Z",
-  "data_cutoff": "2026-12-22",
+  "generated": "2026-12-23T00:21:34Z",
+  "data_cutoff": "2026-12-23",
   "counts": {
-   "events": 356,
+   "events": 364,
    "campaigns": 13,
-   "entities": 361,
+   "entities": 369,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 678
+   "sources": 691
   }
  },
  "events": [
@@ -37309,6 +37309,133 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261210-vimo-state-health-marketplaces"
   },
   {
+   "id": "EV-20261211-aj-bell",
+   "title": "AJ Bell takes online services offline after intruder reaches data on some customers",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-aj-bell",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "AJ Bell",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Some AJ Bell online services"
+    ],
+    "data_types": [
+     "customer information (not itemised)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "AJ Bell, the UK investment platform, said on December 14, 2026 that information on a small number of customers was accessible to an unauthorised third party in an incident dated to December 11. It took some online services offline over the weekend and said all were restored. It said customer assets were secure.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "AJ Bell",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "AJ Bell said on December 14, 2026 that it had identified a security incident in which information relating to a small number of customers was accessible to an unauthorised third party, that customer assets and investments remained secure, that it took some online services offline over the weekend and all were back, that it was contacting affected customers and that it was working with the Information Commissioner's Office, the Financial Conduct Authority and the National Cyber Security Centre; the hack is understood to have taken place on Friday December 11, as ITV News reports.",
+     "sources": [
+      "SRC-d2f30440f2"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Yahoo Finance UK",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Yahoo Finance UK reports that AJ Bell, with about 800,000 customers, said an unauthorised third party gained access to information on a small number of clients on Friday December 11, 2026, and that several online services were taken offline over the weekend before returning.",
+     "sources": [
+      "SRC-3d18828b0d"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261211-aj-bell"
+  },
+  {
    "id": "EV-20261211-hearing-australia",
    "title": "Hearing Australia investigates a cyber security incident",
    "status": "published",
@@ -41617,6 +41744,118 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261214-kentucky-state-government"
   },
   {
+   "id": "EV-20261214-panion-and-bf-biotech",
+   "title": "Panion & BF Biotech says hackers hit some systems and left files unusable",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-panion-and-bf-biotech",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Panion & BF Biotech",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "Some internal information systems"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Panion & BF Biotech (1760), a Taiwanese drug maker, said in an exchange filing on December 14, 2026 that hackers attacked some information systems that day, leaving some systems and files unusable. It isolated networks and engaged outside experts. Some affected systems hold personal data and internal documents; whether data was accessed or leaked was being investigated.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Panion & BF Biotech",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Panion & BF Biotech (1760) said in a material information filing of December 14, 2026 that it found that day that some information systems had been attacked by hackers over the network, leaving some systems and files unusable, that it started its response, isolated networks and engaged outside security experts, that main operating systems still ran while some internal work was affected, and that some affected systems hold personal data and internal documents, with any improper access or leak still under investigation.",
+     "sources": [
+      "SRC-8281ebe35e",
+      "SRC-9497a1089c"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261214-panion-and-bf-biotech"
+  },
+  {
    "id": "EV-20261214-san-diego-superior-court",
    "title": "San Diego Superior Court public services disrupted after NemesIIS exploitation",
    "status": "published",
@@ -42483,6 +42722,117 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261215-alwaysdata"
   },
   {
+   "id": "EV-20261215-csbc",
+   "title": "Taiwan shipbuilder CSBC says its API website was attacked and accessed without permission",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-csbc",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "CSBC Corporation, Taiwan",
+     "kind": "company",
+     "sector_group": "manufacturing_industrial",
+     "sector_name": "Manufacturing and industrial",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-15",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-15",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "CSBC API website"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "CSBC Corporation, Taiwan (2208), the shipbuilder, said in an exchange filing on December 15, 2026 that its API website was attacked by hackers and accessed without authorisation. Its security monitoring detected the access; the company suspended the site's external connection and reviewed the system's code. It assessed no material effect on operations or finances.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "CSBC Corporation, Taiwan",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "CSBC Corporation, Taiwan (2208) said in a material information filing of December 15, 2026 that it detected a hacker attack on its API website with access without authorisation, that its security operations monitoring detected the access, that its security unit at once suspended the website's external connection, started defence measures and reviewed the system's programs, and that its first assessment found no material effect on operations or finances.",
+     "sources": [
+      "SRC-c63d41ba1b",
+      "SRC-2b05b57481"
+     ],
+     "date": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "manufacturing_industrial"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261215-csbc"
+  },
+  {
    "id": "EV-20261215-environmental-protection-department-hong-kong",
    "title": "Hong Kong recycling facility's donation system hacked; data on about 6,700 people exposed",
    "status": "published",
@@ -43021,6 +43371,140 @@
     "education_research"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261215-tafe-nsw"
+  },
+  {
+   "id": "EV-20261215-tradewindow-holdings",
+   "title": "TradeWindow says intruders accessed 2,443 user records on its certificate platform",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-tradewindow-holdings",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "TradeWindow Holdings",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "NZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-15",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "people_affected": {
+     "value": 2443,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "Origin certificate of origin platform"
+    ],
+    "data_types": [
+     "email addresses",
+     "password hashes",
+     "certificates of origin"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "TradeWindow Holdings, a New Zealand trade software company listed on the NZX and ASX, said on December 22, 2026 that unauthorised access to its Origin certificate of origin platform occurred between December 15 and 17. Preliminary findings are 2,443 user records, with email addresses and password hashes, and about 8,200 certificates. It said no financial or card data was accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "TradeWindow Holdings",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "TradeWindow said on December 22, 2026 that a cybersecurity incident affected its trade documentation platform Origin between December 15 and 17, exposing 2,443 user records including customer email addresses and hashed passwords, that the unauthorised access had been contained, that original customer data remained intact and that no customer financial information or card details were accessed, as Reuters reports.",
+     "sources": [
+      "SRC-3137ea2bbe"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "TradeWindow Holdings",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Kalkine Media reports that the company's announcement says it terminated the access on December 17, 2026, that preliminary findings indicate 2,443 user records and about 8,200 certificates were accessed, and that the platform is used to issue certificates of origin.",
+     "sources": [
+      "SRC-91df96dbb8"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261215-tradewindow-holdings"
   },
   {
    "id": "EV-20261215-trend-micro",
@@ -43656,6 +44140,131 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261216-erie-indemnity"
+  },
+  {
+   "id": "EV-20261216-kkcompany-technologies",
+   "title": "KKCompany says back end of its PressPlay subsidiary was attacked and user data accessed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-kkcompany-technologies",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "KKCompany Technologies",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "PressPlay service back end"
+    ],
+    "data_types": [
+     "personal data of users (not itemised)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "KKCompany Technologies (6950) said in an exchange filing on December 17, 2026 that the service back end run by its subsidiary Ruiao, operator of the PressPlay brand, was attacked from outside on December 16 and some users' personal data was accessed without authorisation. The subsidiary blocked the access, suspended affected functions and reported to the authorities. No count is stated.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "KKCompany Technologies",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "KKCompany Technologies (6950) said in a material information filing on the morning of December 17, 2026, made for its subsidiary Ruiao Co., Ltd., that the subsidiary's service back end was attacked from outside on December 16 and some users' personal data was accessed without authorisation; the subsidiary blocked the abnormal access path, patched systems, tightened access controls, suspended affected functions, added anti-fraud notices on its website and app and will notify those affected, as iThome and TechNews report.",
+     "sources": [
+      "SRC-cec255f842",
+      "SRC-bf51669b1d"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C2",
+     "speaker": "TechNews",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "TechNews reports that Ruiao operates the PressPlay brand, that the incident was reported to the authorities, that PressPlay Academy has more than 1.8 million members in total, and that the filing does not say how many were affected or which data types.",
+     "sources": [
+      "SRC-bf51669b1d"
+     ],
+     "date": "2026-12-17"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261216-kkcompany-technologies"
   },
   {
    "id": "EV-20261216-konami-style",
@@ -46539,6 +47148,115 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-caixa-geral-de-depositos"
   },
   {
+   "id": "EV-20261220-yageo",
+   "title": "Yageo says it detected a suspected intrusion into some cloud database systems",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-yageo",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Yageo",
+     "kind": "company",
+     "sector_group": "manufacturing_industrial",
+     "sector_name": "Manufacturing and industrial",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "Some cloud database systems"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Yageo (2327), the Taiwanese passive component maker, said in an exchange filing on December 22, 2026 that it detected a suspected illegal intrusion into some cloud database systems on December 20. It activated defences and backups and worked with an outside security team. It said the incident was contained, with no personal data leak found and no material operational effect.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Yageo",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Yageo (2327) said in a material information filing early on December 22, 2026 that it detected suspicious activity on December 20 pointing to a suspected illegal intrusion into some cloud database systems, that it activated defences and backup operations and worked with an outside security team, that the incident was under control, and that it had found no leak of personal data and no material effect on operations or finances, as iThome and CTWANT report.",
+     "sources": [
+      "SRC-f2188b3658",
+      "SRC-ebd3125920"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "manufacturing_industrial"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261220-yageo"
+  },
+  {
    "id": "EV-20261221-diputacion-de-badajoz",
    "title": "Badajoz provincial council suspends IT services to municipalities after cyberattack",
    "status": "published",
@@ -46788,6 +47506,237 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-spain-dgt"
+  },
+  {
+   "id": "EV-20261221-tung-thih-electronic",
+   "title": "Tung Thih Electronic cuts external network links after attack on some systems",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-tung-thih-electronic",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Tung Thih Electronic",
+     "kind": "company",
+     "sector_group": "manufacturing_industrial",
+     "sector_name": "Manufacturing and industrial",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "External information services"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Tung Thih Electronic (3552), a Taiwanese maker of automotive electronics, said in an exchange filing on December 21, 2026 that it found some information systems under external attack that day. It cut its external network connection to stop the attack, which left external information services down for a time. Production and shipping continued; whether data leaked was under investigation.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Tung Thih Electronic",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Tung Thih Electronic (3552) said in a material information filing on the evening of December 21, 2026 that it found that day that some information systems were under external network attack and started its incident response, that it cut its external network connection to stop the attack and keep it from spreading, and that it was checking affected systems and the conditions for restoring service; iThome reports that external information services were down for a time, that production and shipping continued and that any data leak was still under investigation.",
+     "sources": [
+      "SRC-c6cfdb3078",
+      "SRC-f2188b3658"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "manufacturing_industrial"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-tung-thih-electronic"
+  },
+  {
+   "id": "EV-20261221-weblink-international",
+   "title": "WebLink International says platform for reseller cloud subscriptions was attacked",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-weblink-international",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "WebLink International",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "Platform recording resellers' cloud solution (CSP) subscriptions"
+    ],
+    "data_types": [
+     "reseller contact names",
+     "email addresses",
+     "phone numbers",
+     "subscription information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "WebLink International (6776), a Taiwanese IT distributor, said in an exchange filing on December 21, 2026 that the platform it runs to record resellers' cloud solution subscriptions was attacked and part of its database was accessed abnormally. Reseller contact names, emails, phone numbers and subscription details may be involved. It suspended the platform and hired forensic investigators.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "WebLink International",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "WebLink International (6776) said in a material information filing of December 21, 2026 that the platform it operates to record its resellers' subscriptions to cloud solution (CSP) services was attacked by hackers that day, causing abnormal access to part of the database, possibly including reseller contacts' names, emails and phone numbers and subscription product information but no card or payment data; it disabled abnormal accounts, suspended the platform, shut down the affected host, engaged a third party for forensics and notified affected resellers.",
+     "sources": [
+      "SRC-98d443bcfb",
+      "SRC-f2188b3658"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-weblink-international"
   }
  ]
 }
