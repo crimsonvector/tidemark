@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T11:34:32Z",
+  "generated": "2026-12-23T13:35:53Z",
   "data_cutoff": "2026-12-23",
   "counts": {
-   "events": 375,
+   "events": 378,
    "campaigns": 14,
-   "entities": 379,
+   "entities": 383,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 717
+   "sources": 725
   }
  },
  "events": [
@@ -16778,6 +16778,153 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261017-bullhorn"
   },
   {
+   "id": "EV-20261019-sony-network-communications",
+   "title": "Sony's internet provider says 2.59 million So-net and plala member records leaked",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-sony-network-communications",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Sony Network Communications",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-10-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 2585481,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "So-net member database"
+    ],
+    "data_types": [
+     "names",
+     "phone numbers",
+     "email addresses",
+     "user IDs",
+     "dates of birth",
+     "gender",
+     "connection IDs",
+     "email passwords",
+     "bank account details"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Sony Network Communications said on October 27, 2026 that unauthorised access to the member database of its So-net internet service on October 19 leaked 2,585,481 member records of So-net and plala (S course), including names, phone numbers, email addresses and dates of birth. Passwords for 54,401 email addresses also leaked and were reset. It reported to the privacy regulator.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Sony Network Communications",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Sony Network Communications said on October 27, 2026 that unauthorised access to the So-net member database on October 19, confirmed on October 23, leaked 2,585,481 member records, 2,141,986 of So-net and 443,495 of plala (S course), covering current members and those who left since March 2026: names, phone numbers, email addresses, user IDs, dates of birth, gender and connection IDs; 54,401 email addresses leaked with their passwords, which it reset, along with 16 bank account records; no card data was involved, as Impress Watch reports.",
+     "sources": [
+      "SRC-ef3f2f5cd6"
+     ],
+     "date": "2026-10-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "Sony Network Communications",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Help Net Security reports that the company's notice says it stopped the affected server and cut off communications from the source of the access after confirming it, that the cause is unauthorised access by a third party under continuing investigation, and that it reported the incident to Japan's Personal Information Protection Commission.",
+     "sources": [
+      "SRC-85d623ae1c"
+     ],
+     "date": "2026-10-27"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261019-sony-network-communications"
+  },
+  {
    "id": "EV-20261020-amadeus",
    "title": "Amadeus says a compromised system account exposed airline reservation records",
    "status": "published",
@@ -22406,6 +22553,169 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261113-mpowerhealth"
+  },
+  {
+   "id": "EV-20261113-plaid-karte",
+   "title": "Breach of Plaid's KARTE platform leaks customer data held for hundreds of client companies",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage",
+    "supply_chain"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-plaid-japan",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "PLAID, Inc. (Japan)",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-sumitomo-mitsui-banking-corporation",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Sumitomo Mitsui Banking Corporation",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 14000000,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "services": [
+     "KARTE customer experience platform"
+    ],
+    "data_types": [
+     "account email addresses",
+     "customer data loaded by client companies",
+     "credentials for connected services",
+     "dates of birth and attribute flags"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Plaid's KARTE customer experience platform was accessed without authorisation on November 13, 2026 and has been stopped since. Plaid said data loaded by 570 client companies and connection credentials of 754 partly leaked. Sumitomo Mitsui Banking Corporation reported up to about 14 million customer records, not identifying individuals; retailers including JINS and Shimamura reported millions of member records.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "PLAID, Inc.",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Plaid said on November 20, 2026, after a first notice on November 16, that in the unauthorised access to its KARTE platform part of the data client companies had loaded leaked for 570 companies and part of the credentials used to connect outside services leaked for 754, including data of companies that had ended their contracts, and that KARTE has been stopped since November 13 with a staged restart targeted from mid-January 2027; it detected the access at 08:59 on November 13 and finished containment at about 15:23, as TechnoEdge reports.",
+     "sources": [
+      "SRC-f455b8870a"
+     ],
+     "date": "2026-11-20"
+    },
+    {
+     "id": "C2",
+     "speaker": "Sumitomo Mitsui Banking Corporation",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Sumitomo Mitsui Banking Corporation said on November 20, 2026 that information on some customers leaked through unauthorised third-party access to KARTE, which it uses to show and send notices on its website and app: up to about 14 million records of dates of birth, age bands, gender, whether a phone number is registered and notice flags, with no names, addresses, phone numbers, emails, account numbers, PINs or login credentials, so that customers cannot be identified; Plaid reported the intrusion to it on November 13 and the scope on November 19.",
+     "sources": [
+      "SRC-6474fb3b9f"
+     ],
+     "date": "2026-11-20"
+    },
+    {
+     "id": "C3",
+     "speaker": "Impress Watch",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Impress Watch reports that the leak confirmed at KARTE includes 79,249 account email addresses, part of the customer data loaded by client companies and credentials for outside services, and that JINS announced a possible leak of up to about 18.29 million member records and Shimamura about 7 million, with CAMPFIRE, RIZAP and other retailers also announcing effects.",
+     "sources": [
+      "SRC-a46dcc5e74"
+     ],
+     "date": "2026-11-18"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "finance_insurance",
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261113-plaid-karte"
   },
   {
    "id": "EV-20261114-prism-medical-products",
@@ -38001,6 +38311,164 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261211-aj-bell"
+  },
+  {
+   "id": "EV-20261211-bravesoft",
+   "title": "bravesoft says about 1.98 million records may have leaked from its event service",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-bravesoft",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "bravesoft",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "started": {
+     "date": "2026-12-08",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "max": 1980000,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "eventos event management service"
+    ],
+    "data_types": [
+     "names",
+     "contact details",
+     "addresses",
+     "dates of birth",
+     "employer information",
+     "ticket and payment history"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI; the report read gives no cause.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "bravesoft said on December 11, 2026 that an intruder guessed the password of an admin account on its event service eventos on December 8, viewed connection keys and used them to obtain member data of 74 client companies, about 1.98 million records. Card numbers and passwords were not included. It reported to police and the privacy regulator.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "bravesoft",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "bravesoft announced that its event management service was accessed without authorization and that personal data of about 1.98 million records, of members and others registered for events, may have leaked, as NHK reports on December 11, 2026.",
+     "sources": [
+      "SRC-0aba0bdc04"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C2",
+     "speaker": "bravesoft",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "bravesoft said in a notice of December 11, 2026, updated on December 17, that a password-guessing attack on the admin console of its event service eventos began on December 7, that one admin account was accessed without authorisation at 00:35 on December 8, that on December 8 and 9 the intruder viewed client contact data and connection keys and used the keys to obtain member data of 74 client companies, about 1.98 million records, which it confirmed on December 10, that card numbers and passwords were not included, and that it consulted police and reported to the privacy regulator.",
+     "sources": [
+      "SRC-d549b8dc8e"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C3",
+     "speaker": "Business+IT",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Business+IT reports that Oriental Land and two other companies announced on December 12, 2026 that they were affected by the eventos breach.",
+     "sources": [
+      "SRC-76f02c591e"
+     ],
+     "date": "2026-12-12"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "last_verified": "2026-12-23",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261211-bravesoft"
   },
   {
    "id": "EV-20261211-hearing-australia",

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T11:34:27Z",
+  "generated": "2026-12-23T13:35:48Z",
   "data_cutoff": "2026-12-23",
   "counts": {
-   "events": 375,
+   "events": 378,
    "campaigns": 14,
-   "entities": 379,
+   "entities": 383,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 717
+   "sources": 725
   }
  },
  "entities": [
@@ -796,6 +796,20 @@
    "country": "BE",
    "public_company": true,
    "ticker": "Euronext Brussels: BPOST"
+  },
+  {
+   "id": "ORG-bravesoft",
+   "name": "bravesoft",
+   "aliases": [
+    "ブレイブソフト"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-bred-banque-populaire",
@@ -3574,6 +3588,22 @@
    "ticker": "PEN"
   },
   {
+   "id": "ORG-plaid-japan",
+   "name": "PLAID, Inc. (Japan)",
+   "aliases": [
+    "プレイド",
+    "Plaid",
+    "KARTE"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
+   "public_company": true,
+   "ticker": "4165"
+  },
+  {
    "id": "ORG-poland-ministry-of-development-and-technology",
    "name": "Ministry of Development and Technology (Poland)",
    "aliases": [
@@ -4260,6 +4290,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-sony-network-communications",
+   "name": "Sony Network Communications",
+   "aliases": [
+    "So-net",
+    "ソニーネットワークコミュニケーションズ"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-southern-illinois-dermatology",
    "name": "Southern Illinois Dermatology",
    "aliases": [],
@@ -4393,6 +4438,21 @@
    "naics": "52",
    "country": "ZZ",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-sumitomo-mitsui-banking-corporation",
+   "name": "Sumitomo Mitsui Banking Corporation",
+   "aliases": [
+    "SMBC",
+    "三井住友銀行"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
    "ticker": null
   },
   {

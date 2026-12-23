@@ -2,6 +2,12 @@
 
 ## 2026-12-23
 
+- Added: EV-20261019-sony-network-communications, Sony's internet provider says 2.59 million So-net and plala member records leaked
+- Added: EV-20261113-plaid-karte, Breach of Plaid's KARTE platform leaks customer data held for hundreds of client companies
+- Added: EV-20261211-bravesoft, bravesoft says about 1.98 million records may have leaked from its event service
+
+## 2026-12-23
+
 - Added: EV-20260809-sakura-internet, Sakura Internet says up to 1.36 million customer accounts may have been exposed
 - Added: EV-20260901-fbi-recruitment-portal, FBI recruitment portal breach exposed data of at least 100,000 people, lawmaker says
 - Added: EV-20261204-lf-mall, LF Mall says personal data of 153,376 customers leaked after unauthorized access

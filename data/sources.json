@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T11:34:27Z",
+  "generated": "2026-12-23T13:35:48Z",
   "data_cutoff": "2026-12-23",
   "counts": {
-   "events": 375,
+   "events": 378,
    "campaigns": 14,
-   "entities": 379,
+   "entities": 383,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 717
+   "sources": 725
   }
  },
  "sources": [
@@ -393,6 +393,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0aba0bdc04",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90466",
+   "title": "「ブレイブソフト」不正アクセス 約198万件情報漏えいのおそれ",
+   "publisher": "NHK",
+   "author": null,
+   "published": "2026-12-11",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -3779,6 +3792,19 @@
    "via": null
   },
   {
+   "id": "SRC-6474fb3b9f",
+   "url": "https://www.smbc.co.jp/news/pdf/j20261120_01.pdf",
+   "title": "業務委託先への不正アクセスによる情報漏えいについて",
+   "publisher": "Sumitomo Mitsui Banking Corporation",
+   "author": null,
+   "published": "2026-11-20",
+   "tier": "A",
+   "language": "ja",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-6494625d26",
    "url": "https://www.healthcarefinancenews.com/news/9-state-based-marketplaces-go-offline-due-possible-cyberattack",
    "title": "9 state-based marketplaces go offline due to possible cyberattack",
@@ -4507,6 +4533,19 @@
    "via": null
   },
   {
+   "id": "SRC-76f02c591e",
+   "url": "https://www.sbbit.jp/article/cont1/189243",
+   "title": "eventosに不正ログイン、74社の会員約198万件が流出のおそれ ディズニーなどが公表",
+   "publisher": "Business+IT",
+   "author": null,
+   "published": "2026-12-12",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-77444a270e",
    "url": "https://www.helpnetsecurity.com/2026/11/05/norad-grants-portal-breach/",
    "title": "Cyberattack on Norway's aid agency may have swept up all user data",
@@ -5063,6 +5102,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-85d623ae1c",
+   "url": "https://www.helpnetsecurity.com/2026/10/28/sony-network-communications-data-breach-so-net/",
+   "title": "Data breach at Sony-owned internet provider compromises 2.6 million customer records",
+   "publisher": "Help Net Security",
+   "author": null,
+   "published": "2026-10-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -6158,6 +6210,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a46dcc5e74",
+   "url": "https://www.watch.impress.co.jp/docs/news/2157620.html",
+   "title": "「KARTE」情報漏えい、JINS・三菱UFJなど多数の企業に影響",
+   "publisher": "Impress Watch",
+   "author": null,
+   "published": "2026-11-18",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -7871,6 +7936,19 @@
    "via": null
   },
   {
+   "id": "SRC-d549b8dc8e",
+   "url": "https://eventos.tokyo/information/20261211/",
+   "title": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び）",
+   "publisher": "bravesoft",
+   "author": null,
+   "published": "2026-12-11",
+   "tier": "A",
+   "language": "ja",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-d5d09328d1",
    "url": "https://www.crossstate.org/about/member-resources/trustage-cybersecurity-incident/",
    "title": "TruStage Cybersecurity Incident (updated Dec 1)",
@@ -8782,6 +8860,19 @@
    "via": null
   },
   {
+   "id": "SRC-ef3f2f5cd6",
+   "url": "https://watch.impress.co.jp/docs/news/2151604.html",
+   "title": "So-net、不正アクセスで約258万件の会員情報流出 一部メールのパスワードも",
+   "publisher": "Impress Watch",
+   "author": null,
+   "published": "2026-10-27",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ef66d8a51f",
    "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
@@ -8948,6 +9039,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f455b8870a",
+   "url": "https://www.techno-edge.net/article/2026/11/20/5781.html",
+   "title": "KARTE不正アクセス、プレイドが「解約後のデータ」漏えいを認める 取り込みデータは570社、連携用の認証情報は754社",
+   "publisher": "TechnoEdge",
+   "author": "鷹木創",
+   "published": "2026-11-20",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
