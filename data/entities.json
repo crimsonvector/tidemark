@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T13:35:48Z",
+  "generated": "2026-12-23T18:51:30Z",
   "data_cutoff": "2026-12-23",
   "counts": {
-   "events": 378,
+   "events": 383,
    "campaigns": 14,
-   "entities": 383,
+   "entities": 388,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 725
+   "sources": 741
   }
  },
  "entities": [
@@ -1750,6 +1750,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-fnatic",
+   "name": "Fnatic",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "GB",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-france-dg-tresor",
    "name": "Direction générale du Trésor (France)",
    "aliases": [
@@ -2552,6 +2564,22 @@
    "ticker": null
   },
   {
+   "id": "ORG-korea-post",
+   "name": "Korea Post",
+   "aliases": [
+    "우정사업본부",
+    "Internet Post Office",
+    "인터넷우체국"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "KR",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-korea-press-arbitration-commission",
    "name": "Press Arbitration Commission (Republic of Korea)",
    "aliases": [
@@ -2603,6 +2631,23 @@
    "country": "US",
    "public_company": true,
    "ticker": "LCNB"
+  },
+  {
+   "id": "ORG-leading-innovative-technologies-and-systems",
+   "name": "Leading Innovative Technologies & Systems (LITS)",
+   "aliases": [
+    "LITS",
+    "LiTS",
+    "Flexi Parking",
+    "Smart Selangor Parking"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "MY",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-ledger",
@@ -2713,6 +2758,20 @@
    "naics": "52",
    "country": "ZZ",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-linxo",
+   "name": "Linxo",
+   "aliases": [
+    "Linxo (Crédit Agricole group)"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "FR",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -4747,6 +4806,20 @@
    "naics": null,
    "country": "ZA",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-transport-for-london",
+   "name": "Transport for London",
+   "aliases": [
+    "TfL"
+   ],
+   "kind": "government",
+   "government_level": "local",
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "GB",
+   "public_company": null,
    "ticker": null
   },
   {

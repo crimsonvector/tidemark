@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T13:35:48Z",
+  "generated": "2026-12-23T18:51:30Z",
   "data_cutoff": "2026-12-23",
   "counts": {
-   "events": 378,
+   "events": 383,
    "campaigns": 14,
-   "entities": 383,
+   "entities": 388,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 725
+   "sources": 741
   }
  },
  "sources": [
@@ -146,6 +146,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-048c988f07",
+   "url": "https://egw.news/gaming/news/39109/fnatic-hit-by-cyberattack-the-cabal-hackers-claim--JVwn4zVfq",
+   "title": "Fnatic Hit by Cyberattack – The Cabal Hackers Claim to Have Stolen Data From Over 305,000 Users",
+   "publisher": "EGW.News",
+   "author": "Vanillareich",
+   "published": "2026-12-12",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -515,6 +528,19 @@
    "via": null
   },
   {
+   "id": "SRC-0d94aea87b",
+   "url": "https://www.journaldugeek.com/2026/12/17/vous-utilisez-linxo-les-iban-et-soldes-de-400-000-utilisateurs-de-lappli-du-credit-agricole-pirates/",
+   "title": "Vous utilisez Linxo ? Les IBAN et soldes de 400 000 utilisateurs de l’appli du Crédit Agricole piratés",
+   "publisher": "Journal du Geek",
+   "author": "Gregori Pujol",
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-0e19056923",
    "url": "https://www.esecurityplanet.com/threats/news-burger-king-japan-data-breach-11-million-records-apac/",
    "title": "Burger King Japan Confirms Data Breach Exposing 11.18 Million Customer Records",
@@ -632,6 +658,19 @@
    "via": null
   },
   {
+   "id": "SRC-10b6c5dd81",
+   "url": "https://www.thestar.com.my/metro/metro-news/2026/07/30/cyberattack-triggers-parking-platform-rebuild",
+   "title": "Cyberattack triggers parking platform rebuild",
+   "publisher": "The Star",
+   "author": "CY Lee",
+   "published": "2026-07-30",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-1143e7a4a2",
    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3374260/hong-kong-sogo-data-breach-puts-personal-information-820000-members-risk",
    "title": "820,000 Sogo members at risk as department store, Chow Sang Sang hit by data breaches",
@@ -693,6 +732,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-1395dee8cd",
+   "url": "https://biz.sbs.co.kr/amp/article/20000349853",
+   "title": "우체국 73만명 개인정보 유출…이름·주소·전화번호",
+   "publisher": "SBS Biz",
+   "author": "안지혜",
+   "published": "2026-11-30",
+   "tier": "C",
+   "language": "ko",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -1018,6 +1070,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-1c08e2fdb0",
+   "url": "https://news.mtn.co.kr/article/2026112810283345178",
+   "title": "인터넷우체국, 해킹 공격에 개인정보 유출…하루치만 11만명 이상",
+   "publisher": "MTN",
+   "author": "박동준",
+   "published": "2026-11-28",
+   "tier": "C",
+   "language": "ko",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -2323,6 +2388,19 @@
    "via": null
   },
   {
+   "id": "SRC-38814cffdf",
+   "url": "https://www.thestar.com.my/metro/metro-news/2026/07/30/compensation-in-spotlight-after-parking-system-outage",
+   "title": "Compensation in spotlight after parking system outage",
+   "publisher": "The Star",
+   "author": null,
+   "published": "2026-07-30",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-397b73a863",
    "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach",
    "title": "Notice regarding Bunnings data breach",
@@ -2670,6 +2748,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-434a98896b",
+   "url": "https://www.lowyat.net/2026/397939/smart-selangor-system-fully-operational/",
+   "title": "Smart Selangor, Flexi Parking Payment System Now Fully Operational",
+   "publisher": "Lowyat.NET",
+   "author": "Kiran Ganesan",
+   "published": "2026-07-07",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -3207,6 +3298,19 @@
    "via": null
   },
   {
+   "id": "SRC-532a2b6c7f",
+   "url": "https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data/",
+   "title": "Transport for London breach exposes 265,000 Oyster card users' data",
+   "publisher": "BleepingComputer",
+   "author": "Bill Toulas",
+   "published": "2026-11-19",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-5359c32284",
    "url": "https://www.techno-edge.net/article/2026/12/21/6085.html",
    "title": "カインズの会員情報が最大175万8036件漏えいのおそれ、氏名や住所に拡大 退会者13万件と非会員のEC利用者も対象",
@@ -3333,6 +3437,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-5568228365",
+   "url": "https://news.mtn.co.kr/article/2026113020363659809",
+   "title": "우체국 개인정보 유출 73만명으로 늘어…보이스피싱 등 2차 피해 우려",
+   "publisher": "MTN",
+   "author": "이수영",
+   "published": "2026-11-30",
+   "tier": "C",
+   "language": "ko",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -5510,6 +5627,20 @@
    "via": null
   },
   {
+   "id": "SRC-8efe39f5dc",
+   "url": "https://www.connexionfrance.com/news/credit-agricoles-linxo-app-hit-by-data-breach-affecting-up-to-400000/836737",
+   "title": "Crédit Agricole's Linxo app hit by data breach affecting up to 400,000",
+   "publisher": "The Connexion",
+   "author": "Kyriaki Topalidou",
+   "published": "2026-12-18",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null,
+   "origin": "AFP"
+  },
+  {
    "id": "SRC-8f2063bc0a",
    "url": "https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/",
    "title": "'The scale here is really unreal': Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies",
@@ -5754,6 +5885,19 @@
    "tier": "C",
    "language": "de",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-95fdc66045",
+   "url": "https://smtpedia.com/fnatic-breach-269727-email-addresses-have-i-been-pwned/",
+   "title": "Fnatic Breach Exposes 269,727 Email Addresses With Usernames, Birth Dates and Purchases",
+   "publisher": "SMTPedia",
+   "author": "Alaa Touil",
+   "published": "2026-12-12",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -6318,6 +6462,19 @@
    "via": null
   },
   {
+   "id": "SRC-a71218ac86",
+   "url": "https://www.nst.com.my/amp/news/nation/2026/07/1477895/cyberattack-cripples-flexi-parking-app-across-64-local-councils",
+   "title": "Cyberattack cripples Flexi Parking App across 64 local councils",
+   "publisher": "New Straits Times",
+   "author": null,
+   "published": "2026-07-01",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-a73944eaf1",
    "url": "https://www.cyberdaily.au/digital-transformation/14563-nab-confirms-online-services-down-nationwide",
    "title": "NAB confirms online services down nationwide",
@@ -6631,6 +6788,19 @@
    "via": null
   },
   {
+   "id": "SRC-ad6d1193c7",
+   "url": "https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/",
+   "title": "Fnatic Confirms Personal Data Stolen During Recent Cyber Attack",
+   "publisher": "Insider Gaming",
+   "author": "Grant Taylor-Hill",
+   "published": "2026-12-11",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ad7401e58e",
    "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/",
    "title": "NASA, energy, patent agencies hit by new AI hacking wave",
@@ -6681,6 +6851,19 @@
    "publisher": "Axios",
    "published": "2026-12-10",
    "tier": "C"
+  },
+  {
+   "id": "SRC-aed64b920c",
+   "url": "https://biz.sbs.co.kr/amp/article/20000349559",
+   "title": "인터넷우체국도 해킹…11만명 이상 개인정보 유출",
+   "publisher": "SBS Biz",
+   "author": "안지혜",
+   "published": "2026-11-29",
+   "tier": "C",
+   "language": "ko",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
   },
   {
    "id": "SRC-aeea092225",
@@ -7343,6 +7526,19 @@
    "tier": "A",
    "language": "ja",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c4b16a15f7",
+   "url": "https://www.itv.com/news/london/2026-11-19/265000-tfl-oyster-photocard-customers-may-have-had-account-details-compromised",
+   "title": "265,000 TfL Oyster photocard customers may have had account details compromised",
+   "publisher": "ITV News",
+   "author": null,
+   "published": "2026-11-19",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },
@@ -8492,6 +8688,19 @@
    "tier": "C",
    "language": "fr",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e4be253534",
+   "url": "https://www.malaymail.com/news/malaysia/2026/07/01/selangor-confirms-flexi-parking-cyberattack-suspends-parking-summons-during-outage/225930",
+   "title": "Selangor confirms Flexi Parking cyberattack, suspends parking summons during outage",
+   "publisher": "Malay Mail",
+   "author": "Muhammad Yusry",
+   "published": "2026-07-01",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
   },

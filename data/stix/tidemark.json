@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--eb1023bc-41ad-5449-b58e-cb5e8a1cc2d7",
+ "id": "bundle--a2c9070d-7e8d-5a7d-97b9-dcabb8db6db2",
  "objects": [
   {
    "type": "identity",
@@ -1982,6 +1982,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--15e02751-a5ac-5bfe-bb45-1ead785e81cd",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Fnatic",
+   "identity_class": "organization",
+   "sectors": [
+    "other"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--22085813-274b-5032-bb98-baabbad56a09",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2878,6 +2894,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--472b1710-3f00-5548-9a15-cdaa5f06e412",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Korea Post",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--423079cf-e829-5e3c-b3dc-10e2687da6c5",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2935,6 +2967,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--23b4c163-f402-5427-8d54-f3d2c8ac88c8",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Leading Innovative Technologies & Systems (LITS)",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3060,6 +3108,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Lighter",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--950931cf-af68-5c00-b13d-a989c2f5b267",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Linxo",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -5380,6 +5444,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Transnet",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--dc34b8f7-7751-5be4-a3ce-201f03ac9944",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Transport for London",
    "identity_class": "organization",
    "sectors": [
     "energy_utilities_transport"
@@ -10205,6 +10285,109 @@
    ],
    "object_refs": [
     "incident--496bb757-3c91-5162-9c9a-fe039ce02a7c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--5a07bc83-a8ae-5e58-b8df-2f9bf3f390a1",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Cyberattack on the Flexi Parking platform halts parking payments across Malaysian councils",
+   "description": "A cyberattack on June 29, 2026 took down the Flexi Parking platform run by Leading Innovative Technologies & Systems for about 61 hours. Selangor's state government said 64 local authorities across Malaysia were affected and suspended parking summonses. The company said a legacy server was breached during a migration and that the table reached held no names or passwords.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260629-lits-flexi-parking",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260629-lits-flexi-parking"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--aa2301fb-6356-52c0-819f-c866fe453fe7",
+   "spec_version": "2.1",
+   "created": "2026-07-01T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Selangor state government (asserts)",
+   "content": "Ng Suee Lim, chairman of Selangor's local government and tourism committee, confirmed on July 1, 2026 that the Flexi Parking system used by 64 local authorities across Malaysia had been hacked, and told councils to suspend parking summonses while it was restored. The New Straits Times reports that motorists had been unable to pay for parking for two days and that Kuala Lumpur City Hall also reported the system down.",
+   "authors": [
+    "Selangor state government"
+   ],
+   "object_refs": [
+    "incident--5a07bc83-a8ae-5e58-b8df-2f9bf3f390a1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e1d61997-0991-5e6c-ba33-90b5401d6048",
+   "spec_version": "2.1",
+   "created": "2026-07-30T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Leading Innovative Technologies & Systems (asserts)",
+   "content": "Lai Thiam Sin, chief executive of Leading Innovative Technologies & Systems, told The Star that an attacker entered a legacy server at about 9am on June 29, 2026, a day after a server migration during which some folder permissions were left open. The company shut its systems down at 3pm that day, and core parking and compound payment services resumed at 4am on July 2, about 61 hours later. The Star reports that the systems served 48 local councils and other public and private parking sites.",
+   "authors": [
+    "Leading Innovative Technologies & Systems"
+   ],
+   "object_refs": [
+    "incident--5a07bc83-a8ae-5e58-b8df-2f9bf3f390a1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ef203ec6-3f46-5e44-bb83-4e1080653386",
+   "spec_version": "2.1",
+   "created": "2026-07-30T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Leading Innovative Technologies & Systems (asserts)",
+   "content": "Lai said the attacker's claim of seven million users likely reflects duplicate entries in a login table of 6.5 to 6.7 million rows against 5.7 million registered users, that the table held login timestamps and user IDs without names, email addresses, identity card numbers or passwords, and that preliminary logs show attempts to delete data, not downloads. CyberSecurity Malaysia is conducting a post-mortem, The Star reports.",
+   "authors": [
+    "Leading Innovative Technologies & Systems"
+   ],
+   "object_refs": [
+    "incident--5a07bc83-a8ae-5e58-b8df-2f9bf3f390a1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--235d4d10-7ed9-5478-8e6a-824b8e9df7ff",
+   "spec_version": "2.1",
+   "created": "2026-07-07T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Leading Innovative Technologies & Systems (asserts)",
+   "content": "A company representative told Lowyat.NET that attackers breached the legacy server through SQL injection on June 29, 2026, that no passwords or login credentials were compromised, that restoration took 72 hours, and that the company informed Bank Negara Malaysia and the Royal Malaysia Police.",
+   "authors": [
+    "Leading Innovative Technologies & Systems"
+   ],
+   "object_refs": [
+    "incident--5a07bc83-a8ae-5e58-b8df-2f9bf3f390a1"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -18980,6 +19163,135 @@
    ],
    "object_refs": [
     "incident--552332c6-4894-5606-b35a-36525dbe275e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--a84a0fc8-d9f9-578b-9d46-6160f174ea1e",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Transport for London takes its Oyster photocard website offline after a compromise",
+   "description": "Transport for London said it identified a compromise of its Oyster photocard website on November 16, 2026, took the site offline and contained the incident. About 265,000 photocard customers may have had account details exposed, including names, contact details, dates of birth and security answers. The Information Commissioner's Office was informed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261116-transport-for-london",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261116-transport-for-london"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b423be69-8825-5bc7-ba94-3ea4c4fdaaed",
+   "spec_version": "2.1",
+   "created": "2026-11-19T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Transport for London (asserts)",
+   "content": "Transport for London said it identified the incident on November 16, 2026, after Oyster photocard customers received emails, sent from its own systems as a result of the compromise, asking them to create accounts they already held. It took the photocard website offline, said the incident was contained, put the number of photocard customers whose account details may have been exposed at about 265,000, up from about 250,000, and said it had contacted them and informed the Information Commissioner's Office, as BleepingComputer reports.",
+   "authors": [
+    "Transport for London"
+   ],
+   "object_refs": [
+    "incident--a84a0fc8-d9f9-578b-9d46-6160f174ea1e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b9aa54ad-91a7-5d7b-9b2d-4851f331a94c",
+   "spec_version": "2.1",
+   "created": "2026-11-19T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Transport for London (asserts)",
+   "content": "ITV News reports that TfL's emails to affected customers say names, contact details, dates of birth and security answers were accessed, and that TfL says passwords, bank or card details, journey history and children's details on Zip cards were not. Affected accounts include Zip, Student, Care Leaver, 60+, Apprentice and Veterans photocards. Online accounts stayed unavailable on November 19 while the website was being restored.",
+   "authors": [
+    "Transport for London"
+   ],
+   "object_refs": [
+    "incident--a84a0fc8-d9f9-578b-9d46-6160f174ea1e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--f7d2c7b6-0b8c-5554-8403-8a687f83a924",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Korea Post says mail data of about 730,000 people was viewed through its mobile service",
+   "description": "Korea Post said attackers using overseas IP addresses accessed a delivery-location change service of its mobile Internet Post Office from November 17 to 24, 2026 and viewed the names, addresses and phone numbers of registered-mail senders and recipients. It put the total at about 730,000 people on November 30 and reported the leak to the privacy regulator and the police.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261117-korea-post",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261117-korea-post"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--32fee279-371c-5d87-b1e0-7ecd06f26de4",
+   "spec_version": "2.1",
+   "created": "2026-11-28T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Korea Post (asserts)",
+   "content": "Korea Post, an agency of the Ministry of Science and ICT, said on November 28, 2026 that attackers using overseas IP addresses accessed the recipient delivery-location change service of its mobile Internet Post Office from November 17 to 24 and viewed the names, addresses and phone numbers of registered-mail customers. It said it became aware of the leak at about 10:30 on November 25, reported it to the Personal Information Protection Commission and the police, suspended the service and non-member login, and blocked overseas IP addresses. One day of data covered 113,855 customers.",
+   "authors": [
+    "Korea Post"
+   ],
+   "object_refs": [
+    "incident--f7d2c7b6-0b8c-5554-8403-8a687f83a924"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7af6174d-8881-51df-925c-8f61d018b2d1",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Korea Post (asserts)",
+   "content": "Korea Post said on November 30, 2026, after analysing all eight days, that about 730,000 people were affected, up from 113,855 for the one day first analysed. The leaked data are the names, addresses and phone numbers of senders and recipients; financial information was not included. The agency said it had notified the affected people individually and warned of voice phishing and smishing.",
+   "authors": [
+    "Korea Post"
+   ],
+   "object_refs": [
+    "incident--f7d2c7b6-0b8c-5554-8403-8a687f83a924"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -28096,6 +28408,108 @@
   },
   {
    "type": "incident",
+   "id": "incident--debcd0fd-4855-5957-a606-3bc19f89180d",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Esports organisation Fnatic says fan account data was accessed in a cyberattack",
+   "description": "Fnatic said on December 11, 2026 that a cyberattack it called AI-assisted affected a number of its services and that fans' usernames, email addresses and hashed passwords were accessed. A group calling itself The Cabal claimed the attack the same day. Have I Been Pwned lists 269,727 accounts. Fnatic named no tool and did not describe the AI use.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261211-fnatic",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261211-fnatic"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a51596ff-671b-512e-a417-f068a1182daf",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Fnatic (asserts)",
+   "content": "Fnatic said in a statement posted on social media on December 11, 2026 that it had been the target of \"a sophisticated, AI-assisted cyber attack\" affecting a number of its services, that its tech team secured its systems and resolved the underlying vulnerabilities, that it reported the incident to the relevant authorities, and that some fans' usernames, email addresses and hashed passwords were accessed. The statement does not say how AI was used, Insider Gaming reports.",
+   "authors": [
+    "Fnatic"
+   ],
+   "object_refs": [
+    "incident--debcd0fd-4855-5957-a606-3bc19f89180d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--66aaffbe-bfe5-5ed0-938c-365a2ecea836",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Fnatic (asserts)",
+   "content": "EGW.News reports that Fnatic published the statement on X on December 11, 2026, the day the breach was claimed, that the statement describes the attack as AI-assisted, and that Fnatic has not commented on the claimant's further assertions.",
+   "authors": [
+    "Fnatic"
+   ],
+   "object_refs": [
+    "incident--debcd0fd-4855-5957-a606-3bc19f89180d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--524599a1-021a-5bcf-ab57-ff06cb4e5fb1",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Cabal (asserts)",
+   "content": "A group calling itself The Cabal claimed the attack on December 11, 2026 and published a 149.5 MB archive that it says holds data on more than 305,000 accounts, including more than 265,000 unique email addresses, with transaction details, authentication records, a Slack export and cloud storage data, EGW.News reports.",
+   "authors": [
+    "The Cabal"
+   ],
+   "object_refs": [
+    "incident--debcd0fd-4855-5957-a606-3bc19f89180d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--be99c10b-8d53-566a-8bfb-aae77d0a32f3",
+   "spec_version": "2.1",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Have I Been Pwned (asserts)",
+   "content": "Have I Been Pwned added the breach on December 12, 2026 with 269,727 accounts, listing email addresses, usernames, countries, dates of birth, linked social media profiles, membership purchases and, for some accounts, hashed passwords, SMTPedia reports.",
+   "authors": [
+    "Have I Been Pwned"
+   ],
+   "object_refs": [
+    "incident--debcd0fd-4855-5957-a606-3bc19f89180d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--efa33b75-5566-5662-badb-5b9917531f29",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -30878,6 +31292,71 @@
    ],
    "object_refs": [
     "incident--714a321e-9e52-5379-af60-43e6d5e6dc8a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--6665b51e-d74b-5549-894f-84045b2c241c",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Crédit Agricole says data of about 400,000 users of its Linxo budgeting app was collected",
+   "description": "Crédit Agricole said a malicious act on December 14, 2026 let a third party collect personal data of users of its budgeting app Linxo, with about 400,000 users potentially concerned, and filed a complaint. Linxo's notice lists names, email addresses, IBANs, balances and transactions, and says bank login credentials were not compromised.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261214-linxo",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261214-linxo"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--393a305c-6d56-5385-b5b5-b9b060c90624",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Crédit Agricole (asserts)",
+   "content": "Crédit Agricole, Linxo's parent, told AFP on December 16, 2026 that a malicious act on December 14 let a third party access and collect personal data of users of the Linxo app, that about 400,000 users are potentially concerned, that only direct users of the app are affected, and that it has filed a complaint, The Connexion reports.",
+   "authors": [
+    "Crédit Agricole"
+   ],
+   "object_refs": [
+    "incident--6665b51e-d74b-5549-894f-84045b2c241c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d32aa517-6e22-589f-9c83-6e2e3155bfa5",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Linxo (asserts)",
+   "content": "Journal du Geek reports that Linxo's email to users, sent on December 16, 2026, lists the data taken as surnames and first names, email addresses, IBANs, account balances and bank transactions, says the identifiers and passwords of users' bank accounts were not compromised, and describes the incident as contained. The outlet reports that Linxo suspended its services on December 15, when users could not log in, and that access was being restored gradually.",
+   "authors": [
+    "Linxo"
+   ],
+   "object_refs": [
+    "incident--6665b51e-d74b-5549-894f-84045b2c241c"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -36426,6 +36905,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--ef2f2d9d-13f6-59bb-bd0a-860841226d2e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--5a07bc83-a8ae-5e58-b8df-2f9bf3f390a1",
+   "target_ref": "identity--23b4c163-f402-5427-8d54-f3d2c8ac88c8",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--85d55345-ca2f-58ac-a100-9f8344a8c712",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -38456,6 +38949,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--e0cf2688-ae60-5824-8e7c-d67d70646202",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a84a0fc8-d9f9-578b-9d46-6160f174ea1e",
+   "target_ref": "identity--dc34b8f7-7751-5be4-a3ce-201f03ac9944",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--a85b8399-8766-57ac-87d3-e41dd992f762",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--f7d2c7b6-0b8c-5554-8403-8a687f83a924",
+   "target_ref": "identity--472b1710-3f00-5548-9a15-cdaa5f06e412",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--568e3e29-ed6e-5d3c-9dff-afde4f762ad2",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -40150,6 +40671,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--f5b0ea7c-62b0-5965-8466-949567b6984f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--debcd0fd-4855-5957-a606-3bc19f89180d",
+   "target_ref": "identity--15e02751-a5ac-5bfe-bb45-1ead785e81cd",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--c81aa8c2-3e10-50fc-ac4b-f6df13d48f23",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -40690,6 +41225,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--714a321e-9e52-5379-af60-43e6d5e6dc8a",
    "target_ref": "campaign--2becb1ea-6076-52aa-a34f-18e6e57a0e8e",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--1a431c04-0c7f-51ba-8886-e72c07e486bc",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--6665b51e-d74b-5549-894f-84045b2c241c",
+   "target_ref": "identity--950931cf-af68-5c00-b13d-a989c2f5b267",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

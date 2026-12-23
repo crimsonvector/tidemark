@@ -2,6 +2,14 @@
 
 ## 2026-12-23
 
+- Added: EV-20260629-lits-flexi-parking, Cyberattack on the Flexi Parking platform halts parking payments across Malaysian councils
+- Added: EV-20261116-transport-for-london, Transport for London takes its Oyster photocard website offline after a compromise
+- Added: EV-20261117-korea-post, Korea Post says mail data of about 730,000 people was viewed through its mobile service
+- Added: EV-20261211-fnatic, Esports organisation Fnatic says fan account data was accessed in a cyberattack
+- Added: EV-20261214-linxo, Crédit Agricole says data of about 400,000 users of its Linxo budgeting app was collected
+
+## 2026-12-23
+
 - Added: EV-20261019-sony-network-communications, Sony's internet provider says 2.59 million So-net and plala member records leaked
 - Added: EV-20261113-plaid-karte, Breach of Plaid's KARTE platform leaks customer data held for hundreds of client companies
 - Added: EV-20261211-bravesoft, bravesoft says about 1.98 million records may have leaked from its event service
