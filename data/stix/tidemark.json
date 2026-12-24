@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--aa8b35a0-0c74-54db-9136-c1904bf0e0c2",
+ "id": "bundle--dd8c3f6a-d3a6-5343-a9f2-327f05afbcba",
  "objects": [
   {
    "type": "identity",
@@ -2718,6 +2718,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--47f3e4dd-4381-5da3-94d6-982c01a9cb3b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "JustSystems",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--ba7dfeeb-860e-537f-9a42-880fc411da85",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -3198,6 +3214,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--5ff3affa-7cd2-54de-b7c5-3af839265b66",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Cadastre and Topography Administration (Luxembourg)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--95ba0220-5bf3-59ad-ab13-7c5fbba43589",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -3668,6 +3700,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "NHN Payco",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--071baf44-4797-55c8-a6fb-0eef2547b13a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "nib Group",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -4526,6 +4574,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--e70874e9-c878-55b9-a34a-2e164976d2ef",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "REALITY Inc.",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--b7ddee12-5a5f-5199-9fa0-33a35466f84b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4846,6 +4910,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--cc7959fe-9a1b-5cfb-bb61-4cae3422d090",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Scala Communications",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--187443f3-193e-51e8-980b-af9b1d481f7e",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4919,6 +4999,22 @@
    "identity_class": "organization",
    "sectors": [
     "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--31c7c248-bf4c-56e1-895a-eaefbb213aef",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Sompo Japan Insurance",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5374,6 +5470,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--6cebcab1-d278-5bdc-8b4c-f2055b5811b4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Ministry of Finance (Thailand)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--20e4572d-7f8a-536e-89db-54ba543ae986",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -5399,6 +5511,22 @@
    "identity_class": "organization",
    "sectors": [
     "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--19b9300d-9637-5236-aa4f-dcdd3cdcd7be",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Tohan",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5646,6 +5774,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--3c1bd688-21fa-5fc3-bdd6-88afd66584ea",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "United States Postal Service",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--ac1b9eb2-2c21-5a91-afa9-d5fd2c279137",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -5703,6 +5847,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--57b2d3bc-bc05-5120-97a9-7257ccfe2510",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Unnamed internet service provider",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -6262,6 +6422,36 @@
    "name": "Cairn",
    "description": "The Register describes Cairn as an agentic offensive framework similar to ARTEX; researchers it cites assess with medium confidence that Cairn was used to break into payment providers.",
    "aliases": [],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "tool",
+   "id": "tool--32c82d96-2f61-553e-9072-619ef2e93b7d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "CyberStrikeAI",
+   "description": "Microsoft describes CyberStrikeAI as an agentic offensive framework whose operator-controlled console was hosted on infrastructure that hosts compromised at an internet service provider contacted in late 2026.",
+   "aliases": [],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "tool",
+   "id": "tool--a82a0e28-d670-568c-aaec-8dbee356f872",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Hermes Agent",
+   "description": "Hunt.io identifies the open-source Hermes agent from Nous Research, run without approval prompts, in an operator's files from activity against Thailand's Ministry of Finance in mid-2026.",
+   "aliases": [
+    "Hermes"
+   ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -10301,6 +10491,126 @@
    ],
    "object_refs": [
     "incident--496bb757-3c91-5162-9c9a-fe039ce02a7c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--ad86f656-da6a-5134-a0da-8feb20535571",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Thailand Ministry of Finance systems targeted by an operator running the Hermes AI agent",
+   "description": "Hunt.io and researcher Bob Diachenko reported in July 2026 that an operator ran the open-source Hermes agent without approval prompts against Thailand's Ministry of Finance, leaving webshells, session cookies and a Go implant on an exposed server. The ministry has not publicly acknowledged the incident.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260626-thailand-ministry-of-finance",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260626-thailand-ministry-of-finance"
+    }
+   ],
+   "labels": [
+    "ai-link-l4",
+    "lane-A",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--32365553-ed8c-58c3-892f-b1de3489c304",
+   "spec_version": "2.1",
+   "created": "2026-07-23T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hunt.io (asserts)",
+   "content": "Hunt.io reports on July 23, 2026, in research conducted with Bob Diachenko, that it archived three open directories on a server hosted in Hong Kong between July 9 and 13, 2026, holding 585 files, including logs of the Hermes agent from Nous Research run without approval prompts, exploit code, session cookie files, webshells and a Go implant it calls Hades, aimed at Thailand's Ministry of Finance; it publishes server addresses and file hashes.",
+   "authors": [
+    "Hunt.io"
+   ],
+   "object_refs": [
+    "incident--ad86f656-da6a-5134-a0da-8feb20535571"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6f64f14e-a925-560f-a95b-f6e0587da16e",
+   "spec_version": "2.1",
+   "created": "2026-07-23T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hunt.io (asserts)",
+   "content": "Hunt.io says the artifacts indicate the operator compromised multiple ministry systems, citing a PHP webshell on a ministry web server and captured session tokens for an ICT committee admin panel, which it says do not prove a login; it says it could not determine initial access, found no evidence of exfiltration, dates the activity to mid to late June 2026 and notified ThaiCERT and the NCSA on July 15.",
+   "authors": [
+    "Hunt.io"
+   ],
+   "object_refs": [
+    "incident--ad86f656-da6a-5134-a0da-8feb20535571"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b738ef69-beb4-576f-8b0e-cfc9a6944e2e",
+   "spec_version": "2.1",
+   "created": "2026-07-27T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Record (asserts)",
+   "content": "The Record reports on July 27, 2026 that Thailand's Finance Ministry has not publicly acknowledged the incident and did not respond to a request for comment.",
+   "authors": [
+    "The Record"
+   ],
+   "object_refs": [
+    "incident--ad86f656-da6a-5134-a0da-8feb20535571"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c669236a-4ff5-5779-938a-98a18cbd1917",
+   "spec_version": "2.1",
+   "created": "2026-07-27T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hunt.io (asserts)",
+   "content": "Hunt.io says indicators such as a Chinese-language password and Hong Kong hosting suggest Chinese-speaking operators, and attributes the activity to no known group, as The Record reports on July 27, 2026.",
+   "authors": [
+    "Hunt.io"
+   ],
+   "object_refs": [
+    "incident--ad86f656-da6a-5134-a0da-8feb20535571"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b2db41ed-d372-5a5a-9582-a726a81cbabf",
+   "spec_version": "2.1",
+   "created": "2026-07-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BleepingComputer (asserts)",
+   "content": "BleepingComputer reports on July 24, 2026 that the Ministry of Finance had not confirmed that its systems were breached and that some of the artifacts show systems were targeted rather than compromised.",
+   "authors": [
+    "BleepingComputer"
+   ],
+   "object_refs": [
+    "incident--ad86f656-da6a-5134-a0da-8feb20535571"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -19967,6 +20277,107 @@
   },
   {
    "type": "incident",
+   "id": "incident--fbab946a-2bcc-5063-b53d-ee1b2353f505",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "FBI investigates apparent breach of its National Crime Information Center database",
+   "description": "The FBI was reported in November 2026 to be investigating an apparent hack of its National Crime Information Center, a database of fugitive, missing person, criminal history and stolen property records. President Trump said the breach was not good. The FBI has not commented; Rep. Jamie Raskin accused its director of a cover-up.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261119-fbi-national-crime-information-center",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261119-fbi-national-crime-information-center"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1c2f6052-c429-5bfa-917d-a895f7676085",
+   "spec_version": "2.1",
+   "created": "2026-11-21T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "a person familiar with the matter cited by the Associated Press (asserts)",
+   "content": "A person familiar with the matter confirmed to the Associated Press on November 21, 2026 that the FBI was investigating an apparent hack of the National Crime Information Center, first reported by CNN; the AP says the scope was not immediately clear and that the FBI declined to comment.",
+   "authors": [
+    "a person familiar with the matter cited by the Associated Press"
+   ],
+   "object_refs": [
+    "incident--fbab946a-2bcc-5063-b53d-ee1b2353f505"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--37112651-9f38-548e-b34e-a3dd13cf156e",
+   "spec_version": "2.1",
+   "created": "2026-11-21T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Donald Trump (asserts)",
+   "content": "President Donald Trump said in a Fox News interview on November 21, 2026 that he had just heard about the breach and that it was not good, as the Associated Press and The Record report.",
+   "authors": [
+    "Donald Trump"
+   ],
+   "object_refs": [
+    "incident--fbab946a-2bcc-5063-b53d-ee1b2353f505"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--625dfe18-ab74-56ca-bd87-26d1b45f4fa2",
+   "spec_version": "2.1",
+   "created": "2026-11-23T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "sources cited by CNN and the Associated Press (asserts)",
+   "content": "The Record reports on November 23, 2026 that sources told CNN and the Associated Press the cyberattack took place on Thursday, and that the FBI did not respond to requests for comment.",
+   "authors": [
+    "sources cited by CNN and the Associated Press"
+   ],
+   "object_refs": [
+    "incident--fbab946a-2bcc-5063-b53d-ee1b2353f505"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e9063978-29a8-5f80-84da-66709aa92fab",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Jamie Raskin (asserts)",
+   "content": "Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, accused FBI Director Kash Patel in a letter of December 10, 2026 of trying to cover up the NCIC breach and demanded his testimony, CyberScoop reports; CyberScoop says Patel had declined to comment, citing a pending investigation.",
+   "authors": [
+    "Jamie Raskin"
+   ],
+   "object_refs": [
+    "incident--fbab946a-2bcc-5063-b53d-ee1b2353f505"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--604910f6-1e9a-5d6e-9bbc-ebb5776d2943",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -24112,6 +24523,88 @@
   },
   {
    "type": "incident",
+   "id": "incident--d08b21da-2289-5bf0-81dd-47e78495b104",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Unnamed internet service provider breached via a public PHP application, Microsoft says",
+   "description": "Microsoft reported in December 2026 that an intruder used a public PHP application to enter an unnamed internet service provider, queried subscriber records within about seven minutes and placed web shells on three peer servers within 13 minutes. Microsoft links the hosts to a CyberStrikeAI console but says evidence does not show which actions the framework ran.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261201-unnamed-internet-service-provider",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261201-unnamed-internet-service-provider"
+    }
+   ],
+   "labels": [
+    "ai-link-l3",
+    "lane-A",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--683c21f6-fc19-59c0-a994-bfec886daee7",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Microsoft (asserts)",
+   "content": "Microsoft reports on December 21, 2026 that hosts compromised at an internet service provider communicated with infrastructure hosting a threat actor-controlled CyberStrikeAI console, later replaced on the same infrastructure by Hounded, which it describes as a modified, rebranded version of ARTEX; it says available evidence does not show which actions the operator ran through the framework and does not establish full autonomy.",
+   "authors": [
+    "Microsoft"
+   ],
+   "object_refs": [
+    "incident--d08b21da-2289-5bf0-81dd-47e78495b104"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--22f637dd-d1c2-51b9-85ab-9f2613dbcf9d",
+   "spec_version": "2.1",
+   "created": "2026-12-01T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Microsoft (asserts)",
+   "content": "Microsoft said in a post of December 1, 2026, as Dark Reading reports on December 2, that the intruder gained command execution through a public custom PHP application on a Linux server, queried subscriber records about seven minutes later, uploaded PHP web shells to three peer servers within 13 minutes and set up an internal relay after direct connections failed, activity it described as consistent with AI-assisted orchestration.",
+   "authors": [
+    "Microsoft"
+   ],
+   "object_refs": [
+    "incident--d08b21da-2289-5bf0-81dd-47e78495b104"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--38fe57a1-4d29-5360-a836-2b95942901b3",
+   "spec_version": "2.1",
+   "created": "2026-12-01T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Microsoft (asserts)",
+   "content": "Microsoft said, as The Hacker News reports on December 2, 2026, that the subscriber records queried included telephone numbers, account identifiers, names, addresses, connection locations and network identifiers, that an IP address and a domain it lists served the CyberStrikeAI console, and that it observed seven other intrusions not linked to a known AI console.",
+   "authors": [
+    "Microsoft"
+   ],
+   "object_refs": [
+    "incident--d08b21da-2289-5bf0-81dd-47e78495b104"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--56991fbf-d374-5c2d-9c0d-a2e605a22154",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -26738,6 +27231,69 @@
    ],
    "object_refs": [
     "incident--5453191e-3fbb-535d-8a3d-2d97f79baed7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--5beaa1f8-691b-5126-82be-e8918c1e1598",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "JustSystems says up to 1.48 million Just MyShop member records were left viewable",
+   "description": "JustSystems said on December 14, 2026 that its direct online store Just MyShop was accessed from outside and that up to 1,485,216 member records with names, dates of birth, addresses, phone numbers and email addresses were left viewable. It learned of the problem on December 8 and has not confirmed that anyone viewed the data.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261208-justsystems-just-myshop",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261208-justsystems-just-myshop"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9aa7f679-a890-5dac-aa39-f571c2f943e9",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "JustSystems (asserts)",
+   "content": "JustSystems announced on December 14, 2026 that its direct sales site Just MyShop was accessed from outside, that it learned on December 8 that some member information was viewable, and that up to 1,485,216 records with names, dates of birth, addresses, phone numbers, email addresses, member types and company names were involved, excluding passwords and card data, as TechnoEdge reports; it said it had not confirmed that the data was viewed.",
+   "authors": [
+    "JustSystems"
+   ],
+   "object_refs": [
+    "incident--5beaa1f8-691b-5126-82be-e8918c1e1598"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7111839f-6bef-5b8f-b7f7-04e6b7e0fbeb",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "JustSystems (asserts)",
+   "content": "JustSystems states in its notice of December 14, 2026 that the data was not viewable by unspecified parties on the internet, that its investigation is complete and that it gives no method or period of exposure, as innovaTopia, which read the notice, reports on December 16.",
+   "authors": [
+    "JustSystems"
+   ],
+   "object_refs": [
+    "incident--5beaa1f8-691b-5126-82be-e8918c1e1598"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -31152,7 +31708,7 @@
    "id": "incident--b77c9e9d-72d2-5e29-978e-8eb314636e6c",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -31179,7 +31735,7 @@
    "id": "note--b5ffd610-0822-5732-8a46-3117057fcbd3",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Acer e-Enabling Service Business (asserts)",
    "content": "Acer e-Enabling Service Business (6811) said in a material information filing of December 16, 2026, supplementing one of December 14, that a ticketing platform it operates for clients was attacked through a vulnerability newly published by Microsoft and member data was leaked, possibly including names, gender, national ID numbers, encrypted mobile numbers, email addresses, addresses and birthdays but no card or payment data; it patched the operating system and IIS after Microsoft's fix, rebuilt the system and reported to the Ministry of Digital Affairs, as iThome and ETtoday report.",
@@ -31198,12 +31754,31 @@
    "id": "note--c73c83e0-2871-5fe6-9233-0e16d8875b63",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Fubon Guardians; CTBC Brothers; Wei Chuan Dragons (asserts)",
    "content": "ETtoday reports that the filing dates the incident to December 14, 2026 and that the Fubon Guardians, CTBC Brothers and Wei Chuan Dragons baseball clubs each confirmed that member data on ticketing sites maintained by the company may have been accessed; CTBC Brothers said order data may also have leaked, and Wei Chuan Dragons said the vendor notified it on December 14.",
    "authors": [
     "Fubon Guardians; CTBC Brothers; Wei Chuan Dragons"
+   ],
+   "object_refs": [
+    "incident--b77c9e9d-72d2-5e29-978e-8eb314636e6c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--494baca6-c649-5f7e-9a35-998c6f0f1dcf",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Kham Arts (asserts)",
+   "content": "Kham Arts (6596) said in a material information filing on the evening of December 17, 2026 that member data of its ticketing system, which Acer Information operates for it, was suspected to have been accessed without authorization, that Acer Information blocked the access, strengthened the site and reset member passwords, and that card numbers and other payment data were not among the data obtained, as iThome reports.",
+   "authors": [
+    "Kham Arts"
    ],
    "object_refs": [
     "incident--b77c9e9d-72d2-5e29-978e-8eb314636e6c"
@@ -31874,6 +32449,70 @@
    ],
    "object_refs": [
     "incident--7172097b-b99f-5af7-bbac-3af0c69d51e9"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--7f083d9a-66ae-5a7c-b7ab-1dec45ff9248",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Tohan says data of about 3 million e-hon members may have leaked",
+   "description": "Tohan said on December 18, 2026 that data of about 3 million members of its e-hon online bookstore network may have leaked after unauthorized access on December 14, including names, addresses, phone numbers, dates of birth, email addresses and login passwords. It kept the site suspended and reported the incident to the privacy regulator and the police.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261214-tohan-e-hon",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261214-tohan-e-hon"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b4ac1aae-926b-53ea-bcef-c4a37c13d8ea",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Tohan (asserts)",
+   "content": "Tohan said in its second report of December 18, 2026 that unauthorized access to the e-hon site occurred or may have had an effect between 10:08 and 12:16 on December 14, that traces of member data being exported were confirmed, and that data of about 3 million members, including names, addresses, phone numbers, dates of birth, gender, email addresses and login passwords, may have leaked, as Business+IT reports; it holds no card numbers.",
+   "authors": [
+    "Tohan"
+   ],
+   "object_refs": [
+    "incident--7f083d9a-66ae-5a7c-b7ab-1dec45ff9248"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--71c7e081-2845-5b9b-b778-f24a422fa1d3",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Tohan (asserts)",
+   "content": "Tohan's notices, as innovaTopia summarizes them on December 23, 2026, say a first report on December 15 disclosed possible unauthorized access, that the e-hon site remains suspended with no reopening date, and that the company reported to the Personal Information Protection Commission and consulted the police.",
+   "authors": [
+    "Tohan"
+   ],
+   "object_refs": [
+    "incident--7f083d9a-66ae-5a7c-b7ab-1dec45ff9248"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -34764,13 +35403,13 @@
    "id": "incident--db203ddb-1348-51a9-8f73-0364b8608071",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
-   "name": "bpost shipping label printing disrupted for days after a cyberattack",
-   "description": "bpost says a cyberattack on the evening of December 18, 2026 disrupted shipping label printing for part of its customers; on December 21 it said post offices and parcel points could print labels again and some online shops were restored, while work continued for the rest.",
+   "name": "bpost cyberattack disrupts label printing and exposes ID card data of 292,000 users",
+   "description": "bpost says a cyberattack detected on December 18 and 19, 2026 disrupted shipping label printing for part of its customers until at least December 21, and on December 22 said identity card data of 292,000 users of its Sign4Me registered-mail service and about 100,000 business contacts were stolen.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -34781,7 +35420,9 @@
    "labels": [
     "ai-link-l0",
     "lane-B",
-    "outage"
+    "outage",
+    "intrusion",
+    "data_breach"
    ]
   },
   {
@@ -34789,7 +35430,7 @@
    "id": "note--f96e26dc-fdcc-546d-bbb0-2545405f7e1d",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "bpost (asserts)",
    "content": "A bpost spokesperson said bpost was hit by a cyberattack on the evening of Friday, December 18, 2026, which disrupted the printing of shipping labels for part of its customers, as BX1 reports citing Belga.",
@@ -34808,7 +35449,7 @@
    "id": "note--ea514421-4b25-5210-9f40-39740f432e86",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "bpost (asserts)",
    "content": "bpost said on December 21, 2026 that post offices, postal points and parcel points could again connect to the label printing system and that service was restored for part of the online shops, while it continued working on the online shops not yet restored, as BX1 reports.",
@@ -34827,12 +35468,31 @@
    "id": "note--a5ff8e94-009e-5811-b227-1db6c77e264b",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Anadolu Agency (asserts)",
    "content": "Anadolu Agency reports on December 21, 2026 that bpost kept working over the weekend to restore services disrupted by a cyberattack detected on Friday evening, with no clear timeline, that the disruption affected retailers' ability to process and dispatch orders, and that bpost shares fell more than 5 percent at the Brussels open, citing RTBF for the share move.",
    "authors": [
     "Anadolu Agency"
+   ],
+   "object_refs": [
+    "incident--db203ddb-1348-51a9-8f73-0364b8608071"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--89bca791-8041-5f20-b6fe-2be43a0c0f97",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "bpost (asserts)",
+   "content": "bpost said on December 22, 2026 that personal data was stolen in the cyberattack detected between December 18 and 19, namely identity card data of 292,000 people who used its Sign4Me registered-mail reception service and a professional database of about 100,000 business contacts with names and professional email and postal addresses, and that it would contact the people concerned directly, as the Belga report carried by DH states.",
+   "authors": [
+    "bpost"
    ],
    "object_refs": [
     "incident--db203ddb-1348-51a9-8f73-0364b8608071"
@@ -35667,6 +36327,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--1657d2fe-be70-5f52-808a-ffb1d8b207ae",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Luxembourg cadastre administration suspends all IT services after servers compromised",
+   "description": "Luxembourg's Cyber Risk Assessment Cell said on December 21, 2026 that a malicious act in the night of December 20 to 21 compromised servers of the Cadastre and Topography Administration, and that all of the administration's IT services and applications, including the National Geoportal, were temporarily suspended.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261220-luxembourg-act",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261220-luxembourg-act"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--937a3b56-6c93-5b80-8938-b6348443b113",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Cyber Risk Assessment Cell (CERC), Government of Luxembourg (asserts)",
+   "content": "Luxembourg's Cyber Risk Assessment Cell said on December 21, 2026 that a malicious act in the night of December 20 to 21 led to the compromise of servers of the Cadastre and Topography Administration, that GOVCERT, CTIE and ACT teams were mobilised on detection, that all ACT IT services and applications including the National Geoportal were temporarily suspended, and that the nature and extent of the incident were still under analysis.",
+   "authors": [
+    "Cyber Risk Assessment Cell (CERC), Government of Luxembourg"
+   ],
+   "object_refs": [
+    "incident--1657d2fe-be70-5f52-808a-ffb1d8b207ae"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d2da7069-fed9-520f-9bb9-9e4233b3bbca",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Paperjam (asserts)",
+   "content": "Paperjam reports, citing the government, that several servers of the Cadastre and Topography Administration were compromised in an attack overnight from December 20 to 21, 2026, and that the National Geoportal and all of the administration's IT services were suspended.",
+   "authors": [
+    "Paperjam"
+   ],
+   "object_refs": [
+    "incident--1657d2fe-be70-5f52-808a-ffb1d8b207ae"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--9836e846-3e68-5629-a499-603c179cad5a",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -35960,6 +36684,155 @@
   },
   {
    "type": "incident",
+   "id": "incident--97bb56ea-d65f-5dc2-aa20-1b1f9fb4b735",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "REALITY says up to 7 million user IDs were viewed or leaked in unauthorized access",
+   "description": "REALITY, a GREE Holdings subsidiary, said on December 22, 2026 that unauthorized access to its servers on December 21 left up to 7,000,788 user IDs, 136,517 device identifiers and other account data viewed or leaked. It halted the avatar live-streaming app for emergency maintenance expected to take two to three days.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261221-reality",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261221-reality"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--98cc7f01-529f-5134-9bee-30a90cdd77a4",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "REALITY (asserts)",
+   "content": "REALITY said on December 22, 2026 that unauthorized access to a server was confirmed from about 14:00 to 19:00 on December 21 and blocked, that a new method was used to reach its infrastructure from about 23:30 that night to 00:30 on December 22, and that up to 7,000,788 user IDs, 136,517 device identifiers, 44,818 purchased coin counts and 11,155 in-app user names were viewed or leaked, as ITmedia NEWS reports.",
+   "authors": [
+    "REALITY"
+   ],
+   "object_refs": [
+    "incident--97bb56ea-d65f-5dc2-aa20-1b1f9fb4b735"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f77b8c3a-6894-5135-beb6-2afbb0955495",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "REALITY (asserts)",
+   "content": "REALITY said it found no evidence that names, addresses, phone numbers, bank account or card data were viewed, and put the app into emergency maintenance expected to last two to three days, as ITmedia NEWS and innovaTopia report on December 22 and 23, 2026.",
+   "authors": [
+    "REALITY"
+   ],
+   "object_refs": [
+    "incident--97bb56ea-d65f-5dc2-aa20-1b1f9fb4b735"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--09c7894f-6b12-57d4-9506-d2d0941cec28",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Sompo Japan says up to 27.57 million records may have leaked at a survey contractor",
+   "description": "Sompo Japan said on December 21, 2026 that up to about 27.57 million customer records may have leaked after a third party installed unauthorized programs on the i-entry survey system run by its contractor Scala Communications. It is the second incident at the same contractor after a breach of its FAQ system in October.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261221-sompo-japan",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261221-sompo-japan"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--975af600-9eaf-514b-a4dd-4b71b3872851",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sompo Japan (asserts)",
+   "content": "Sompo Japan announced on December 21, 2026 that a third party installed unauthorized programs on a web server of i-entry, a survey system run by its contractor Scala Communications, and took data from a shared database server, and that up to about 27.57 million customer records, including names, contact details, dates of birth and policy numbers, may have leaked, as ITmedia NEWS reports; it said the count was still being verified.",
+   "authors": [
+    "Sompo Japan"
+   ],
+   "object_refs": [
+    "incident--09c7894f-6b12-57d4-9506-d2d0941cec28"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4d67a5af-cb67-56e6-a3a2-fbe3f0ed95e0",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Sompo Japan (asserts)",
+   "content": "Sompo Japan said that a contractor's system used for customer surveys was accessed without authorization and that names and addresses of up to about 27 million customers may have leaked, as NHK reports on December 21, 2026.",
+   "authors": [
+    "Sompo Japan"
+   ],
+   "object_refs": [
+    "incident--09c7894f-6b12-57d4-9506-d2d0941cec28"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--80e5434a-6644-5e12-99d1-7ef5606558dd",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "ITmedia NEWS (asserts)",
+   "content": "ITmedia NEWS reports that the same contractor's FAQ system i-ask was breached in October 2026, when Sompo Japan said about 60,000 customer records may have leaked, and that the company has not confirmed exposure of bank accounts, card numbers or Individual Number (national ID) data.",
+   "authors": [
+    "ITmedia NEWS"
+   ],
+   "object_refs": [
+    "incident--09c7894f-6b12-57d4-9506-d2d0941cec28"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--38454c49-b7f2-5877-90fc-d84a45745860",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -36106,6 +36979,171 @@
    ],
    "object_refs": [
     "incident--0cf9e008-b5cb-5294-a307-65b9ff7803af"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--1184d6a3-9151-5779-872e-79adba35b220",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "nib Group discloses two contained cyber incidents affecting about 60,000 policyholders",
+   "description": "nib Group told the ASX on December 22, 2026 that unauthorised access to an internal document storage system exposed names, dates of birth, customer numbers and contact details of about 60,000 policyholders from 2020 and 2021, and that a supplier's ticketing system held records of fewer than 50 GU Health policyholders. Both incidents are contained, it said.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261222-nib-group",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261222-nib-group"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c01def29-530a-53be-84bc-135f12221520",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "nib Group (asserts)",
+   "content": "nib Group said in an ASX announcement on December 22, 2026 that there was unauthorised access to an internal document storage system holding member data from 2020 and 2021 for about 60,000 policyholders, including names, dates of birth, customer numbers and contact information, with limited access to some corporate records, and that its core health insurance and NDIS Plan Management systems were not affected, as iTnews and Kalkine report.",
+   "authors": [
+    "nib Group"
+   ],
+   "object_refs": [
+    "incident--1184d6a3-9151-5779-872e-79adba35b220"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d8e5919a-3cd0-5503-b616-c607b04c3573",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "nib Group (asserts)",
+   "content": "nib Group said a separate incident at a third-party provider's legacy support ticketing system involved records of fewer than 50 GU Health policyholders from 2017 to 2022, some with claims or banking information, and that the two incidents are discrete, isolated and contained.",
+   "authors": [
+    "nib Group"
+   ],
+   "object_refs": [
+    "incident--1184d6a3-9151-5779-872e-79adba35b220"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--c1561312-ca1d-5fbe-a942-87e48c84adb9",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "US Postal Service says it contained a cyberattack after finding suspicious activity",
+   "description": "The US Postal Service said in December 2026 that it identified suspicious activity, contained the incident and implemented remediation, and that its systems remained available. A group calling itself the Cabal posted a sample of data it says it stole.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261222-united-states-postal-service",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261222-united-states-postal-service"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1b8a2c2c-75a5-5547-8ed6-c7f963217821",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "United States Postal Service (asserts)",
+   "content": "A US Postal Service spokesperson said the service identified suspicious activity, that the incident had been contained and remediation measures implemented, and that its systems remained available and operational, as The Record reports on December 22, 2026; the spokesperson did not say when the breach occurred.",
+   "authors": [
+    "United States Postal Service"
+   ],
+   "object_refs": [
+    "incident--c1561312-ca1d-5fbe-a942-87e48c84adb9"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cef00e60-e762-5fe4-aec1-3bacb06576c1",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Record (asserts)",
+   "content": "The Record reports that a group calling itself the Cabal posted a small sample of allegedly stolen USPS data online and that USPS did not respond to questions about the post.",
+   "authors": [
+    "The Record"
+   ],
+   "object_refs": [
+    "incident--c1561312-ca1d-5fbe-a942-87e48c84adb9"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--350625ef-a67e-51d6-a0d4-eba491c8615e",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "United States Postal Service (asserts)",
+   "content": "The US Postal Service said in statements to BleepingComputer and CyberScoop on December 22, 2026 that it immediately initiated its established cybersecurity incident response procedures, that the incident had been contained and remediation measures implemented, that it had no indication of a widespread attack against the Postal Service enterprise, and that its systems remained available during the holiday season; it did not say whether data was stolen.",
+   "authors": [
+    "United States Postal Service"
+   ],
+   "object_refs": [
+    "incident--c1561312-ca1d-5fbe-a942-87e48c84adb9"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7d9d6fb0-f18e-5417-b332-a4fd5560c278",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BleepingComputer (asserts)",
+   "content": "BleepingComputer reports that the group calling itself The Cabal claims to hold about 5,700 user credentials with plaintext passwords, customer records, addresses, employee directories and postage payment records, and offers a sample for payment; BleepingComputer says it has not verified the claims and that USPS did not confirm whether data was stolen.",
+   "authors": [
+    "BleepingComputer"
+   ],
+   "object_refs": [
+    "incident--c1561312-ca1d-5fbe-a942-87e48c84adb9"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -37269,6 +38307,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--496bb757-3c91-5162-9c9a-fe039ce02a7c",
    "target_ref": "identity--9a974f61-1595-5fa4-9288-25ac097e5c93",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--a0e837ac-591d-5517-b5a1-65703a25ce03",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ad86f656-da6a-5134-a0da-8feb20535571",
+   "target_ref": "identity--6cebcab1-d278-5bdc-8b4c-f2055b5811b4",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--c1f3c00e-060e-5e3f-ac0b-d3347a62ad51",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ad86f656-da6a-5134-a0da-8feb20535571",
+   "target_ref": "tool--a82a0e28-d670-568c-aaec-8dbee356f872",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -39431,6 +40497,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--5e00986b-afb8-5b02-b69f-f552215032e9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--fbab946a-2bcc-5063-b53d-ee1b2353f505",
+   "target_ref": "identity--a131066e-1253-5902-af19-b113f6ccb820",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--242b6ea9-b090-535e-96e8-b9be74ad42cd",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -40159,6 +41239,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--4a69cdb8-c49c-5bc7-aec0-fec0899178ce",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d08b21da-2289-5bf0-81dd-47e78495b104",
+   "target_ref": "identity--57b2d3bc-bc05-5120-97a9-7257ccfe2510",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d957ef87-e441-5272-ae5b-08d70d18b4df",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d08b21da-2289-5bf0-81dd-47e78495b104",
+   "target_ref": "tool--32c82d96-2f61-553e-9072-619ef2e93b7d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--9d36d59f-e2a9-5116-9f96-33f6e485cb50",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -40671,6 +41779,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--5453191e-3fbb-535d-8a3d-2d97f79baed7",
    "target_ref": "identity--cfe17e58-660b-5275-922d-1774247f7166",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--a2b482dc-3ba1-5556-866d-08c7161f8019",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--5beaa1f8-691b-5126-82be-e8918c1e1598",
+   "target_ref": "identity--47f3e4dd-4381-5da3-94d6-982c01a9cb3b",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -41685,6 +42807,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--bd447e8c-00c0-56f7-954f-14a3edce3a4d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--7f083d9a-66ae-5a7c-b7ab-1dec45ff9248",
+   "target_ref": "identity--19b9300d-9637-5236-aa4f-dcdd3cdcd7be",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--a6aa4ff0-90e3-5579-a26b-b89bfcfffc8e",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -42385,6 +43521,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--fd27aba4-83e8-528a-bd77-ea51fd0b72f1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--1657d2fe-be70-5f52-808a-ffb1d8b207ae",
+   "target_ref": "identity--5ff3affa-7cd2-54de-b7c5-3af839265b66",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--0eca8e10-36e7-5049-a5e2-c1118511863a",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -42441,6 +43591,48 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--b81eb75a-bcec-5e0c-a81c-f4c7aa03e5fa",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--97bb56ea-d65f-5dc2-aa20-1b1f9fb4b735",
+   "target_ref": "identity--e70874e9-c878-55b9-a34a-2e164976d2ef",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--b8975451-444f-5d8c-87f7-99b054600958",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--09c7894f-6b12-57d4-9506-d2d0941cec28",
+   "target_ref": "identity--31c7c248-bf4c-56e1-895a-eaefbb213aef",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--a9143d41-44b1-5ba1-b572-3507ca4ca834",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--09c7894f-6b12-57d4-9506-d2d0941cec28",
+   "target_ref": "identity--cc7959fe-9a1b-5cfb-bb61-4cae3422d090",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--e092d2bf-563f-59e7-8277-9befe8156f7e",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -42477,6 +43669,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--0cf9e008-b5cb-5294-a307-65b9ff7803af",
    "target_ref": "identity--26e38c03-d55d-5431-8574-dc7ee40b7cac",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--78a4c4f3-4a28-5595-b230-744122920f57",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--1184d6a3-9151-5779-872e-79adba35b220",
+   "target_ref": "identity--071baf44-4797-55c8-a6fb-0eef2547b13a",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--c2d16c5d-4e79-57b8-9012-7429543b85b9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--c1561312-ca1d-5fbe-a942-87e48c84adb9",
+   "target_ref": "identity--3c1bd688-21fa-5fc3-bdd6-88afd66584ea",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

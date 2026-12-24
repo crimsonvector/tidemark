@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-24T03:56:38Z",
+  "generated": "2026-12-24T11:40:16Z",
   "data_cutoff": "2026-12-24",
   "counts": {
-   "events": 384,
+   "events": 394,
    "campaigns": 14,
-   "entities": 389,
-   "tools": 3,
+   "entities": 399,
+   "tools": 5,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 749
+   "sources": 774
   }
  },
  "tools": [
@@ -39,6 +39,28 @@
    "description": "The Register describes Cairn as an agentic offensive framework similar to ARTEX; researchers it cites assess with medium confidence that Cairn was used to break into payment providers.",
    "sources": [
     "SRC-d11013726b"
+   ]
+  },
+  {
+   "id": "TOOL-cyberstrikeai",
+   "name": "CyberStrikeAI",
+   "aliases": [],
+   "category": "agentic_offensive_framework",
+   "description": "Microsoft describes CyberStrikeAI as an agentic offensive framework whose operator-controlled console was hosted on infrastructure that hosts compromised at an internet service provider contacted in late 2026.",
+   "sources": [
+    "SRC-59f97ea307"
+   ]
+  },
+  {
+   "id": "TOOL-hermes-agent",
+   "name": "Hermes Agent",
+   "aliases": [
+    "Hermes"
+   ],
+   "category": "ai_enabled_tool",
+   "description": "Hunt.io identifies the open-source Hermes agent from Nous Research, run without approval prompts, in an operator's files from activity against Thailand's Ministry of Finance in mid-2026.",
+   "sources": [
+    "SRC-83b1ed2dd1"
    ]
   },
   {

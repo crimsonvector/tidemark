@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-24T03:56:38Z",
+  "generated": "2026-12-24T11:40:16Z",
   "data_cutoff": "2026-12-24",
   "counts": {
-   "events": 384,
+   "events": 394,
    "campaigns": 14,
-   "entities": 389,
-   "tools": 3,
+   "entities": 399,
+   "tools": 5,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 749
+   "sources": 774
   }
  },
  "entities": [
@@ -2400,6 +2400,21 @@
    "ticker": "JET2"
   },
   {
+   "id": "ORG-justsystems",
+   "name": "JustSystems",
+   "aliases": [
+    "ジャストシステム",
+    "Just MyShop"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
+   "public_company": true,
+   "ticker": "4686"
+  },
+  {
    "id": "ORG-kansas-department-of-labor",
    "name": "Kansas Department of Labor",
    "aliases": [
@@ -2832,6 +2847,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-luxembourg-act",
+   "name": "Cadastre and Topography Administration (Luxembourg)",
+   "aliases": [
+    "Administration du cadastre et de la topographie",
+    "ACT"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "LU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-luxembourg-igss",
    "name": "Inspection générale de la sécurité sociale (IGSS)",
    "aliases": [
@@ -3252,6 +3282,22 @@
    "country": "KR",
    "public_company": false,
    "ticker": null
+  },
+  {
+   "id": "ORG-nib-group",
+   "name": "nib Group",
+   "aliases": [
+    "nib holdings",
+    "nib",
+    "GU Health"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
+   "ticker": "NHF"
   },
   {
    "id": "ORG-nick-scali",
@@ -3999,6 +4045,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-reality-inc",
+   "name": "REALITY Inc.",
+   "aliases": [
+    "REALITY",
+    "REALITY株式会社"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-red-es",
    "name": "Red.es",
    "aliases": [
@@ -4280,6 +4341,22 @@
    "ticker": null
   },
   {
+   "id": "ORG-scala-communications",
+   "name": "Scala Communications",
+   "aliases": [
+    "スカラコミュニケーションズ",
+    "i-entry",
+    "i-ask"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-servicio-extremeno-de-salud",
    "name": "Servicio Extremeño de Salud",
    "aliases": [
@@ -4348,6 +4425,22 @@
    "naics": null,
    "country": "HK",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-sompo-japan",
+   "name": "Sompo Japan Insurance",
+   "aliases": [
+    "Sompo Japan",
+    "損害保険ジャパン",
+    "損保ジャパン"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -4735,6 +4828,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-thailand-ministry-of-finance",
+   "name": "Ministry of Finance (Thailand)",
+   "aliases": [
+    "Thai Ministry of Finance",
+    "Thailand's Ministry of Finance"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "TH",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-thorchain",
    "name": "THORChain",
    "aliases": [
@@ -4763,6 +4871,21 @@
    "naics": null,
    "country": "JP",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-tohan",
+   "name": "Tohan",
+   "aliases": [
+    "トーハン",
+    "e-hon"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -4976,6 +5099,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-united-states-postal-service",
+   "name": "United States Postal Service",
+   "aliases": [
+    "USPS",
+    "US Postal Service"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-universal-store-holdings",
    "name": "Universal Store Holdings",
    "aliases": [
@@ -5025,6 +5163,18 @@
    "government_level": null,
    "sector_group": "finance_insurance",
    "naics": "52",
+   "country": "ZZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-unnamed-internet-service-provider",
+   "name": "Unnamed internet service provider",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
    "country": "ZZ",
    "public_company": null,
    "ticker": null

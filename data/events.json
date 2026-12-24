@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-24T03:56:46Z",
+  "generated": "2026-12-24T11:40:24Z",
   "data_cutoff": "2026-12-24",
   "counts": {
-   "events": 384,
+   "events": 394,
    "campaigns": 14,
-   "entities": 389,
-   "tools": 3,
+   "entities": 399,
+   "tools": 5,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 749
+   "sources": 774
   }
  },
  "events": [
@@ -7130,6 +7130,171 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260626-mcbs"
+  },
+  {
+   "id": "EV-20260626-thailand-ministry-of-finance",
+   "title": "Thailand Ministry of Finance systems targeted by an operator running the Hermes AI agent",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-thailand-ministry-of-finance",
+     "role": "victim",
+     "identification": "named_by_third_party",
+     "name": "Ministry of Finance (Thailand)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-06-26",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "detected": {
+     "date": "2026-07-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-07-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "researcher_report",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [
+     "TOOL-hermes-agent"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Hunt.io publishes the contents of the operator's open directories, including logs of the Hermes agent run without approval prompts against ministry systems, with server addresses and file hashes. The ministry has not confirmed a breach or commented on AI use.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "Hermes Agent"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hunt.io and researcher Bob Diachenko reported in July 2026 that an operator ran the open-source Hermes agent without approval prompts against Thailand's Ministry of Finance, leaving webshells, session cookies and a Go implant on an exposed server. The ministry has not publicly acknowledged the incident.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Hunt.io",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Hunt.io reports on July 23, 2026, in research conducted with Bob Diachenko, that it archived three open directories on a server hosted in Hong Kong between July 9 and 13, 2026, holding 585 files, including logs of the Hermes agent from Nous Research run without approval prompts, exploit code, session cookie files, webshells and a Go implant it calls Hades, aimed at Thailand's Ministry of Finance; it publishes server addresses and file hashes.",
+     "sources": [
+      "SRC-83b1ed2dd1"
+     ],
+     "date": "2026-07-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "Hunt.io",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Hunt.io says the artifacts indicate the operator compromised multiple ministry systems, citing a PHP webshell on a ministry web server and captured session tokens for an ICT committee admin panel, which it says do not prove a login; it says it could not determine initial access, found no evidence of exfiltration, dates the activity to mid to late June 2026 and notified ThaiCERT and the NCSA on July 15.",
+     "sources": [
+      "SRC-83b1ed2dd1"
+     ],
+     "date": "2026-07-23"
+    },
+    {
+     "id": "C3",
+     "speaker": "The Record",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Record reports on July 27, 2026 that Thailand's Finance Ministry has not publicly acknowledged the incident and did not respond to a request for comment.",
+     "sources": [
+      "SRC-6d928a94e9"
+     ],
+     "date": "2026-07-27"
+    },
+    {
+     "id": "C4",
+     "speaker": "Hunt.io",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Hunt.io says indicators such as a Chinese-language password and Hong Kong hosting suggest Chinese-speaking operators, and attributes the activity to no known group, as The Record reports on July 27, 2026.",
+     "sources": [
+      "SRC-6d928a94e9"
+     ],
+     "date": "2026-07-27"
+    },
+    {
+     "id": "C5",
+     "speaker": "BleepingComputer",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports on July 24, 2026 that the Ministry of Finance had not confirmed that its systems were breached and that some of the artifacts show systems were targeted rather than compromised.",
+     "sources": [
+      "SRC-4a4f6bab0e"
+     ],
+     "date": "2026-07-24"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260626-thailand-ministry-of-finance"
   },
   {
    "id": "EV-20260629-lits-flexi-parking",
@@ -24965,6 +25130,148 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261118-pricerite"
   },
   {
+   "id": "EV-20261119-fbi-national-crime-information-center",
+   "title": "FBI investigates apparent breach of its National Crime Information Center database",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-federal-bureau-of-investigation",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Federal Bureau of Investigation",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-19",
+     "precision": "approximate",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-21",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "press",
+   "impact": {
+    "services": [
+     "National Crime Information Center database"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read ties AI to this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "The FBI was reported in November 2026 to be investigating an apparent hack of its National Crime Information Center, a database of fugitive, missing person, criminal history and stolen property records. President Trump said the breach was not good. The FBI has not commented; Rep. Jamie Raskin accused its director of a cover-up.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "a person familiar with the matter cited by the Associated Press",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "A person familiar with the matter confirmed to the Associated Press on November 21, 2026 that the FBI was investigating an apparent hack of the National Crime Information Center, first reported by CNN; the AP says the scope was not immediately clear and that the FBI declined to comment.",
+     "sources": [
+      "SRC-c181349d43"
+     ],
+     "date": "2026-11-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Donald Trump",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "President Donald Trump said in a Fox News interview on November 21, 2026 that he had just heard about the breach and that it was not good, as the Associated Press and The Record report.",
+     "sources": [
+      "SRC-c181349d43",
+      "SRC-4ca5a6cc42"
+     ],
+     "date": "2026-11-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "sources cited by CNN and the Associated Press",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "The Record reports on November 23, 2026 that sources told CNN and the Associated Press the cyberattack took place on Thursday, and that the FBI did not respond to requests for comment.",
+     "sources": [
+      "SRC-4ca5a6cc42"
+     ],
+     "date": "2026-11-23"
+    },
+    {
+     "id": "C4",
+     "speaker": "Jamie Raskin",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, accused FBI Director Kash Patel in a letter of December 10, 2026 of trying to cover up the NCIC breach and demanded his testimony, CyberScoop reports; CyberScoop says Patel had declined to comment, citing a pending investigation.",
+     "sources": [
+      "SRC-3d403b8c45"
+     ],
+     "date": "2026-12-10"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261119-fbi-national-crime-information-center"
+  },
+  {
    "id": "EV-20261119-nestle",
    "title": "Nestlé confirms unauthorised access to company data; Turkish notice counts 122,540 people",
    "status": "published",
@@ -31608,6 +31915,133 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261201-tokyu-recreation"
   },
   {
+   "id": "EV-20261201-unnamed-internet-service-provider",
+   "title": "Unnamed internet service provider breached via a public PHP application, Microsoft says",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-unnamed-internet-service-provider",
+     "role": "victim",
+     "identification": "unnamed_source",
+     "name": "Unnamed internet service provider",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-01",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "researcher_report",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [
+     "TOOL-cyberstrikeai"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Microsoft names CyberStrikeAI for this intrusion: the compromised hosts communicated with infrastructure hosting an operator-controlled CyberStrikeAI console. Microsoft says the evidence does not show which actions ran through the framework, so the level rests on attribution, not evidence.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "CyberStrikeAI"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Microsoft reported in December 2026 that an intruder used a public PHP application to enter an unnamed internet service provider, queried subscriber records within about seven minutes and placed web shells on three peer servers within 13 minutes. Microsoft links the hosts to a CyberStrikeAI console but says evidence does not show which actions the framework ran.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Microsoft",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Microsoft reports on December 21, 2026 that hosts compromised at an internet service provider communicated with infrastructure hosting a threat actor-controlled CyberStrikeAI console, later replaced on the same infrastructure by Hounded, which it describes as a modified, rebranded version of ARTEX; it says available evidence does not show which actions the operator ran through the framework and does not establish full autonomy.",
+     "sources": [
+      "SRC-59f97ea307"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Microsoft",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Microsoft said in a post of December 1, 2026, as Dark Reading reports on December 2, that the intruder gained command execution through a public custom PHP application on a Linux server, queried subscriber records about seven minutes later, uploaded PHP web shells to three peer servers within 13 minutes and set up an internal relay after direct connections failed, activity it described as consistent with AI-assisted orchestration.",
+     "sources": [
+      "SRC-2b66ce5fd0"
+     ],
+     "date": "2026-12-01"
+    },
+    {
+     "id": "C3",
+     "speaker": "Microsoft",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Microsoft said, as The Hacker News reports on December 2, 2026, that the subscriber records queried included telephone numbers, account identifiers, names, addresses, connection locations and network identifiers, that an IP address and a domain it lists served the CyberStrikeAI console, and that it observed seven other intrusions not linked to a known AI console.",
+     "sources": [
+      "SRC-3a51881186"
+     ],
+     "date": "2026-12-01"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261201-unnamed-internet-service-provider"
+  },
+  {
    "id": "EV-20261202-deutz",
    "title": "Hijacked DEUTZ SerDia update channel pushes credential stealer to over 1,000 devices",
    "status": "published",
@@ -35969,6 +36403,144 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261208-cgi"
+  },
+  {
+   "id": "EV-20261208-justsystems-just-myshop",
+   "title": "JustSystems says up to 1.48 million Just MyShop member records were left viewable",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-justsystems",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "JustSystems",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-08",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Just MyShop online store"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "addresses",
+     "phone numbers",
+     "email addresses",
+     "member types",
+     "company names"
+    ],
+    "people_affected": {
+     "max": 1485216,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The company has not disclosed the cause.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "JustSystems said on December 14, 2026 that its direct online store Just MyShop was accessed from outside and that up to 1,485,216 member records with names, dates of birth, addresses, phone numbers and email addresses were left viewable. It learned of the problem on December 8 and has not confirmed that anyone viewed the data.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "JustSystems",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "JustSystems announced on December 14, 2026 that its direct sales site Just MyShop was accessed from outside, that it learned on December 8 that some member information was viewable, and that up to 1,485,216 records with names, dates of birth, addresses, phone numbers, email addresses, member types and company names were involved, excluding passwords and card data, as TechnoEdge reports; it said it had not confirmed that the data was viewed.",
+     "sources": [
+      "SRC-d0a3851ec3"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "JustSystems",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "JustSystems states in its notice of December 14, 2026 that the data was not viewable by unspecified parties on the internet, that its investigation is complete and that it gives no method or period of exposure, as innovaTopia, which read the notice, reports on December 16.",
+     "sources": [
+      "SRC-cba72719ea"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261208-justsystems-just-myshop"
   },
   {
    "id": "EV-20261208-latitude-sh",
@@ -43168,11 +43740,22 @@
       "SRC-3a1fb7183a"
      ],
      "date": "2026-12-16"
+    },
+    {
+     "id": "C3",
+     "speaker": "Kham Arts",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Kham Arts (6596) said in a material information filing on the evening of December 17, 2026 that member data of its ticketing system, which Acer Information operates for it, was suspected to have been accessed without authorization, that Acer Information blocked the access, strengthened the site and reset member passwords, and that card numbers and other payment data were not among the data obtained, as iThome reports.",
+     "sources": [
+      "SRC-734e8f144d"
+     ],
+     "date": "2026-12-17"
     }
    ],
    "first_seen": "2026-12-22",
-   "last_updated": "2026-12-22",
-   "last_verified": "2026-12-22",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
    "sector_groups": [
     "technology_telecom"
    ],
@@ -44290,6 +44873,145 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261214-san-diego-superior-court"
+  },
+  {
+   "id": "EV-20261214-tohan-e-hon",
+   "title": "Tohan says data of about 3 million e-hon members may have leaked",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-tohan",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Tohan",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-15",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "e-hon online bookstore network"
+    ],
+    "data_types": [
+     "names",
+     "addresses",
+     "phone numbers",
+     "dates of birth",
+     "gender",
+     "email addresses",
+     "login passwords"
+    ],
+    "people_affected": {
+     "value": 3000000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The cause is under investigation.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Tohan said on December 18, 2026 that data of about 3 million members of its e-hon online bookstore network may have leaked after unauthorized access on December 14, including names, addresses, phone numbers, dates of birth, email addresses and login passwords. It kept the site suspended and reported the incident to the privacy regulator and the police.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Tohan",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Tohan said in its second report of December 18, 2026 that unauthorized access to the e-hon site occurred or may have had an effect between 10:08 and 12:16 on December 14, that traces of member data being exported were confirmed, and that data of about 3 million members, including names, addresses, phone numbers, dates of birth, gender, email addresses and login passwords, may have leaked, as Business+IT reports; it holds no card numbers.",
+     "sources": [
+      "SRC-492cda5084"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "Tohan",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Tohan's notices, as innovaTopia summarizes them on December 23, 2026, say a first report on December 15 disclosed possible unauthorized access, that the e-hon site remains suspended with no reopening date, and that the company reported to the Personal Information Protection Commission and consulted the police.",
+     "sources": [
+      "SRC-36d4704b87"
+     ],
+     "date": "2026-12-18"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261214-tohan-e-hon"
   },
   {
    "id": "EV-20261214-us-department-of-energy",
@@ -48544,11 +49266,13 @@
   },
   {
    "id": "EV-20261218-bpost",
-   "title": "bpost shipping label printing disrupted for days after a cyberattack",
+   "title": "bpost cyberattack disrupts label printing and exposes ID card data of 292,000 users",
    "status": "published",
    "lane": "B",
    "event_types": [
-    "outage"
+    "outage",
+    "intrusion",
+    "data_breach"
    ],
    "outage_cause": "cyber_confirmed",
    "response": null,
@@ -48597,7 +49321,18 @@
      "postal points",
      "parcel points and online shops"
     ],
-    "data_types": []
+    "data_types": [
+     "identity card data",
+     "names",
+     "professional email addresses",
+     "professional postal addresses"
+    ],
+    "people_affected": {
+     "value": 292000,
+     "claims": [
+      "#C4"
+     ]
+    }
    },
    "ai_link": {
     "level": 0,
@@ -48622,8 +49357,10 @@
      ]
     },
     "reach": {
-     "score": null,
-     "claims": []
+     "score": 2,
+     "claims": [
+      "#C4"
+     ]
     },
     "criticality": {
      "score": 1,
@@ -48632,8 +49369,10 @@
      ]
     },
     "data": {
-     "score": null,
-     "claims": []
+     "score": 3,
+     "claims": [
+      "#C4"
+     ]
     },
     "consequence": {
      "score": 1,
@@ -48643,7 +49382,7 @@
     }
    },
    "confidence": "Moderate",
-   "summary": "bpost says a cyberattack on the evening of December 18, 2026 disrupted shipping label printing for part of its customers; on December 21 it said post offices and parcel points could print labels again and some online shops were restored, while work continued for the rest.",
+   "summary": "bpost says a cyberattack detected on December 18 and 19, 2026 disrupted shipping label printing for part of its customers until at least December 21, and on December 22 said identity card data of 292,000 users of its Sign4Me registered-mail service and about 100,000 business contacts were stolen.",
    "claims": [
     {
      "id": "C1",
@@ -48677,11 +49416,22 @@
       "SRC-7ae12750c0"
      ],
      "date": "2026-12-21"
+    },
+    {
+     "id": "C4",
+     "speaker": "bpost",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "bpost said on December 22, 2026 that personal data was stolen in the cyberattack detected between December 18 and 19, namely identity card data of 292,000 people who used its Sign4Me registered-mail reception service and a professional database of about 100,000 business contacts with names and professional email and postal addresses, and that it would contact the people concerned directly, as the Belga report carried by DH states.",
+     "sources": [
+      "SRC-26cfaefdb9"
+     ],
+     "date": "2026-12-22"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-23",
-   "last_verified": "2026-12-23",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -50026,6 +50776,129 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-caixa-geral-de-depositos"
   },
   {
+   "id": "EV-20261220-luxembourg-act",
+   "title": "Luxembourg cadastre administration suspends all IT services after servers compromised",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-luxembourg-act",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Cadastre and Topography Administration (Luxembourg)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "LU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-20",
+     "precision": "approximate",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "National Geoportal",
+     "IT services and applications of the Cadastre and Topography Administration"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read ties AI to this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Luxembourg's Cyber Risk Assessment Cell said on December 21, 2026 that a malicious act in the night of December 20 to 21 compromised servers of the Cadastre and Topography Administration, and that all of the administration's IT services and applications, including the National Geoportal, were temporarily suspended.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Cyber Risk Assessment Cell (CERC), Government of Luxembourg",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Luxembourg's Cyber Risk Assessment Cell said on December 21, 2026 that a malicious act in the night of December 20 to 21 led to the compromise of servers of the Cadastre and Topography Administration, that GOVCERT, CTIE and ACT teams were mobilised on detection, that all ACT IT services and applications including the National Geoportal were temporarily suspended, and that the nature and extent of the incident were still under analysis.",
+     "sources": [
+      "SRC-7089409cff"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Paperjam",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Paperjam reports, citing the government, that several servers of the Cadastre and Topography Administration were compromised in an attack overnight from December 20 to 21, 2026, and that the National Geoportal and all of the administration's IT services were suspended.",
+     "sources": [
+      "SRC-1c9504b84f"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261220-luxembourg-act"
+  },
+  {
    "id": "EV-20261220-state-of-wyoming",
    "title": "State of Wyoming takes web servers offline after unauthorized activity",
    "status": "published",
@@ -50546,6 +51419,308 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-erkapharm"
   },
   {
+   "id": "EV-20261221-reality",
+   "title": "REALITY says up to 7 million user IDs were viewed or leaked in unauthorized access",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-reality-inc",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "REALITY Inc.",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "REALITY avatar live-streaming app"
+    ],
+    "data_types": [
+     "user IDs",
+     "device identifiers",
+     "in-app user names",
+     "purchased coin counts"
+    ],
+    "people_affected": {
+     "max": 7000788,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The company does not name the method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "REALITY, a GREE Holdings subsidiary, said on December 22, 2026 that unauthorized access to its servers on December 21 left up to 7,000,788 user IDs, 136,517 device identifiers and other account data viewed or leaked. It halted the avatar live-streaming app for emergency maintenance expected to take two to three days.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "REALITY",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "REALITY said on December 22, 2026 that unauthorized access to a server was confirmed from about 14:00 to 19:00 on December 21 and blocked, that a new method was used to reach its infrastructure from about 23:30 that night to 00:30 on December 22, and that up to 7,000,788 user IDs, 136,517 device identifiers, 44,818 purchased coin counts and 11,155 in-app user names were viewed or leaked, as ITmedia NEWS reports.",
+     "sources": [
+      "SRC-f6138cb87f"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "REALITY",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "REALITY said it found no evidence that names, addresses, phone numbers, bank account or card data were viewed, and put the app into emergency maintenance expected to last two to three days, as ITmedia NEWS and innovaTopia report on December 22 and 23, 2026.",
+     "sources": [
+      "SRC-f6138cb87f",
+      "SRC-36d4704b87"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-reality"
+  },
+  {
+   "id": "EV-20261221-sompo-japan",
+   "title": "Sompo Japan says up to 27.57 million records may have leaked at a survey contractor",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-sompo-japan",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Sompo Japan Insurance",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-scala-communications",
+     "role": "provider",
+     "identification": "named_by_victim",
+     "name": "Scala Communications",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "i-entry customer survey system run by Scala Communications"
+    ],
+    "data_types": [
+     "names",
+     "postal codes",
+     "addresses",
+     "phone numbers",
+     "email addresses",
+     "dates of birth",
+     "policy numbers",
+     "survey responses"
+    ],
+    "people_affected": {
+     "max": 27570000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Sompo Japan said on December 21, 2026 that up to about 27.57 million customer records may have leaked after a third party installed unauthorized programs on the i-entry survey system run by its contractor Scala Communications. It is the second incident at the same contractor after a breach of its FAQ system in October.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Sompo Japan",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Sompo Japan announced on December 21, 2026 that a third party installed unauthorized programs on a web server of i-entry, a survey system run by its contractor Scala Communications, and took data from a shared database server, and that up to about 27.57 million customer records, including names, contact details, dates of birth and policy numbers, may have leaked, as ITmedia NEWS reports; it said the count was still being verified.",
+     "sources": [
+      "SRC-00de2dfa14"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Sompo Japan",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Sompo Japan said that a contractor's system used for customer surveys was accessed without authorization and that names and addresses of up to about 27 million customers may have leaked, as NHK reports on December 21, 2026.",
+     "sources": [
+      "SRC-6cc0767344"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C3",
+     "speaker": "ITmedia NEWS",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "ITmedia NEWS reports that the same contractor's FAQ system i-ask was breached in October 2026, when Sompo Japan said about 60,000 customer records may have leaked, and that the company has not confirmed exposure of bank accounts, card numbers or Individual Number (national ID) data.",
+     "sources": [
+      "SRC-00de2dfa14"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
+   "sector_groups": [
+    "finance_insurance",
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-sompo-japan"
+  },
+  {
    "id": "EV-20261221-spain-dgt",
    "title": "Spain's traffic authority DGT limits its app and online services after a cyberattack",
    "status": "published",
@@ -50901,6 +52076,272 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-weblink-international"
+  },
+  {
+   "id": "EV-20261222-nib-group",
+   "title": "nib Group discloses two contained cyber incidents affecting about 60,000 policyholders",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-nib-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "nib Group",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "customer numbers",
+     "contact information"
+    ],
+    "people_affected": {
+     "value": 60000,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "nib Group told the ASX on December 22, 2026 that unauthorised access to an internal document storage system exposed names, dates of birth, customer numbers and contact details of about 60,000 policyholders from 2020 and 2021, and that a supplier's ticketing system held records of fewer than 50 GU Health policyholders. Both incidents are contained, it said.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "nib Group",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "nib Group said in an ASX announcement on December 22, 2026 that there was unauthorised access to an internal document storage system holding member data from 2020 and 2021 for about 60,000 policyholders, including names, dates of birth, customer numbers and contact information, with limited access to some corporate records, and that its core health insurance and NDIS Plan Management systems were not affected, as iTnews and Kalkine report.",
+     "sources": [
+      "SRC-40d2d26825",
+      "SRC-85adc06852"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "nib Group",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "nib Group said a separate incident at a third-party provider's legacy support ticketing system involved records of fewer than 50 GU Health policyholders from 2017 to 2022, some with claims or banking information, and that the two incidents are discrete, isolated and contained.",
+     "sources": [
+      "SRC-40d2d26825",
+      "SRC-85adc06852"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261222-nib-group"
+  },
+  {
+   "id": "EV-20261222-united-states-postal-service",
+   "title": "US Postal Service says it contained a cyberattack after finding suspicious activity",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-united-states-postal-service",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "United States Postal Service",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read ties AI to this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 0,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "The US Postal Service said in December 2026 that it identified suspicious activity, contained the incident and implemented remediation, and that its systems remained available. A group calling itself the Cabal posted a sample of data it says it stole.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "United States Postal Service",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "A US Postal Service spokesperson said the service identified suspicious activity, that the incident had been contained and remediation measures implemented, and that its systems remained available and operational, as The Record reports on December 22, 2026; the spokesperson did not say when the breach occurred.",
+     "sources": [
+      "SRC-e492fc310c"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "The Record",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Record reports that a group calling itself the Cabal posted a small sample of allegedly stolen USPS data online and that USPS did not respond to questions about the post.",
+     "sources": [
+      "SRC-e492fc310c"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "United States Postal Service",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The US Postal Service said in statements to BleepingComputer and CyberScoop on December 22, 2026 that it immediately initiated its established cybersecurity incident response procedures, that the incident had been contained and remediation measures implemented, that it had no indication of a widespread attack against the Postal Service enterprise, and that its systems remained available during the holiday season; it did not say whether data was stolen.",
+     "sources": [
+      "SRC-a0983da677",
+      "SRC-73a24e96f7"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C4",
+     "speaker": "BleepingComputer",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports that the group calling itself The Cabal claims to hold about 5,700 user credentials with plaintext passwords, customer records, addresses, employee directories and postage payment records, and offers a sample for payment; BleepingComputer says it has not verified the claims and that USPS did not confirm whether data was stolen.",
+     "sources": [
+      "SRC-a0983da677"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261222-united-states-postal-service"
   }
  ]
 }

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-24T03:56:38Z",
+  "generated": "2026-12-24T11:40:16Z",
   "data_cutoff": "2026-12-24",
   "counts": {
-   "events": 384,
+   "events": 394,
    "campaigns": 14,
-   "entities": 389,
-   "tools": 3,
+   "entities": 399,
+   "tools": 5,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 749
+   "sources": 774
   }
  },
  "sources": [
@@ -68,6 +68,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-00de2dfa14",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
+   "title": "損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス",
+   "publisher": "ITmedia NEWS",
+   "author": "林裕也",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -1100,6 +1113,19 @@
    "via": null
   },
   {
+   "id": "SRC-1c9504b84f",
+   "url": "https://en.paperjam.lu/article/cadastre-services-suspended-after-malicious-act",
+   "title": "Cadastre services suspended after malicious act",
+   "publisher": "Paperjam",
+   "author": null,
+   "published": null,
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-1cb5719fa7",
    "url": "https://cointelegraph.com/news/cronos-network-halt-tectonic-exploit-75-million",
    "title": "Cronos rollback erases $111M of $120M Tectonic exploit transfers",
@@ -1503,6 +1529,20 @@
    "via": null
   },
   {
+   "id": "SRC-26cfaefdb9",
+   "url": "https://www.dhnet.be/actu/belgique/2026/12/22/bpost-confirme-que-les-donnees-de-carte-didentite-de-292000-citoyens-ont-ete-illegalement-exfiltrees-pendant-le-week-end-BXA7HWCXBJE7DMKI6KBAHMCJOE/",
+   "title": "Bpost confirme que les données de carte d'identité de 292.000 citoyens ont été illégalement exfiltrées pendant le week-end",
+   "publisher": "DH",
+   "author": "Belga",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null,
+   "origin": "Belga"
+  },
+  {
    "id": "SRC-27106b68b0",
    "url": "https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/",
    "title": "ARTEX Unmasked: The Rise of AI-Powered ARTEX in Cybercrime and Espionage",
@@ -1681,6 +1721,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2b66ce5fd0",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+   "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "publisher": "Dark Reading",
+   "author": "Alexander Culafi",
+   "published": "2026-12-02",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -2349,6 +2402,19 @@
    "via": null
   },
   {
+   "id": "SRC-36d4704b87",
+   "url": "https://innovatopia.jp/cyber-security/cyber-security-news/123760/",
+   "title": "e-honの会員約300万人、パスワードも漏えいの可能性 REALITYはID最大約700万件、りそなは4,077組合",
+   "publisher": "innovaTopia",
+   "author": "山本達也",
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-36f408f6e9",
    "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
    "title": "Cyber response",
@@ -2449,6 +2515,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-3a51881186",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "publisher": "The Hacker News",
+   "author": "Ravie Lakshmanan",
+   "published": "2026-12-02",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -2579,6 +2658,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-3d403b8c45",
+   "url": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
+   "title": "Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony",
+   "publisher": "CyberScoop",
+   "author": "Tim Starks",
+   "published": "2026-12-10",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -2722,6 +2814,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-40d2d26825",
+   "url": "https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240",
+   "title": "nib breach hits \"internal document storage system\"",
+   "publisher": "iTnews",
+   "author": "Ry Crozier",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -2986,6 +3091,19 @@
    "via": null
   },
   {
+   "id": "SRC-492cda5084",
+   "url": "https://www.sbbit.jp/article/cont1/189470",
+   "title": "e-honの会員約300万人、住所やパスワードも漏えいの恐れ トーハンがサイト停止を継続",
+   "publisher": "Business+IT",
+   "author": null,
+   "published": "2026-12-20",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-494674f030",
    "url": "https://pcformat.pl/wyciek-z-hurtowni-danych-ceidg/",
    "title": "Wyciek z Hurtowni Danych CEIDG potwierdzony. Naruszono poufność m.in. numerów PESEL oraz imion i nazwisk",
@@ -2995,6 +3113,19 @@
    "tier": "C",
    "language": "pl",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4a4f6bab0e",
+   "url": "https://www.bleepingcomputer.com/news/security/hermes-ai-agent-used-to-automate-attack-on-thai-finance-ministry/",
+   "title": "Hermes AI agent used to automate attack on Thai Finance Ministry",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-07-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -3086,6 +3217,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4ca5a6cc42",
+   "url": "https://therecord.media/fbi-cyberattack-data-breach",
+   "title": "FBI reportedly facing second data breach involving National Crime Information Center",
+   "publisher": "The Record",
+   "author": "Jonathan Greig",
+   "published": "2026-11-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -3593,6 +3737,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-59f97ea307",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "publisher": "Microsoft",
+   "author": "Microsoft Security Research",
+   "published": "2026-12-21",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -4299,6 +4456,19 @@
    "via": null
   },
   {
+   "id": "SRC-6cc0767344",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95203",
+   "title": "損保ジャパン 委託先が不正アクセス受け 個人情報最大2700万件余漏えいの可能性",
+   "publisher": "NHK",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-6d3c83faee",
    "url": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
    "title": "Interview with Handelsblatt",
@@ -4321,6 +4491,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6d928a94e9",
+   "url": "https://therecord.media/thailand-hackers-ai-finance-ministry",
+   "title": "Hackers used autonomous AI agent to spy on Thailand's finance ministry",
+   "publisher": "The Record",
+   "author": "Daryna Antoniuk",
+   "published": "2026-07-27",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -4494,6 +4677,19 @@
    "via": null
   },
   {
+   "id": "SRC-7089409cff",
+   "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-cerc-attaque.html",
+   "title": "Réunion de la Cellule d'évaluation du risque cyber (CERC)",
+   "publisher": "Government of Luxembourg",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "A",
+   "language": "fr",
+   "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-7179997f14",
    "url": "https://socradar.io/blog/global-nemesiis-pandemic/",
    "title": "Global NemesIIS (CVE-2026-142748) campaign",
@@ -4581,6 +4777,32 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-734e8f144d",
+   "url": "https://www.ithome.com.tw/news/181460",
+   "title": "大同、和泰、寬宏藝術、台智雲揭露資安事故",
+   "publisher": "iThome",
+   "author": "周峻佑",
+   "published": "2026-12-18",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-73a24e96f7",
+   "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+   "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+   "publisher": "CyberScoop",
+   "author": "Greg Otto",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -5171,6 +5393,19 @@
    "via": null
   },
   {
+   "id": "SRC-83b1ed2dd1",
+   "url": "https://hunt.io/blog/thailand-ministry-finance-targeted-with-hermes-ai-agent",
+   "title": "Thailand's Ministry of Finance Targeted With Hermes AI Agent Running Unattended, Hades Implant Staged",
+   "publisher": "Hunt.io",
+   "author": null,
+   "published": "2026-07-23",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-83cd4681e0",
    "url": "https://helpnetsecurity.com/2026/11/24/globetopper-breach-gift-cards/",
    "title": "GlobeTopper faces up to $2.5 million in lost revenue after hackers steal $70,000 in gift cards",
@@ -5247,6 +5482,20 @@
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-85adc06852",
+   "url": "https://kalkine.com.au/news/announcements/nib-group-discloses-two-contained-cyber-incidents-affecting-around-60000-policyholders",
+   "title": "nib Group Discloses Two Contained Cyber Incidents Affecting Around 60,000 Policyholders",
+   "publisher": "Kalkine",
+   "author": "Aditi Sarkar",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null,
+   "origin": "nib Group (ASX announcement)"
   },
   {
    "id": "SRC-85bc9713a7",
@@ -6263,6 +6512,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a0983da677",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "publisher": "BleepingComputer",
+   "author": "Lawrence Abrams",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -7451,6 +7713,20 @@
    "via": null
   },
   {
+   "id": "SRC-c181349d43",
+   "url": "https://pbs.org/newshour/politics/ap-source-fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database",
+   "title": "AP source: FBI investigating apparent hack of its key national criminal justice database",
+   "publisher": "PBS NewsHour",
+   "author": "Eric Tucker",
+   "published": "2026-11-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null,
+   "origin": "Associated Press"
+  },
+  {
    "id": "SRC-c1bd4b4fe1",
    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/27/hong-kong-ticketing-hack-exposes-data-of-13-million-users-as-cyber-breaches-surge",
    "title": "Hong Kong ticketing hack exposes data of 1.3 million users as cyber breaches surge",
@@ -7896,6 +8172,19 @@
    "via": null
   },
   {
+   "id": "SRC-cba72719ea",
+   "url": "https://innovatopia.jp/cyber-security/cyber-security-news/123111/",
+   "title": "カクヤス129万アカウントは「漏えい」、ジャストシステム最大148万件は「閲覧可能な状態」 同じ日の2件を分けて読む",
+   "publisher": "innovaTopia",
+   "author": "山本達也",
+   "published": "2026-12-16",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-cbc01f7577",
    "url": "https://mitsui-shopping-park.com/en/lalaport/ebina/info/3693418.html",
    "title": "[Important Announcement] We have resumed Services for the Mitsui Shopping Park app.",
@@ -8009,6 +8298,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-d0a3851ec3",
+   "url": "https://www.techno-edge.net/article/2026/12/15/6018.html",
+   "title": "ジャストシステムの直営EC「Just MyShop」に不正アクセス、会員情報 最大148万件が閲覧可能な状態に",
+   "publisher": "TechnoEdge",
+   "author": null,
+   "published": "2026-12-15",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -8771,6 +9073,19 @@
    "via": null
   },
   {
+   "id": "SRC-e492fc310c",
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+   "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+   "publisher": "The Record",
+   "author": "Jonathan Greig",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-e4be253534",
    "url": "https://www.malaymail.com/news/malaysia/2026/07/01/selangor-confirms-flexi-parking-cyberattack-suspends-parking-summons-during-outage/225930",
    "title": "Selangor confirms Flexi Parking cyberattack, suspends parking summons during outage",
@@ -9418,6 +9733,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f6138cb87f",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/",
+   "title": "“顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出 クリスマス前にサービス停止",
+   "publisher": "ITmedia NEWS",
+   "author": "岡田有花",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },

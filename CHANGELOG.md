@@ -2,6 +2,21 @@
 
 ## 2026-12-24
 
+- Added: EV-20260626-thailand-ministry-of-finance, Thailand Ministry of Finance systems targeted by an operator running the Hermes AI agent
+- Added: EV-20261119-fbi-national-crime-information-center, FBI investigates apparent breach of its National Crime Information Center database
+- Added: EV-20261201-unnamed-internet-service-provider, Unnamed internet service provider breached via a public PHP application, Microsoft says
+- Added: EV-20261208-justsystems-just-myshop, JustSystems says up to 1.48 million Just MyShop member records were left viewable
+- Added: EV-20261214-tohan-e-hon, Tohan says data of about 3 million e-hon members may have leaked
+- Added: EV-20261220-luxembourg-act, Luxembourg cadastre administration suspends all IT services after servers compromised
+- Added: EV-20261221-reality, REALITY says up to 7 million user IDs were viewed or leaked in unauthorized access
+- Added: EV-20261221-sompo-japan, Sompo Japan says up to 27.57 million records may have leaked at a survey contractor
+- Added: EV-20261222-nib-group, nib Group discloses two contained cyber incidents affecting about 60,000 policyholders
+- Added: EV-20261222-united-states-postal-service, US Postal Service says it contained a cyberattack after finding suspicious activity
+- Updated: EV-20261214-acer-e-enabling-service-business, Acer IT services unit AEB says ticketing platform it runs for clients was breached
+- Updated: EV-20261218-bpost, bpost cyberattack disrupts label printing and exposes ID card data of 292,000 users
+
+## 2026-12-24
+
 - Added: EV-20261207-kansas-department-of-labor, Kansas Department of Labor shuts its unemployment system after unauthorized access
 
 ## 2026-12-24
