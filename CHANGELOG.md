@@ -2,6 +2,10 @@
 
 ## 2026-12-24
 
+- Added: EV-20261207-kansas-department-of-labor, Kansas Department of Labor shuts its unemployment system after unauthorized access
+
+## 2026-12-24
+
 - Updated: EV-20261204-us-state-unemployment-systems, Attacks hit unemployment systems in over 30 US states, by Kansas's count
 - Updated: EV-20261213-omaha-douglas-county, Omaha and Douglas County, Nebraska, confirm ransomware attack that cut phones and networks
 

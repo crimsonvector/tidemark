@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-24T03:49:40Z",
+  "generated": "2026-12-24T03:56:46Z",
   "data_cutoff": "2026-12-24",
   "counts": {
-   "events": 383,
+   "events": 384,
    "campaigns": 14,
-   "entities": 388,
+   "entities": 389,
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 746
+   "sources": 749
   }
  },
  "events": [
@@ -33915,16 +33915,18 @@
     "level": 2,
     "modifiers": [],
     "roles": [
-     "unspecified"
+     "initial_access"
     ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "An unnamed state official, quoted by the Associated Press, calls the attacks artificial intelligence attacks. Kansas Governor Laura Kelly, in her statement and executive order of December 21, 2026, calls the attack on the Kansas Department of Labor AI-driven. No tool, vendor or method is named, so the L3 test is not met.",
+    "rationale": "The Kansas Department of Labor says its investigation confirmed AI was used to gain unauthorized access. Maryland Governor Wes Moore reported coordinated AI-driven incidents in several states, and Kansas's governor calls the attack AI-driven; an unnamed official told the Associated Press the same. No tool, vendor or method is named, so the L3 test is not met.",
     "claims": [
      "#C1",
      "#C6",
-     "#C7"
+     "#C7",
+     "#C11",
+     "#C12"
     ],
     "level_name": "Asserted",
     "tool_names": []
@@ -34068,6 +34070,28 @@
       "SRC-0754c25319"
      ],
      "date": "2026-12-23"
+    },
+    {
+     "id": "C11",
+     "speaker": "Wes Moore, Governor of Maryland",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Maryland Governor Wes Moore reported \"coordinated AI-driven cybersecurity incidents\" in several states, in a statement on the attacks on state unemployment insurance systems, as reported by AFP on December 12, 2026.",
+     "sources": [
+      "SRC-9196649957"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C12",
+     "speaker": "Kansas Department of Labor",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Kansas Department of Labor said in its notice of December 15, 2026 that its investigation had confirmed that AI was used to gain unauthorized access to its unemployment insurance system, that the attack has been contained, and that there are no indications that claim records were changed, accounts taken over or fraudulent claims filed.",
+     "sources": [
+      "SRC-e740e98d85"
+     ],
+     "date": "2026-12-15"
     }
    ],
    "first_seen": "2026-12-17",
@@ -35484,6 +35508,189 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261207-bank-of-khyber"
+  },
+  {
+   "id": "EV-20261207-kansas-department-of-labor",
+   "title": "Kansas Department of Labor shuts its unemployment system after unauthorized access",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-kansas-department-of-labor",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Kansas Department of Labor",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-07",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-07",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-08",
+     "precision": "day",
+     "claims": [
+      "#C4"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Kansas unemployment insurance system",
+     "Workers Compensation system (OSCAR)"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "contact information",
+     "Social Security numbers",
+     "bank account details"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "initial_access"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The Kansas Department of Labor, the victim, said on December 15, 2026 that its investigation confirmed AI was used to gain unauthorized access to its unemployment system; the governor's statement of December 21 calls the attack AI-driven. Neither names a tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C2",
+     "#C3"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C4"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C4"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "The Kansas Department of Labor found suspicious activity in its unemployment insurance system on December 7, 2026 and shut public access the next day. On December 15 it said its investigation confirmed that AI was used to gain unauthorized access. Kansas's governor declared a disaster emergency on December 21. Claimants' data from July 2018 on may have been accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Kansas Department of Labor",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Kansas Department of Labor says its cybersecurity staff found suspicious activity in the Unemployment Insurance system on Monday, December 7, 2026 and began an investigation, and that public access was shut down on Tuesday, December 8 to protect the system and the personal information of claimants and employers. Its notice of December 10 says it was aware of similar incidents in other states and was in communication with the U.S. Department of Labor. On December 12 it said it did not know when the system would be back online.",
+     "sources": [
+      "SRC-65549daf03",
+      "SRC-a0d0227f90"
+     ],
+     "date": "2026-12-12"
+    },
+    {
+     "id": "C2",
+     "speaker": "Kansas Department of Labor",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Kansas Department of Labor said on December 15, 2026 that its investigation had confirmed that \"artificial intelligence (AI) was used to gain unauthorized access to the UI system\", that the attack has been contained, that there are no indications that claim records were changed, accounts taken over or fraudulent claims filed, and that the full extent of the intrusion was still being determined. Staff access was also disabled, and the Workers Compensation system OSCAR was taken offline to external users.",
+     "sources": [
+      "SRC-e740e98d85"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C3",
+     "speaker": "Governor Laura Kelly",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Kansas Governor Laura Kelly declared a state of disaster emergency on December 21, 2026 and issued Executive Order 26-08, which lets the Kansas Department of Labor accept unemployment claims outside the usual two-week filing window. Her statement refers to \"the AI-driven cyberattack on KDOL\", as KCUR and KSHB report.",
+     "sources": [
+      "SRC-d35d6aaa5c",
+      "SRC-6740a3548d"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C4",
+     "speaker": "Kansas Department of Labor",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Kansas Department of Labor says personal information of people who filed unemployment claims between July 1, 2018 and December 9, 2026 may have been accessed, including names, dates of birth, contact information, Social Security numbers and bank account details, and that it has no estimated date for restoring full public access, as KCUR and KSHB report on December 21, 2026. KSHB reports that the attack was first disclosed on December 8 and that the Labor Secretary also described the threats as AI-driven.",
+     "sources": [
+      "SRC-d35d6aaa5c",
+      "SRC-6740a3548d"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C5",
+     "speaker": "Governor Laura Kelly",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Record reports that the Kansas executive order says unemployment insurance systems in over thirty states have been attacked since December 7, 2026 and describes the attacks as \"powered by artificial intelligence\".",
+     "sources": [
+      "SRC-0754c25319"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261207-kansas-department-of-labor"
   },
   {
    "id": "EV-20261207-lg-energy-solution",
