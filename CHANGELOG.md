@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24
+
+- Updated: EV-20261204-us-state-unemployment-systems, Attacks hit unemployment systems in over 30 US states, by Kansas's count
+- Updated: EV-20261213-omaha-douglas-county, Omaha and Douglas County, Nebraska, confirm ransomware attack that cut phones and networks
+
 ## 2026-12-23
 
 - Updated: EV-20261029-voya-financial, Voya Financial reports unauthorized access to two portals exposing advisors' data

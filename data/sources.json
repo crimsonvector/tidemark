@@ -6,8 +6,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T20:09:54Z",
-  "data_cutoff": "2026-12-23",
+  "generated": "2026-12-24T03:49:40Z",
+  "data_cutoff": "2026-12-24",
   "counts": {
    "events": 383,
    "campaigns": 14,
@@ -15,7 +15,7 @@
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 742
+   "sources": 746
   }
  },
  "sources": [
@@ -263,6 +263,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0754c25319",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "publisher": "The Record",
+   "author": "Jonathan Greig",
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -4061,6 +4074,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6740a3548d",
+   "url": "https://kshb.com/news/local-news/kansas-gov-kelly-issues-disaster-declaration-after-ai-driven-cyberattack",
+   "title": "Kansas Gov. Kelly issues disaster declaration after AI-driven cyberattack",
+   "publisher": "KSHB 41",
+   "author": "Sam Hartle",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },
@@ -8093,6 +8119,20 @@
    "origin": "PA Media"
   },
   {
+   "id": "SRC-d35d6aaa5c",
+   "url": "https://www.kcur.org/2026-12-21/gov-kelly-declares-state-of-emergency-in-response-to-kansas-unemployment-system-cyberattack",
+   "title": "Kansas Gov. Kelly declares state of emergency in response to unemployment system cyberattack",
+   "publisher": "KCUR",
+   "author": "Zach Boblitt",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null,
+   "origin": "Kansas News Service"
+  },
+  {
    "id": "SRC-d41aa00b71",
    "url": "https://www.securityweek.com/foxconn-confirms-north-american-factories-hit-by-cyberattack/amp/",
    "title": "Foxconn Confirms North American Factories Hit by Cyberattack",
@@ -8766,6 +8806,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e67ca32a85",
+   "url": "https://www.kctv5.com/2026/12/15/kehoe-declares-state-emergency-defend-missouri-systems-cyberattacks/",
+   "title": "Kehoe declares state of emergency to defend Missouri systems from cyberattacks",
+   "publisher": "KCTV",
+   "author": null,
+   "published": "2026-12-15",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
   },

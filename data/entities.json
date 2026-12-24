@@ -6,8 +6,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T20:09:54Z",
-  "data_cutoff": "2026-12-23",
+  "generated": "2026-12-24T03:49:40Z",
+  "data_cutoff": "2026-12-24",
   "counts": {
    "events": 383,
    "campaigns": 14,
@@ -15,7 +15,7 @@
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 742
+   "sources": 746
   }
  },
  "entities": [
@@ -5124,8 +5124,10 @@
   },
   {
    "id": "ORG-us-state-unemployment-agencies",
-   "name": "US state unemployment insurance agencies (at least 17 states)",
-   "aliases": [],
+   "name": "US state unemployment insurance agencies",
+   "aliases": [
+    "US state unemployment insurance agencies (at least 17 states)"
+   ],
    "kind": "government",
    "government_level": "state",
    "sector_group": "government",

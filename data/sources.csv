@@ -18,6 +18,7 @@ SRC-067b358bdb,https://www.uio.no/english/for-employees/current-matters/2026/dat
 SRC-06c050889e,https://www.centralbanking.com/node/7978201,RBNZ takes website down amid potential cyber attack,Central Banking,2026-12-11,C,en
 SRC-06d4a89c54,https://announcements.asx.com.au/asxpdf/20261214/pdf/077szg01ttlq1v.pdf,1Bill investigating cyber security incident,Origin Energy,2026-12-14,A,en
 SRC-07497e64f7,https://github.com/cisagov/kev-data,"Known Exploited Vulnerabilities Catalog, version 2026.12.16 (CISA's published data repository)",CISA,2026-12-16,A,en
+SRC-0754c25319,https://therecord.media/omaha-cyberattack-ransomware-nebraska,City of Omaha confirms ransomware attack as states declare cyber emergencies,The Record,2026-12-23,C,en
 SRC-077abd07cc,https://www.thestandard.com.hk/news/article/351396/Hackers-breach-WEEEPARK-appliance-donation-system-exposing-data-of-5400-applicants,Hackers breach WEEEPARK appliance donation system exposing data of 5400 applicants,The Standard (Hong Kong),,C,en
 SRC-07e25b58dd,https://www.theblock.co/post/401571/verus-ethereum-bridge-exploit,Ongoing exploit drains $11.6 million from Verus-Ethereum bridge: Blockaid,The Block,2026-05-17,C,en
 SRC-0807fc7504,https://www.sec.gov/Archives/edgar/data/1527469/000152746926000095/ahl-20261214.htm,"Athene Holding Ltd., Form 8-K, Item 8.01 (filed Dec 14)",Athene Holding Ltd. (SEC EDGAR),2026-12-14,A,en
@@ -310,6 +311,7 @@ SRC-666bca44c5,https://kelo.com/2026/12/21/portugals-caixa-geral-de-depositos-ta
 SRC-66b1276bf3,https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/,Osaic Wealth Data Breach Affects 3.3 Million Individuals,SecurityWeek,2026-12-02,C,en
 SRC-66dcfb1d96,https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/,"Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records",Group-IB,2026-12-10,B,en
 SRC-66edbd8fd4,https://www.farmprogress.com/tv-and-radio/usda-cyberattack-knocks-out-farm-loan-systems-for-a-week,USDA cyberattack knocks out farm loan systems for a week,Farm Progress,2026-11-27,C,en
+SRC-6740a3548d,https://kshb.com/news/local-news/kansas-gov-kelly-issues-disaster-declaration-after-ai-driven-cyberattack,Kansas Gov. Kelly issues disaster declaration after AI-driven cyberattack,KSHB 41,2026-12-21,C,en
 SRC-6781ba4e3c,https://www.cyberdaily.au/security/13964-origin-energy-boss-confirms-almost-a-million-australians-compromised-by-data-breach,Origin Energy boss confirms almost a million Australians compromised by data breach,Cyber Daily,2026-07-28,C,en
 SRC-67a01e92f8,https://www.monashivfgroup.com.au/statement-from-monash-ivf/,Update from Monash IVF Group on Cyber Incident,Monash IVF Group,2026-12-18,A,en
 SRC-67fe83c5c2,https://cointelegraph.com/news/mercado-bitcoin-hack,Mercado Bitcoin wallets show post-hack transfers after $46M theft,Cointelegraph,2026-11-02,C,en
@@ -619,6 +621,7 @@ SRC-d2a535e8b5,https://www.bleepingcomputer.com/news/security/ryanair-data-breac
 SRC-d2d8097e4d,https://isdown.app/status/abrigo/incidents/682215-borrower-facing-functionality-is-unavailable,Abrigo status: borrower-facing functionality is unavailable (update of Nov 16),IsDown (Abrigo status feed),2026-11-16,C,en
 SRC-d2df38fa03,https://crypto.news/defi-hacks-2026-billion-lost-same-attack-keeps-working/,DeFi hacks 2026: billions lost and the same attack keeps working,crypto.news,2026-09-04,C,en
 SRC-d2f30440f2,https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack,AJ Bell reveals some customer data accessed in cyber attack,ITV News,2026-12-14,C,en
+SRC-d35d6aaa5c,https://www.kcur.org/2026-12-21/gov-kelly-declares-state-of-emergency-in-response-to-kansas-unemployment-system-cyberattack,Kansas Gov. Kelly declares state of emergency in response to unemployment system cyberattack,KCUR,2026-12-21,C,en
 SRC-d41aa00b71,https://www.securityweek.com/foxconn-confirms-north-american-factories-hit-by-cyberattack/amp/,Foxconn Confirms North American Factories Hit by Cyberattack,SecurityWeek,2026-05-13,C,en
 SRC-d43dd22254,https://scmp.com/news/hong-kong/education/article/3378098/hong-kong-school-intranet-city-electronic-recycling-system-hit-new-cyberattacks,Hong Kong urges intranet operator to fix loopholes after breach hits over 800 schools,South China Morning Post,,C,en
 SRC-d4af6bc98e,https://bleepingcomputer.com/news/security/bitget-hacked-via-zero-day-in-third-party-security-products,Bitget hacked via zero-day in third-party security products,BleepingComputer,2026-09-30,B,en
@@ -671,6 +674,7 @@ SRC-e4c3a380e5,https://www.fcfcoa.gov.au/news-and-media-centre/latest-news/11122
 SRC-e553138e46,https://www.theblock.co/post/391725/crypto-hack-losses-fell-to-26-5-million-in-february-amid-sharp-monthly-and-annual-declines-peckshield,Crypto hack losses fell to $26.5 million in February amid sharp monthly and annual declines: PeckShield,The Block,2026-03-02,C,en
 SRC-e621dfeb4f,https://www.sec.gov/Archives/edgar/data/922621/000162828026080658/erie-20261216.htm,"Erie Indemnity Company, Form 8-K, Item 8.01 (filed Dec 21, 2026)",Erie Indemnity (SEC EDGAR),2026-12-21,A,en
 SRC-e63d28d1fa,https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/,New Details Emerge on VAPOR PANDA's Ongoing Global ARTEX Campaign,CrowdStrike,2026-12-10,B,en
+SRC-e67ca32a85,https://www.kctv5.com/2026/12/15/kehoe-declares-state-emergency-defend-missouri-systems-cyberattacks/,Kehoe declares state of emergency to defend Missouri systems from cyberattacks,KCTV,2026-12-15,C,en
 SRC-e6f0577140,https://www.watch.impress.co.jp/docs/news/2149866.html,岩井コスモ証券、不正アクセスで意図せぬ売買注文 対策は完了,Impress Watch,2026-10-21,C,ja
 SRC-e7603f2e8e,https://crypto-economy.com/hacker-steals-12-6m-from-chainflip-vaults-through-network-exploit/,Hacker Steals $12.6M From Chainflip Vaults Through Network Exploit,Crypto Economy,2026-11-23,C,en
 SRC-e79096a88c,https://thepaypers.com/fraud-and-fincrime/news/nhn-payco-data-breach-exposes-data-of-57-million-users,NHN PAYCO data breach exposes data of 5.7 million users,The Paypers,,C,en

@@ -6,8 +6,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-23T20:09:54Z",
-  "data_cutoff": "2026-12-23",
+  "generated": "2026-12-24T03:49:40Z",
+  "data_cutoff": "2026-12-24",
   "counts": {
    "events": 383,
    "campaigns": 14,
@@ -15,7 +15,7 @@
    "tools": 3,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 742
+   "sources": 746
   }
  },
  "events": [
@@ -33856,13 +33856,14 @@
   },
   {
    "id": "EV-20261204-us-state-unemployment-systems",
-   "title": "Attacks hit unemployment systems in at least 17 US states",
+   "title": "Attacks hit unemployment systems in over 30 US states, by Kansas's count",
    "status": "published",
    "lane": "A",
    "event_types": [
     "intrusion",
     "fraud",
-    "outage"
+    "outage",
+    "data_breach"
    ],
    "outage_cause": "cyber_confirmed",
    "response": "precautionary_takedown",
@@ -33871,7 +33872,7 @@
      "entity": "ORG-us-state-unemployment-agencies",
      "role": "victim",
      "identification": "named_by_official",
-     "name": "US state unemployment insurance agencies (at least 17 states)",
+     "name": "US state unemployment insurance agencies",
      "kind": "government",
      "sector_group": "government",
      "sector_name": "Government and public administration",
@@ -33902,7 +33903,13 @@
     "services": [
      "unemployment benefit portals"
     ],
-    "data_types": []
+    "data_types": [
+     "names",
+     "dates of birth",
+     "contact information",
+     "Social Security numbers",
+     "bank account details"
+    ]
    },
    "ai_link": {
     "level": 2,
@@ -33913,9 +33920,11 @@
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "An unnamed state official, quoted by the Associated Press, calls the attacks artificial intelligence attacks; no tool, vendor or method is named.",
+    "rationale": "An unnamed state official, quoted by the Associated Press, calls the attacks artificial intelligence attacks. Kansas Governor Laura Kelly, in her statement and executive order of December 21, 2026, calls the attack on the Kansas Department of Labor AI-driven. No tool, vendor or method is named, so the L3 test is not met.",
     "claims": [
-     "#C1"
+     "#C1",
+     "#C6",
+     "#C7"
     ],
     "level_name": "Asserted",
     "tool_names": []
@@ -33944,7 +33953,7 @@
     }
    },
    "confidence": "Moderate",
-   "summary": "The Associated Press reports that an official in an affected state said attacks since December 4 have hit at least 17 states' unemployment systems, that at least seven took portals offline, and that the official called them artificial intelligence attacks. The Washington Post reports that Texas, New Jersey, Kansas, Wisconsin and Maryland took unemployment sites offline.",
+   "summary": "Attacks since early December 2026 hit state unemployment insurance systems across the US. An official told the Associated Press that at least 17 states were hit; Kansas's executive order of December 21 counts over thirty and calls the attacks AI-powered. Kansas, Missouri and Maryland declared emergencies. Kansas says claimants' data from 2018 to 2026 may have been accessed.",
    "claims": [
     {
      "id": "C1",
@@ -34001,10 +34010,68 @@
       "SRC-327e15915e"
      ],
      "date": "2026-12-17"
+    },
+    {
+     "id": "C6",
+     "speaker": "Governor Laura Kelly",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Kansas Governor Laura Kelly declared a state of disaster emergency on December 21, 2026 and issued Executive Order 26-08, which lets the Kansas Department of Labor accept unemployment claims outside the usual two-week filing window. Her statement refers to \"the AI-driven cyberattack on KDOL\", as KCUR and KSHB report. It names no tool or method.",
+     "sources": [
+      "SRC-d35d6aaa5c",
+      "SRC-6740a3548d"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C7",
+     "speaker": "Governor Laura Kelly",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Record reports that the Kansas executive order says unemployment insurance systems in over thirty states have been attacked since December 7, 2026 and describes the attacks as \"powered by artificial intelligence\".",
+     "sources": [
+      "SRC-0754c25319"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C8",
+     "speaker": "Kansas Department of Labor",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Kansas Department of Labor says personal information of people who filed unemployment claims between July 1, 2018 and December 9, 2026 may have been accessed, including names, dates of birth, contact information, Social Security numbers and bank account details, that the attack is contained, and that it has no estimated date for restoring full public access, as KCUR and KSHB report. The attack was first disclosed on December 8. KSHB reports that Kansas investigators say the attack targeted 30 other states.",
+     "sources": [
+      "SRC-d35d6aaa5c",
+      "SRC-6740a3548d"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C9",
+     "speaker": "Governor Mike Kehoe",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Missouri Governor Mike Kehoe declared a state of emergency on December 15, 2026 under Executive Order 26-23, in force until March 31, 2027. The governor's office said the order follows recent AI-driven cyber incidents on public and private networks across the country. Missouri's unemployment system, UInteract, detected suspicious activity and an attempted unauthorized access, and the state disabled some features, KCTV reports.",
+     "sources": [
+      "SRC-e67ca32a85"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C10",
+     "speaker": "KCUR",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "KCUR reports that Maryland and Missouri have also declared states of emergency. The Record reports that Kansas was the third state to do so and that Wyoming's governor said unauthorized activity on state web servers forced systems offline.",
+     "sources": [
+      "SRC-d35d6aaa5c",
+      "SRC-0754c25319"
+     ],
+     "date": "2026-12-23"
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-22",
+   "last_updated": "2026-12-24",
    "sector_groups": [
     "government"
    ],
@@ -41771,12 +41838,15 @@
   },
   {
    "id": "EV-20261213-omaha-douglas-county",
-   "title": "Omaha and Douglas County, Nebraska, lose phones and networks in cyberattack",
+   "title": "Omaha and Douglas County, Nebraska, confirm ransomware attack that cut phones and networks",
    "status": "published",
    "lane": "B",
    "event_types": [
     "intrusion",
-    "outage"
+    "outage",
+    "ransomware",
+    "data_breach",
+    "extortion"
    ],
    "outage_cause": "cyber_confirmed",
    "response": null,
@@ -41837,7 +41907,9 @@
      "voter registration",
      "county health, general assistance and veterans offices"
     ],
-    "data_types": []
+    "data_types": [
+     "data relating to residents (types not disclosed)"
+    ]
    },
    "ai_link": {
     "level": 0,
@@ -41846,9 +41918,10 @@
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "The Douglas Omaha Technology Commission's chief information officer declined to confirm whether the attack involved AI. No AI link is reported.",
+    "rationale": "The Douglas Omaha Technology Commission's chief information officer declined to confirm whether the attack involved AI. The joint statement of December 23, 2026 confirms ransomware and, as reported, makes no AI link. No AI link is reported.",
     "claims": [
-     "#C5"
+     "#C5",
+     "#C11"
     ],
     "level_name": "None",
     "tool_names": []
@@ -41856,12 +41929,10 @@
    "campaigns": [],
    "severity": {
     "duration": {
-     "score": 2,
+     "score": 3,
      "claims": [
       "#C1",
-      "#C4",
-      "#C7",
-      "#C8"
+      "#C11"
      ]
     },
     "reach": {
@@ -41886,7 +41957,7 @@
     }
    },
    "confidence": "Moderate",
-   "summary": "Omaha and Douglas County officials say a cyberattack that began early on December 13, 2026 knocked out phones, computers and networks, forcing manual police booking and closing some county offices. The mayor says 911 remains operational. Officials say recovery could take days or weeks and have not said what type of attack it was.",
+   "summary": "Omaha and Douglas County officials say a ransomware attack that began on December 13, 2026 knocked out phones, computers and networks, forcing manual police booking and closing county offices. On December 23 they confirmed that data relating to residents was stolen. The INC group claimed the attack on December 22. The mayor says 911 stayed operational.",
    "claims": [
     {
      "id": "C1",
@@ -41975,11 +42046,44 @@
       "SRC-214d7a4e99"
      ],
      "date": "2026-12-16"
+    },
+    {
+     "id": "C9",
+     "speaker": "Mayor John Ewing Jr. and Douglas County Board Chairman Roger Garcia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Omaha Mayor John Ewing Jr. and Douglas County Board Chairman Roger Garcia said in a joint statement on December 23, 2026 that the city and county have been dealing with a ransomware gang since the attack emerged on December 13, that data relating to the city's residents was stolen, that a forensic analysis is continuing, and that they are working with the FBI and other agencies. They did not say what data was taken, The Record reports.",
+     "sources": [
+      "SRC-0754c25319"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C10",
+     "speaker": "INC",
+     "speaker_type": "claimant",
+     "stance": "asserts",
+     "statement": "The Record reports that the INC ransomware group took credit for the attack on the evening of December 22, 2026 and threatened to leak stolen data unless an undisclosed ransom was paid within six days.",
+     "sources": [
+      "SRC-0754c25319"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C11",
+     "speaker": "The Record",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Record reports that as of December 23, 2026 public buildings had reopened with limited services, 911 was working with a separate number for non-emergencies, many government websites were back online, and residents had to download tax forms and return them by mail or in person. It reports no statement by either official tying the attack to AI or to the attacks on state unemployment systems.",
+     "sources": [
+      "SRC-0754c25319"
+     ],
+     "date": "2026-12-23"
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-18",
-   "last_verified": "2026-12-18",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
    "sector_groups": [
     "government"
    ],

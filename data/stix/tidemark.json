@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--78997a2b-ce0a-5f9f-bc55-b143802ec529",
+ "id": "bundle--49462edb-8423-5da3-80f8-5bfbdedc8dde",
  "objects": [
   {
    "type": "identity",
@@ -5827,7 +5827,7 @@
    "created": "2026-12-17T00:00:00.000Z",
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
-   "name": "US state unemployment insurance agencies (at least 17 states)",
+   "name": "US state unemployment insurance agencies",
    "identity_class": "organization",
    "sectors": [
     "government"
@@ -25377,13 +25377,13 @@
    "id": "incident--466b62b6-4519-57f9-8843-2dd52d3e74de",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
-   "name": "Attacks hit unemployment systems in at least 17 US states",
-   "description": "The Associated Press reports that an official in an affected state said attacks since December 4 have hit at least 17 states' unemployment systems, that at least seven took portals offline, and that the official called them artificial intelligence attacks. The Washington Post reports that Texas, New Jersey, Kansas, Wisconsin and Maryland took unemployment sites offline.",
+   "name": "Attacks hit unemployment systems in over 30 US states, by Kansas's count",
+   "description": "Attacks since early December 2026 hit state unemployment insurance systems across the US. An official told the Associated Press that at least 17 states were hit; Kansas's executive order of December 21 counts over thirty and calls the attacks AI-powered. Kansas, Missouri and Maryland declared emergencies. Kansas says claimants' data from 2018 to 2026 may have been accessed.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -25396,7 +25396,8 @@
     "lane-A",
     "intrusion",
     "fraud",
-    "outage"
+    "outage",
+    "data_breach"
    ]
   },
   {
@@ -25404,7 +25405,7 @@
    "id": "note--b25e0ff8-0569-56bb-b8b9-e7409e4c8913",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Associated Press (asserts)",
    "content": "The Associated Press reports that an official in an affected state said attacks since December 4 have hit at least 17 states' unemployment systems, that at least seven took portals offline, and that the official called them artificial intelligence attacks.",
@@ -25423,7 +25424,7 @@
    "id": "note--8a4b59ad-5e42-5f0a-a2fc-cb5e095c07f6",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "The Washington Post (asserts)",
    "content": "The Washington Post reports that Texas, New Jersey, Kansas, Wisconsin and Maryland took unemployment sites offline.",
@@ -25442,7 +25443,7 @@
    "id": "note--0422e768-a4aa-5161-a853-37fc68c84631",
    "spec_version": "2.1",
    "created": "2026-12-13T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Mississippi Department of Employment Security (asserts)",
    "content": "The Mississippi Department of Employment Security says it identified a coordinated cyberattack on its unemployment insurance system, part of broader activity affecting unemployment systems across the country, took the system offline on December 13, 2026 as a precaution, and had not identified a data breach.",
@@ -25461,7 +25462,7 @@
    "id": "note--c0443e87-4762-5b2a-8396-2e16edf55a5e",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Connecticut Department of Labor (asserts)",
    "content": "The Connecticut Department of Labor says it shut down the ReEmployCT unemployment system on Sunday, December 13, 2026 after a cyberattack, that some filers' information was exposed and those filers will be notified, that payments resumed first for claims filed December 11 to 13, and that it expected to relaunch the system on December 22, 2026.",
@@ -25480,12 +25481,107 @@
    "id": "note--b30a4d58-f41c-562c-88ed-b196cafe0b62",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "CT Mirror (asserts)",
    "content": "CT Mirror reports that the Connecticut Department of Labor took ReEmployCT offline after detecting fraudulent activity, that roughly 66,000 accounts, about 3 percent of current and former accounts, may be affected, that the perpetrators had not been identified though states believe the attackers used artificial intelligence, and that national reports count at least 17 states affected.",
    "authors": [
     "CT Mirror"
+   ],
+   "object_refs": [
+    "incident--466b62b6-4519-57f9-8843-2dd52d3e74de"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f0e63d7c-7a0f-540e-a0c0-224658f42c18",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Governor Laura Kelly (asserts)",
+   "content": "Kansas Governor Laura Kelly declared a state of disaster emergency on December 21, 2026 and issued Executive Order 26-08, which lets the Kansas Department of Labor accept unemployment claims outside the usual two-week filing window. Her statement refers to \"the AI-driven cyberattack on KDOL\", as KCUR and KSHB report. It names no tool or method.",
+   "authors": [
+    "Governor Laura Kelly"
+   ],
+   "object_refs": [
+    "incident--466b62b6-4519-57f9-8843-2dd52d3e74de"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--da801bb3-cccb-5ce9-a2e9-3af44932208d",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Governor Laura Kelly (asserts)",
+   "content": "The Record reports that the Kansas executive order says unemployment insurance systems in over thirty states have been attacked since December 7, 2026 and describes the attacks as \"powered by artificial intelligence\".",
+   "authors": [
+    "Governor Laura Kelly"
+   ],
+   "object_refs": [
+    "incident--466b62b6-4519-57f9-8843-2dd52d3e74de"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2a8e3061-53b6-5ff9-b5e2-ad75daa8a845",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Kansas Department of Labor (asserts)",
+   "content": "The Kansas Department of Labor says personal information of people who filed unemployment claims between July 1, 2018 and December 9, 2026 may have been accessed, including names, dates of birth, contact information, Social Security numbers and bank account details, that the attack is contained, and that it has no estimated date for restoring full public access, as KCUR and KSHB report. The attack was first disclosed on December 8. KSHB reports that Kansas investigators say the attack targeted 30 other states.",
+   "authors": [
+    "Kansas Department of Labor"
+   ],
+   "object_refs": [
+    "incident--466b62b6-4519-57f9-8843-2dd52d3e74de"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7d2622b3-49a9-577c-95fe-1be03ccd8cd6",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Governor Mike Kehoe (asserts)",
+   "content": "Missouri Governor Mike Kehoe declared a state of emergency on December 15, 2026 under Executive Order 26-23, in force until March 31, 2027. The governor's office said the order follows recent AI-driven cyber incidents on public and private networks across the country. Missouri's unemployment system, UInteract, detected suspicious activity and an attempted unauthorized access, and the state disabled some features, KCTV reports.",
+   "authors": [
+    "Governor Mike Kehoe"
+   ],
+   "object_refs": [
+    "incident--466b62b6-4519-57f9-8843-2dd52d3e74de"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9a3582b0-8812-558d-b2d4-deda67a1203b",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "KCUR (asserts)",
+   "content": "KCUR reports that Maryland and Missouri have also declared states of emergency. The Record reports that Kansas was the third state to do so and that Wyoming's governor said unauthorized activity on state web servers forced systems offline.",
+   "authors": [
+    "KCUR"
    ],
    "object_refs": [
     "incident--466b62b6-4519-57f9-8843-2dd52d3e74de"
@@ -30113,13 +30209,13 @@
    "id": "incident--b856f860-6767-5d93-bc38-90cd2e80f100",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
-   "name": "Omaha and Douglas County, Nebraska, lose phones and networks in cyberattack",
-   "description": "Omaha and Douglas County officials say a cyberattack that began early on December 13, 2026 knocked out phones, computers and networks, forcing manual police booking and closing some county offices. The mayor says 911 remains operational. Officials say recovery could take days or weeks and have not said what type of attack it was.",
+   "name": "Omaha and Douglas County, Nebraska, confirm ransomware attack that cut phones and networks",
+   "description": "Omaha and Douglas County officials say a ransomware attack that began on December 13, 2026 knocked out phones, computers and networks, forcing manual police booking and closing county offices. On December 23 they confirmed that data relating to residents was stolen. The INC group claimed the attack on December 22. The mayor says 911 stayed operational.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -30131,7 +30227,10 @@
     "ai-link-l0",
     "lane-B",
     "intrusion",
-    "outage"
+    "outage",
+    "ransomware",
+    "data_breach",
+    "extortion"
    ]
   },
   {
@@ -30139,7 +30238,7 @@
    "id": "note--902d4b5a-a3ac-52c9-ae8b-40af4084aa12",
    "spec_version": "2.1",
    "created": "2026-12-15T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "WOWT (asserts)",
    "content": "WOWT reports that the city and county outage began early on Sunday, December 13, 2026.",
@@ -30158,7 +30257,7 @@
    "id": "note--d85753b8-3059-5f9f-8e01-651ae5639493",
    "spec_version": "2.1",
    "created": "2026-12-15T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Derek Kruse, Douglas Omaha Technology Commission (asserts)",
    "content": "Derek Kruse, chief information officer of the Douglas Omaha Technology Commission, said at a December 15, 2026 news conference that officials knew by mid-morning on December 13 that the outage was a cyberattack, and called it an active criminal investigation, as reported by WOWT.",
@@ -30177,7 +30276,7 @@
    "id": "note--45d72644-5239-54b2-8b3d-42e67be236c8",
    "spec_version": "2.1",
    "created": "2026-12-15T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Omaha and Douglas County officials (asserts)",
    "content": "Omaha and Douglas County officials say county agencies lost internet and phone access, police reports and booking are being done by hand, the county treasurer cannot take payments and the election office cannot process voter registrations, as reported by WOWT.",
@@ -30196,7 +30295,7 @@
    "id": "note--d6079cd1-faa5-5593-86a5-2a7ee22f3327",
    "spec_version": "2.1",
    "created": "2026-12-15T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Omaha and Douglas County officials (asserts)",
    "content": "Omaha and Douglas County officials say services could take days or weeks to return to normal, and that county health, general assistance and veterans offices would close on December 16, 2026, as reported by WOWT.",
@@ -30215,7 +30314,7 @@
    "id": "note--fcaaebed-eb21-540f-aef0-59187bd14320",
    "spec_version": "2.1",
    "created": "2026-12-15T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Derek Kruse, Douglas Omaha Technology Commission (asserts)",
    "content": "WOWT reports that Derek Kruse declined to confirm whether the attack involved AI or was connected to attacks on Microsoft servers reported the previous month.",
@@ -30234,7 +30333,7 @@
    "id": "note--81bac0c9-96d3-5763-ab75-9e8676e12486",
    "spec_version": "2.1",
    "created": "2026-12-15T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Mayor John Ewing Jr. (asserts)",
    "content": "Omaha Mayor John Ewing Jr. said 911 and all emergency services remained operational, as reported by WOWT.",
@@ -30253,7 +30352,7 @@
    "id": "note--12e03149-937b-5e32-a309-26dc458df36d",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "KETV (asserts)",
    "content": "KETV reports that several offices and systems across Omaha and Douglas County were still down on December 16, 2026, that the city asked residents to call ahead before visiting its facilities, and that officials stopped short of linking the attack to a nationwide cyberattack.",
@@ -30272,12 +30371,69 @@
    "id": "note--c353f1b0-c6b7-5df6-9f98-3b8095aabfa7",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "WOWT (asserts)",
    "content": "WOWT reports that Omaha and Douglas County planned a staggered return of services, with county health offices, WIC clinics, vital statistics, general assistance and the Omaha police impound lot reopening with limited hours on December 17, 2026, while county treasurer payments were still unavailable on the evening of December 16.",
    "authors": [
     "WOWT"
+   ],
+   "object_refs": [
+    "incident--b856f860-6767-5d93-bc38-90cd2e80f100"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7100b995-a07e-5f38-b797-05c9783c550e",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Mayor John Ewing Jr. and Douglas County Board Chairman Roger Garcia (asserts)",
+   "content": "Omaha Mayor John Ewing Jr. and Douglas County Board Chairman Roger Garcia said in a joint statement on December 23, 2026 that the city and county have been dealing with a ransomware gang since the attack emerged on December 13, that data relating to the city's residents was stolen, that a forensic analysis is continuing, and that they are working with the FBI and other agencies. They did not say what data was taken, The Record reports.",
+   "authors": [
+    "Mayor John Ewing Jr. and Douglas County Board Chairman Roger Garcia"
+   ],
+   "object_refs": [
+    "incident--b856f860-6767-5d93-bc38-90cd2e80f100"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--195aea88-2146-5325-af69-6b99668ff41a",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "INC (asserts)",
+   "content": "The Record reports that the INC ransomware group took credit for the attack on the evening of December 22, 2026 and threatened to leak stolen data unless an undisclosed ransom was paid within six days.",
+   "authors": [
+    "INC"
+   ],
+   "object_refs": [
+    "incident--b856f860-6767-5d93-bc38-90cd2e80f100"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--21368da4-07a3-5e00-97de-d96a397a6773",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Record (asserts)",
+   "content": "The Record reports that as of December 23, 2026 public buildings had reopened with limited services, 911 was working with a separate number for non-emergencies, many government websites were back online, and residents had to download tax forms and return them by mail or in person. It reports no statement by either official tying the attack to AI or to the attacks on state unemployment systems.",
+   "authors": [
+    "The Record"
    ],
    "object_refs": [
     "incident--b856f860-6767-5d93-bc38-90cd2e80f100"
