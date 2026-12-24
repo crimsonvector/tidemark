@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-24T11:40:24Z",
+  "generated": "2026-12-24T13:30:34Z",
   "data_cutoff": "2026-12-24",
   "counts": {
-   "events": 394,
+   "events": 395,
    "campaigns": 14,
-   "entities": 399,
+   "entities": 400,
    "tools": 5,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 774
+   "sources": 775
   }
  },
  "events": [
@@ -20272,6 +20272,122 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261102-university-of-mississippi-medical-center"
+  },
+  {
+   "id": "EV-20261104-beta-bionics",
+   "title": "Beta Bionics discloses unauthorized access and file exfiltration in an SEC filing",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-beta-bionics",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Beta Bionics",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-04",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-11-04",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "files (types not disclosed)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Beta Bionics said in a Form 8-K filed on December 23, 2026 that it determined on November 4 that unauthorized access to some of its information technology systems had occurred and that files were exfiltrated. It reported no impact on its products, patient safety or operations, has begun notifying affected parties and regulators, and expects no material impact.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Beta Bionics",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Beta Bionics, Inc. says in a Form 8-K (Item 8.01) filed on December 23, 2026 that it determined on November 4, 2026 that unauthorized access to certain of its information technology systems had occurred, that it contained the issue, and that its investigation found that certain files were exfiltrated. It says the data has not, to its knowledge, been publicly released or used for fraud, that it has begun notifying affected parties and regulators, that it has identified no impact on its products, patient safety or manufacturing, and that it expects no material impact.",
+     "sources": [
+      "SRC-818ab09764"
+     ],
+     "date": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "last_verified": "2026-12-24",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261104-beta-bionics"
   },
   {
    "id": "EV-20261104-credit-mutuel-arkea",

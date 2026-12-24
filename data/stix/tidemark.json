@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--dd8c3f6a-d3a6-5343-a9f2-327f05afbcba",
+ "id": "bundle--45ec4f1d-dae5-5aef-9845-387b3cc8bdf5",
  "objects": [
   {
    "type": "identity",
@@ -807,6 +807,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--b826be9d-5c8d-5db2-80c5-31febf8f9ae9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Beta Bionics",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17470,6 +17486,51 @@
    ],
    "object_refs": [
     "incident--374c429a-4aaa-518b-bf4b-b6fa0b920286"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--a8a7900f-e022-535a-bbeb-2edaad6ce4ac",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Beta Bionics discloses unauthorized access and file exfiltration in an SEC filing",
+   "description": "Beta Bionics said in a Form 8-K filed on December 23, 2026 that it determined on November 4 that unauthorized access to some of its information technology systems had occurred and that files were exfiltrated. It reported no impact on its products, patient safety or operations, has begun notifying affected parties and regulators, and expects no material impact.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261104-beta-bionics",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261104-beta-bionics"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6f2fc025-8e75-5265-bcd6-34e2e2c2d393",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Beta Bionics (asserts)",
+   "content": "Beta Bionics, Inc. says in a Form 8-K (Item 8.01) filed on December 23, 2026 that it determined on November 4, 2026 that unauthorized access to certain of its information technology systems had occurred, that it contained the issue, and that its investigation found that certain files were exfiltrated. It says the data has not, to its knowledge, been publicly released or used for fraud, that it has begun notifying affected parties and regulators, that it has identified no impact on its products, patient safety or manufacturing, and that it expects no material impact.",
+   "authors": [
+    "Beta Bionics"
+   ],
+   "object_refs": [
+    "incident--a8a7900f-e022-535a-bbeb-2edaad6ce4ac"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -39945,6 +40006,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--374c429a-4aaa-518b-bf4b-b6fa0b920286",
    "target_ref": "identity--4d64ca42-1511-5871-b079-06df6a846c14",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--57517b63-cc99-553e-862b-bfeb5e22439c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a8a7900f-e022-535a-bbeb-2edaad6ce4ac",
+   "target_ref": "identity--b826be9d-5c8d-5db2-80c5-31febf8f9ae9",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

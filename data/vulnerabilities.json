@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-24T11:40:16Z",
+  "generated": "2026-12-24T13:30:27Z",
   "data_cutoff": "2026-12-24",
   "counts": {
-   "events": 394,
+   "events": 395,
    "campaigns": 14,
-   "entities": 399,
+   "entities": 400,
    "tools": 5,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 774
+   "sources": 775
   }
  },
  "vulnerabilities": [

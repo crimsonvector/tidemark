@@ -2,6 +2,10 @@
 
 ## 2026-12-24
 
+- Added: EV-20261104-beta-bionics, Beta Bionics discloses unauthorized access and file exfiltration in an SEC filing
+
+## 2026-12-24
+
 - Added: EV-20260626-thailand-ministry-of-finance, Thailand Ministry of Finance systems targeted by an operator running the Hermes AI agent
 - Added: EV-20261119-fbi-national-crime-information-center, FBI investigates apparent breach of its National Crime Information Center database
 - Added: EV-20261201-unnamed-internet-service-provider, Unnamed internet service provider breached via a public PHP application, Microsoft says
