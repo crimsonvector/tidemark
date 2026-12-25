@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-25T19:02:01Z",
+  "generated": "2026-12-25T19:15:14Z",
   "data_cutoff": "2026-12-25",
   "counts": {
-   "events": 405,
+   "events": 406,
    "campaigns": 14,
-   "entities": 410,
-   "tools": 5,
+   "entities": 411,
+   "tools": 6,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 797
+   "sources": 803
   }
  },
  "events": [
@@ -7827,6 +7827,186 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260701-surge-access-dental-partners"
+  },
+  {
+   "id": "EV-20260701-taiwan-government-agencies",
+   "title": "Taiwan government agencies attacked; ministry cites Open Claw among AI agent tools used",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-taiwan-government-agencies",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Taiwan government agencies",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-07-01",
+     "precision": "month",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-07-01",
+     "precision": "month",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-08-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 5,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [
+     "TOOL-openclaw"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Taiwan's Ministry of Digital Affairs says the attacks on its government's agencies mixed manual operations with AI agent-assisted attacks such as Open Claw, naming no role. Dream's tool list concerns an unnamed government; the Financial Times ties it to Taiwan.",
+    "claims": [
+     "#C1",
+     "#C5"
+    ],
+    "level_name": "Confirmed",
+    "tool_names": [
+     "OpenClaw"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Taiwan's Ministry of Digital Affairs said on August 13, 2026 that its monitoring units detected attacks on government agencies in July with clear signs of an overseas source, combining manual hacking with AI agent-assisted attacks such as Open Claw. It said affected units had been handled. It named no attacker.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Taiwan Ministry of Digital Affairs",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Taiwan's Ministry of Digital Affairs said on August 13, 2026, through its cyber security office, that monitoring units detected abnormal attacks on government agencies in July, that the investigation found clear signs of an overseas source and a hybrid of hacker operations \"結合Open Claw等AI Agent輔助攻擊的混合模式\", that alerts went out from July 20, and that affected units had been handled, as the Central News Agency, Reuters and The Next Web report; it named no attacker.",
+     "sources": [
+      "SRC-dc391ba049",
+      "SRC-9e770daf92",
+      "SRC-7db768b3b5"
+     ],
+     "date": "2026-08-13"
+    },
+    {
+     "id": "C2",
+     "speaker": "Dream",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Dream, an Israeli cybersecurity company, said in a blog post that a team of AI agents took scores of passwords from unidentified officials, stole personnel records from a justice ministry and scanned a nuclear safety agency over four days, and that it rebuilt the campaign from the agents' operational workspace; it declined to name the government, as Reuters reports.",
+     "sources": [
+      "SRC-9e770daf92"
+     ],
+     "date": "2026-08-12"
+    },
+    {
+     "id": "C3",
+     "speaker": "Dream",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "Dream said the framework was built on Hermes and OpenClaw agents running sub-agents across 12 attack waves, counted 85 cracked credentials and 1,395 files, and later found evidence of a DeepSeek-V4-Flash model; a Dream spokesperson said the research did not find evidence of a confirmed breach of the entity's systems, as CSO Online reports.",
+     "sources": [
+      "SRC-852a790bad"
+     ],
+     "date": "2026-08-13"
+    },
+    {
+     "id": "C4",
+     "speaker": "Financial Times",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Financial Times, first briefed by Dream, identified the targets of the campaign as Taiwanese, as Reuters and the Central News Agency report.",
+     "sources": [
+      "SRC-9e770daf92",
+      "SRC-dc391ba049"
+     ],
+     "date": "2026-08-13"
+    },
+    {
+     "id": "C5",
+     "speaker": "Taiwan Ministry of Digital Affairs",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Newtalk reports that the ministry's news release of August 13, 2026 gives the use of AI agents including Open Claw as a finding of its investigation (調查結果顯示), says the attackers used backup and test systems as stepping stones, and names no country or actor.",
+     "sources": [
+      "SRC-14e2b0429f"
+     ],
+     "date": "2026-08-13"
+    },
+    {
+     "id": "C6",
+     "speaker": "Lin Yi-jing, Minister of Digital Affairs",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Taiwan's digital affairs minister, Lin Yi-jing, said at a press conference that overseas hackers began using AI agent tools against the country's government agencies in July 2026 and that attacks later spread to other industries, as iThome reports on November 16, 2026. The report does not mention Open Claw.",
+     "sources": [
+      "SRC-a494a6eec1"
+     ],
+     "date": "2026-11-16"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "last_verified": "2026-12-25",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260701-taiwan-government-agencies"
   },
   {
    "id": "EV-20260703-singapore-land-authority",

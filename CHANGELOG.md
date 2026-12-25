@@ -2,6 +2,10 @@
 
 ## 2026-12-25
 
+- Added: EV-20260701-taiwan-government-agencies, Taiwan government agencies attacked; ministry cites Open Claw among AI agent tools used
+
+## 2026-12-25
+
 - Added: EV-20261130-bangladesh-agricultural-research-council, Bangladesh government servers breached through a research council's GeoServer
 
 ## 2026-12-25

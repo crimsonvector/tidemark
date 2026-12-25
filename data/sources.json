@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-25T19:01:54Z",
+  "generated": "2026-12-25T19:15:05Z",
   "data_cutoff": "2026-12-25",
   "counts": {
-   "events": 405,
+   "events": 406,
    "campaigns": 14,
-   "entities": 410,
-   "tools": 5,
+   "entities": 411,
+   "tools": 6,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 797
+   "sources": 803
   }
  },
  "sources": [
@@ -876,6 +876,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-18",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-14e2b0429f",
+   "url": "https://tw.news.yahoo.com/%E5%A2%83%E5%A4%96%E9%A7%AD%E5%AE%A2%E7%99%BC%E5%8B%95ai-agent%E6%94%BB%E6%93%8A%E6%94%BF%E5%BA%9C%E6%A9%9F%E9%97%9C-%E6%95%B8%E7%99%BC%E9%83%A8%E5%95%9F%E5%8B%95%E6%87%89%E8%AE%8A%E8%81%AF%E9%98%B2-033426220.html",
+   "title": "境外駭客發動AI Agent攻擊政府機關 數發部啟動應變聯防",
+   "publisher": "Newtalk",
+   "author": "謝莉慧",
+   "published": "2026-08-13",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },
@@ -5368,6 +5381,19 @@
    "via": null
   },
   {
+   "id": "SRC-7db768b3b5",
+   "url": "https://thenextweb.com/news/taiwan-ai-driven-hacking-campaign-open-claw",
+   "title": "Taiwan says AI agents helped hack its government in four days",
+   "publisher": "The Next Web",
+   "author": "Ana Maria Constantin",
+   "published": "2026-08-13",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-7ef8b6638e",
    "url": "https://bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system",
    "title": "Hackers reportedly breached CIA intelligence analysis system (FinCEN disclosure the same day)",
@@ -5612,6 +5638,19 @@
    "tier": "B",
    "language": "es",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-852a790bad",
+   "url": "https://csoonline.com/article/4209210/ai-agents-wage-near-autonomous-cyberattack-on-asian-government-networks.html",
+   "title": "AI agents wage near-autonomous cyberattack on Asian government networks",
+   "publisher": "CSO Online",
+   "author": "Gyana Swain",
+   "published": "2026-08-13",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },
@@ -6635,6 +6674,20 @@
    "via": null
   },
   {
+   "id": "SRC-9e770daf92",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/08/13/2003862438",
+   "title": "AI-driven hacking campaign targets Taiwan government agencies",
+   "publisher": "Taipei Times",
+   "author": "Ben Blanchard and Raphael Satter",
+   "published": "2026-08-13",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null,
+   "origin": "Reuters"
+  },
+  {
    "id": "SRC-9eecc32b19",
    "url": "https://www.sla.gov.sg/news/press-release/security-incident-involving-an-ibm-managed-cloud-environment-/",
    "title": "Security Incident Involving an IBM-managed Cloud Environment",
@@ -6878,6 +6931,19 @@
    "tier": "C",
    "language": "ru",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a494a6eec1",
+   "url": "https://www.ithome.com.tw/news/180535",
+   "title": "AI代理網攻波及臺灣十餘家企業，逾百萬份個資受影響",
+   "publisher": "iThome",
+   "author": "黃彥棻",
+   "published": "2026-11-16",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },
@@ -8982,6 +9048,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-dc391ba049",
+   "url": "https://cna.com.tw/news/afe/202608130059.aspx",
+   "title": "境外駭客發動AI代理工具攻擊政府網站 數發部聯防應變",
+   "publisher": "Central News Agency",
+   "author": "趙敏雅",
+   "published": "2026-08-13",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },

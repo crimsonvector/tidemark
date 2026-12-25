@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-25T19:01:54Z",
+  "generated": "2026-12-25T19:15:05Z",
   "data_cutoff": "2026-12-25",
   "counts": {
-   "events": 405,
+   "events": 406,
    "campaigns": 14,
-   "entities": 410,
-   "tools": 5,
+   "entities": 411,
+   "tools": 6,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 797
+   "sources": 803
   }
  },
  "tools": [
@@ -61,6 +61,19 @@
    "description": "Hunt.io identifies the open-source Hermes agent from Nous Research, run without approval prompts, in an operator's files from activity against Thailand's Ministry of Finance in mid-2026.",
    "sources": [
     "SRC-83b1ed2dd1"
+   ]
+  },
+  {
+   "id": "TOOL-openclaw",
+   "name": "OpenClaw",
+   "aliases": [
+    "Open Claw"
+   ],
+   "category": "ai_enabled_tool",
+   "description": "Taiwan's Ministry of Digital Affairs names Open Claw among the AI agent tools seen in attacks on government agencies in July 2026. Dream says the operator's framework was built on Hermes and OpenClaw agents.",
+   "sources": [
+    "SRC-dc391ba049",
+    "SRC-852a790bad"
    ]
   },
   {
