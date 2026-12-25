@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-25T11:34:18Z",
+  "generated": "2026-12-25T19:01:54Z",
   "data_cutoff": "2026-12-25",
   "counts": {
-   "events": 404,
+   "events": 405,
    "campaigns": 14,
-   "entities": 409,
+   "entities": 410,
    "tools": 5,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 793
+   "sources": 797
   }
  },
  "sources": [
@@ -1526,6 +1526,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-25d16d6b94",
+   "url": "https://thefinancialexpress.com.bd/national/no-widespread-disruption-to-digital-transactions-occurred-in-any-sector",
+   "title": "No widespread disruption to digital transactions occurred in any sector",
+   "publisher": "The Financial Express (Bangladesh)",
+   "author": "FE Online Desk",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },
@@ -8056,6 +8069,19 @@
    "via": null
   },
   {
+   "id": "SRC-c4a3903b24",
+   "url": "https://www.jugantor.com/economics/1202839",
+   "title": "বিএআরসির সার্ভার থেকে হামলার সূত্রপাত",
+   "publisher": "Jugantor",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "bn",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-c4b16a15f7",
    "url": "https://www.itv.com/news/london/2026-11-19/265000-tfl-oyster-photocard-customers-may-have-had-account-details-compromised",
    "title": "265,000 TfL Oyster photocard customers may have had account details compromised",
@@ -8458,6 +8484,19 @@
    "tier": "C",
    "language": "zh",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-cec7fd8ca2",
+   "url": "https://www.dhakatribune.com/business/banks/428280/ict-minister-ai-driven-cyberattacks-steal-tk48",
+   "title": "ICT minister: AI-driven cyberattacks steal Tk48 lakh from several Bangladeshi banks",
+   "publisher": "Dhaka Tribune",
+   "author": "Tribune Report",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },
@@ -9463,6 +9502,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e922716105",
+   "url": "https://www.bssnews.net/news/459419",
+   "title": "Core systems remain secure after cyber attacks: Govt",
+   "publisher": "Bangladesh Sangbad Sangstha (BSS)",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },

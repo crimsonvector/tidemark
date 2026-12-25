@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--8ef8247c-98a2-5685-920b-82eaded68bae",
+ "id": "bundle--5bf7c898-64d1-5f12-9cd1-c0ad3bc81f55",
  "objects": [
   {
    "type": "identity",
@@ -679,6 +679,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--681ecf38-6db1-5c0e-b0c3-233536d272da",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Bangladesh Agricultural Research Council",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -23366,6 +23382,107 @@
   },
   {
    "type": "incident",
+   "id": "incident--84736cf1-b2bd-55f0-92cf-b79cff83f2a1",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Bangladesh government servers breached through a research council's GeoServer",
+   "description": "Seven Bangladeshi government bodies said on December 22, 2026 that attackers exploited a known flaw in a Bangladesh Agricultural Research Council GeoServer on November 30, and that unauthorized logins were attempted at the National Data Center on December 5. They assessed the attack as AI-assisted or AI-enabled and reported no evidence of data theft or ransomware.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261130-bangladesh-agricultural-research-council",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261130-bangladesh-agricultural-research-council"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--25cfe1e7-71d7-53b4-a516-d537957276ea",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Government of Bangladesh (joint statement of seven bodies) (asserts)",
+   "content": "A joint statement of December 22, 2026 by Bangladesh's ICT Division, Finance Division, Financial Institutions Division, National Board of Revenue, Bangladesh Bank, National Cyber Security Agency and Bangladesh Computer Council says attackers exploited CVE-2024-36401 in a GeoServer on Bangladesh Agricultural Research Council infrastructure on November 30 and gained access through remote code execution, and that unauthorized SSH logins to National Data Center servers were attempted on December 5, as BSS, The Financial Express and Jugantor report.",
+   "authors": [
+    "Government of Bangladesh (joint statement of seven bodies)"
+   ],
+   "object_refs": [
+    "incident--84736cf1-b2bd-55f0-92cf-b79cff83f2a1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3636909d-edcc-57aa-a037-2b806625e4a8",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Government of Bangladesh (joint statement of seven bodies) (asserts)",
+   "content": "The joint statement assesses the attack as \"AI-assisted or AI-enabled\" because of its rapid spread and automated activity at several stages, BSS reports; The Financial Express and Jugantor carry the same assessment, worded as a belief or appearance. It names no AI tool, model or attacker.",
+   "authors": [
+    "Government of Bangladesh (joint statement of seven bodies)"
+   ],
+   "object_refs": [
+    "incident--84736cf1-b2bd-55f0-92cf-b79cff83f2a1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c5b904c5-ada9-5876-9da5-b1f4e6d10de7",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Government of Bangladesh (joint statement of seven bodies) (asserts)",
+   "content": "The joint statement says forensic work covering November 30 to December 21 found no evidence of theft of personal or financial data, large-scale exfiltration or ransomware, and no unauthorized access to the iBAS++, online tax, universal pension, automated challan or national savings systems, as BSS and Jugantor report.",
+   "authors": [
+    "Government of Bangladesh (joint statement of seven bodies)"
+   ],
+   "object_refs": [
+    "incident--84736cf1-b2bd-55f0-92cf-b79cff83f2a1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a3f19bfe-6c0a-5b1b-a3c7-2d51f441cb88",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Government of Bangladesh (joint statement of seven bodies) (asserts)",
+   "content": "Outlets carrying the joint statement differ on containment figures: Jugantor and The Financial Express report 72 servers cleaned and rebuilt, BSS reports 17; Jugantor and BSS report 428 addresses isolated and four tunnel networks blocked, The Financial Express 482 and eight.",
+   "authors": [
+    "Government of Bangladesh (joint statement of seven bodies)"
+   ],
+   "object_refs": [
+    "incident--84736cf1-b2bd-55f0-92cf-b79cff83f2a1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--bc8617ef-9d57-5b6c-9480-d6001c0adaef",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -36853,6 +36970,44 @@
    ]
   },
   {
+   "type": "note",
+   "id": "note--939e0dbd-7ed0-54ac-aee2-67801511e09a",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Government of Bangladesh (joint statement of seven bodies) (asserts)",
+   "content": "The joint statement of December 22, 2026, which Bangladesh Bank co-issued, assesses an intrusion into government servers as AI-assisted or AI-enabled but does not say that the attacks on banks belong to it or used AI. Bangladesh Bank attributes temporary disruptions in digital banking to additional security measures, as BSS reports.",
+   "authors": [
+    "Government of Bangladesh (joint statement of seven bodies)"
+   ],
+   "object_refs": [
+    "incident--a308654a-c610-50f9-8697-3acb4d36c2f1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9fc38acd-9baf-5e7c-b925-ed53f1389bf8",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Faqir Mahbub Anam (asserts)",
+   "content": "Dhaka Tribune's headline and opening call the thefts of about Tk48 lakh AI-driven. The minister's remarks as the outlet reports them treat AI as a general concern and do not say that the thefts used it.",
+   "authors": [
+    "Faqir Mahbub Anam"
+   ],
+   "object_refs": [
+    "incident--a308654a-c610-50f9-8697-3acb4d36c2f1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
    "type": "incident",
    "id": "incident--f63947b9-2da6-579d-b18c-6dc2cabe94ac",
    "spec_version": "2.1",
@@ -41935,6 +42090,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--c9c3b57f-0609-53fe-b224-8ffef8529e1f",
    "target_ref": "identity--083ba993-ebd7-5f7a-a4d3-9dce451b7499",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--215e24ee-8a4b-5205-8872-ba9ee3218b84",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--84736cf1-b2bd-55f0-92cf-b79cff83f2a1",
+   "target_ref": "identity--681ecf38-6db1-5c0e-b0c3-233536d272da",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

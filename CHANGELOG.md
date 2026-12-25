@@ -2,6 +2,10 @@
 
 ## 2026-12-25
 
+- Added: EV-20261130-bangladesh-agricultural-research-council, Bangladesh government servers breached through a research council's GeoServer
+
+## 2026-12-25
+
 - Added: EV-20261127-anrakutei, Anrakutei says about 560,000 customer and employee records leaked after server access
 - Added: EV-20261217-tatung, Tatung subsidiary reports unauthorized access to an outsourced HR management system
 - Added: EV-20261218-jeonbuk-state-affiliated-agencies, Jeonbuk State affiliated agencies report intrusion into a shared work system

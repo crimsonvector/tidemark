@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-25T11:34:24Z",
+  "generated": "2026-12-25T19:02:01Z",
   "data_cutoff": "2026-12-25",
   "counts": {
-   "events": 404,
+   "events": 405,
    "campaigns": 14,
-   "entities": 409,
+   "entities": 410,
    "tools": 5,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 793
+   "sources": 797
   }
  },
  "events": [
@@ -29981,6 +29981,156 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261129-ionos"
   },
   {
+   "id": "EV-20261130-bangladesh-agricultural-research-council",
+   "title": "Bangladesh government servers breached through a research council's GeoServer",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-bangladesh-agricultural-research-council",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Bangladesh Agricultural Research Council",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "BD"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "A joint statement of seven Bangladeshi government bodies assesses this intrusion as AI-assisted or AI-enabled, on the grounds of its rapid spread and automated activity. It is worded as an assessment and names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Seven Bangladeshi government bodies said on December 22, 2026 that attackers exploited a known flaw in a Bangladesh Agricultural Research Council GeoServer on November 30, and that unauthorized logins were attempted at the National Data Center on December 5. They assessed the attack as AI-assisted or AI-enabled and reported no evidence of data theft or ransomware.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Government of Bangladesh (joint statement of seven bodies)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "A joint statement of December 22, 2026 by Bangladesh's ICT Division, Finance Division, Financial Institutions Division, National Board of Revenue, Bangladesh Bank, National Cyber Security Agency and Bangladesh Computer Council says attackers exploited CVE-2024-36401 in a GeoServer on Bangladesh Agricultural Research Council infrastructure on November 30 and gained access through remote code execution, and that unauthorized SSH logins to National Data Center servers were attempted on December 5, as BSS, The Financial Express and Jugantor report.",
+     "sources": [
+      "SRC-e922716105",
+      "SRC-25d16d6b94",
+      "SRC-c4a3903b24"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Government of Bangladesh (joint statement of seven bodies)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The joint statement assesses the attack as \"AI-assisted or AI-enabled\" because of its rapid spread and automated activity at several stages, BSS reports; The Financial Express and Jugantor carry the same assessment, worded as a belief or appearance. It names no AI tool, model or attacker.",
+     "sources": [
+      "SRC-e922716105",
+      "SRC-25d16d6b94",
+      "SRC-c4a3903b24"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "Government of Bangladesh (joint statement of seven bodies)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The joint statement says forensic work covering November 30 to December 21 found no evidence of theft of personal or financial data, large-scale exfiltration or ransomware, and no unauthorized access to the iBAS++, online tax, universal pension, automated challan or national savings systems, as BSS and Jugantor report.",
+     "sources": [
+      "SRC-e922716105",
+      "SRC-c4a3903b24"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C4",
+     "speaker": "Government of Bangladesh (joint statement of seven bodies)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Outlets carrying the joint statement differ on containment figures: Jugantor and The Financial Express report 72 servers cleaned and rebuilt, BSS reports 17; Jugantor and BSS report 428 addresses isolated and four tunnel networks blocked, The Financial Express 482 and eight.",
+     "sources": [
+      "SRC-c4a3903b24",
+      "SRC-25d16d6b94",
+      "SRC-e922716105"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "last_verified": "2026-12-25",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261130-bangladesh-agricultural-research-council"
+  },
+  {
    "id": "EV-20261130-college-board",
    "title": "College Board limits services while investigating a security incident",
    "status": "published",
@@ -51440,7 +51590,7 @@
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No official's own words tie AI to the attacks. The Daily Star reports that the central bank's initial assessment describes an AI-powered operation, without quoting an official; the level is left at L0 for the maintainer.",
+    "rationale": "No official's own words tie AI to the attacks on banks. The Daily Star paraphrases a central bank assessment of an AI-powered operation; the joint statement the bank co-issued makes that assessment of a separate government server intrusion and does not extend it to the banks.",
     "claims": [],
     "level_name": "None",
     "tool_names": []
@@ -51552,6 +51702,29 @@
      "statement": "Nagad said no customer's personal information or money had been affected and that it saw attempts from external sources, as The Daily Star reports.",
      "sources": [
       "SRC-76a5a5a0ba"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C8",
+     "speaker": "Government of Bangladesh (joint statement of seven bodies)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The joint statement of December 22, 2026, which Bangladesh Bank co-issued, assesses an intrusion into government servers as AI-assisted or AI-enabled but does not say that the attacks on banks belong to it or used AI. Bangladesh Bank attributes temporary disruptions in digital banking to additional security measures, as BSS reports.",
+     "sources": [
+      "SRC-e922716105",
+      "SRC-25d16d6b94"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C9",
+     "speaker": "Faqir Mahbub Anam",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Dhaka Tribune's headline and opening call the thefts of about Tk48 lakh AI-driven. The minister's remarks as the outlet reports them treat AI as a general concern and do not say that the thefts used it.",
+     "sources": [
+      "SRC-cec7fd8ca2"
      ],
      "date": "2026-12-22"
     }
