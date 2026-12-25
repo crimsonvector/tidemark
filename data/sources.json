@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-24T13:30:27Z",
-  "data_cutoff": "2026-12-24",
+  "generated": "2026-12-25T11:34:18Z",
+  "data_cutoff": "2026-12-25",
   "counts": {
-   "events": 395,
+   "events": 404,
    "campaigns": 14,
-   "entities": 400,
+   "entities": 409,
    "tools": 5,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 775
+   "sources": 793
   }
  },
  "sources": [
@@ -81,6 +81,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-018d142a9d",
+   "url": "https://www.sbbit.jp/article/cont1/188968",
+   "title": "安楽亭、不正アクセスで約56万件の個人情報漏えい",
+   "publisher": "Business+IT",
+   "author": null,
+   "published": "2026-12-02",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },
@@ -163,6 +176,19 @@
    "via": null
   },
   {
+   "id": "SRC-044c5a1537",
+   "url": "https://bdnews24.com/business/cs6uvih2fa",
+   "title": "Bangladesh Bank names 14 institutions hit by cyberattacks",
+   "publisher": "bdnews24.com",
+   "author": "Staff Correspondent",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-048c988f07",
    "url": "https://egw.news/gaming/news/39109/fnatic-hit-by-cyberattack-the-cabal-hackers-claim--JVwn4zVfq",
    "title": "Fnatic Hit by Cyberattack – The Cabal Hackers Claim to Have Stolen Data From Over 305,000 Users",
@@ -211,6 +237,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0660efaae4",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261222de95509",
+   "title": "マイナポータルに不正アクセス 一部サービス停止",
+   "publisher": "NHK",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },
@@ -630,6 +669,20 @@
    "accessed": "2026-12-19",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-0f7ba254db",
+   "url": "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198",
+   "title": "IKEA data breach affects 723,000 customers in Switzerland",
+   "publisher": "swissinfo.ch",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null,
+   "origin": "Keystone-SDA"
   },
   {
    "id": "SRC-0f8ae5bbfe",
@@ -1122,6 +1175,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-1c9a7a418e",
+   "url": "https://www.blick.ch/wirtschaft/ikea-schweiz-cyberattacke-trifft-schweizer-kunden/7t401k3",
+   "title": "723'000 Schweizer betroffen: Cyberattacke trifft Ikea-Kunden",
+   "publisher": "Blick",
+   "author": "Bernadette Hogg and Patrik Berger",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "de",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },
@@ -2870,6 +2936,19 @@
    "via": null
   },
   {
+   "id": "SRC-431ddd8435",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261223de96521",
+   "title": "日本KFC アプリ会員最大1700万人余の情報漏えいの可能性",
+   "publisher": "NHK",
+   "author": null,
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-434a98896b",
    "url": "https://www.lowyat.net/2026/397939/smart-selangor-system-fully-operational/",
    "title": "Smart Selangor, Flexi Parking Payment System Now Fully Operational",
@@ -2957,6 +3036,19 @@
    "tier": "C",
    "language": "pl",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-46108811c1",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/16/57066.html",
+   "title": "安楽亭が運用するシステムに不正アクセス、約56万件の個人情報が漏えい",
+   "publisher": "ScanNetSecurity",
+   "author": null,
+   "published": "2026-12-16",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },
@@ -3663,6 +3755,19 @@
    "via": null
   },
   {
+   "id": "SRC-572cf6b9c4",
+   "url": "https://crypto.news/paribu-crypto-exchange-hack-13-million-loss/",
+   "title": "Paribu crypto exchange hack: $13 million loss",
+   "publisher": "crypto.news",
+   "author": "Olivia Stephanie",
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-578bf73479",
    "url": "https://trmlabs.com/resources/blog/2026s-biggest-hack-to-date-attackers-drained-usd-319-million-in-bitcoin-from-liquid-network-then-returned-85-of-funds",
    "title": "2026's Biggest Hack To Date: Attackers Drained USD 319 Million in Bitcoin From Liquid Network, Then Returned 85% of Funds",
@@ -3802,6 +3907,19 @@
    "tier": "C",
    "language": "ko",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-5c4a3bc005",
+   "url": "https://www.nocutnews.co.kr/news/6625070",
+   "title": "전북도 출연기관 업무시스템 해킹",
+   "publisher": "Nocut News",
+   "author": "최명국",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "ko",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },
@@ -4833,6 +4951,19 @@
    "via": null
   },
   {
+   "id": "SRC-747ce17003",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
+   "title": "マイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに",
+   "publisher": "ITmedia NEWS",
+   "author": "梅林日奈子",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-748660f2fb",
    "url": "https://mothership.sg/2026/12/changi-airport-group-cybersecurity/",
    "title": "Changi Airport Group hit by cybersecurity breach: 1.7 million passengers' passport info stolen",
@@ -4896,6 +5027,20 @@
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-76a5a5a0ba",
+   "url": "https://asianews.network/ai-driven-cyberattacks-pound-digital-banking-in-bangladesh/",
+   "title": "AI-driven cyberattacks pound digital banking in Bangladesh",
+   "publisher": "Asia News Network",
+   "author": null,
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null,
+   "origin": "The Daily Star"
   },
   {
    "id": "SRC-76b0ef5e8a",
@@ -6529,6 +6674,19 @@
    "via": null
   },
   {
+   "id": "SRC-a01e60984b",
+   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+   "title": "ケンタッキー、最大1745万人分の会員情報流出か 外部データ分析サービスに不正アクセス",
+   "publisher": "ITmedia NEWS",
+   "author": "岡田有花",
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-a0983da677",
    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
@@ -7687,6 +7845,20 @@
    "via": null
   },
   {
+   "id": "SRC-c087cf674f",
+   "url": "https://geneonline.news/大同-2371-代子公司群曜數位科技股份有限公司公告/",
+   "title": "大同 (2371) 代子公司群曜數位科技股份有限公司公告發生資訊安全事件",
+   "publisher": "GeneOnline",
+   "author": "ARTHUR",
+   "published": "2026-12-18",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null,
+   "origin": "Tatung (TWSE material information announcement)"
+  },
+  {
    "id": "SRC-c09ecc3535",
    "url": "https://jornaleconomico.sapo.pt/noticias/caixa-alvo-de-ciberataque-servicos-devem-regressar-dentro-de-dois-dias",
    "title": "Caixa alvo de ciberataque. Serviços devem regressar em dois dias",
@@ -8105,6 +8277,20 @@
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-c85e00292e",
+   "url": "https://wdbo.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A",
+   "title": "Cyber incident disables Orlando Health network, forcing manual record keeping",
+   "publisher": "WDBO",
+   "author": "Angel Green",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null,
+   "origin": "WFTV"
   },
   {
    "id": "SRC-c86de4549b",
@@ -9372,6 +9558,19 @@
    "via": null
   },
   {
+   "id": "SRC-eb1245d89d",
+   "url": "https://www.dhakatribune.com/business/banks/428274/bb-12-banks-1-nbfi-nagad-affected-by",
+   "title": "BB: 12 banks, 1 NBFI, Nagad affected by cyberattacks",
+   "publisher": "Dhaka Tribune",
+   "author": "Tribune Report",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ebb7c4da8b",
    "url": "https://www.news.at/politik/ki-generierte-angriffe-auf-staatsschutz",
    "title": "KI-generierte Angriffe auf Staatsschutz",
@@ -9420,6 +9619,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-eccee9094d",
+   "url": "https://www.segye.com/newsView/20261221514708",
+   "title": "전북도 출연기관 공동 업무시스템 해킹 (앞서 김제사랑상품권 운영 대행사도 유출 신고)",
+   "publisher": "Segye Ilbo",
+   "author": "김동욱",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "ko",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },
@@ -9589,6 +9801,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f106f535d8",
+   "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
+   "title": "Paribu suspends withdrawals after $13.6 million hot wallet theft",
+   "publisher": "Cointelegraph",
+   "author": "Helen Partz",
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },
@@ -9824,6 +10049,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f7de5841a6",
+   "url": "https://www.fox35orlando.com/news/cyber-event-disrupts-orlando-health-electronic-systems-phone-lines",
+   "title": "'Cyber event' disrupts Orlando Health electronic systems, phone lines",
+   "publisher": "FOX 35 Orlando",
+   "author": "FOX 35 Digital Staff and Chris Lindsay",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
   },

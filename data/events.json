@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-24T13:30:34Z",
-  "data_cutoff": "2026-12-24",
+  "generated": "2026-12-25T11:34:24Z",
+  "data_cutoff": "2026-12-25",
   "counts": {
-   "events": 395,
+   "events": 404,
    "campaigns": 14,
-   "entities": 400,
+   "entities": 409,
    "tools": 5,
    "vulnerabilities": 8,
    "observed": 3,
-   "sources": 775
+   "sources": 793
   }
  },
  "events": [
@@ -28623,6 +28623,154 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261126-uk-department-for-work-and-pensions"
   },
   {
+   "id": "EV-20261127-anrakutei",
+   "title": "Anrakutei says about 560,000 customer and employee records leaked after server access",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-anrakutei",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Anrakutei",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-27",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "detected": {
+     "date": "2026-11-28",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-02",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "email addresses",
+     "phone numbers",
+     "addresses",
+     "birth year and gender",
+     "reservation and takeout order details",
+     "employee personnel data"
+    ],
+    "people_affected": {
+     "max": 560000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Anrakutei said on December 2, 2026 that a server of a system it operates was accessed without authorization on November 27 and that about 560,000 records of customers and current and former group employees leaked. It said no bank account or card data was involved and reported to the regulator and police.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Anrakutei",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Anrakutei announced on December 2, 2026 that a third party accessed a server of a system it operates on November 27, that suspicious communication records were confirmed on November 28, and that about 560,000 personal data records leaked, as ScanNetSecurity reports.",
+     "sources": [
+      "SRC-46108811c1"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anrakutei",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Anrakutei said the about 560,000 records cover app members, reservation and takeout customers, people who contacted the company, a subsidiary's newsletter members and current and former group employees, that no bank account or credit card data leaked, and that it reported to the Personal Information Protection Commission and consulted the police, as Business+IT reports.",
+     "sources": [
+      "SRC-018d142a9d"
+     ],
+     "date": "2026-12-02"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "last_verified": "2026-12-25",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261127-anrakutei"
+  },
+  {
    "id": "EV-20261127-construction-industry-council-hong-kong",
    "title": "Hong Kong construction council app breach may expose about 500,000 workers' data",
    "status": "published",
@@ -49090,6 +49238,130 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261217-orlen"
   },
   {
+   "id": "EV-20261217-tatung",
+   "title": "Tatung subsidiary reports unauthorized access to an outsourced HR management system",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-tatung",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Tatung",
+     "kind": "company",
+     "sector_group": "manufacturing_industrial",
+     "sector_name": "Manufacturing and industrial",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "employee personnel data"
+    ],
+    "people_affected": {
+     "value": 12,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Tatung said in an exchange filing on December 17, 2026 that a third party exploited weaknesses in an outsourced human resources system used by a subsidiary and accessed and altered personnel data of 12 employees. It said there is no material impact on its finances or business.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Tatung",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Tatung (2371) said in a material information filing on December 17, 2026 that weaknesses in authentication and access control of an outsourced human resources system used by its subsidiary 群曜數位科技 were exploited by a third party, that partial personnel data of 12 employees was accessed and altered, that the vendor fixed the weakness, and that there is no material impact on finances or business, as iThome reports.",
+     "sources": [
+      "SRC-734e8f144d"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C2",
+     "speaker": "Tatung",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Tatung said in its material information announcement of December 17, 2026, on behalf of its subsidiary 群曜數位科技, that a vendor's investigation found weaknesses in the authentication and access control of an outsourced human resources system, that a third party exploited them to access and alter personnel data of 12 employees, that the flaw was fixed and the matter reported to the competent authority, and that there is no material impact on finances or operations, as the copy carried by GeneOnline shows.",
+     "sources": [
+      "SRC-c087cf674f"
+     ],
+     "date": "2026-12-17"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-25",
+   "last_verified": "2026-12-25",
+   "sector_groups": [
+    "manufacturing_industrial"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261217-tatung"
+  },
+  {
    "id": "EV-20261217-us-department-of-state",
    "title": "State Department takes multiple systems offline over a potential security incident",
    "status": "published",
@@ -49860,6 +50132,293 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261218-hrd-korea"
   },
   {
+   "id": "EV-20261218-jeonbuk-state-affiliated-agencies",
+   "title": "Jeonbuk State affiliated agencies report intrusion into a shared work system",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-jeonbuk-state-affiliated-agencies",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Jeonbuk State affiliated agencies",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "provincial"
+    }
+   ],
+   "countries": [
+    "KR"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "shared work system of nine province-funded agencies (budget, accounting, HR, e-documents, email, messenger)"
+    ],
+    "data_types": [
+     "email addresses",
+     "phone numbers",
+     "user IDs"
+    ],
+    "people_affected": {
+     "max": 500,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Jeonbuk Special Self-Governing Province said on December 21, 2026 that an outside party accessed the messenger server of a shared work system used by nine province-funded agencies on December 18, viewing server memory and database information. Email addresses, phone numbers and IDs of about 500 users may have leaked.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Jeonbuk State",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Jeonbuk State said on December 21, 2026 that unauthorized external access to the messenger server of a Kakao Cloud-based shared work system used by nine province-funded agencies was detected at about 20:53 on December 18, that the attacker viewed server memory and database information and changed configuration files, that email addresses, phone numbers and IDs of about 500 users may have leaked, and that it reported the incident to KISA and the Ministry of the Interior and Safety, as Segye Ilbo reports.",
+     "sources": [
+      "SRC-eccee9094d"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Jeonbuk State",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Jeonbuk State said that the system serving nine public agencies under the province, with about 500 users, was accessed without authorization on December 18 and its database queried, that the network was isolated and logs secured, and that a response team formed on December 19 is examining the cause, route and scope of the leak, as Nocut News reports.",
+     "sources": [
+      "SRC-5c4a3bc005"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "last_verified": "2026-12-25",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261218-jeonbuk-state-affiliated-agencies"
+  },
+  {
+   "id": "EV-20261218-nippon-kfc",
+   "title": "Nippon KFC says data of up to 17.45 million app members may have leaked at a vendor",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-nippon-kfc",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Nippon KFC",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "KFC app membership data held in an external cloud data analysis service",
+     "KFC card functions (partly suspended)"
+    ],
+    "data_types": [
+     "names",
+     "phone numbers",
+     "dates of birth",
+     "KFC card numbers and PINs",
+     "member numbers",
+     "email addresses",
+     "linked loyalty IDs"
+    ],
+    "people_affected": {
+     "max": 17450000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Nippon KFC said on December 23, 2026 that an external cloud data analysis service it uses was accessed without authorization on December 18 and that customer data was extracted, putting data of up to about 17.45 million app members under investigation. It holds no card numbers or app passwords.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Nippon KFC",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nippon KFC announced on December 23, 2026 that a cloud data analysis service run by an external provider was accessed without authorization on December 18, that an unauthorized extraction of customer personal data was found on December 19, that data of up to about 17.45 million members is under investigation, including names, phone numbers, dates of birth, KFC card numbers and PINs, and that it does not hold credit card numbers or app passwords, as ITmedia NEWS reports.",
+     "sources": [
+      "SRC-a01e60984b"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "Nippon KFC",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nippon KFC said an external IT service it uses was accessed without authorization and that information of more than 17 million app members may have leaked, as NHK reports on December 23, 2026.",
+     "sources": [
+      "SRC-431ddd8435"
+     ],
+     "date": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "last_verified": "2026-12-25",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261218-nippon-kfc"
+  },
+  {
    "id": "EV-20261218-sumitomo-mitsui-trust-bank",
    "title": "Sumitomo Mitsui Trust Bank says up to 3.77 million customer records may have leaked",
    "status": "published",
@@ -50012,6 +50571,139 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261218-sumitomo-mitsui-trust-bank"
+  },
+  {
+   "id": "EV-20261219-digital-agency-japan-mynaportal",
+   "title": "Japan's Digital Agency suspends Mynaportal application services after unauthorized access",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-digital-agency-japan",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Digital Agency (Japan)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "impact_began": {
+     "date": "2026-12-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Mynaportal electronic applications to local governments",
+     "one-stop corporate registration service"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Japan's Digital Minister said on December 22, 2026 that the Digital Agency detected unauthorized access to Mynaportal systems on December 19 and shut down its electronic application system for local governments and the one-stop corporate registration service that day. Whether personal data leaked is under investigation; no restart date was set.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Digital Agency (Japan)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Digital Minister Toshiharu Furukawa said at a press conference on December 22, 2026 that the Digital Agency detected unauthorized access on December 19, shut down the Mynaportal electronic application system for local governments and the one-stop corporate registration service that day and cut them off from outside communication, that moving procedures, application status checks and registration of public-money receiving accounts were unavailable, and that leakage and cause are under investigation with no restart date, as ITmedia NEWS reports.",
+     "sources": [
+      "SRC-747ce17003"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Digital Agency (Japan)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Digital Minister Furukawa said unauthorized access to the Mynaportal system was detected and that some services, including moving, child allowance and passport applications, were stopped as a precaution, as NHK reports on December 22, 2026.",
+     "sources": [
+      "SRC-0660efaae4"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "last_verified": "2026-12-25",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261219-digital-agency-japan-mynaportal"
   },
   {
    "id": "EV-20261219-duke-university",
@@ -50689,6 +51381,188 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-australia-department-of-home-affairs"
+  },
+  {
+   "id": "EV-20261220-bangladesh-banks",
+   "title": "Bangladeshi banks hit by cyberattacks; central bank names 14 institutions",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "fraud",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-bangladeshi-banks-and-financial-institutions",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Bangladeshi banks and financial institutions",
+     "kind": "other",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "BD"
+   ],
+   "dates": {
+    "impact_began": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C4"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [
+     "online and mobile banking"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No official's own words tie AI to the attacks. The Daily Star reports that the central bank's initial assessment describes an AI-powered operation, without quoting an official; the level is left at L0 for the maintainer.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C4"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C3",
+      "#C4"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Bangladesh Bank named 14 institutions hit by cyberattacks on December 22, 2026: 12 banks, a non-bank lender and the mobile service Nagad. A minister said Tk48 lakh was stolen from three banks; The Daily Star reports most banks took online banking offline from December 20 for about three days.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Bangladesh Bank",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Bangladesh Bank named 14 institutions hit by cyberattacks in a message to journalists on December 22, 2026: Sonali, Janata, Agrani, Bangladesh Development Bank, Bangladesh Krishi Bank, Islami, Dutch-Bangla, Prime, Citizens, Padma, ONE and NRB banks, Meridian Finance and Investment, and Nagad, without stating the nature or extent of each attack, as bdnews24.com reports; bdnews24.com reports that some institutions suffered thefts of customers' money.",
+     "sources": [
+      "SRC-044c5a1537"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Bangladesh Bank",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Bangladesh Bank said 12 banks, one non-bank financial institution and Nagad were affected, sent an IT team to each of 12 banks on December 22, said customer deposits are safe, and warned of temporary delays or disruptions in online and mobile banking, as the Dhaka Tribune reports.",
+     "sources": [
+      "SRC-eb1245d89d"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "Faqir Mahbub Anam",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Faqir Mahbub Anam, minister for the Posts, Telecom and ICT Division, said Tk48 lakh was stolen from three banks and remains within the country, and that the National Cyber Security Agency, Bangladesh Computer Council and BGD e-GOV CIRT are working on the attacks, as the Dhaka Tribune reports.",
+     "sources": [
+      "SRC-eb1245d89d"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C4",
+     "speaker": "The Daily Star",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Daily Star reports that most banks took online banking offline from Sunday, December 20, that at least 34 banks suspended or restricted online banking for about three days, that affected banks lost between about Tk8 lakh and Tk70 lakh each, and that Bangladesh Krishi Bank lost about Tk27 crore.",
+     "sources": [
+      "SRC-76a5a5a0ba"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C5",
+     "speaker": "Bangladesh Bank",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Bangladesh Bank's initial assessment describes a coordinated operation powered by artificial intelligence and launched from within the country, as The Daily Star reports without quoting an official; spokesperson Arief Hossain Khan called it an abnormal situation.",
+     "sources": [
+      "SRC-76a5a5a0ba"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C6",
+     "speaker": "Citizens Bank",
+     "speaker_type": "victim",
+     "stance": "denies",
+     "statement": "Citizens Bank managing director Alamgir Hossain denied any cyberattack on his bank, as The Daily Star reports.",
+     "sources": [
+      "SRC-76a5a5a0ba"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C7",
+     "speaker": "Nagad",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nagad said no customer's personal information or money had been affected and that it saw attempts from external sources, as The Daily Star reports.",
+     "sources": [
+      "SRC-76a5a5a0ba"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "last_verified": "2026-12-25",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261220-bangladesh-banks"
   },
   {
    "id": "EV-20261220-caixa-geral-de-depositos",
@@ -51535,6 +52409,135 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-erkapharm"
   },
   {
+   "id": "EV-20261221-orlando-health",
+   "title": "Orlando Health systems and phone lines disrupted by a cyber incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-orlando-health",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Orlando Health",
+     "kind": "nonprofit",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "impact_began": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "electronic systems",
+     "phone lines",
+     "email and internal messaging",
+     "MyChart patient portal"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Orlando Health said on December 21, 2026 that it experienced a cyber event affecting electronic systems and phone lines. On December 22 it said a cyber incident had occurred and recovery was under way; providers moved to paper records, some surgeries were postponed and the patient portal was offline.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Orlando Health",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Orlando Health said in social media posts early on December 21, 2026 that it \"experienced a cyber event and is working diligently to restore affected systems\", as FOX 35 Orlando reports; FOX 35 reports patients unable to reach online portals and long emergency room waits, and that the number of facilities affected is unclear.",
+     "sources": [
+      "SRC-f7de5841a6"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Orlando Health",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Orlando Health confirmed a network disruption on December 22, 2026 and said recovery efforts are under way, as WFTV reports; WFTV reports that internal messaging, email, outside phone lines and the MyChart portal were offline, that providers switched to paper for medication orders and care plans, that some surgical procedures were postponed and some visits moved to January, and that emergency medical services were unaffected.",
+     "sources": [
+      "SRC-c85e00292e"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "last_verified": "2026-12-25",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-orlando-health"
+  },
+  {
    "id": "EV-20261221-reality",
    "title": "REALITY says up to 7 million user IDs were viewed or leaked in unauthorized access",
    "status": "published",
@@ -52194,6 +53197,159 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-weblink-international"
   },
   {
+   "id": "EV-20261222-ikea-switzerland",
+   "title": "IKEA Switzerland says review provider breach exposed data of about 723,000 customers",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-ikea-switzerland",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "IKEA Switzerland",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-yotpo",
+     "role": "provider",
+     "identification": "named_by_victim",
+     "name": "Yotpo",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "product reviews on IKEA's website and app, run by Yotpo"
+    ],
+    "data_types": [
+     "first names or nicknames",
+     "email addresses",
+     "order details"
+    ],
+    "people_affected": {
+     "value": 723000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "IKEA Switzerland said on December 22, 2026 that about 723,000 customers in Switzerland were affected by a breach at Yotpo, which runs product reviews for its website and app. First names or nicknames, email addresses and order details of reviewers up to the end of August 2024 were copied; payment data was not.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "IKEA Switzerland",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "IKEA Switzerland said on December 22, 2026, answering an AWP enquiry, that about 723,000 customers in Switzerland were affected by a breach at Yotpo, which manages product reviews for its website and app, that first names or nicknames, email addresses and details of orders for reviews submitted up to the end of August 2024 were accessed, that surnames, home addresses and payment data were not, and that it informed the relevant authorities, as Keystone-SDA reports.",
+     "sources": [
+      "SRC-0f7ba254db"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "IKEA Switzerland",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "IKEA confirmed to Blick that about 723,000 customers in Switzerland are affected, said it is emailing them and has informed the responsible authorities, and warned of fraudulent emails, as Blick reports on December 22, 2026.",
+     "sources": [
+      "SRC-1c9a7a418e"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "Yotpo",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Yotpo said it has sealed the leak and strengthened its security measures, as Blick reports.",
+     "sources": [
+      "SRC-1c9a7a418e"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "last_verified": "2026-12-25",
+   "sector_groups": [
+    "retail_consumer",
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261222-ikea-switzerland"
+  },
+  {
    "id": "EV-20261222-nib-group",
    "title": "nib Group discloses two contained cyber incidents affecting about 60,000 policyholders",
    "status": "published",
@@ -52320,6 +53476,141 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261222-nib-group"
+  },
+  {
+   "id": "EV-20261222-paribu",
+   "title": "Paribu says about US$13.6 million taken from its hot wallets",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-paribu",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Paribu",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TR"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "restored": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "crypto withdrawals and deposits"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Paribu chief executive Yasin Oral said on December 23, 2026 that about US$13.6 million was taken from the Turkish exchange's hot wallets in 39 transactions on the evening of December 22. Paribu suspended withdrawals and deposits, restored them in stages on December 23 and said it will cover the loss in full.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Paribu",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Paribu chief executive Yasin Oral said on X on December 23, 2026 that about US$13.6 million was withdrawn without authorization from the exchange's hot wallets in 39 transactions over 12 minutes on December 22, that about US$9.9 million had not moved from 17 Ethereum wallets, that blockchain analytics partners flagged the addresses, and that withdrawals were being restored in stages, as Cointelegraph reports.",
+     "sources": [
+      "SRC-f106f535d8"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "Paribu",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Paribu chief executive Yasin Oral said \"Paribu will cover the entire loss. There will be no impact on our users\", after withdrawals and deposits were suspended at 00:24 local time on December 23, as crypto.news reports; crypto.news reports that some stolen CHZ and fan tokens were sold on a decentralized exchange and that Chiliz said its chain was not breached.",
+     "sources": [
+      "SRC-572cf6b9c4"
+     ],
+     "date": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "last_verified": "2026-12-25",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261222-paribu"
   },
   {
    "id": "EV-20261222-united-states-postal-service",

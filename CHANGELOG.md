@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-25
+
+- Added: EV-20261127-anrakutei, Anrakutei says about 560,000 customer and employee records leaked after server access
+- Added: EV-20261217-tatung, Tatung subsidiary reports unauthorized access to an outsourced HR management system
+- Added: EV-20261218-jeonbuk-state-affiliated-agencies, Jeonbuk State affiliated agencies report intrusion into a shared work system
+- Added: EV-20261218-nippon-kfc, Nippon KFC says data of up to 17.45 million app members may have leaked at a vendor
+- Added: EV-20261219-digital-agency-japan-mynaportal, Japan's Digital Agency suspends Mynaportal application services after unauthorized access
+- Added: EV-20261220-bangladesh-banks, Bangladeshi banks hit by cyberattacks; central bank names 14 institutions
+- Added: EV-20261221-orlando-health, Orlando Health systems and phone lines disrupted by a cyber incident
+- Added: EV-20261222-ikea-switzerland, IKEA Switzerland says review provider breach exposed data of about 723,000 customers
+- Added: EV-20261222-paribu, Paribu says about US$13.6 million taken from its hot wallets
+
 ## 2026-12-24
 
 - Added: EV-20261104-beta-bionics, Beta Bionics discloses unauthorized access and file exfiltration in an SEC filing

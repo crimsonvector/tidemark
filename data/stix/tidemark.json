@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--45ec4f1d-dae5-5aef-9845-387b3cc8bdf5",
+ "id": "bundle--8ef8247c-98a2-5685-920b-82eaded68bae",
  "objects": [
   {
    "type": "identity",
@@ -446,6 +446,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--2f9b294f-82e6-5f52-affb-951620a6027d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Anrakutei",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--2d91106e-308a-539b-b2ef-9a7489b45f93",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -660,6 +676,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Avant",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--0185a88d-3612-54e5-b4b9-f6cbc97e0829",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Bangladeshi banks and financial institutions",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -2510,6 +2542,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--fe37ad4b-35e7-5809-b380-99d69f7ce6b2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "IKEA Switzerland",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--e4140300-f1eb-5d53-abcc-b18a0eea4656",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2711,6 +2759,22 @@
    "identity_class": "organization",
    "sectors": [
     "education_research"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--4f7200bf-b220-531a-bb9f-856e62cbb385",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Jeonbuk State affiliated agencies",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3758,6 +3822,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--d01f7e4f-8a6c-5289-ace6-9b473e89602d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Nippon KFC",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--1163ca1f-d22f-5f7e-9821-c5c98889c1cf",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4046,6 +4126,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--7684f8e1-b018-5295-8744-ed1e7ad83187",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Orlando Health",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--5c4b1022-f7d5-5315-a9e2-b68be3b87ca3",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4151,6 +4247,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--ba563a41-0cb8-59f7-bb01-03e6b1aaad70",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Paribu",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5422,6 +5534,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--d12a45f8-cfda-53ff-9a6a-5ab45e853f17",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Tatung",
+   "identity_class": "organization",
+   "sectors": [
+    "manufacturing_industrial"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--0602e579-e72a-51af-bfcf-0264bab616d9",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -6375,6 +6503,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--fdfda2ff-040d-5bf4-888d-bf40a2b6e86e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Yotpo",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -22452,6 +22596,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--3b3b0a65-8f59-5e9c-8a50-57e5a9ba6074",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Anrakutei says about 560,000 customer and employee records leaked after server access",
+   "description": "Anrakutei said on December 2, 2026 that a server of a system it operates was accessed without authorization on November 27 and that about 560,000 records of customers and current and former group employees leaked. It said no bank account or card data was involved and reported to the regulator and police.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261127-anrakutei",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261127-anrakutei"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b287400a-f921-56e1-8519-52c054e90e09",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anrakutei (asserts)",
+   "content": "Anrakutei announced on December 2, 2026 that a third party accessed a server of a system it operates on November 27, that suspicious communication records were confirmed on November 28, and that about 560,000 personal data records leaked, as ScanNetSecurity reports.",
+   "authors": [
+    "Anrakutei"
+   ],
+   "object_refs": [
+    "incident--3b3b0a65-8f59-5e9c-8a50-57e5a9ba6074"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--72a18caa-2af6-54db-8c4b-195b73d68a1b",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anrakutei (asserts)",
+   "content": "Anrakutei said the about 560,000 records cover app members, reservation and takeout customers, people who contacted the company, a subsidiary's newsletter members and current and former group employees, that no bank account or credit card data leaked, and that it reported to the Personal Information Protection Commission and consulted the police, as Business+IT reports.",
+   "authors": [
+    "Anrakutei"
+   ],
+   "object_refs": [
+    "incident--3b3b0a65-8f59-5e9c-8a50-57e5a9ba6074"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--2f46269f-36a5-514f-98d1-092d16d76090",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -35258,6 +35466,71 @@
   },
   {
    "type": "incident",
+   "id": "incident--7904c074-7880-5bb3-a8cd-f9bdda8d7021",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Tatung subsidiary reports unauthorized access to an outsourced HR management system",
+   "description": "Tatung said in an exchange filing on December 17, 2026 that a third party exploited weaknesses in an outsourced human resources system used by a subsidiary and accessed and altered personnel data of 12 employees. It said there is no material impact on its finances or business.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261217-tatung",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261217-tatung"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cc3cbb0e-56d3-520b-9015-7c7ca37aa889",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Tatung (asserts)",
+   "content": "Tatung (2371) said in a material information filing on December 17, 2026 that weaknesses in authentication and access control of an outsourced human resources system used by its subsidiary 群曜數位科技 were exploited by a third party, that partial personnel data of 12 employees was accessed and altered, that the vendor fixed the weakness, and that there is no material impact on finances or business, as iThome reports.",
+   "authors": [
+    "Tatung"
+   ],
+   "object_refs": [
+    "incident--7904c074-7880-5bb3-a8cd-f9bdda8d7021"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--238d2b35-6348-5fa0-986d-8f65c182f849",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Tatung (asserts)",
+   "content": "Tatung said in its material information announcement of December 17, 2026, on behalf of its subsidiary 群曜數位科技, that a vendor's investigation found weaknesses in the authentication and access control of an outsourced human resources system, that a third party exploited them to access and alter personnel data of 12 employees, that the flaw was fixed and the matter reported to the competent authority, and that there is no material impact on finances or operations, as the copy carried by GeneOnline shows.",
+   "authors": [
+    "Tatung"
+   ],
+   "object_refs": [
+    "incident--7904c074-7880-5bb3-a8cd-f9bdda8d7021"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--2bb01904-ed5e-580c-9bc6-8478042a2dcd",
    "spec_version": "2.1",
    "created": "2026-12-19T00:00:00.000Z",
@@ -35749,6 +36022,135 @@
   },
   {
    "type": "incident",
+   "id": "incident--91b56934-1fa2-5dfa-a391-3658fa2b3799",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Jeonbuk State affiliated agencies report intrusion into a shared work system",
+   "description": "Jeonbuk Special Self-Governing Province said on December 21, 2026 that an outside party accessed the messenger server of a shared work system used by nine province-funded agencies on December 18, viewing server memory and database information. Email addresses, phone numbers and IDs of about 500 users may have leaked.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261218-jeonbuk-state-affiliated-agencies",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261218-jeonbuk-state-affiliated-agencies"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2dd26d38-2669-5974-8a79-cc31cc030436",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Jeonbuk State (asserts)",
+   "content": "Jeonbuk State said on December 21, 2026 that unauthorized external access to the messenger server of a Kakao Cloud-based shared work system used by nine province-funded agencies was detected at about 20:53 on December 18, that the attacker viewed server memory and database information and changed configuration files, that email addresses, phone numbers and IDs of about 500 users may have leaked, and that it reported the incident to KISA and the Ministry of the Interior and Safety, as Segye Ilbo reports.",
+   "authors": [
+    "Jeonbuk State"
+   ],
+   "object_refs": [
+    "incident--91b56934-1fa2-5dfa-a391-3658fa2b3799"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6ae6b7f4-7c41-5d9d-aab5-e3c2e4a8d9aa",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Jeonbuk State (asserts)",
+   "content": "Jeonbuk State said that the system serving nine public agencies under the province, with about 500 users, was accessed without authorization on December 18 and its database queried, that the network was isolated and logs secured, and that a response team formed on December 19 is examining the cause, route and scope of the leak, as Nocut News reports.",
+   "authors": [
+    "Jeonbuk State"
+   ],
+   "object_refs": [
+    "incident--91b56934-1fa2-5dfa-a391-3658fa2b3799"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--04021008-403b-5a4e-a7e8-b451c8532d3c",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Nippon KFC says data of up to 17.45 million app members may have leaked at a vendor",
+   "description": "Nippon KFC said on December 23, 2026 that an external cloud data analysis service it uses was accessed without authorization on December 18 and that customer data was extracted, putting data of up to about 17.45 million app members under investigation. It holds no card numbers or app passwords.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261218-nippon-kfc",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261218-nippon-kfc"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5444ca02-6482-571f-98a9-5bd9710180e4",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nippon KFC (asserts)",
+   "content": "Nippon KFC announced on December 23, 2026 that a cloud data analysis service run by an external provider was accessed without authorization on December 18, that an unauthorized extraction of customer personal data was found on December 19, that data of up to about 17.45 million members is under investigation, including names, phone numbers, dates of birth, KFC card numbers and PINs, and that it does not hold credit card numbers or app passwords, as ITmedia NEWS reports.",
+   "authors": [
+    "Nippon KFC"
+   ],
+   "object_refs": [
+    "incident--04021008-403b-5a4e-a7e8-b451c8532d3c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--463df92c-6667-5a08-a160-038cc3d82dc2",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nippon KFC (asserts)",
+   "content": "Nippon KFC said an external IT service it uses was accessed without authorization and that information of more than 17 million app members may have leaked, as NHK reports on December 23, 2026.",
+   "authors": [
+    "Nippon KFC"
+   ],
+   "object_refs": [
+    "incident--04021008-403b-5a4e-a7e8-b451c8532d3c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--8b402d38-a5f4-5e1e-946d-088178b48f63",
    "spec_version": "2.1",
    "created": "2026-12-23T00:00:00.000Z",
@@ -35826,6 +36228,70 @@
    ],
    "object_refs": [
     "incident--8b402d38-a5f4-5e1e-946d-088178b48f63"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--914e972f-39b9-59ec-a8c6-516e1531cc66",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Japan's Digital Agency suspends Mynaportal application services after unauthorized access",
+   "description": "Japan's Digital Minister said on December 22, 2026 that the Digital Agency detected unauthorized access to Mynaportal systems on December 19 and shut down its electronic application system for local governments and the one-stop corporate registration service that day. Whether personal data leaked is under investigation; no restart date was set.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261219-digital-agency-japan-mynaportal",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261219-digital-agency-japan-mynaportal"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3d954b11-9d79-53d6-b5df-8e2470062a44",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Digital Agency (Japan) (asserts)",
+   "content": "Digital Minister Toshiharu Furukawa said at a press conference on December 22, 2026 that the Digital Agency detected unauthorized access on December 19, shut down the Mynaportal electronic application system for local governments and the one-stop corporate registration service that day and cut them off from outside communication, that moving procedures, application status checks and registration of public-money receiving accounts were unavailable, and that leakage and cause are under investigation with no restart date, as ITmedia NEWS reports.",
+   "authors": [
+    "Digital Agency (Japan)"
+   ],
+   "object_refs": [
+    "incident--914e972f-39b9-59ec-a8c6-516e1531cc66"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8ef237ba-4059-5ea8-ab92-d9a1c295f20d",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Digital Agency (Japan) (asserts)",
+   "content": "Digital Minister Furukawa said unauthorized access to the Mynaportal system was detected and that some services, including moving, child allowance and passport applications, were stopped as a precaution, as NHK reports on December 22, 2026.",
+   "authors": [
+    "Digital Agency (Japan)"
+   ],
+   "object_refs": [
+    "incident--914e972f-39b9-59ec-a8c6-516e1531cc66"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -36221,6 +36687,166 @@
    ],
    "object_refs": [
     "incident--0041c89b-a247-57d8-a5ef-681a8a6439fe"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--a308654a-c610-50f9-8697-3acb4d36c2f1",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Bangladeshi banks hit by cyberattacks; central bank names 14 institutions",
+   "description": "Bangladesh Bank named 14 institutions hit by cyberattacks on December 22, 2026: 12 banks, a non-bank lender and the mobile service Nagad. A minister said Tk48 lakh was stolen from three banks; The Daily Star reports most banks took online banking offline from December 20 for about three days.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261220-bangladesh-banks",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261220-bangladesh-banks"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "fraud",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1d27a300-e3a8-5033-94fa-54b57af2026f",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bangladesh Bank (asserts)",
+   "content": "Bangladesh Bank named 14 institutions hit by cyberattacks in a message to journalists on December 22, 2026: Sonali, Janata, Agrani, Bangladesh Development Bank, Bangladesh Krishi Bank, Islami, Dutch-Bangla, Prime, Citizens, Padma, ONE and NRB banks, Meridian Finance and Investment, and Nagad, without stating the nature or extent of each attack, as bdnews24.com reports; bdnews24.com reports that some institutions suffered thefts of customers' money.",
+   "authors": [
+    "Bangladesh Bank"
+   ],
+   "object_refs": [
+    "incident--a308654a-c610-50f9-8697-3acb4d36c2f1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b602249c-3b62-5cb3-ac85-df4b0a216caa",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bangladesh Bank (asserts)",
+   "content": "Bangladesh Bank said 12 banks, one non-bank financial institution and Nagad were affected, sent an IT team to each of 12 banks on December 22, said customer deposits are safe, and warned of temporary delays or disruptions in online and mobile banking, as the Dhaka Tribune reports.",
+   "authors": [
+    "Bangladesh Bank"
+   ],
+   "object_refs": [
+    "incident--a308654a-c610-50f9-8697-3acb4d36c2f1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2c576262-6e04-573d-90bd-376282945252",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Faqir Mahbub Anam (asserts)",
+   "content": "Faqir Mahbub Anam, minister for the Posts, Telecom and ICT Division, said Tk48 lakh was stolen from three banks and remains within the country, and that the National Cyber Security Agency, Bangladesh Computer Council and BGD e-GOV CIRT are working on the attacks, as the Dhaka Tribune reports.",
+   "authors": [
+    "Faqir Mahbub Anam"
+   ],
+   "object_refs": [
+    "incident--a308654a-c610-50f9-8697-3acb4d36c2f1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--145bb265-b561-5038-91e5-c58742cbfd61",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Daily Star (asserts)",
+   "content": "The Daily Star reports that most banks took online banking offline from Sunday, December 20, that at least 34 banks suspended or restricted online banking for about three days, that affected banks lost between about Tk8 lakh and Tk70 lakh each, and that Bangladesh Krishi Bank lost about Tk27 crore.",
+   "authors": [
+    "The Daily Star"
+   ],
+   "object_refs": [
+    "incident--a308654a-c610-50f9-8697-3acb4d36c2f1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d9a00fd0-9d7a-55d9-bc06-4a8300d9ec6b",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bangladesh Bank (asserts)",
+   "content": "Bangladesh Bank's initial assessment describes a coordinated operation powered by artificial intelligence and launched from within the country, as The Daily Star reports without quoting an official; spokesperson Arief Hossain Khan called it an abnormal situation.",
+   "authors": [
+    "Bangladesh Bank"
+   ],
+   "object_refs": [
+    "incident--a308654a-c610-50f9-8697-3acb4d36c2f1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b1c82533-07c4-5327-916e-2fc3f8861979",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Citizens Bank (denies)",
+   "content": "Citizens Bank managing director Alamgir Hossain denied any cyberattack on his bank, as The Daily Star reports.",
+   "authors": [
+    "Citizens Bank"
+   ],
+   "object_refs": [
+    "incident--a308654a-c610-50f9-8697-3acb4d36c2f1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--23fcb3ae-941a-5d4f-810e-42867fb5577e",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nagad (asserts)",
+   "content": "Nagad said no customer's personal information or money had been affected and that it saw attempts from external sources, as The Daily Star reports.",
+   "authors": [
+    "Nagad"
+   ],
+   "object_refs": [
+    "incident--a308654a-c610-50f9-8697-3acb4d36c2f1"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -36745,6 +37371,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--21a3dae6-05dc-5b36-9661-a2f7162acb94",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Orlando Health systems and phone lines disrupted by a cyber incident",
+   "description": "Orlando Health said on December 21, 2026 that it experienced a cyber event affecting electronic systems and phone lines. On December 22 it said a cyber incident had occurred and recovery was under way; providers moved to paper records, some surgeries were postponed and the patient portal was offline.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261221-orlando-health",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261221-orlando-health"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c94e6278-3edd-55c4-8085-2762992103c6",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Orlando Health (asserts)",
+   "content": "Orlando Health said in social media posts early on December 21, 2026 that it \"experienced a cyber event and is working diligently to restore affected systems\", as FOX 35 Orlando reports; FOX 35 reports patients unable to reach online portals and long emergency room waits, and that the number of facilities affected is unclear.",
+   "authors": [
+    "Orlando Health"
+   ],
+   "object_refs": [
+    "incident--21a3dae6-05dc-5b36-9661-a2f7162acb94"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--38a37c2f-e566-558c-b95c-f976197177e0",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Orlando Health (asserts)",
+   "content": "Orlando Health confirmed a network disruption on December 22, 2026 and said recovery efforts are under way, as WFTV reports; WFTV reports that internal messaging, email, outside phone lines and the MyChart portal were offline, that providers switched to paper for medication orders and care plans, that some surgical procedures were postponed and some visits moved to January, and that emergency medical services were unaffected.",
+   "authors": [
+    "Orlando Health"
+   ],
+   "object_refs": [
+    "incident--21a3dae6-05dc-5b36-9661-a2f7162acb94"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--97bb56ea-d65f-5dc2-aa20-1b1f9fb4b735",
    "spec_version": "2.1",
    "created": "2026-12-24T00:00:00.000Z",
@@ -37047,6 +37737,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--b1ec3105-3071-5824-9d96-c4f703265509",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "IKEA Switzerland says review provider breach exposed data of about 723,000 customers",
+   "description": "IKEA Switzerland said on December 22, 2026 that about 723,000 customers in Switzerland were affected by a breach at Yotpo, which runs product reviews for its website and app. First names or nicknames, email addresses and order details of reviewers up to the end of August 2024 were copied; payment data was not.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261222-ikea-switzerland",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261222-ikea-switzerland"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--10e7de06-23d4-558f-a4a4-cb05a3ccf4bb",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "IKEA Switzerland (asserts)",
+   "content": "IKEA Switzerland said on December 22, 2026, answering an AWP enquiry, that about 723,000 customers in Switzerland were affected by a breach at Yotpo, which manages product reviews for its website and app, that first names or nicknames, email addresses and details of orders for reviews submitted up to the end of August 2024 were accessed, that surnames, home addresses and payment data were not, and that it informed the relevant authorities, as Keystone-SDA reports.",
+   "authors": [
+    "IKEA Switzerland"
+   ],
+   "object_refs": [
+    "incident--b1ec3105-3071-5824-9d96-c4f703265509"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4de18321-4189-5286-afb7-c465e82ed51b",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "IKEA Switzerland (asserts)",
+   "content": "IKEA confirmed to Blick that about 723,000 customers in Switzerland are affected, said it is emailing them and has informed the responsible authorities, and warned of fraudulent emails, as Blick reports on December 22, 2026.",
+   "authors": [
+    "IKEA Switzerland"
+   ],
+   "object_refs": [
+    "incident--b1ec3105-3071-5824-9d96-c4f703265509"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b303b940-7d72-5320-a494-c3aefa98478d",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Yotpo (asserts)",
+   "content": "Yotpo said it has sealed the leak and strengthened its security measures, as Blick reports.",
+   "authors": [
+    "Yotpo"
+   ],
+   "object_refs": [
+    "incident--b1ec3105-3071-5824-9d96-c4f703265509"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--1184d6a3-9151-5779-872e-79adba35b220",
    "spec_version": "2.1",
    "created": "2026-12-24T00:00:00.000Z",
@@ -37104,6 +37877,70 @@
    ],
    "object_refs": [
     "incident--1184d6a3-9151-5779-872e-79adba35b220"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--ebe35c14-d9f9-53e3-8d07-40a254062efd",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Paribu says about US$13.6 million taken from its hot wallets",
+   "description": "Paribu chief executive Yasin Oral said on December 23, 2026 that about US$13.6 million was taken from the Turkish exchange's hot wallets in 39 transactions on the evening of December 22. Paribu suspended withdrawals and deposits, restored them in stages on December 23 and said it will cover the loss in full.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261222-paribu",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261222-paribu"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9d89dc27-28a7-5cc9-890f-3ed43358ba06",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Paribu (asserts)",
+   "content": "Paribu chief executive Yasin Oral said on X on December 23, 2026 that about US$13.6 million was withdrawn without authorization from the exchange's hot wallets in 39 transactions over 12 minutes on December 22, that about US$9.9 million had not moved from 17 Ethereum wallets, that blockchain analytics partners flagged the addresses, and that withdrawals were being restored in stages, as Cointelegraph reports.",
+   "authors": [
+    "Paribu"
+   ],
+   "object_refs": [
+    "incident--ebe35c14-d9f9-53e3-8d07-40a254062efd"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--da509596-81ab-52e1-a3c3-2058f335e3cd",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Paribu (asserts)",
+   "content": "Paribu chief executive Yasin Oral said \"Paribu will cover the entire loss. There will be no impact on our users\", after withdrawals and deposits were suspended at 00:24 local time on December 23, as crypto.news reports; crypto.news reports that some stolen CHZ and fan tokens were sold on a decentralized exchange and that Chiliz said its chain was not breached.",
+   "authors": [
+    "Paribu"
+   ],
+   "object_refs": [
+    "incident--ebe35c14-d9f9-53e3-8d07-40a254062efd"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -40964,6 +41801,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--c3a4bb1e-4bb6-565f-8ee4-1c9be9d477fa",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--3b3b0a65-8f59-5e9c-8a50-57e5a9ba6074",
+   "target_ref": "identity--2f9b294f-82e6-5f52-affb-951620a6027d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--de1dcacb-db3c-508f-9d1e-2d233af17888",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -43414,6 +44265,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--23635854-8451-506b-8f72-b2655428dec1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--7904c074-7880-5bb3-a8cd-f9bdda8d7021",
+   "target_ref": "identity--d12a45f8-cfda-53ff-9a6a-5ab45e853f17",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--83263a2f-2a6e-5037-aff3-924d3a4f607f",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -43484,6 +44349,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--870b64a4-927b-5938-85c9-644b0b7e523c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--91b56934-1fa2-5dfa-a391-3658fa2b3799",
+   "target_ref": "identity--4f7200bf-b220-531a-bb9f-856e62cbb385",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--cf41f051-a3c7-5203-a18b-e15f1c0f7f3a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--04021008-403b-5a4e-a7e8-b451c8532d3c",
+   "target_ref": "identity--d01f7e4f-8a6c-5289-ace6-9b473e89602d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--501cb9ff-6625-5931-b532-1c0a8b5b0a70",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -43492,6 +44385,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--8b402d38-a5f4-5e1e-946d-088178b48f63",
    "target_ref": "identity--e9fcf62f-e081-5ed0-8353-def861f26706",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--fd3d8cf8-6aa5-5aca-8e7f-73b6db4af01f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--914e972f-39b9-59ec-a8c6-516e1531cc66",
+   "target_ref": "identity--ec8233dc-1b6b-5307-a8d2-c8961c34ed19",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -43582,6 +44489,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--6aaab856-0529-5f58-8226-5f070d23992d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a308654a-c610-50f9-8697-3acb4d36c2f1",
+   "target_ref": "identity--0185a88d-3612-54e5-b4b9-f6cbc97e0829",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--ee529d83-9445-59e2-b44d-14a4f78b9d04",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -43660,6 +44581,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--5fc2b410-f05f-5594-8eb4-b40ae4e31fb7",
    "target_ref": "identity--711ca6c5-83ad-570e-8110-699b5863ecf3",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d92ab54f-f1c1-5ecb-9d7d-806b04ff4f2b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--21a3dae6-05dc-5b36-9661-a2f7162acb94",
+   "target_ref": "identity--7684f8e1-b018-5295-8744-ed1e7ad83187",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -43750,6 +44685,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--3f9d4d56-5079-5f8a-90cb-f40e04d9d417",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b1ec3105-3071-5824-9d96-c4f703265509",
+   "target_ref": "identity--fe37ad4b-35e7-5809-b380-99d69f7ce6b2",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--a89cab6f-0998-54c4-aab0-76448f35d5f3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b1ec3105-3071-5824-9d96-c4f703265509",
+   "target_ref": "identity--fdfda2ff-040d-5bf4-888d-bf40a2b6e86e",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--78a4c4f3-4a28-5595-b230-744122920f57",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -43758,6 +44721,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--1184d6a3-9151-5779-872e-79adba35b220",
    "target_ref": "identity--071baf44-4797-55c8-a6fb-0eef2547b13a",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--f865977f-c98c-5b22-b90e-4ab13698c339",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ebe35c14-d9f9-53e3-8d07-40a254062efd",
+   "target_ref": "identity--ba563a41-0cb8-59f7-bb01-03e6b1aaad70",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
