@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-26T11:40:49Z",
+  "generated": "2026-12-26T12:24:29Z",
   "data_cutoff": "2026-12-26",
   "counts": {
-   "events": 413,
+   "events": 414,
    "campaigns": 14,
-   "entities": 419,
+   "entities": 420,
    "tools": 6,
    "vulnerabilities": 8,
    "observed": 4,
-   "sources": 818
+   "sources": 823
   }
  },
  "events": [
@@ -10345,9 +10345,10 @@
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "Singapore's health minister said in his own words that the breach may have been another opportunistic attack using AI tools to exploit vulnerabilities. The wording is hedged and names no tool, model or method, so the L3 test is not met.",
+    "rationale": "Singapore's health minister said in his own words that the breach may have been another opportunistic attack using AI tools to exploit vulnerabilities. The wording is hedged, cites no technical evidence for this breach and names no tool, model or method, so the L3 test is not met.",
     "claims": [
-     "#C3"
+     "#C3",
+     "#C4"
     ],
     "level_name": "Asserted",
     "tool_names": []
@@ -10415,6 +10416,17 @@
      "sources": [
       "SRC-8d5ceec8fe",
       "SRC-97bb972378"
+     ],
+     "date": "2026-12-24"
+    },
+    {
+     "id": "C4",
+     "speaker": "The Independent Singapore",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Independent Singapore reports that the minister's post describes a general risk from a lone attacker equipped with a powerful AI tool. The report gives no evidence, such as logs or other forensic findings, that AI was used in this breach.",
+     "sources": [
+      "SRC-7a3d9eedcf"
      ],
      "date": "2026-12-24"
     }
@@ -36401,7 +36413,7 @@
      "inquiry form contents"
     ],
     "people_affected": {
-     "value": 10399360,
+     "max": 10399360,
      "claims": [
       "#C1",
       "#C2"
@@ -36427,7 +36439,7 @@
      "claims": []
     },
     "reach": {
-     "score": 3,
+     "score": 2,
      "claims": [
       "#C1"
      ]
@@ -54440,6 +54452,170 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261222-ikea-switzerland"
+  },
+  {
+   "id": "EV-20261222-korea-customs-service",
+   "title": "Korea Customs Service says a breach exposed data of about 860,000 travellers",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-korea-customs-service",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Korea Customs Service",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "KR"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-22",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "people_affected": {
+     "value": 860000,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "traveller customs declaration website"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "first three characters of passport numbers",
+     "customs declaration details",
+     "number of accompanying family members",
+     "crew member status"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The Korea Customs Service, the victim, says in its own press release that it judged the access to be hacking that used AI. It has not said why it thinks so or how AI was used, and names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C1",
+     "#C3"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "The Korea Customs Service said on December 25, 2026 that it found abnormal access to its traveller customs declaration website on December 22, judged it to be hacking that used AI, and blocked it. It estimates that data of about 860,000 people, collected over about five years, was exposed. It gave no basis for the AI assessment.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Korea Customs Service",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Korea Customs Service said in a press release on December 25, 2026 that on December 22 it found abnormal access to its traveller customs declaration website that it judged to be hacking using AI (AI를 활용한 해킹으로 판단되는 비정상적 접근), blocked it at once, and estimates that information of about 860,000 people was exposed, as Weekly Kyunghyang quotes the release. Reuters and Yonhap copy carries the same count.",
+     "sources": [
+      "SRC-c42aa8fbff",
+      "SRC-bf0430179b",
+      "SRC-ecf16f27e0"
+     ],
+     "date": "2026-12-25"
+    },
+    {
+     "id": "C2",
+     "speaker": "Korea Customs Service",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The exposed data is thought to include names, dates of birth, the first three characters of passport numbers, some declaration details, the number of accompanying family members and crew status, gathered since the site opened in 2021; the remaining passport characters were masked. The agency has sent notices to everyone suspected of being affected and asked the National Intelligence Service and KISA for a joint inspection, as Weekly Kyunghyang and AI Times report.",
+     "sources": [
+      "SRC-c42aa8fbff",
+      "SRC-9728f6abac"
+     ],
+     "date": "2026-12-25"
+    },
+    {
+     "id": "C3",
+     "speaker": "AI Times (Korea)",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "AI Times reports that the agency has not disclosed its grounds for judging the attack AI-based, how AI was used, or who was responsible, and that it reported the leak to the Personal Information Protection Commission on December 25, 2026. Reuters copy also says the agency has not explained why it believes AI was used.",
+     "sources": [
+      "SRC-9728f6abac",
+      "SRC-bf0430179b"
+     ],
+     "date": "2026-12-26"
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "last_verified": "2026-12-26",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261222-korea-customs-service"
   },
   {
    "id": "EV-20261222-nib-group",

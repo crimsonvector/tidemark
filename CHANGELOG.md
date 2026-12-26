@@ -2,6 +2,10 @@
 
 ## 2026-12-26
 
+- Added: EV-20261222-korea-customs-service, Korea Customs Service says a breach exposed data of about 860,000 travellers
+
+## 2026-12-26
+
 - Added: EV-20260801-nhg-health, NHG Health says a CRM system breach exposed data of about 1.1 million people
 - Added: EV-20261206-livepocket, LivePocket says access at an email vendor exposed about 10.4 million email addresses
 - Added: EV-20261209-japanese-bankers-association, Japanese Bankers Association credit center system accessed; about 124,000 people affected

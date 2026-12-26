@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-26T11:40:37Z",
+  "generated": "2026-12-26T12:24:17Z",
   "data_cutoff": "2026-12-26",
   "counts": {
-   "events": 413,
+   "events": 414,
    "campaigns": 14,
-   "entities": 419,
+   "entities": 420,
    "tools": 6,
    "vulnerabilities": 8,
    "observed": 4,
-   "sources": 818
+   "sources": 823
   }
  },
  "sources": [
@@ -5290,6 +5290,19 @@
    "via": null
   },
   {
+   "id": "SRC-7a3d9eedcf",
+   "url": "https://theindependent.sg/what-i-have-been-dreading-has-happened-singapore-health-minister-ong-ye-kung-says-around-1-1-million-residents-data-may-have-been-breached",
+   "title": "‘What I have been dreading has happened' — Singapore Health Minister Ong Ye Kung says around 1.1 million residents’ data may have been breached",
+   "publisher": "The Independent Singapore",
+   "author": "Anna Maria Romero",
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-26",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-7a61c36bc6",
    "url": "https://letsdatascience.com/news/indias-cert-warns-of-ai-driven-attacks-on-fintech-and-crypto-a4b8bb65",
    "title": "India's CERT Warns of AI-Driven Attacks on Fintech and Crypto Firms",
@@ -6527,6 +6540,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-20",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-9728f6abac",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218874",
+   "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
+   "publisher": "AI Times (Korea)",
+   "author": null,
+   "published": "2026-12-26",
+   "tier": "C",
+   "language": "ko",
+   "accessed": "2026-12-26",
    "machine_written": false,
    "via": null
   },
@@ -8004,6 +8030,20 @@
    "via": null
   },
   {
+   "id": "SRC-bf0430179b",
+   "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "publisher": "Al Jazeera",
+   "author": "Reuters",
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-26",
+   "machine_written": false,
+   "via": null,
+   "origin": "Reuters"
+  },
+  {
    "id": "SRC-bf2d36cf52",
    "url": "https://announcements.asx.com.au/asxpdf/20261116/pdf/076nddm0c9b7nk.pdf",
    "title": "Industry Gift Card Cyber Incident",
@@ -8263,6 +8303,19 @@
    "tier": "A",
    "language": "ja",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c42aa8fbff",
+   "url": "https://weekly.khan.co.kr/article/202612252000011/",
+   "title": "AI 해킹에 뚫린 관세청 “86만명 개인정보 유출 추정”",
+   "publisher": "Weekly Kyunghyang",
+   "author": null,
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "ko",
+   "accessed": "2026-12-26",
    "machine_written": false,
    "via": null
   },
@@ -9965,6 +10018,20 @@
    "accessed": "2026-12-25",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-ecf16f27e0",
+   "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+   "title": "Data of 860,000 people may have been exposed in AI-assisted hack of Korea customs declaration site",
+   "publisher": "The Korea Times",
+   "author": "Yonhap",
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-26",
+   "machine_written": false,
+   "via": null,
+   "origin": "Yonhap"
   },
   {
    "id": "SRC-ecf556fe98",

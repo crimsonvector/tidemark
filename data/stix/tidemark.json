@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--93d97f8c-b73b-5de5-b17b-05dec667cce8",
+ "id": "bundle--9bcb28cb-1824-55a1-807d-82c562bea319",
  "objects": [
   {
    "type": "identity",
@@ -3015,6 +3015,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--e8c5a889-1416-57c0-b01f-ef72508ba4bc",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Korea Customs Service",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -12619,6 +12635,25 @@
    "content": "Health Minister Ong Ye Kung said in a social media post on December 24, 2026 that the incident \"may have been yet another opportunistic attack using AI tools\" to exploit vulnerabilities, that there was no evidence that data was tampered with, downloaded or exfiltrated, and that no ransom demand had been received, as Reuters and BleepingComputer report.",
    "authors": [
     "Ong Ye Kung, Minister for Health of Singapore"
+   ],
+   "object_refs": [
+    "incident--0c6a15e9-a5b5-5225-9404-3890810dda22"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--eacdf3ae-6624-59cb-b10d-e1ac07e4ce9c",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Independent Singapore (asserts)",
+   "content": "The Independent Singapore reports that the minister's post describes a general risk from a lone attacker equipped with a powerful AI tool. The report gives no evidence, such as logs or other forensic findings, that AI was used in this breach.",
+   "authors": [
+    "The Independent Singapore"
    ],
    "object_refs": [
     "incident--0c6a15e9-a5b5-5225-9404-3890810dda22"
@@ -38652,6 +38687,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--8ff46fa1-fec4-5cfc-a70f-7c8410be1c34",
+   "spec_version": "2.1",
+   "created": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Korea Customs Service says a breach exposed data of about 860,000 travellers",
+   "description": "The Korea Customs Service said on December 25, 2026 that it found abnormal access to its traveller customs declaration website on December 22, judged it to be hacking that used AI, and blocked it. It estimates that data of about 860,000 people, collected over about five years, was exposed. It gave no basis for the AI assessment.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261222-korea-customs-service",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261222-korea-customs-service"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f53686ba-12b0-57fa-8695-fbd646323c6a",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Korea Customs Service (asserts)",
+   "content": "The Korea Customs Service said in a press release on December 25, 2026 that on December 22 it found abnormal access to its traveller customs declaration website that it judged to be hacking using AI (AI를 활용한 해킹으로 판단되는 비정상적 접근), blocked it at once, and estimates that information of about 860,000 people was exposed, as Weekly Kyunghyang quotes the release. Reuters and Yonhap copy carries the same count.",
+   "authors": [
+    "Korea Customs Service"
+   ],
+   "object_refs": [
+    "incident--8ff46fa1-fec4-5cfc-a70f-7c8410be1c34"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--daf1c1b4-b1fc-5296-99fb-4e3d71432fbe",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Korea Customs Service (asserts)",
+   "content": "The exposed data is thought to include names, dates of birth, the first three characters of passport numbers, some declaration details, the number of accompanying family members and crew status, gathered since the site opened in 2021; the remaining passport characters were masked. The agency has sent notices to everyone suspected of being affected and asked the National Intelligence Service and KISA for a joint inspection, as Weekly Kyunghyang and AI Times report.",
+   "authors": [
+    "Korea Customs Service"
+   ],
+   "object_refs": [
+    "incident--8ff46fa1-fec4-5cfc-a70f-7c8410be1c34"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--457d2b49-7043-59d4-909e-1d31a170f92b",
+   "spec_version": "2.1",
+   "created": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "AI Times (Korea) (asserts)",
+   "content": "AI Times reports that the agency has not disclosed its grounds for judging the attack AI-based, how AI was used, or who was responsible, and that it reported the leak to the Personal Information Protection Commission on December 25, 2026. Reuters copy also says the agency has not explained why it believes AI was used.",
+   "authors": [
+    "AI Times (Korea)"
+   ],
+   "object_refs": [
+    "incident--8ff46fa1-fec4-5cfc-a70f-7c8410be1c34"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--1184d6a3-9151-5779-872e-79adba35b220",
    "spec_version": "2.1",
    "created": "2026-12-24T00:00:00.000Z",
@@ -45793,6 +45911,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--b1ec3105-3071-5824-9d96-c4f703265509",
    "target_ref": "identity--fdfda2ff-040d-5bf4-888d-bf40a2b6e86e",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--057cc24b-69a0-57ae-af40-64e3e59126bf",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--8ff46fa1-fec4-5cfc-a70f-7c8410be1c34",
+   "target_ref": "identity--e8c5a889-1416-57c0-b01f-ef72508ba4bc",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
