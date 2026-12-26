@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-26
+
+- Added: EV-20260801-nhg-health, NHG Health says a CRM system breach exposed data of about 1.1 million people
+- Added: EV-20261206-livepocket, LivePocket says access at an email vendor exposed about 10.4 million email addresses
+- Added: EV-20261209-japanese-bankers-association, Japanese Bankers Association credit center system accessed; about 124,000 people affected
+- Added: EV-20261217-taiwan-ai-cloud, Taiwanese cloud provider 台智雲 reports an attack that overwrote member center data
+- Added: EV-20261218-thirdwave, Thirdwave says access to Dospara systems may have exposed data of 7.27 million people
+- Added: EV-20261223-asic, ASIC suspends online registers and portals until January 4 as a cyber precaution
+- Added: EV-20261224-praemium, Praemium reports unauthorized access to a secondary data environment for Powerwrap
+- Updated: EV-20261207-kansas-department-of-labor, Kansas Department of Labor shuts its unemployment system after unauthorized access
+
 ## 2026-12-25
 
 - Added: EV-20260701-taiwan-government-agencies, Taiwan government agencies attacked; ministry cites Open Claw among AI agent tools used

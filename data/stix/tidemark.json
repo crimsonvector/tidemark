@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--a5d4b629-9357-52c8-b962-f9d3194d3814",
+ "id": "bundle--93d97f8c-b73b-5de5-b17b-05dec667cce8",
  "objects": [
   {
    "type": "identity",
@@ -503,6 +503,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--41413cd5-93b3-5440-909b-ca5947773470",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Australian Securities and Investments Commission",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2782,6 +2798,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--0831fe1c-1483-5aff-81b0-32ab1305600c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Japanese Bankers Association",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--4f7200bf-b220-531a-bb9f-856e62cbb385",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -3271,6 +3303,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--184d3d81-a0d9-543a-b575-928c21e719b2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "LivePocket",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3790,6 +3838,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--32ace375-83d3-5a92-b1b4-63876961f29f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "NHG Health",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--0a98af4a-8d1a-53f3-94be-7a04f2edec72",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -3799,6 +3863,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--ab19bf57-b104-5271-acf2-00d8e6430b15",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "NHN Techorus",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -4375,6 +4455,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--6953337e-3650-5ede-aa70-251d8a22e736",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Praemium",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5518,6 +5614,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--93e3da60-7d33-5590-a1e8-95d82bcf8edf",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Taiwan AI Cloud",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--e519735b-8905-5b0a-803e-dd1f94d29fdd",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -5655,6 +5767,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--5f51e2b3-0f5a-5ef5-81d6-21637820193f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Thirdwave",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -12411,6 +12539,89 @@
    ],
    "object_refs": [
     "incident--97f3eec1-742f-5dad-a19c-7538d1bf9006"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--0c6a15e9-a5b5-5225-9404-3890810dda22",
+   "spec_version": "2.1",
+   "created": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "NHG Health says a CRM system breach exposed data of about 1.1 million people",
+   "description": "NHG Health and Synapxe said on December 24, 2026 that NHG Health's customer relationship management system was accessed without authorization on three occasions in August and September and that data of about 1.1 million people, including NRIC numbers and chronic disease codes, may have been accessed. Singapore's health minister said AI tools may have been used.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260801-nhg-health",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260801-nhg-health"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--30cc14db-64f2-5a3c-b1dc-20e4c540142f",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "NHG Health (asserts)",
+   "content": "NHG Health and Synapxe said in a joint statement on December 24, 2026 that unauthorized access to NHG Health's customer relationship management system was found on December 22 during a check for cybersecurity threats, and that names, contact details, NRIC numbers, ages and administrative codes for chronic diseases of about 1.1 million people may have been accessed, as Reuters reports.",
+   "authors": [
+    "NHG Health"
+   ],
+   "object_refs": [
+    "incident--0c6a15e9-a5b5-5225-9404-3890810dda22"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--187e28e1-3b56-55c8-9c59-4c980dbe2194",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "NHG Health (asserts)",
+   "content": "NHG Health and Synapxe said the system was breached on three occasions in August and September 2026 through a weakness in a feedback survey application and the misuse of a session key, that the affected account was disabled and the surveys taken offline, that a security update was installed in October, and that systems holding patient medical records and financial information were not exposed. The incident was reported to the Cyber Security Agency, the PDPC and the police, as BleepingComputer reports.",
+   "authors": [
+    "NHG Health"
+   ],
+   "object_refs": [
+    "incident--0c6a15e9-a5b5-5225-9404-3890810dda22"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9ccbe6d3-bb44-5745-9cb0-b476f6ac7d9a",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ong Ye Kung, Minister for Health of Singapore (asserts)",
+   "content": "Health Minister Ong Ye Kung said in a social media post on December 24, 2026 that the incident \"may have been yet another opportunistic attack using AI tools\" to exploit vulnerabilities, that there was no evidence that data was tampered with, downloaded or exfiltrated, and that no ransom demand had been received, as Reuters and BleepingComputer report.",
+   "authors": [
+    "Ong Ye Kung, Minister for Health of Singapore"
+   ],
+   "object_refs": [
+    "incident--0c6a15e9-a5b5-5225-9404-3890810dda22"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -27296,6 +27507,90 @@
   },
   {
    "type": "incident",
+   "id": "incident--3dc0dacc-8e90-5be8-b73b-bfa1d4da6753",
+   "spec_version": "2.1",
+   "created": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "LivePocket says access at an email vendor exposed about 10.4 million email addresses",
+   "description": "LivePocket, a KDDI subsidiary selling electronic tickets, said on December 23, 2026 that unauthorized access to servers of the email delivery service MMDS, run by its contractor NHN Techorus, exposed 10,399,360 email addresses, and that for 280,895 of them email subjects or bodies were also affected. It said card data and login passwords were not involved.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261206-livepocket",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261206-livepocket"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e48020b5-75a4-54f1-b4cd-d35bd66a31d9",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "LivePocket (asserts)",
+   "content": "LivePocket, a KDDI subsidiary that sells electronic tickets, said on December 23, 2026 that unauthorized access to servers of NHN Techorus's email delivery service MMDS, which it contracts, exposed 10,399,360 email addresses after removing duplicates, and that for 280,895 of them the subject, body or attachments of emails were also affected, as Keitai Watch reports. It said card and other payment data and login passwords were not involved and that no secondary harm had been reported.",
+   "authors": [
+    "LivePocket"
+   ],
+   "object_refs": [
+    "incident--3dc0dacc-8e90-5be8-b73b-bfa1d4da6753"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cb389db2-3ec6-55de-8591-be01337ad666",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "LivePocket (asserts)",
+   "content": "LivePocket said the affected emails were sent from September 6 to December 7, 2026, together with newsletter recipients, that the bodies contained names, event and ticket names, ticket counts and amounts, that emails sent from about 20:28 on December 6 to about 22:00 on December 7 could have been read by third parties, and that it invalidated a leaked email signing key on December 10, as TechnoEdge reports through GameBusiness.jp.",
+   "authors": [
+    "LivePocket"
+   ],
+   "object_refs": [
+    "incident--3dc0dacc-8e90-5be8-b73b-bfa1d4da6753"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--451c5250-1729-551b-9db7-d00dbb8d161e",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "NHN Techorus (asserts)",
+   "content": "NHN Techorus attributes the breach of its MMDS email delivery service to the exploitation of a vulnerability in a management application, as TechnoEdge reports through GameBusiness.jp.",
+   "authors": [
+    "NHN Techorus"
+   ],
+   "object_refs": [
+    "incident--3dc0dacc-8e90-5be8-b73b-bfa1d4da6753"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--77c4101d-b021-5a86-b0d8-aa5819dc9a36",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -27510,7 +27805,7 @@
    "id": "incident--c66a71d0-d6e4-52fb-94f3-175ed7c03cbd",
    "spec_version": "2.1",
    "created": "2026-12-24T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -27537,7 +27832,7 @@
    "id": "note--8e2db5a9-a978-5dd7-b336-f4752dfd870e",
    "spec_version": "2.1",
    "created": "2026-12-12T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Kansas Department of Labor (asserts)",
    "content": "The Kansas Department of Labor says its cybersecurity staff found suspicious activity in the Unemployment Insurance system on Monday, December 7, 2026 and began an investigation, and that public access was shut down on Tuesday, December 8 to protect the system and the personal information of claimants and employers. Its notice of December 10 says it was aware of similar incidents in other states and was in communication with the U.S. Department of Labor. On December 12 it said it did not know when the system would be back online.",
@@ -27556,7 +27851,7 @@
    "id": "note--6c199344-43a5-5e26-bf3c-fe785de48dd5",
    "spec_version": "2.1",
    "created": "2026-12-15T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Kansas Department of Labor (asserts)",
    "content": "The Kansas Department of Labor said on December 15, 2026 that its investigation had confirmed that \"artificial intelligence (AI) was used to gain unauthorized access to the UI system\", that the attack has been contained, that there are no indications that claim records were changed, accounts taken over or fraudulent claims filed, and that the full extent of the intrusion was still being determined. Staff access was also disabled, and the Workers Compensation system OSCAR was taken offline to external users.",
@@ -27575,7 +27870,7 @@
    "id": "note--c5a38a64-ef61-52b5-a7e4-74144bb5f4d5",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Governor Laura Kelly (asserts)",
    "content": "Kansas Governor Laura Kelly declared a state of disaster emergency on December 21, 2026 and issued Executive Order 26-08, which lets the Kansas Department of Labor accept unemployment claims outside the usual two-week filing window. Her statement refers to \"the AI-driven cyberattack on KDOL\", as KCUR and KSHB report.",
@@ -27594,7 +27889,7 @@
    "id": "note--607365a7-ea6c-551d-b27a-0836f82b07b8",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Kansas Department of Labor (asserts)",
    "content": "The Kansas Department of Labor says personal information of people who filed unemployment claims between July 1, 2018 and December 9, 2026 may have been accessed, including names, dates of birth, contact information, Social Security numbers and bank account details, and that it has no estimated date for restoring full public access, as KCUR and KSHB report on December 21, 2026. KSHB reports that the attack was first disclosed on December 8 and that the Labor Secretary also described the threats as AI-driven.",
@@ -27613,12 +27908,31 @@
    "id": "note--14c347d4-66d2-5898-ac31-0dadd1fee28e",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Governor Laura Kelly (asserts)",
    "content": "The Record reports that the Kansas executive order says unemployment insurance systems in over thirty states have been attacked since December 7, 2026 and describes the attacks as \"powered by artificial intelligence\".",
    "authors": [
     "Governor Laura Kelly"
+   ],
+   "object_refs": [
+    "incident--c66a71d0-d6e4-52fb-94f3-175ed7c03cbd"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ccbfca71-7084-5fe0-8a1b-c5b077467cc2",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Kansas Department of Labor (asserts)",
+   "content": "The Kansas Department of Labor said on December 22, 2026 that it resumed unemployment benefit payments on December 21 after the \"recent AI-driven cyberattack\", issuing $2,577,396 to 2,930 claimants, that weekly certifications could be filed through an alternative option launched on December 19, that new claims by phone would resume on December 23, and that it had no estimated date for restoring full public access to the unemployment website, which went offline on December 8.",
+   "authors": [
+    "Kansas Department of Labor"
    ],
    "object_refs": [
     "incident--c66a71d0-d6e4-52fb-94f3-175ed7c03cbd"
@@ -28437,6 +28751,71 @@
    ],
    "object_refs": [
     "incident--3360bc95-bc78-585c-93be-e64862121b9a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--007bd052-7878-5df2-b03a-7cd04ef9ae03",
+   "spec_version": "2.1",
+   "created": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Japanese Bankers Association credit center system accessed; about 124,000 people affected",
+   "description": "The Japanese Bankers Association said on December 10, 2026 that unauthorized access to the online self-declaration and disclosure system of its personal credit information center was detected on December 9 and that about 124,000 applicants may be affected. Online services were suspended with no restart date as of December 15.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261209-japanese-bankers-association",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261209-japanese-bankers-association"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0e55e9e4-8cd3-5eed-9b4f-214b7ef3b205",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Japanese Bankers Association (asserts)",
+   "content": "The Japanese Bankers Association announced on December 10, 2026 that unauthorized access to the internet self-declaration and disclosure system of the personal credit information center it runs was detected on December 9 and services were suspended that day, and that about 124,000 people may be affected, including about 8,000 whose registered information disclosure reports with borrowing details may have leaked, as @IT reports. @IT reports on December 15 that online acceptance remained suspended with no restart date and that the cause and scope were under investigation.",
+   "authors": [
+    "Japanese Bankers Association"
+   ],
+   "object_refs": [
+    "incident--007bd052-7878-5df2-b03a-7cd04ef9ae03"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b497d0c1-48fa-5910-9ddc-77e15a6b683e",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Japanese Bankers Association (asserts)",
+   "content": "The Japanese Bankers Association apologized at a press conference in Tokyo on December 11, 2026 and said that names, addresses and workplace details of about 112,000 people who applied for registration since September 14, and identity documents and borrowing information of about 12,000 people who requested disclosure, may have leaked, as Kyodo News reports.",
+   "authors": [
+    "Japanese Bankers Association"
+   ],
+   "object_refs": [
+    "incident--007bd052-7878-5df2-b03a-7cd04ef9ae03"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -35754,6 +36133,69 @@
   },
   {
    "type": "incident",
+   "id": "incident--90b1f7ef-2a38-50e4-b4b1-f96bb00225e6",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Taiwanese cloud provider 台智雲 reports an attack that overwrote member center data",
+   "description": "Taiwan AI Cloud said in an exchange filing on December 17, 2026 that an external attack on its member center caused data to be overwritten, that the attack was blocked and that no expansion of the scope had been found. It gave no count of affected users.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261217-taiwan-ai-cloud",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261217-taiwan-ai-cloud"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--37fc58fe-7b14-5a23-bdd2-e8ba69804ca7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Taiwan AI Cloud (asserts)",
+   "content": "Taiwan AI Cloud (7735) said in a material information filing on December 17, 2026 that an external attack on its member center caused data to be overwritten, that it blocked the attack and began an investigation and maintenance, that affected users were told to take precautions, and that no expansion of the scope had been found, as iThome reports.",
+   "authors": [
+    "Taiwan AI Cloud"
+   ],
+   "object_refs": [
+    "incident--90b1f7ef-2a38-50e4-b4b1-f96bb00225e6"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5dcd99a5-6fe0-5196-a854-488ff0cc1b4d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Taiwan AI Cloud (asserts)",
+   "content": "Taiwan AI Cloud (7735) said in its material information announcement of December 17, 2026, which gives December 17 as the date of the facts, that its member center was overwritten by an external attack, as the copy carried by nStock shows.",
+   "authors": [
+    "Taiwan AI Cloud"
+   ],
+   "object_refs": [
+    "incident--90b1f7ef-2a38-50e4-b4b1-f96bb00225e6"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--7904c074-7880-5bb3-a8cd-f9bdda8d7021",
    "spec_version": "2.1",
    "created": "2026-12-24T00:00:00.000Z",
@@ -36516,6 +36958,70 @@
    ],
    "object_refs": [
     "incident--8b402d38-a5f4-5e1e-946d-088178b48f63"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--5cf0fcd8-d1cc-546c-a552-832419cb9689",
+   "spec_version": "2.1",
+   "created": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Thirdwave says access to Dospara systems may have exposed data of 7.27 million people",
+   "description": "Thirdwave, operator of the Dospara PC stores, said on December 23, 2026 that its systems were accessed without authorization on December 18 and 19 and that information on 7,275,328 customers since June 2000, including names, addresses and bank account details, was viewed. It said card data and login passwords were not involved.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261218-thirdwave",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261218-thirdwave"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b468239c-22c2-5a39-b8b2-8e239fd11b71",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Thirdwave (asserts)",
+   "content": "Thirdwave, which runs the Dospara PC stores, announced on December 23, 2026 that its systems were accessed without authorization on December 18 and 19, that traces were found from December 21 to 23 and the system was cut off, and that information on 7,275,328 people who used its services from June 16, 2000 to December 19, 2026, including names, addresses, phone numbers and bank account information, had been viewed, as ITmedia NEWS reports. It said card data, login passwords and identity documents were not included and that parts of the Dospara website were under emergency maintenance.",
+   "authors": [
+    "Thirdwave"
+   ],
+   "object_refs": [
+    "incident--5cf0fcd8-d1cc-546c-a552-832419cb9689"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7c001fe5-db0d-5f19-8e75-a872f0266283",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Thirdwave (asserts)",
+   "content": "Thirdwave said the 7,275,328 people include Dospara members, subscribers to its safety services, customers who requested estimates or bought products, buyback customers and corporate customers, that no misuse had been confirmed, that it reported to the relevant authorities, and that a separate leak through Yotpo announced on December 16 is unrelated, as TechnoEdge reports through GameBusiness.jp.",
+   "authors": [
+    "Thirdwave"
+   ],
+   "object_refs": [
+    "incident--5cf0fcd8-d1cc-546c-a552-832419cb9689"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -38374,6 +38880,134 @@
    ]
   },
   {
+   "type": "incident",
+   "id": "incident--9bfced1e-f9fd-5a25-9d37-beee39929ed8",
+   "spec_version": "2.1",
+   "created": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "ASIC suspends online registers and portals until January 4 as a cyber precaution",
+   "description": "The Australian Securities and Investments Commission suspended its online registers, portals and transactional services from 5pm on December 23, 2026 until 9am on January 4, 2027, on advice from the Australian Signals Directorate, to reduce exposure to cyber threats. It reported no intrusion.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261223-asic",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261223-asic"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "precautionary_takedown",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1feb82e4-6128-5066-9e89-4b928a8d4376",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Australian Securities and Investments Commission (asserts)",
+   "content": "ASIC said on December 23, 2026 that, in line with advice from the Australian Signals Directorate and the government, it would suspend its online registers, portals and transactional services from 5pm on December 23, 2026 until 9am on January 4, 2027 as precautionary measures to reduce its attack surface and exposure to cyber threats during a period of heightened threats, that its website and Moneysmart would stay available, and that it would not take action over lodgements missed because of the suspension.",
+   "authors": [
+    "Australian Securities and Investments Commission"
+   ],
+   "object_refs": [
+    "incident--9bfced1e-f9fd-5a25-9d37-beee39929ed8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8f780fac-6140-5d37-91b1-f9094bf1dd85",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "iTnews (asserts)",
+   "content": "iTnews reports that ASIC, the Department of Finance and the Australian Taxation Office would pause some online services on the Australian Signals Directorate's advice, and describes ASIC's move as a precautionary measure rather than a response to a specific threat.",
+   "authors": [
+    "iTnews"
+   ],
+   "object_refs": [
+    "incident--9bfced1e-f9fd-5a25-9d37-beee39929ed8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--848917cf-1cf8-504f-8009-7e346fed7bd0",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BleepingComputer (asserts)",
+   "content": "BleepingComputer reports that the ASIC suspension blocks company and business name registration, updates to company information, document lodgement, register searches, extracts and online payments, and that the Department of Employment and Workplace Relations took selected systems offline from December 24.",
+   "authors": [
+    "BleepingComputer"
+   ],
+   "object_refs": [
+    "incident--9bfced1e-f9fd-5a25-9d37-beee39929ed8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--13d24ec5-1a14-5a24-8d0b-d08264f23f4b",
+   "spec_version": "2.1",
+   "created": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Praemium reports unauthorized access to a secondary data environment for Powerwrap",
+   "description": "Praemium said in an ASX release on December 24, 2026 that a secondary data environment for its Powerwrap solution, hosted by Amazon Web Services, was accessed without authorization through compromised credentials. It said names, contact details, dates of birth and account information may be involved and that it found no evidence that client funds were accessed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261224-praemium",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261224-praemium"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--aa038225-af3c-5e70-83d9-c21aee6c32b5",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Praemium (asserts)",
+   "content": "Praemium said in an ASX release on December 24, 2026 that there had been unauthorised access to a secondary data environment hosted by Amazon Web Services for its Powerwrap solution, that the compromised access credentials were revoked, that the data may include names, contact details, dates of birth and account information, that the environment is separate from its primary investment platform and gives no direct access to client funds, that it found no evidence that client funds were accessed, and that it reported the incident to the Office of the Australian Information Commissioner.",
+   "authors": [
+    "Praemium"
+   ],
+   "object_refs": [
+    "incident--13d24ec5-1a14-5a24-8d0b-d08264f23f4b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
    "type": "relationship",
    "id": "relationship--95d1acb8-cbab-5d18-baae-7fd2efab1a7e",
    "spec_version": "2.1",
@@ -39923,6 +40557,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--97f3eec1-742f-5dad-a19c-7538d1bf9006",
    "target_ref": "identity--3413d7c9-77f5-52fa-b296-b06607c1e14d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--e0f04f9b-ee0c-5b04-a837-16b8b60099f8",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--0c6a15e9-a5b5-5225-9404-3890810dda22",
+   "target_ref": "identity--32ace375-83d3-5a92-b1b4-63876961f29f",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -42967,6 +43615,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--701456d0-7677-5efe-9cba-6d11cee7c489",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--3dc0dacc-8e90-5be8-b73b-bfa1d4da6753",
+   "target_ref": "identity--184d3d81-a0d9-543a-b575-928c21e719b2",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--69c53db9-0182-5fb8-976d-38ae3cd68dcd",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--3dc0dacc-8e90-5be8-b73b-bfa1d4da6753",
+   "target_ref": "identity--ab19bf57-b104-5271-acf2-00d8e6430b15",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--3079dac7-a1dd-5bd6-89c7-66b2e23e1984",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -43185,6 +43861,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--3360bc95-bc78-585c-93be-e64862121b9a",
    "target_ref": "identity--e15f4691-b223-518d-b6db-e3bce09b4090",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--6136458a-eb37-594c-bc5e-448596bca3dd",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--007bd052-7878-5df2-b03a-7cd04ef9ae03",
+   "target_ref": "identity--0831fe1c-1483-5aff-81b0-32ab1305600c",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -44633,6 +45323,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--bb321e8d-65c7-52fb-ac9c-5515093f5137",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--90b1f7ef-2a38-50e4-b4b1-f96bb00225e6",
+   "target_ref": "identity--93e3da60-7d33-5590-a1e8-95d82bcf8edf",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--23635854-8451-506b-8f72-b2655428dec1",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -44753,6 +45457,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--8b402d38-a5f4-5e1e-946d-088178b48f63",
    "target_ref": "identity--e9fcf62f-e081-5ed0-8353-def861f26706",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--71bc7a8e-fc36-53c5-935b-bafc87e31477",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--5cf0fcd8-d1cc-546c-a552-832419cb9689",
+   "target_ref": "identity--5f51e2b3-0f5a-5ef5-81d6-21637820193f",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -45117,6 +45835,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--c1561312-ca1d-5fbe-a942-87e48c84adb9",
    "target_ref": "identity--3c1bd688-21fa-5fc3-bdd6-88afd66584ea",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--149f1a99-37bf-5d37-859e-d56c1a93b61e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--9bfced1e-f9fd-5a25-9d37-beee39929ed8",
+   "target_ref": "identity--41413cd5-93b3-5440-909b-ca5947773470",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--851b76fa-d593-5d88-80ba-2aabe9536952",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--13d24ec5-1a14-5a24-8d0b-d08264f23f4b",
+   "target_ref": "identity--6953337e-3650-5ede-aa70-251d8a22e736",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

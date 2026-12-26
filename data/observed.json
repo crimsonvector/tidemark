@@ -6,19 +6,41 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-25T19:15:05Z",
-  "data_cutoff": "2026-12-25",
+  "generated": "2026-12-26T11:40:37Z",
+  "data_cutoff": "2026-12-26",
   "counts": {
-   "events": 406,
+   "events": 413,
    "campaigns": 14,
-   "entities": 411,
+   "entities": 419,
    "tools": 6,
    "vulnerabilities": 8,
-   "observed": 3,
-   "sources": 803
+   "observed": 4,
+   "sources": 818
   }
  },
  "observed": [
+  {
+   "id": "OBS-chainalysis-crypto-service-hacks-2026",
+   "reporter": "Chainalysis",
+   "reporter_type": "vendor",
+   "metric": "hacks of cryptocurrency services",
+   "value": 350,
+   "qualifier": "more_than",
+   "unit": "incidents",
+   "sector_group": "finance_insurance",
+   "window": {
+    "start": "2026-01-01",
+    "end": "2026-12-01"
+   },
+   "statement": "Chainalysis reports more than 350 hacks of cryptocurrency services from January to early December 2026, the highest annual total since its tracking began in 2021, and says a rise in code-related exploit activity coincided with the release of new open-weight AI models.",
+   "sources": [
+    "SRC-235e97e447"
+   ],
+   "status": "ready",
+   "notes": "Chainalysis counts more than US$10 billion stolen from crypto services and personal wallets from January to early December 2026 and says recorded compromises rose from about two a week in spring to over four by autumn.",
+   "first_seen": "2026-12-26",
+   "last_updated": "2026-12-26"
+  },
   {
    "id": "OBS-crowdstrike-ai-intrusions-2026-10-11",
    "reporter": "CrowdStrike",

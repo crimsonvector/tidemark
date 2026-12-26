@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-25T19:15:05Z",
-  "data_cutoff": "2026-12-25",
+  "generated": "2026-12-26T11:40:37Z",
+  "data_cutoff": "2026-12-26",
   "counts": {
-   "events": 406,
+   "events": 413,
    "campaigns": 14,
-   "entities": 411,
+   "entities": 419,
    "tools": 6,
    "vulnerabilities": 8,
-   "observed": 3,
-   "sources": 803
+   "observed": 4,
+   "sources": 818
   }
  },
  "sources": [
@@ -471,6 +471,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0a84250c55",
+   "url": "https://atmarkit.itmedia.co.jp/ait/spv/2612/15/news016.html",
+   "title": "漏えい被害者の情報がまた漏れる? 全銀協の「本人申告・開示システム」に不正アクセス:約12万4000人に影響か",
+   "publisher": "@IT (ITmedia)",
+   "author": null,
+   "published": "2026-12-15",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-26",
    "machine_written": false,
    "via": null
   },
@@ -1422,6 +1435,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-235e97e447",
+   "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
+   "title": "Crypto Theft Tops $10 Billion Amid Rising Nation-State and AI Threats",
+   "publisher": "Chainalysis",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-26",
    "machine_written": false,
    "via": null
   },
@@ -3365,6 +3391,19 @@
    "via": null
   },
   {
+   "id": "SRC-4d926814a2",
+   "url": "https://bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "publisher": "BleepingComputer",
+   "author": "Bill Toulas",
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-26",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4deb5e3c22",
    "url": "https://www.claimdepot.com/data-breach/herring-bank-2026-11",
    "title": "Herring Bank Data Breach Impacts +306K Individuals: SSNs Exposed",
@@ -4431,6 +4470,19 @@
    "via": null
   },
   {
+   "id": "SRC-67e1666350",
+   "url": "https://content.govdelivery.com/accounts/KSOG/bulletins/4376347",
+   "title": "KDOL Resumes Unemployment Benefit Payments, Issues More Than $2.5 Million to Kansans",
+   "publisher": "Kansas Department of Labor",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-26",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-67fe83c5c2",
    "url": "https://cointelegraph.com/news/mercado-bitcoin-hack",
    "title": "Mercado Bitcoin wallets show post-hack transfers after $46M theft",
@@ -4440,6 +4492,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-693992e324",
+   "url": "https://itnews.com.au/news/asic-finance-ato-to-pause-some-online-services-for-over-a-week-631249",
+   "title": "ASIC, Finance, ATO to pause some online services for over a week",
+   "publisher": "iTnews",
+   "author": "Ry Crozier",
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-26",
    "machine_written": false,
    "via": null
   },
@@ -4895,6 +4960,19 @@
    "tier": "C",
    "language": "pl",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-72fe502f50",
+   "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services",
+   "title": "ASIC Statement - Temporary changes to ASIC online services",
+   "publisher": "Australian Securities and Investments Commission",
+   "author": null,
+   "published": "2026-12-23",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-26",
    "machine_written": false,
    "via": null
   },
@@ -6047,6 +6125,20 @@
    "via": null
   },
   {
+   "id": "SRC-8d5ceec8fe",
+   "url": "https://thestar.com.my/tech/tech-news/2026/12/24/singapore-healthcare-group-targeted-in-suspected-ai-hack-over-1-million-residents039-data-potentially-breached",
+   "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
+   "publisher": "Reuters (via The Star)",
+   "author": "Jun Yuan Yong",
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-26",
+   "machine_written": false,
+   "via": null,
+   "origin": "Reuters"
+  },
+  {
    "id": "SRC-8d754f653d",
    "url": "https://clubic.com/actualite-642439-identite-et-iban-de-clients-voles-lors-d-une-cyberattaque-contre-la-bred.html",
    "title": "Identité et IBAN de clients volés lors d'une cyberattaque contre la BRED",
@@ -6448,6 +6540,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-97bb972378",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-26",
    "machine_written": false,
    "via": null
   },
@@ -7768,6 +7873,20 @@
    "via": null
   },
   {
+   "id": "SRC-baab6e14e5",
+   "url": "https://www.gamebusiness.jp/article/2026/12/24/29327.html",
+   "title": "電子チケット「LivePocket」、メールアドレス1039万9360件が漏えい 委託先のメール配信サービスに不正アクセス、約28万件は本文も対象",
+   "publisher": "TechnoEdge (via GameBusiness.jp)",
+   "author": null,
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-26",
+   "machine_written": false,
+   "via": null,
+   "origin": "TechnoEdge"
+  },
+  {
    "id": "SRC-bad1ff8f8e",
    "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
    "title": "American Bar Association: 'AI-powered malicious activity' has kept website down for 10 days",
@@ -7842,6 +7961,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-bd18a5c0fd",
+   "url": "https://announcements.asx.com.au/asxpdf/20261224/pdf/07874wzcxy61sx.pdf",
+   "title": "Important update regarding security incident for Powerwrap",
+   "publisher": "Praemium (ASX release)",
+   "author": null,
+   "published": "2026-12-24",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-26",
    "machine_written": false,
    "via": null
   },
@@ -8463,6 +8595,19 @@
    "via": null
   },
   {
+   "id": "SRC-cb989ed91e",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167805.html",
+   "title": "電子チケットの「LivePocket」、委託先への不正アクセスで約1040万件のメアドが漏えいの恐れ",
+   "publisher": "Impress Watch",
+   "author": "田子森 勇貴",
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-26",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-cba72719ea",
    "url": "https://innovatopia.jp/cyber-security/cyber-security-news/123111/",
    "title": "カクヤス129万アカウントは「漏えい」、ジャストシステム最大148万件は「閲覧可能な状態」 同じ日の2件を分けて読む",
@@ -8947,6 +9092,20 @@
    "via": null
   },
   {
+   "id": "SRC-d845da2b8f",
+   "url": "https://www.kanaloco.jp/news/social/article-1328094.html",
+   "title": "全銀協、12万件流出を謝罪",
+   "publisher": "Kyodo News (via Kanagawa Shimbun)",
+   "author": null,
+   "published": "2026-12-11",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-26",
+   "machine_written": false,
+   "via": null,
+   "origin": "Kyodo News"
+  },
+  {
    "id": "SRC-d90163c79f",
    "url": "https://oag.ca.gov/system/files/Exact%20Sciences%20-%20Template%20Notification%20Letter.pdf",
    "title": "Exact Sciences, template notification letter (California Attorney General breach list)",
@@ -8995,6 +9154,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-d9c132ccea",
+   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
+   "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も",
+   "publisher": "ITmedia NEWS",
+   "author": "岡田有花",
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-26",
    "machine_written": false,
    "via": null
   },
@@ -9156,6 +9328,20 @@
    "via": null
   },
   {
+   "id": "SRC-deccdb458c",
+   "url": "https://www.nstock.tw/news/article_m?id=580809",
+   "title": "【重訊】台智雲：本公司資通安全事件說明",
+   "publisher": "nStock",
+   "author": "nStock快訊",
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-26",
+   "machine_written": false,
+   "via": null,
+   "origin": "Taiwan AI Cloud (TWSE material information announcement)"
+  },
+  {
    "id": "SRC-df319a8e90",
    "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1881283-20261212.htm?spTabChangeable=0",
    "title": "Pricerite and AXA hit in latest data-breach attacks",
@@ -9297,6 +9483,20 @@
    "accessed": "2026-12-21",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-e33748bc25",
+   "url": "https://www.gamebusiness.jp/article/2026/12/24/29321.html",
+   "title": "ドスパラ、727万5328名の情報が漏えいの可能性 氏名や住所、銀行口座情報も、対象は2000年6月以降の利用者",
+   "publisher": "TechnoEdge (via GameBusiness.jp)",
+   "author": null,
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-26",
+   "machine_written": false,
+   "via": null,
+   "origin": "TechnoEdge"
   },
   {
    "id": "SRC-e34b5d44f3",

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-25T19:15:14Z",
-  "data_cutoff": "2026-12-25",
+  "generated": "2026-12-26T11:40:49Z",
+  "data_cutoff": "2026-12-26",
   "counts": {
-   "events": 406,
+   "events": 413,
    "campaigns": 14,
-   "entities": 411,
+   "entities": 419,
    "tools": 6,
    "vulnerabilities": 8,
-   "observed": 3,
-   "sources": 803
+   "observed": 4,
+   "sources": 818
   }
  },
  "events": [
@@ -10264,6 +10264,168 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260731-aesto"
+  },
+  {
+   "id": "EV-20260801-nhg-health",
+   "title": "NHG Health says a CRM system breach exposed data of about 1.1 million people",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-nhg-health",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "NHG Health",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "SG"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-08-01",
+     "precision": "month",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "customer relationship management system",
+     "customer experience surveys"
+    ],
+    "data_types": [
+     "names",
+     "contact details",
+     "NRIC numbers",
+     "ages",
+     "administrative codes for chronic diseases"
+    ],
+    "people_affected": {
+     "value": 1100000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "initial_access"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Singapore's health minister said in his own words that the breach may have been another opportunistic attack using AI tools to exploit vulnerabilities. The wording is hedged and names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "NHG Health and Synapxe said on December 24, 2026 that NHG Health's customer relationship management system was accessed without authorization on three occasions in August and September and that data of about 1.1 million people, including NRIC numbers and chronic disease codes, may have been accessed. Singapore's health minister said AI tools may have been used.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "NHG Health",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "NHG Health and Synapxe said in a joint statement on December 24, 2026 that unauthorized access to NHG Health's customer relationship management system was found on December 22 during a check for cybersecurity threats, and that names, contact details, NRIC numbers, ages and administrative codes for chronic diseases of about 1.1 million people may have been accessed, as Reuters reports.",
+     "sources": [
+      "SRC-8d5ceec8fe"
+     ],
+     "date": "2026-12-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "NHG Health",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "NHG Health and Synapxe said the system was breached on three occasions in August and September 2026 through a weakness in a feedback survey application and the misuse of a session key, that the affected account was disabled and the surveys taken offline, that a security update was installed in October, and that systems holding patient medical records and financial information were not exposed. The incident was reported to the Cyber Security Agency, the PDPC and the police, as BleepingComputer reports.",
+     "sources": [
+      "SRC-97bb972378"
+     ],
+     "date": "2026-12-24"
+    },
+    {
+     "id": "C3",
+     "speaker": "Ong Ye Kung, Minister for Health of Singapore",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Health Minister Ong Ye Kung said in a social media post on December 24, 2026 that the incident \"may have been yet another opportunistic attack using AI tools\" to exploit vulnerabilities, that there was no evidence that data was tampered with, downloaded or exfiltrated, and that no ransom demand had been received, as Reuters and BleepingComputer report.",
+     "sources": [
+      "SRC-8d5ceec8fe",
+      "SRC-97bb972378"
+     ],
+     "date": "2026-12-24"
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "last_verified": "2026-12-26",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260801-nhg-health"
   },
   {
    "id": "EV-20260803-accesso",
@@ -36175,6 +36337,164 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261206-french-social-ministries"
   },
   {
+   "id": "EV-20261206-livepocket",
+   "title": "LivePocket says access at an email vendor exposed about 10.4 million email addresses",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-livepocket",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "LivePocket",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-nhn-techorus",
+     "role": "provider",
+     "identification": "named_by_victim",
+     "name": "NHN Techorus",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-06",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "MMDS email delivery service (NHN Techorus)"
+    ],
+    "data_types": [
+     "email addresses",
+     "email subjects and bodies with names, event and ticket details and amounts",
+     "inquiry form contents"
+    ],
+    "people_affected": {
+     "value": 10399360,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "LivePocket, a KDDI subsidiary selling electronic tickets, said on December 23, 2026 that unauthorized access to servers of the email delivery service MMDS, run by its contractor NHN Techorus, exposed 10,399,360 email addresses, and that for 280,895 of them email subjects or bodies were also affected. It said card data and login passwords were not involved.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "LivePocket",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "LivePocket, a KDDI subsidiary that sells electronic tickets, said on December 23, 2026 that unauthorized access to servers of NHN Techorus's email delivery service MMDS, which it contracts, exposed 10,399,360 email addresses after removing duplicates, and that for 280,895 of them the subject, body or attachments of emails were also affected, as Keitai Watch reports. It said card and other payment data and login passwords were not involved and that no secondary harm had been reported.",
+     "sources": [
+      "SRC-cb989ed91e"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "LivePocket",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "LivePocket said the affected emails were sent from September 6 to December 7, 2026, together with newsletter recipients, that the bodies contained names, event and ticket names, ticket counts and amounts, that emails sent from about 20:28 on December 6 to about 22:00 on December 7 could have been read by third parties, and that it invalidated a leaked email signing key on December 10, as TechnoEdge reports through GameBusiness.jp.",
+     "sources": [
+      "SRC-baab6e14e5"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C3",
+     "speaker": "NHN Techorus",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "NHN Techorus attributes the breach of its MMDS email delivery service to the exploitation of a vulnerability in a management application, as TechnoEdge reports through GameBusiness.jp.",
+     "sources": [
+      "SRC-baab6e14e5"
+     ],
+     "date": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "last_verified": "2026-12-26",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261206-livepocket"
+  },
+  {
    "id": "EV-20261206-nhn-payco",
    "title": "NHN Payco breach exposes data of about 5.7 million users and 360,000 merchants",
    "status": "published",
@@ -36710,11 +37030,22 @@
       "SRC-0754c25319"
      ],
      "date": "2026-12-21"
+    },
+    {
+     "id": "C6",
+     "speaker": "Kansas Department of Labor",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Kansas Department of Labor said on December 22, 2026 that it resumed unemployment benefit payments on December 21 after the \"recent AI-driven cyberattack\", issuing $2,577,396 to 2,930 claimants, that weekly certifications could be filed through an alternative option launched on December 19, that new claims by phone would resume on December 23, and that it had no estimated date for restoring full public access to the unemployment website, which went offline on December 8.",
+     "sources": [
+      "SRC-67e1666350"
+     ],
+     "date": "2026-12-22"
     }
    ],
    "first_seen": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "last_verified": "2026-12-24",
+   "last_updated": "2026-12-26",
+   "last_verified": "2026-12-26",
    "sector_groups": [
     "government"
    ],
@@ -38097,6 +38428,152 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261209-general-insurance-association-of-japan"
+  },
+  {
+   "id": "EV-20261209-japanese-bankers-association",
+   "title": "Japanese Bankers Association credit center system accessed; about 124,000 people affected",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-japanese-bankers-association",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Japanese Bankers Association",
+     "kind": "nonprofit",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "internet self-declaration and disclosure system of the personal credit information center"
+    ],
+    "data_types": [
+     "names",
+     "addresses",
+     "dates of birth",
+     "phone numbers",
+     "email addresses",
+     "employer details",
+     "identity document images",
+     "borrowing information"
+    ],
+    "people_affected": {
+     "value": 124000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "The Japanese Bankers Association said on December 10, 2026 that unauthorized access to the online self-declaration and disclosure system of its personal credit information center was detected on December 9 and that about 124,000 applicants may be affected. Online services were suspended with no restart date as of December 15.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Japanese Bankers Association",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Japanese Bankers Association announced on December 10, 2026 that unauthorized access to the internet self-declaration and disclosure system of the personal credit information center it runs was detected on December 9 and services were suspended that day, and that about 124,000 people may be affected, including about 8,000 whose registered information disclosure reports with borrowing details may have leaked, as @IT reports. @IT reports on December 15 that online acceptance remained suspended with no restart date and that the cause and scope were under investigation.",
+     "sources": [
+      "SRC-0a84250c55"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C2",
+     "speaker": "Japanese Bankers Association",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Japanese Bankers Association apologized at a press conference in Tokyo on December 11, 2026 and said that names, addresses and workplace details of about 112,000 people who applied for registration since September 14, and identity documents and borrowing information of about 12,000 people who requested disclosure, may have leaked, as Kyodo News reports.",
+     "sources": [
+      "SRC-d845da2b8f"
+     ],
+     "date": "2026-12-11"
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "last_verified": "2026-12-26",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261209-japanese-bankers-association"
   },
   {
    "id": "EV-20261209-luxembourg-igss",
@@ -49568,6 +50045,117 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261217-orlen"
   },
   {
+   "id": "EV-20261217-taiwan-ai-cloud",
+   "title": "Taiwanese cloud provider 台智雲 reports an attack that overwrote member center data",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-taiwan-ai-cloud",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Taiwan AI Cloud",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "member center"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported as an attack method; the company's name refers to its cloud services.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Taiwan AI Cloud said in an exchange filing on December 17, 2026 that an external attack on its member center caused data to be overwritten, that the attack was blocked and that no expansion of the scope had been found. It gave no count of affected users.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Taiwan AI Cloud",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Taiwan AI Cloud (7735) said in a material information filing on December 17, 2026 that an external attack on its member center caused data to be overwritten, that it blocked the attack and began an investigation and maintenance, that affected users were told to take precautions, and that no expansion of the scope had been found, as iThome reports.",
+     "sources": [
+      "SRC-734e8f144d"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C2",
+     "speaker": "Taiwan AI Cloud",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Taiwan AI Cloud (7735) said in its material information announcement of December 17, 2026, which gives December 17 as the date of the facts, that its member center was overwritten by an external attack, as the copy carried by nStock shows.",
+     "sources": [
+      "SRC-deccdb458c"
+     ],
+     "date": "2026-12-17"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-26",
+   "last_verified": "2026-12-26",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261217-taiwan-ai-cloud"
+  },
+  {
    "id": "EV-20261217-tatung",
    "title": "Tatung subsidiary reports unauthorized access to an outsourced HR management system",
    "status": "published",
@@ -50901,6 +51489,157 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261218-sumitomo-mitsui-trust-bank"
+  },
+  {
+   "id": "EV-20261218-thirdwave",
+   "title": "Thirdwave says access to Dospara systems may have exposed data of 7.27 million people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-thirdwave",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Thirdwave",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Dospara website (partly under emergency maintenance)"
+    ],
+    "data_types": [
+     "names",
+     "email addresses",
+     "phone numbers",
+     "fax numbers",
+     "dates of birth",
+     "gender",
+     "postal addresses",
+     "bank account information",
+     "estimate and purchase details",
+     "member numbers"
+    ],
+    "people_affected": {
+     "value": 7275328,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Thirdwave, operator of the Dospara PC stores, said on December 23, 2026 that its systems were accessed without authorization on December 18 and 19 and that information on 7,275,328 customers since June 2000, including names, addresses and bank account details, was viewed. It said card data and login passwords were not involved.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Thirdwave",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Thirdwave, which runs the Dospara PC stores, announced on December 23, 2026 that its systems were accessed without authorization on December 18 and 19, that traces were found from December 21 to 23 and the system was cut off, and that information on 7,275,328 people who used its services from June 16, 2000 to December 19, 2026, including names, addresses, phone numbers and bank account information, had been viewed, as ITmedia NEWS reports. It said card data, login passwords and identity documents were not included and that parts of the Dospara website were under emergency maintenance.",
+     "sources": [
+      "SRC-d9c132ccea"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "Thirdwave",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Thirdwave said the 7,275,328 people include Dospara members, subscribers to its safety services, customers who requested estimates or bought products, buyback customers and corporate customers, that no misuse had been confirmed, that it reported to the relevant authorities, and that a separate leak through Yotpo announced on December 16 is unrelated, as TechnoEdge reports through GameBusiness.jp.",
+     "sources": [
+      "SRC-e33748bc25"
+     ],
+     "date": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "last_verified": "2026-12-26",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261218-thirdwave"
   },
   {
    "id": "EV-20261219-digital-agency-japan-mynaportal",
@@ -54102,6 +54841,254 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261222-united-states-postal-service"
+  },
+  {
+   "id": "EV-20261223-asic",
+   "title": "ASIC suspends online registers and portals until January 4 as a cyber precaution",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "precautionary_takedown",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-asic",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Australian Securities and Investments Commission",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "ASIC online registers, portals and transactional services"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The suspension began on December 23, 2026, after the prime minister's statement of December 15 on AI-driven hacks, so that wave statement does not cover it.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "The Australian Securities and Investments Commission suspended its online registers, portals and transactional services from 5pm on December 23, 2026 until 9am on January 4, 2027, on advice from the Australian Signals Directorate, to reduce exposure to cyber threats. It reported no intrusion.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Australian Securities and Investments Commission",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "ASIC said on December 23, 2026 that, in line with advice from the Australian Signals Directorate and the government, it would suspend its online registers, portals and transactional services from 5pm on December 23, 2026 until 9am on January 4, 2027 as precautionary measures to reduce its attack surface and exposure to cyber threats during a period of heightened threats, that its website and Moneysmart would stay available, and that it would not take action over lodgements missed because of the suspension.",
+     "sources": [
+      "SRC-72fe502f50"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "iTnews",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "iTnews reports that ASIC, the Department of Finance and the Australian Taxation Office would pause some online services on the Australian Signals Directorate's advice, and describes ASIC's move as a precautionary measure rather than a response to a specific threat.",
+     "sources": [
+      "SRC-693992e324"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C3",
+     "speaker": "BleepingComputer",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports that the ASIC suspension blocks company and business name registration, updates to company information, document lodgement, register searches, extracts and online payments, and that the Department of Employment and Workplace Relations took selected systems offline from December 24.",
+     "sources": [
+      "SRC-4d926814a2"
+     ],
+     "date": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "last_verified": "2026-12-26",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261223-asic"
+  },
+  {
+   "id": "EV-20261224-praemium",
+   "title": "Praemium reports unauthorized access to a secondary data environment for Powerwrap",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-praemium",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Praemium",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "Powerwrap secondary data environment hosted by Amazon Web Services"
+    ],
+    "data_types": [
+     "names",
+     "contact details",
+     "dates of birth",
+     "account information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Praemium said in an ASX release on December 24, 2026 that a secondary data environment for its Powerwrap solution, hosted by Amazon Web Services, was accessed without authorization through compromised credentials. It said names, contact details, dates of birth and account information may be involved and that it found no evidence that client funds were accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Praemium",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Praemium said in an ASX release on December 24, 2026 that there had been unauthorised access to a secondary data environment hosted by Amazon Web Services for its Powerwrap solution, that the compromised access credentials were revoked, that the data may include names, contact details, dates of birth and account information, that the environment is separate from its primary investment platform and gives no direct access to client funds, that it found no evidence that client funds were accessed, and that it reported the incident to the Office of the Australian Information Commissioner.",
+     "sources": [
+      "SRC-bd18a5c0fd"
+     ],
+     "date": "2026-12-24"
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "last_verified": "2026-12-26",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261224-praemium"
   }
  ]
 }

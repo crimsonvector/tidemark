@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-25T19:15:05Z",
-  "data_cutoff": "2026-12-25",
+  "generated": "2026-12-26T11:40:37Z",
+  "data_cutoff": "2026-12-26",
   "counts": {
-   "events": 406,
+   "events": 413,
    "campaigns": 14,
-   "entities": 411,
+   "entities": 419,
    "tools": 6,
    "vulnerabilities": 8,
-   "observed": 3,
-   "sources": 803
+   "observed": 4,
+   "sources": 818
   }
  },
  "entities": [
@@ -451,6 +451,20 @@
    "sector_group": "technology_telecom",
    "naics": null,
    "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-asic",
+   "name": "Australian Securities and Investments Commission",
+   "aliases": [
+    "ASIC"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "AU",
    "public_company": null,
    "ticker": null
   },
@@ -2469,6 +2483,23 @@
    "ticker": null
   },
   {
+   "id": "ORG-japanese-bankers-association",
+   "name": "Japanese Bankers Association",
+   "aliases": [
+    "全国銀行協会",
+    "全銀協",
+    "JBA",
+    "全国銀行個人信用情報センター"
+   ],
+   "kind": "nonprofit",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-jeonbuk-state-affiliated-agencies",
    "name": "Jeonbuk State affiliated agencies",
    "aliases": [
@@ -2914,6 +2945,20 @@
    "sector_group": "finance_insurance",
    "naics": null,
    "country": "ZZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-livepocket",
+   "name": "LivePocket",
+   "aliases": [
+    "LivePocket株式会社"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
    "public_company": null,
    "ticker": null
   },
@@ -3368,6 +3413,20 @@
    "ticker": "NXT"
   },
   {
+   "id": "ORG-nhg-health",
+   "name": "NHG Health",
+   "aliases": [
+    "National Healthcare Group"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "SG",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-nhn-payco",
    "name": "NHN Payco",
    "aliases": [
@@ -3380,6 +3439,21 @@
    "naics": null,
    "country": "KR",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-nhn-techorus",
+   "name": "NHN Techorus",
+   "aliases": [
+    "NHNテコラス",
+    "MMDS"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -3891,6 +3965,21 @@
    "naics": null,
    "country": "PL",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-praemium",
+   "name": "Praemium",
+   "aliases": [
+    "Praemium Limited",
+    "Powerwrap"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "AU",
+   "public_company": true,
    "ticker": null
   },
   {
@@ -4886,6 +4975,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-taiwan-ai-cloud",
+   "name": "Taiwan AI Cloud",
+   "aliases": [
+    "台智雲"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "TW",
+   "public_company": true,
+   "ticker": "7735"
+  },
+  {
    "id": "ORG-taiwan-government-agencies",
    "name": "Taiwan government agencies",
    "aliases": [
@@ -5007,6 +5110,22 @@
    "sector_group": "government",
    "naics": null,
    "country": "TH",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-thirdwave",
+   "name": "Thirdwave",
+   "aliases": [
+    "サードウェーブ",
+    "Dospara",
+    "ドスパラ"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
    "public_company": null,
    "ticker": null
   },
