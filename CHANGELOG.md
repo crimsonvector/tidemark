@@ -2,6 +2,12 @@
 
 ## 2026-12-26
 
+- Updated: EV-20261204-spain-agencia-tributaria, Spanish Tax Agency reports mass unauthorized lookups of taxpayer names by tax ID
+- Updated: EV-20261214-aena, Spanish airport operator Aena reports data taken from document repositories
+- Withdrawn: EV-20261214-aena, Spanish airport operator Aena reports data taken from document repositories
+
+## 2026-12-26
+
 - Added: EV-20261222-korea-customs-service, Korea Customs Service says a breach exposed data of about 860,000 travellers
 
 ## 2026-12-26

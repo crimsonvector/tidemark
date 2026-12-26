@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--9bcb28cb-1824-55a1-807d-82c562bea319",
+ "id": "bundle--73f4feac-8f08-574c-b821-250f1ad43090",
  "objects": [
   {
    "type": "identity",
@@ -26607,13 +26607,13 @@
    "id": "incident--7a863b92-1cbc-5092-8ebf-f74b07242f25",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
    "name": "Spanish Tax Agency reports mass unauthorized lookups of taxpayer names by tax ID",
-   "description": "Spain's Tax Agency said on December 17, 2026 that between December 4 and 9 its electronic office received mass unauthorized queries, made with valid certificates of authorized intermediaries, that linked tax ID numbers to names. It blocked the access and closed the form. El Mundo, as relayed by HerQles, attributes the attack to an AI agent.",
+   "description": "Spain's Tax Agency said on December 17, 2026 that between December 4 and 9 its electronic office received mass unauthorized queries, made with valid certificates of authorized intermediaries, that linked tax ID numbers to names. It blocked the access and closed the form. The Agency has not said that AI was used.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -26622,8 +26622,8 @@
     }
    ],
    "labels": [
-    "ai-link-l2",
-    "lane-A",
+    "ai-link-l0",
+    "lane-B",
     "data_breach"
    ]
   },
@@ -26632,7 +26632,7 @@
    "id": "note--b6ac82fe-5a31-540a-8748-a7614abff75a",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Agencia Tributaria (asserts)",
    "content": "The Spanish Tax Agency said on December 17, 2026 that between December 4 and 9 it received mass unauthorized queries through the help system for filing form 289, which returned names, or company names, linked to tax ID numbers, and that no banking or tax information was exposed.",
@@ -26651,7 +26651,7 @@
    "id": "note--ffc59b17-6edf-510c-996e-083ce6307df1",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Agencia Tributaria (asserts)",
    "content": "The Agency says the queries were made with valid electronic certificates of authorized intermediaries who file on behalf of others, and that it blocked the access and closed the form to stop further queries.",
@@ -26670,12 +26670,31 @@
    "id": "note--707e5c47-9358-514e-b7b5-00d7524e2129",
    "spec_version": "2.1",
    "created": "2026-12-18T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "El Mundo (asserts)",
    "content": "HerQles, relaying El Mundo, says the Tax Agency, Interior Ministry and Aena attacks are the Spanish incidents attributed to an AI agent, and notes that some sources do not confirm AI involvement in the Tax Agency case.",
    "authors": [
     "El Mundo"
+   ],
+   "object_refs": [
+    "incident--7a863b92-1cbc-5092-8ebf-f74b07242f25"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d58fbf69-84b6-5e0e-b1e5-01297bfe4e1a",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Andalucía Información (asserts)",
+   "content": "Andalucía Información reports on December 24, 2026 that no organisation that confirmed an incident in the Spanish wave named AI as the cause. It gives no AI role for the Tax Agency.",
+   "authors": [
+    "Andalucía Información"
    ],
    "object_refs": [
     "incident--7a863b92-1cbc-5092-8ebf-f74b07242f25"
@@ -32763,13 +32782,13 @@
    "id": "incident--4a80578b-36d0-5e29-b9d0-ba252ae37efe",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
    "name": "Spanish airport operator Aena reports data taken from document repositories",
-   "description": "Aena says it learned on December 14, 2026 that an external party accessed its systems and leaked information from several document repositories, with no effect on airport operations. Aena Parking customers were told their reservation data was taken. El Mundo, relayed by HerQles, attributes the attack to an AI agent.",
+   "description": "Aena says it learned on December 14, 2026 that an external party accessed its systems and leaked information from several document repositories, with no effect on airport operations. Aena Parking customers were told their reservation data was taken. Aena has not said that AI was used.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -32778,8 +32797,8 @@
     }
    ],
    "labels": [
-    "ai-link-l2",
-    "lane-A",
+    "ai-link-l0",
+    "lane-B",
     "intrusion",
     "data_breach"
    ]
@@ -32789,7 +32808,7 @@
    "id": "note--a2ba6472-4cb2-575e-b57a-9567d860bcdd",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Aena (asserts)",
    "content": "Aena said on December 16, 2026 that it learned on December 14 of an information security incident, that first investigations point to unauthorized access by an external party and the leak of information from several document repositories, that airport operations were not affected, and that it informed the National Police, the Spanish Data Protection Agency and the relevant cybersecurity bodies.",
@@ -32808,7 +32827,7 @@
    "id": "note--acb91633-0ae0-56b5-8fce-f2038fd2544f",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Aena (asserts)",
    "content": "Escudo Digital reports that Aena emailed Aena Parking customers that an external party accessed several of its systems and extracted personal information linked to reservations, such as names, phone numbers, email addresses and licence plates, without giving a count.",
@@ -32827,12 +32846,31 @@
    "id": "note--d6d17791-e82d-55bb-807e-dba1a7e879a5",
    "spec_version": "2.1",
    "created": "2026-12-18T00:00:00.000Z",
-   "modified": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "El Mundo (asserts)",
    "content": "HerQles, relaying El Mundo, says the Interior Ministry, Tax Agency and Aena attacks are the Spanish incidents attributed to an AI agent.",
    "authors": [
     "El Mundo"
+   ],
+   "object_refs": [
+    "incident--4a80578b-36d0-5e29-b9d0-ba252ae37efe"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a3a68641-3858-535b-8bc7-2ec0cbe7653d",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-26T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Andalucía Información (asserts)",
+   "content": "Andalucía Información reports on December 24, 2026 that no organisation that confirmed an incident in the Spanish wave named AI as the cause. It gives no AI role for Aena.",
+   "authors": [
+    "Andalucía Información"
    ],
    "object_refs": [
     "incident--4a80578b-36d0-5e29-b9d0-ba252ae37efe"

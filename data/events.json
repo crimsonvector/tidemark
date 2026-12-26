@@ -6,7 +6,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-26T12:24:29Z",
+  "generated": "2026-12-26T12:29:39Z",
   "data_cutoff": "2026-12-26",
   "counts": {
    "events": 414,
@@ -15,7 +15,7 @@
    "tools": 6,
    "vulnerabilities": 8,
    "observed": 4,
-   "sources": 823
+   "sources": 824
   }
  },
  "events": [
@@ -34920,7 +34920,7 @@
    "id": "EV-20261204-spain-agencia-tributaria",
    "title": "Spanish Tax Agency reports mass unauthorized lookups of taxpayer names by tax ID",
    "status": "published",
-   "lane": "A",
+   "lane": "B",
    "event_types": [
     "data_breach"
    ],
@@ -34968,19 +34968,18 @@
     ]
    },
    "ai_link": {
-    "level": 2,
+    "level": 0,
     "modifiers": [],
-    "roles": [
-     "unspecified"
-    ],
+    "roles": [],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "HerQles, relaying El Mundo, says the Tax Agency attack is one of three Spanish attacks attributed to an AI agent, while noting some sources do not confirm AI involvement; the Agency itself has not said AI was used.",
+    "rationale": "Neither the Agency nor any named official has said AI was used. El Mundo's attribution to an AI agent rests on unnamed sources, relayed by HerQles, which also reports that some sources do not confirm it. Press attribution alone does not meet the L2 test.",
     "claims": [
-     "#C3"
+     "#C3",
+     "#C4"
     ],
-    "level_name": "Asserted",
+    "level_name": "None",
     "tool_names": []
    },
    "campaigns": [],
@@ -35011,7 +35010,7 @@
     }
    },
    "confidence": "Moderate",
-   "summary": "Spain's Tax Agency said on December 17, 2026 that between December 4 and 9 its electronic office received mass unauthorized queries, made with valid certificates of authorized intermediaries, that linked tax ID numbers to names. It blocked the access and closed the form. El Mundo, as relayed by HerQles, attributes the attack to an AI agent.",
+   "summary": "Spain's Tax Agency said on December 17, 2026 that between December 4 and 9 its electronic office received mass unauthorized queries, made with valid certificates of authorized intermediaries, that linked tax ID numbers to names. It blocked the access and closed the form. The Agency has not said that AI was used.",
    "claims": [
     {
      "id": "C1",
@@ -35046,11 +35045,22 @@
       "SRC-ecf556fe98"
      ],
      "date": "2026-12-18"
+    },
+    {
+     "id": "C4",
+     "speaker": "Andalucía Información",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Andalucía Información reports on December 24, 2026 that no organisation that confirmed an incident in the Spanish wave named AI as the cause. It gives no AI role for the Tax Agency.",
+     "sources": [
+      "SRC-8dcfea4146"
+     ],
+     "date": "2026-12-24"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-26",
+   "last_verified": "2026-12-26",
    "sector_groups": [
     "government"
    ],
@@ -44847,8 +44857,8 @@
   {
    "id": "EV-20261214-aena",
    "title": "Spanish airport operator Aena reports data taken from document repositories",
-   "status": "published",
-   "lane": "A",
+   "status": "withdrawn",
+   "lane": "B",
    "event_types": [
     "intrusion",
     "data_breach"
@@ -44895,19 +44905,18 @@
     ]
    },
    "ai_link": {
-    "level": 2,
+    "level": 0,
     "modifiers": [],
-    "roles": [
-     "unspecified"
-    ],
+    "roles": [],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "HerQles, relaying El Mundo, says the Aena attack is one of three Spanish attacks attributed to an AI agent; Aena itself has not said AI was used.",
+    "rationale": "Neither Aena nor any named official has said AI was used. El Mundo's attribution to an AI agent rests on unnamed sources, relayed by HerQles. Press attribution alone does not meet the L2 test.",
     "claims": [
-     "#C3"
+     "#C3",
+     "#C4"
     ],
-    "level_name": "Asserted",
+    "level_name": "None",
     "tool_names": []
    },
    "campaigns": [],
@@ -44938,7 +44947,7 @@
     }
    },
    "confidence": "Moderate",
-   "summary": "Aena says it learned on December 14, 2026 that an external party accessed its systems and leaked information from several document repositories, with no effect on airport operations. Aena Parking customers were told their reservation data was taken. El Mundo, relayed by HerQles, attributes the attack to an AI agent.",
+   "summary": "Aena says it learned on December 14, 2026 that an external party accessed its systems and leaked information from several document repositories, with no effect on airport operations. Aena Parking customers were told their reservation data was taken. Aena has not said that AI was used.",
    "claims": [
     {
      "id": "C1",
@@ -44973,11 +44982,26 @@
       "SRC-ecf556fe98"
      ],
      "date": "2026-12-18"
+    },
+    {
+     "id": "C4",
+     "speaker": "Andalucía Información",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Andalucía Información reports on December 24, 2026 that no organisation that confirmed an incident in the Spanish wave named AI as the cause. It gives no AI role for Aena.",
+     "sources": [
+      "SRC-8dcfea4146"
+     ],
+     "date": "2026-12-24"
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "last_verified": "2026-12-21",
+   "last_updated": "2026-12-26",
+   "last_verified": "2026-12-26",
+   "withdrawal": {
+    "date": "2026-12-26",
+    "reason": "The AI link rested on a newspaper's unnamed sources, which does not meet the test for an AI-linked record. Without it the incident meets no inclusion threshold: Aena has stated no count of people, reported no service outage, and no securities filing on the incident was found. The incident itself is not in dispute."
+   },
    "sector_groups": [
     "energy_utilities_transport"
    ],
