@@ -1,0 +1,145 @@
+{
+ "meta": {
+  "title": "Tidemark",
+  "publisher": "CrimsonVector",
+  "attribution": "Tidemark, CrimsonVector",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "site": "https://crimsonvector.com/tidemark/",
+  "generated": "2026-12-27T23:11:05Z",
+  "data_cutoff": "2026-12-27",
+  "counts": {
+   "events": 446,
+   "campaigns": 15,
+   "entities": 479,
+   "tools": 7,
+   "vulnerabilities": 8,
+   "observed": 4,
+   "sources": 895
+  }
+ },
+ "national": [
+  {
+   "id": "OBS-czechia-nukib-2026-11",
+   "reporter": "NÚKIB",
+   "reporter_type": "government",
+   "metric": "cybersecurity incidents recorded by the Czech national agency",
+   "value": 36,
+   "qualifier": "exactly",
+   "unit": "incidents",
+   "sector_group": null,
+   "window": {
+    "start": "2026-11-01",
+    "end": "2026-11-30"
+   },
+   "statement": "NÚKIB, the Czech national cybersecurity agency, says it recorded 36 cybersecurity incidents in November 2026, the highest monthly number in two years, five of them significant.",
+   "sources": [
+    "SRC-60fabf5d09"
+   ],
+   "status": "ready",
+   "basis": "all_incidents",
+   "country": "CZ",
+   "notes": "Incidents known to the agency, of all kinds and sizes.",
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "OBS-dutch-dpa-cyberattack-breaches-2026-12",
+   "reporter": "Autoriteit Persoonsgegevens",
+   "reporter_type": "government",
+   "metric": "data breaches caused by cyberattacks reported to the Dutch data protection authority",
+   "value": 500,
+   "qualifier": "more_than",
+   "unit": "data breaches",
+   "sector_group": null,
+   "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+   },
+   "statement": "The Autoriteit Persoonsgegevens, the Dutch data protection authority, says it now counts more than 500 data breaches caused by cyberattacks in a single week, against almost 2,500 in all of 2025, and that the breach reports show signs the attacks were carried out with AI.",
+   "sources": [
+    "SRC-7f5e52fa42",
+    "SRC-6a9b71c213",
+    "SRC-08c04c8a26"
+   ],
+   "status": "ready",
+   "notes": "Counts every breach from a cyberattack reported in the Netherlands, not AI-assisted breaches; the authority says the reports show signs of AI use but gives no AI count.",
+   "first_seen": "2026-12-19",
+   "last_updated": "2026-12-27",
+   "basis": "all_incidents",
+   "country": "NL"
+  },
+  {
+   "id": "OBS-japan-trend-micro-2026",
+   "reporter": "Trend Micro",
+   "reporter_type": "vendor",
+   "metric": "cyberattacks disclosed by Japanese companies and municipalities",
+   "value": 1285,
+   "qualifier": "exactly",
+   "unit": "incidents",
+   "sector_group": null,
+   "window": {
+    "start": "2026-01-01",
+    "end": "2026-12-15"
+   },
+   "statement": "Trend Micro says Japanese companies and municipalities disclosed 1,285 cyberattacks in 2026 up to December 15, against 594 in all of 2025, as BigGo Finance reports.",
+   "sources": [
+    "SRC-fe9d7f58da"
+   ],
+   "status": "ready",
+   "basis": "all_incidents",
+   "country": "JP",
+   "notes": "A security firm's count of public disclosures, not an official register.",
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "OBS-korea-fsc-financial-2026-q4",
+   "reporter": "Financial Services Commission (South Korea)",
+   "reporter_type": "government",
+   "metric": "data breach incidents reported by financial companies",
+   "value": 40,
+   "qualifier": "exactly",
+   "unit": "incidents",
+   "sector_group": "finance_insurance",
+   "window": {
+    "start": "2026-09-30",
+    "end": "2026-11-03"
+   },
+   "statement": "The Financial Services Commission counts 40 data breach incidents at 37 financial companies between September 30 and November 3, 2026, Money Today reports.",
+   "sources": [
+    "SRC-ac0507f0f7"
+   ],
+   "status": "ready",
+   "basis": "all_incidents",
+   "country": "KR",
+   "notes": "Financial companies only.",
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "OBS-switzerland-bacs-2026-11",
+   "reporter": "Swiss Federal Office for Cybersecurity (BACS)",
+   "reporter_type": "government",
+   "metric": "mandatory cyberattack reports from critical infrastructure operators",
+   "value": 80,
+   "qualifier": "more_than",
+   "unit": "reports",
+   "sector_group": null,
+   "window": {
+    "start": "2026-11-01",
+    "end": "2026-11-30"
+   },
+   "statement": "BACS, the Swiss Federal Office for Cybersecurity, says it processed more than 80 mandatory reports in November 2026 against 24 a year earlier, as Reuters reports.",
+   "sources": [
+    "SRC-cd2d58ee4a"
+   ],
+   "status": "ready",
+   "basis": "all_incidents",
+   "country": "CH",
+   "notes": "Reports that critical infrastructure operators must file by law.",
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27"
+  }
+ ]
+}

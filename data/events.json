@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-27T16:46:00Z",
+  "generated": "2026-12-27T23:11:12Z",
   "data_cutoff": "2026-12-27",
   "counts": {
-   "events": 433,
+   "events": 446,
    "campaigns": 15,
-   "entities": 438,
-   "tools": 6,
+   "entities": 479,
+   "tools": 7,
    "vulnerabilities": 8,
    "observed": 4,
-   "sources": 866
+   "sources": 895
   }
  },
  "events": [
@@ -133,6 +133,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -238,6 +239,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -344,6 +346,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -449,6 +452,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -568,6 +572,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -674,6 +679,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -794,6 +800,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -900,6 +907,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -1006,6 +1014,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -1109,6 +1118,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -1215,6 +1225,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -1334,6 +1345,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -1440,6 +1452,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -1546,6 +1559,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -1652,6 +1666,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -1758,6 +1773,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -1864,6 +1880,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -1970,6 +1987,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -2076,6 +2094,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -2221,6 +2240,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -2362,6 +2382,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -2468,6 +2489,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -2590,6 +2612,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -2696,6 +2719,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -2802,6 +2826,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -2908,6 +2933,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -3051,6 +3077,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -3157,6 +3184,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -3314,6 +3342,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -3415,6 +3444,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -3561,6 +3591,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -3680,6 +3711,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -3786,6 +3818,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -3929,6 +3962,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -4035,6 +4069,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -4141,6 +4176,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -4241,6 +4277,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -4369,6 +4406,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -4499,6 +4537,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -4605,6 +4644,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -4709,6 +4749,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "other"
    ],
@@ -4826,6 +4867,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -4962,6 +5004,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -5068,6 +5111,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -5211,6 +5255,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -5345,6 +5390,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -5478,6 +5524,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -5584,6 +5631,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -5690,6 +5738,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -5808,6 +5857,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -5938,6 +5988,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -6044,6 +6095,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -6183,6 +6235,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -6289,6 +6342,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -6408,6 +6462,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -6539,6 +6594,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -6645,6 +6701,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -6808,6 +6865,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -6914,6 +6972,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -7020,6 +7079,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -7126,6 +7186,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -7291,6 +7352,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -7460,6 +7522,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -7610,6 +7673,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government",
     "technology_telecom"
@@ -7717,6 +7781,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -7823,6 +7888,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -8003,6 +8069,7 @@
    "first_seen": "2026-12-25",
    "last_updated": "2026-12-25",
    "last_verified": "2026-12-25",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -8029,6 +8096,16 @@
      "sector_group": "government",
      "sector_name": "Government and public administration",
      "government_level": "national"
+    },
+    {
+     "entity": "ORG-ibm",
+     "role": "provider",
+     "identification": "named_by_victim",
+     "name": "IBM",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
     }
    ],
    "countries": [
@@ -8109,10 +8186,12 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_updated": "2026-12-22",
+   "last_updated": "2026-12-27",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
-    "government"
+    "government",
+    "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260703-singapore-land-authority"
   },
@@ -8241,6 +8320,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -8374,6 +8454,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -8498,6 +8579,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -8621,6 +8703,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -8727,6 +8810,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -8860,6 +8944,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -8966,6 +9051,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -9096,6 +9182,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -9202,6 +9289,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -9308,6 +9396,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -9415,6 +9504,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -9548,6 +9638,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -9654,6 +9745,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -9804,6 +9896,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -9910,6 +10003,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -10048,6 +10142,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -10154,6 +10249,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -10284,6 +10380,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -10390,6 +10487,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -10564,6 +10662,7 @@
    "first_seen": "2026-12-26",
    "last_updated": "2026-12-26",
    "last_verified": "2026-12-26",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -10668,6 +10767,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -10774,6 +10874,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -10918,6 +11019,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -11024,6 +11126,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -11169,6 +11272,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -11274,6 +11378,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -11380,6 +11485,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -11486,6 +11592,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -11591,6 +11698,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -11697,6 +11805,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -11827,6 +11936,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -11970,6 +12080,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -12081,6 +12192,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -12222,6 +12334,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -12356,6 +12469,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -12461,6 +12575,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -12594,6 +12709,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -12719,6 +12835,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -12843,6 +12960,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -12974,6 +13092,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -13080,6 +13199,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -13186,6 +13306,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -13292,6 +13413,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -13398,6 +13520,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -13527,6 +13650,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -13633,6 +13757,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -13739,6 +13864,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -13886,6 +14012,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -14059,6 +14186,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "other"
    ],
@@ -14165,6 +14293,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -14324,6 +14453,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "education_research"
    ],
@@ -14482,10 +14612,167 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260924-bitget"
+  },
+  {
+   "id": "EV-20260925-portugal-public-bodies",
+   "title": "AI agent broke into five Portuguese organizations, Modat and CERT.PT report",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-unnamed-portuguese-organizations",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Unnamed Portuguese public bodies and hosting provider",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "PT"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-09-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "researcher_report",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "user records with reversibly encrypted passwords",
+     "directory usernames"
+    ]
+   },
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-cyberstrikeai"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Modat's analysis, written with CERT.PT, describes the agent's own scripts, result files and session transcript and identifies the framework as CyberStrikeAI from its workspace paths. The AI model is not named, and the organizations have not confirmed a tool.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "CyberStrikeAI"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Modat and Portugal's national response team, CERT.PT, say an AI agent broke into five unnamed Portuguese organizations, four of them public bodies, between September 25 and October 8, 2026. They say 170,328 user records were decrypted at one of them. The framework is identified as CyberStrikeAI.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Modat and CERT.PT",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "The analysis by Modat and CERT.PT says an AI agent ran an intrusion campaign against Portuguese organizations from September 25 to October 8, 2026, choosing targets, writing and running its own scripts and keeping records. Five organizations, unnamed and informed through CERT.PT, were affected: four public bodies and a hosting provider.",
+     "sources": [
+      "SRC-14441ba262",
+      "SRC-f9dc96f7fa"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Modat and CERT.PT",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "The analysis identifies the framework as CyberStrikeAI from workspace paths and bases its finding on about 485 scripts, roughly 300 result and log files and a session transcript recovered from the operator's workspace. The AI model is not named.",
+     "sources": [
+      "SRC-f9dc96f7fa"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C3",
+     "speaker": "Modat and CERT.PT",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "The analysis by Modat and CERT.PT says 170,328 user records and over 100,000 further passwords were decrypted, 65,131 directory usernames were taken, and 18 of 35 attempts that could be judged succeeded.",
+     "sources": [
+      "SRC-f9dc96f7fa"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C4",
+     "speaker": "CERT.PT",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "CERT.PT, co-author of the analysis, confirms from the victims' side the compromise of a domain account, web shells on one body's host, a root session on the provider's name server and a match for about 170,000 records. Compromise of a domain controller is not confirmed.",
+     "sources": [
+      "SRC-f9dc96f7fa"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260925-portugal-public-bodies"
   },
   {
    "id": "EV-20260925-saber-healthcare-group",
@@ -14588,6 +14875,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -14736,6 +15024,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -14855,6 +15144,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -14961,6 +15251,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -14987,6 +15278,16 @@
      "kind": "company",
      "sector_group": "retail_consumer",
      "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-nippon-columbia",
+     "role": "provider",
+     "identification": "named_by_victim",
+     "name": "Nippon Columbia",
+     "kind": "company",
+     "sector_group": "other",
+     "sector_name": "Other",
      "government_level": null
     }
    ],
@@ -15092,9 +15393,11 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_updated": "2026-12-22",
+   "last_updated": "2026-12-27",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
+    "other",
     "retail_consumer"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261001-daiichi-kosho"
@@ -15200,6 +15503,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -15349,6 +15653,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -15496,6 +15801,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -15622,6 +15928,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -15781,6 +16088,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -15909,6 +16217,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -15934,6 +16243,16 @@
      "kind": "company",
      "sector_group": "finance_insurance",
      "sector_name": "Finance and insurance",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-scala-communications",
+     "role": "provider",
+     "identification": "named_by_victim",
+     "name": "Scala Communications",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
      "government_level": null
     }
    ],
@@ -16052,10 +16371,12 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_updated": "2026-12-22",
+   "last_updated": "2026-12-27",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
-    "finance_insurance"
+    "finance_insurance",
+    "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261002-daiwa-securities"
   },
@@ -16157,6 +16478,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -16337,6 +16659,88 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [
+    {
+     "entity": "ORG-familymart-taiwan",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "FamilyMart (Taiwan)",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-poya",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Poya",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-muji",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Muji",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-adidas",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "adidas",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-puma",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "PUMA",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-under-armour",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Under Armour",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-the-north-face",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "The North Face",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-timberland",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Timberland",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -16443,6 +16847,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -16577,6 +16982,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -16726,6 +17132,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -16846,6 +17253,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -16952,6 +17360,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -17101,6 +17510,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "retail_consumer",
     "technology_telecom"
@@ -17208,6 +17618,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -17390,6 +17801,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -17553,6 +17965,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance",
     "technology_telecom"
@@ -17660,6 +18073,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -17770,6 +18184,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -17917,6 +18332,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -18028,7 +18444,29 @@
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-19",
+   "last_updated": "2026-12-27",
+   "clients": [
+    {
+     "entity": "ORG-cathay-pacific",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Cathay Pacific",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-japan-airlines",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Japan Airlines",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -18174,6 +18612,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -18289,6 +18728,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -18396,6 +18836,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -18513,6 +18954,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -18648,6 +19090,7 @@
    ],
    "first_seen": "2026-12-18",
    "last_updated": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -18793,10 +19236,137 @@
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261022-globetopper"
+  },
+  {
+   "id": "EV-20261023-vagaro",
+   "title": "Vagaro says an intruder took account details and login credentials",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-vagaro",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Vagaro",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-10-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "email addresses",
+     "dates of birth",
+     "login credentials"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Vagaro, the victim, says in its notice that an unauthorized party using AI tools accessed part of its systems. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Vagaro, which provides booking software for salons and fitness studios, says an unauthorized party using AI tools accessed part of its systems on October 23, 2026. It says names, email addresses, dates of birth and login credentials were obtained, and that no payment card, bank or government identity numbers were involved.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Vagaro",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Vagaro says in a notice filed with the Delaware Attorney General that an \"unauthorized party using AI tools\" accessed part of its systems on October 23, 2026, and that its investigation, concluded on December 7, found that a file of login credentials was also obtained. Payment card, bank account and Social Security numbers were not involved.",
+     "sources": [
+      "SRC-0fce5cf379"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261023-vagaro"
   },
   {
    "id": "EV-20261023-valley-health-team",
@@ -18899,6 +19469,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -19016,6 +19587,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -19160,6 +19732,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -19303,6 +19876,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -19471,6 +20045,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -19577,6 +20152,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -19721,6 +20297,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -19832,10 +20409,158 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261030-abrigo"
+  },
+  {
+   "id": "EV-20261030-chainalysis",
+   "title": "Chainalysis takes its products offline after an intruder obtains customer login data",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-chainalysis",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Chainalysis",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-30",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "restored": {
+     "date": "2026-11-10",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Reactor",
+     "KYT",
+     "Address Screening",
+     "Data Solutions"
+    ],
+    "data_types": [
+     "names",
+     "usernames",
+     "password hashes",
+     "live access tokens"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Chainalysis, the victim, says the attacker used offensive agentic techniques. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Chainalysis disclosed on October 30, 2026 that an attacker using what it calls offensive agentic techniques reached customer information. It later said names, usernames, password hashes and live tokens of all users were exposed and took its products offline, restoring them by November 10. It reports no evidence that investigation data was accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Chainalysis",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The Block reports Chainalysis's notice of October 30, 2026 that an attacker using \"offensive agentic techniques\" accessed customer data such as user IDs, names, email addresses and role labels. The company said the incident is unrelated to the theft from Binance.",
+     "sources": [
+      "SRC-53fc7d5389"
+     ],
+     "date": "2026-10-31"
+    },
+    {
+     "id": "C2",
+     "speaker": "Chainalysis",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Chainalysis says in later updates that names, usernames, password hashes and live tokens for all users were exposed, that a subset of customer passwords was exposed in an on-path attack, and that it took its products offline and brought them back with new security measures. It reports no evidence that investigation data was accessed.",
+     "sources": [
+      "SRC-b6d6855b13"
+     ],
+     "date": "2026-11-10"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261030-chainalysis"
   },
   {
    "id": "EV-20261030-norad",
@@ -19971,6 +20696,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -20079,6 +20805,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -20208,10 +20935,329 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261030-sony-life-insurance"
+  },
+  {
+   "id": "EV-20261031-triple-whale",
+   "title": "Triple Whale says attackers using ARTEX reached shoppers' data at client brands",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-triple-whale",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Triple Whale",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-31",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-10-31",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Analytics platform for online shops"
+    ],
+    "data_types": [
+     "names",
+     "email addresses",
+     "phone numbers",
+     "home addresses",
+     "order details"
+    ]
+   },
+   "ai_link": {
+    "level": 5,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Triple Whale, the victim, says in its own post that the attack was carried out by AI agents using the ARTEX framework.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Confirmed",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Triple Whale, an analytics service for online shops, detected unauthorized access on October 31, 2026 and contained it the next day. It says AI agents using the ARTEX framework carried out the attack, and that shoppers' names, contact details and orders may have been accessed for about a third of its clients.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Triple Whale",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Triple Whale says it detected unauthorized access to internal systems on October 31, 2026, contained the attack on November 1, notified affected brands on November 3 and made a public statement on November 20.",
+     "sources": [
+      "SRC-e0cd9ff0ec"
+     ],
+     "date": "2026-12-03"
+    },
+    {
+     "id": "C2",
+     "speaker": "Triple Whale",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Triple Whale says the attack was carried out by AI agents using the ARTEX framework, which it says try many paths at once and without pause.",
+     "sources": [
+      "SRC-e0cd9ff0ec"
+     ],
+     "date": "2026-12-03"
+    },
+    {
+     "id": "C3",
+     "speaker": "Triple Whale",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Triple Whale says shoppers' names, emails, phone numbers, home addresses, purchase amounts and order details could have been accessed for about a third of clients, varying by brand, and that no passwords, bank details or full card details were. It says employee email addresses for up to 74,000 merchants may also have been obtained.",
+     "sources": [
+      "SRC-e0cd9ff0ec"
+     ],
+     "date": "2026-12-03"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261031-triple-whale"
+  },
+  {
+   "id": "EV-20261101-barracuda-networks",
+   "title": "Barracuda says a 44-hour cloud intrusion matched the ARTEX framework",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-barracuda-networks",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Barracuda Networks",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-01",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-11-04",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-10",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "About 10 cloud accounts"
+    ],
+    "data_types": [
+     "cloud secrets",
+     "service account credentials"
+    ]
+   },
+   "ai_link": {
+    "level": 5,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Barracuda, the victim, says in its own post that the probe names, other indicators, order of work and built-in credential and wallet hunting routines all match ARTEX.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Confirmed",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Barracuda says an intruder used a valid cloud access key, issued to a vendor and never retired, to move through about 10 of its cloud accounts in 44 hours on November 1 and 2, 2026. It says the traces match the ARTEX framework. Customers with potentially exposed integration credentials were asked to replace them.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Barracuda Networks",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Barracuda says the attacker first used the key at 04:33 on November 1, 2026, read stored secrets, moved from cloud accounts to an analytics system, a source-code token and Kubernetes clusters, and touched about 10 cloud accounts in roughly 44 hours. The key had been given to an outside vendor whose own environment was compromised in October. An engineer noticed the activity on November 4.",
+     "sources": [
+      "SRC-4c711c158d"
+     ],
+     "date": "2026-11-11"
+    },
+    {
+     "id": "C2",
+     "speaker": "Barracuda Networks",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Barracuda says the probe names, the other indicators it collected, the order of work and the routines for hunting credentials and wallets all match ARTEX, and that because many groups use the framework the match shows how the attacker operated, not who it was.",
+     "sources": [
+      "SRC-4c711c158d"
+     ],
+     "date": "2026-11-11"
+    },
+    {
+     "id": "C3",
+     "speaker": "Barracuda Networks",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Barracuda says it found no direct evidence that credentials for customers' connected systems were viewed, that logging was not detailed enough to rule it out, and that it treated every credential within reach as compromised.",
+     "sources": [
+      "SRC-4c711c158d"
+     ],
+     "date": "2026-11-11"
+    },
+    {
+     "id": "C4",
+     "speaker": "SecurityWeek",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "SecurityWeek reports that Barracuda has not attributed the attack to a group and compares it with an October intrusion at the hosting platform Railway.",
+     "sources": [
+      "SRC-f9b57f5984"
+     ],
+     "date": "2026-11-16"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261101-barracuda-networks"
   },
   {
    "id": "EV-20261101-nojima-online",
@@ -20351,6 +21397,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -20468,6 +21515,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -20611,6 +21659,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -20745,6 +21794,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -20856,6 +21906,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -20969,6 +22020,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -21075,6 +22127,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -21191,6 +22244,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -21338,6 +22392,7 @@
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -21499,6 +22554,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "education_research"
    ],
@@ -21608,6 +22664,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -21743,6 +22800,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -21849,6 +22907,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -22002,6 +23061,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -22128,6 +23188,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -22264,6 +23325,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -22369,6 +23431,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -22487,10 +23550,182 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261106-workos"
+  },
+  {
+   "id": "EV-20261107-flemish-recycling-centres",
+   "title": "Recycling centre data on about 1.2 million Flemish residents stolen from one server",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-flemish-municipalities-recycling-centres",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Flemish municipalities (recycling centre data)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "local"
+    }
+   ],
+   "countries": [
+    "BE"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-07",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "researcher_report",
+   "impact": {
+    "people_affected": {
+     "value": 1200000,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "Access control at municipal recycling centres"
+    ],
+    "data_types": [
+     "names",
+     "addresses",
+     "dates of birth",
+     "national register numbers",
+     "identity card numbers",
+     "IBANs"
+    ]
+   },
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [
+     "TOOL-deepseek",
+     "TOOL-hermes-agent"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Secutec, which investigated with SOCRadar, says the attacker used the DeepSeek model to control the Hermes Agent software and gave it more than 5,800 instructions. The logs are described but not published in the post read, so the L4 test is not met.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "DeepSeek",
+     "Hermes Agent"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Secutec and SOCRadar say an attacker took identity data on about 1.2 million residents and staff of Flemish municipalities from a service provider's server used by recycling centres. Belgium's cybersecurity center later listed 142 affected municipalities. Secutec says the attacker drove an AI agent with a commercial language model.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Secutec",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Secutec says data on about 1.2 million residents and staff of 82 Flemish municipalities was stolen from a service provider's server, including names, addresses, national register numbers, identity card numbers and IBANs, and that data from at least one municipality was sold. It attributes the theft to a member of a group called Ghost Hunters.",
+     "sources": [
+      "SRC-f053a0836b"
+     ],
+     "date": "2026-11-25"
+    },
+    {
+     "id": "C2",
+     "speaker": "Secutec",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Secutec says the attacker had little technical knowledge, got around the refusals of the DeepSeek language model and used it to control an assistant built with Hermes Agent, which wrote scanners, exploits and data theft tools. It counts more than 5,800 instructions, of which the model refused 41.",
+     "sources": [
+      "SRC-f053a0836b"
+     ],
+     "date": "2026-11-25"
+    },
+    {
+     "id": "C3",
+     "speaker": "Centre for Cybersecurity Belgium",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "VRT NWS reports that the Centre for Cybersecurity Belgium published its own list of affected municipalities on November 30, 2026, which VRT counts at 142, and that the theft is said to have taken place on November 7.",
+     "sources": [
+      "SRC-85560cc734"
+     ],
+     "date": "2026-11-30"
+    },
+    {
+     "id": "C4",
+     "speaker": "Secutec",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Anadolu Agency, citing VRT, reports Secutec's account that the attacker used DeepSeek between November 6 and 15 and targeted more than 50 organizations in Belgium, France and Switzerland.",
+     "sources": [
+      "SRC-f935337c55"
+     ],
+     "date": "2026-11-25"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261107-flemish-recycling-centres"
   },
   {
    "id": "EV-20261108-iris-ohyama",
@@ -22615,6 +23850,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -22768,6 +24004,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -22882,10 +24119,294 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261109-korea-ministry-of-the-interior-and-safety"
+  },
+  {
+   "id": "EV-20261109-lyceum-technology",
+   "title": "Lyceum shuts its computing platform after an intruder reaches its user database",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-lyceum-technology",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Lyceum Technology",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-11-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-13",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "AI inference platform"
+    ],
+    "data_types": [
+     "email addresses",
+     "names",
+     "company addresses",
+     "phone numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Lyceum, the victim, describes the attacker as an autonomous, agent-based system and does not say how it reached that view. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Lyceum, a European provider of AI computing, shut its platform on November 9, 2026 after detecting an intruder who reached its user database. It says registration data of all users may be affected and that payment details and API keys were not. It describes the attacker as an autonomous, agent-based system.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Lyceum Technology",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Lyceum says it detected suspicious activity on the afternoon of November 9, 2026, confirmed it at 16:00 and shut the platform down. The attacker reached the user database through problems at an outside database provider and information in the source code of an outdated tool. Registration data of all users may be affected.",
+     "sources": [
+      "SRC-5146d5c556"
+     ],
+     "date": "2026-11-13"
+    },
+    {
+     "id": "C2",
+     "speaker": "Lyceum Technology",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Lyceum describes the attacker as \"an autonomous, agent-based system\" and says it filed a criminal complaint and informed the Berlin data protection authority on November 11, 2026.",
+     "sources": [
+      "SRC-5146d5c556"
+     ],
+     "date": "2026-11-13"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261109-lyceum-technology"
+  },
+  {
+   "id": "EV-20261109-universita-della-svizzera-italiana",
+   "title": "Swiss university USI says data of about 8,000 users was taken from a form server",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-universita-della-svizzera-italiana",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Università della Svizzera italiana",
+     "kind": "education",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-09",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 8000,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "services": [
+     "Online form system"
+    ],
+    "data_types": [
+     "job applications",
+     "scholarship requests",
+     "survey answers"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The university's operating director says system logs point to an automated agent, citing fast simultaneous access and altered forms. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Università della Svizzera italiana says outsiders used a software flaw to reach a server with answers to online forms between November 9 and 17, 2026. Data of about 8,000 users was taken. Its operating director says the logs point to an automated agent.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Università della Svizzera italiana",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "laRegione reports the university's statement that unauthorized third parties had access to data between November 9 and 17, 2026 through a flaw in an online form system used for job applications, scholarship requests and surveys, and that the server was secured and the authorities informed.",
+     "sources": [
+      "SRC-ebf6bec3b5"
+     ],
+     "date": "2026-11-19"
+    },
+    {
+     "id": "C2",
+     "speaker": "Università della Svizzera italiana",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "20 Minuten, citing SRF, reports that data of about 8,000 users was taken and that operating director Alan Valnegri said the logs, with all files accessed at once and very fast and forms altered, indicate an automated agent.",
+     "sources": [
+      "SRC-dbc0ad4deb"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C3",
+     "speaker": "Swiss Federal Office for Cybersecurity (BACS)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "20 Minuten reports that BACS confirmed to SRF reports of AI cyberattacks on ten Swiss institutions, three of them successful, including one education institution. It did not name them.",
+     "sources": [
+      "SRC-dbc0ad4deb"
+     ],
+     "date": "2026-12-02"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261109-universita-della-svizzera-italiana"
   },
   {
    "id": "EV-20261110-epuap",
@@ -23015,6 +24536,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -23192,6 +24714,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -23332,6 +24855,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -23506,6 +25030,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -23627,6 +25152,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -23733,6 +25259,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -23839,6 +25366,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -23999,8 +25527,50 @@
     }
    ],
    "first_seen": "2026-12-23",
-   "last_updated": "2026-12-23",
+   "last_updated": "2026-12-27",
    "last_verified": "2026-12-23",
+   "clients": [
+    {
+     "entity": "ORG-jins",
+     "role": "client",
+     "identification": "named_by_victim",
+     "name": "JINS",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-shimamura",
+     "role": "client",
+     "identification": "named_by_victim",
+     "name": "Shimamura",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-campfire-japan",
+     "role": "client",
+     "identification": "named_by_victim",
+     "name": "CAMPFIRE",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-rizap",
+     "role": "client",
+     "identification": "named_by_victim",
+     "name": "RIZAP",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
    "sector_groups": [
     "finance_insurance",
     "technology_telecom"
@@ -24108,6 +25678,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -24211,6 +25782,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -24316,6 +25888,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -24422,6 +25995,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -24544,6 +26118,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -24690,6 +26265,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -24828,6 +26404,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -24977,6 +26554,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -25122,6 +26700,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -25228,6 +26807,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -25399,6 +26979,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -25599,6 +27180,7 @@
    "first_seen": "2026-11-25",
    "last_updated": "2026-12-17",
    "last_verified": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -25717,6 +27299,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -25885,6 +27468,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -26047,6 +27631,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -26189,6 +27774,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -26383,6 +27969,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -26514,6 +28101,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -26696,6 +28284,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -26827,6 +28416,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -26935,6 +28525,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -27115,6 +28706,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -27240,6 +28832,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -27371,6 +28964,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -27504,6 +29098,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -27624,6 +29219,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -27728,6 +29324,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -27857,6 +29454,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -27971,6 +29569,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "other"
    ],
@@ -28098,6 +29697,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -28208,6 +29808,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -28351,6 +29952,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "education_research"
    ],
@@ -28496,6 +30098,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -28620,6 +30223,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -28741,6 +30345,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -28859,6 +30464,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -29019,6 +30625,7 @@
    "first_seen": "2026-12-20",
    "last_updated": "2026-12-20",
    "last_verified": "2026-12-20",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -29123,6 +30730,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -29293,6 +30901,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -29424,6 +31033,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -29572,6 +31182,7 @@
    "first_seen": "2026-12-25",
    "last_updated": "2026-12-25",
    "last_verified": "2026-12-25",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -29721,6 +31332,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "other"
    ],
@@ -29877,6 +31489,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -30015,6 +31628,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -30175,6 +31789,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -30307,6 +31922,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -30414,6 +32030,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -30527,6 +32144,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "other"
    ],
@@ -30644,6 +32262,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -30782,6 +32401,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -30932,6 +32552,7 @@
    "first_seen": "2026-12-25",
    "last_updated": "2026-12-25",
    "last_verified": "2026-12-25",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -31058,10 +32679,151 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "education_research"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261130-college-board"
+  },
+  {
+   "id": "EV-20261130-fortra",
+   "title": "Fortra takes Cobalt Strike downloads offline and issues new license keys",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-fortra",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Fortra",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-30",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "restored": {
+     "date": "2026-12-08",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Cobalt Strike downloads",
+     "Brand Protection",
+     "Suspicious Email Analysis",
+     "Cloud Email Protection"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Fortra, the victim, says on its status page that it identified an AI-driven cybersecurity event. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Fortra says it identified an AI-driven cybersecurity event and took the download server for its Cobalt Strike product offline on November 30, 2026, along with several email security services. It is issuing new license keys and has asked customers to stop using the old version. It reports no evidence that customer information was compromised.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Fortra",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Fortra says it \"identified an AI-driven cybersecurity event\", took the Cobalt Strike download server offline on November 30, 2026 as a precaution, temporarily disabled other services and engaged an outside response firm. It reports no evidence of customer information being compromised.",
+     "sources": [
+      "SRC-4a3376ac36"
+     ],
+     "date": "2026-12-07"
+    },
+    {
+     "id": "C2",
+     "speaker": "Fortra",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Fortra says the download server was back online on December 8, 2026 and that customers should move to version 4.13.1 with new license keys and stop using the old version.",
+     "sources": [
+      "SRC-4a3376ac36"
+     ],
+     "date": "2026-12-08"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261130-fortra"
   },
   {
    "id": "EV-20261130-global-affairs-canada",
@@ -31173,6 +32935,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -31291,6 +33054,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -31420,6 +33184,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -31598,6 +33363,7 @@
    "first_seen": "2026-12-18",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -31714,6 +33480,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -31823,6 +33590,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -31970,6 +33738,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -32119,6 +33888,7 @@
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -32267,6 +34037,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -32437,6 +34208,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -32562,6 +34334,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -32735,6 +34508,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -32864,6 +34638,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -33000,6 +34775,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -33150,6 +34926,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -33277,6 +35054,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -33434,6 +35212,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -33555,6 +35334,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -33680,6 +35460,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -33835,6 +35616,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -33974,6 +35756,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -34082,6 +35865,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -34277,8 +36061,20 @@
     }
    ],
    "first_seen": "2026-12-21",
-   "last_updated": "2026-12-21",
+   "last_updated": "2026-12-27",
    "last_verified": "2026-12-21",
+   "clients": [
+    {
+     "entity": "ORG-virgin-atlantic",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Virgin Atlantic",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
    "sector_groups": [
     "energy_utilities_transport",
     "finance_insurance"
@@ -34391,6 +36187,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -34503,6 +36300,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -34619,6 +36417,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -34715,6 +36514,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -34864,6 +36664,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -35010,6 +36811,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -35121,6 +36923,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -35260,6 +37063,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "other"
    ],
@@ -35402,6 +37206,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -35539,6 +37344,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -35689,6 +37495,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-26",
    "last_verified": "2026-12-26",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -35941,6 +37748,7 @@
     "reason": "Replaced by the wave record on attacks on state unemployment insurance systems, with one record for each state that confirmed an incident. The record counted many states as one event while Texas and Kansas were also counted on their own. Its reporting is not in dispute."
    },
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -36159,6 +37967,7 @@
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -36302,6 +38111,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -36446,6 +38256,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -36603,6 +38414,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -36732,6 +38544,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -36873,6 +38686,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -37013,6 +38827,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -37143,6 +38958,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -37301,6 +39117,7 @@
    "first_seen": "2026-12-26",
    "last_updated": "2026-12-26",
    "last_verified": "2026-12-26",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -37442,6 +39259,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -37542,6 +39360,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -37664,6 +39483,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -37878,6 +39698,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -37988,6 +39809,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -38144,6 +39966,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -38309,8 +40132,60 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_updated": "2026-12-22",
+   "last_updated": "2026-12-27",
    "last_verified": "2026-12-22",
+   "clients": [
+    {
+     "entity": "ORG-state-of-arizona",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "State of Arizona",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    },
+    {
+     "entity": "ORG-state-of-colorado",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "State of Colorado",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    },
+    {
+     "entity": "ORG-state-of-illinois",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "State of Illinois",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    },
+    {
+     "entity": "ORG-state-of-michigan",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "State of Michigan",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    },
+    {
+     "entity": "ORG-state-of-utah",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "State of Utah",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "state"
+    }
+   ],
    "sector_groups": [
     "government",
     "technology_telecom"
@@ -38450,6 +40325,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -38595,6 +40471,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -38755,6 +40632,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -38899,6 +40777,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -39047,6 +40926,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -39164,6 +41044,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -39319,6 +41200,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -39454,6 +41336,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "education_research"
    ],
@@ -39572,6 +41455,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -39718,6 +41602,7 @@
    "first_seen": "2026-12-26",
    "last_updated": "2026-12-26",
    "last_verified": "2026-12-26",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -39865,6 +41750,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -39991,6 +41877,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -40148,6 +42035,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -40283,6 +42171,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -40431,6 +42320,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -40564,6 +42454,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -40707,6 +42598,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -40859,6 +42751,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -40994,6 +42887,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -41131,6 +43025,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -41285,6 +43180,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -41413,6 +43309,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -41530,6 +43427,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -41740,6 +43638,7 @@
    "first_seen": "2026-12-18",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "government",
     "technology_telecom"
@@ -41868,6 +43767,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -42024,8 +43924,20 @@
     }
    ],
    "first_seen": "2026-12-23",
-   "last_updated": "2026-12-23",
+   "last_updated": "2026-12-27",
    "last_verified": "2026-12-23",
+   "clients": [
+    {
+     "entity": "ORG-oriental-land",
+     "role": "client",
+     "identification": "named_by_victim",
+     "name": "Oriental Land",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -42191,6 +44103,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "other"
    ],
@@ -42312,6 +44225,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -42449,6 +44363,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -42602,6 +44517,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -42734,6 +44650,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -42844,6 +44761,7 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -42980,6 +44898,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -43134,6 +45053,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -43261,6 +45181,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -43388,6 +45309,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -43527,6 +45449,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -43691,6 +45614,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -43816,6 +45740,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -43986,6 +45911,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -44123,6 +46049,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -44262,6 +46189,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "education_research"
    ],
@@ -44439,6 +46367,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -44598,6 +46527,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -44730,6 +46660,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -44868,6 +46799,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -44981,6 +46913,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -45144,6 +47077,7 @@
    "first_seen": "2026-12-20",
    "last_updated": "2026-12-20",
    "last_verified": "2026-12-20",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -45397,6 +47331,7 @@
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -45509,6 +47444,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -45641,6 +47577,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -45667,6 +47604,16 @@
      "sector_group": "government",
      "sector_name": "Government and public administration",
      "government_level": "national"
+    },
+    {
+     "entity": "ORG-outsystems",
+     "role": "provider",
+     "identification": "named_by_victim",
+     "name": "OutSystems",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
     }
    ],
    "countries": [
@@ -45777,10 +47724,12 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_updated": "2026-12-22",
+   "last_updated": "2026-12-27",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
-    "government"
+    "government",
+    "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261213-research-council-of-norway"
   },
@@ -46016,6 +47965,7 @@
    "first_seen": "2026-12-16",
    "last_updated": "2026-12-18",
    "last_verified": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -46146,6 +48096,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "other"
    ],
@@ -46288,8 +48239,50 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_updated": "2026-12-24",
+   "last_updated": "2026-12-27",
    "last_verified": "2026-12-24",
+   "clients": [
+    {
+     "entity": "ORG-fubon-guardians",
+     "role": "client",
+     "identification": "named_by_victim",
+     "name": "Fubon Guardians",
+     "kind": "company",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-ctbc-brothers",
+     "role": "client",
+     "identification": "named_by_victim",
+     "name": "CTBC Brothers",
+     "kind": "company",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-wei-chuan-dragons",
+     "role": "client",
+     "identification": "named_by_victim",
+     "name": "Wei Chuan Dragons",
+     "kind": "company",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-kham-arts",
+     "role": "client",
+     "identification": "named_by_victim",
+     "name": "Kham Arts",
+     "kind": "company",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    }
+   ],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -46443,6 +48436,7 @@
     "date": "2026-12-26",
     "reason": "The AI link rested on a newspaper's unnamed sources, which does not meet the test for an AI-linked record. Without it the incident meets no inclusion threshold: Aena has stated no count of people, reported no service outage, and no securities filing on the incident was found. The incident itself is not in dispute."
    },
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -46569,6 +48563,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -46713,6 +48708,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -46854,6 +48850,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "education_research"
    ],
@@ -47013,6 +49010,7 @@
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-18",
    "last_verified": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -47152,6 +49150,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -47264,6 +49263,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -47417,6 +49417,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -47556,6 +49557,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -47748,6 +49750,7 @@
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-18",
    "last_verified": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -47940,6 +49943,7 @@
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-18",
    "last_verified": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -48114,6 +50118,7 @@
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-18",
    "last_verified": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -48269,6 +50274,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -48380,6 +50386,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -48500,6 +50507,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -48641,6 +50649,7 @@
    "first_seen": "2026-12-20",
    "last_updated": "2026-12-20",
    "last_verified": "2026-12-20",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -48772,6 +50781,7 @@
    "first_seen": "2026-12-18",
    "last_updated": "2026-12-18",
    "last_verified": "2026-12-18",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -48920,6 +50930,7 @@
    "first_seen": "2026-12-20",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "education_research"
    ],
@@ -49054,6 +51065,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -49264,6 +51276,7 @@
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
    "last_verified": "2026-12-17",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -49399,6 +51412,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -49578,6 +51592,7 @@
    "first_seen": "2026-12-20",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -49689,6 +51704,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -49814,6 +51830,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -49959,6 +51976,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -50082,6 +52100,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -50201,6 +52220,7 @@
    "first_seen": "2026-12-20",
    "last_updated": "2026-12-20",
    "last_verified": "2026-12-20",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -50330,6 +52350,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -50487,6 +52508,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -50622,6 +52644,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "retail_consumer",
     "technology_telecom"
@@ -50765,6 +52788,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -50938,6 +52962,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -51077,6 +53102,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -51253,6 +53279,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -51367,6 +53394,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -51652,6 +53680,7 @@
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -51763,6 +53792,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-26",
    "last_verified": "2026-12-26",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -51887,6 +53917,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-25",
    "last_verified": "2026-12-25",
+   "clients": [],
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -52033,6 +54064,7 @@
    "first_seen": "2026-12-19",
    "last_updated": "2026-12-19",
    "last_verified": "2026-12-19",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -52178,6 +54210,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -52351,6 +54384,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "energy_utilities_transport"
    ],
@@ -52504,6 +54538,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "education_research"
    ],
@@ -52657,6 +54692,7 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -52794,6 +54830,7 @@
    "first_seen": "2026-12-25",
    "last_updated": "2026-12-25",
    "last_verified": "2026-12-25",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -52944,6 +54981,7 @@
    "first_seen": "2026-12-25",
    "last_updated": "2026-12-25",
    "last_verified": "2026-12-25",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -53098,6 +55136,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -53249,6 +55288,7 @@
    "first_seen": "2026-12-26",
    "last_updated": "2026-12-26",
    "last_verified": "2026-12-26",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -53378,6 +55418,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -53537,6 +55578,7 @@
    "first_seen": "2026-12-25",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -53685,10 +55727,152 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "education_research"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261219-duke-university"
+  },
+  {
+   "id": "EV-20261219-erie-county-new-york",
+   "title": "Erie County, New York says about 20 servers were breached through its phone system",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-erie-county-new-york",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Erie County, New York",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "local"
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "restored": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "County internal systems"
+    ],
+    "data_types": [
+     "employee credentials"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The county executive says it appears that an AI bot, not an individual, performed the attack. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Erie County, New York says an attack that began early on December 19, 2026 entered through its internet-based phone system and reached about 20 of its 300 servers. Employee credentials were compromised and services delayed. The county executive said it appears an AI bot performed the attack. Whether data was taken is not established.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Mark Poloncarz, Erie County Executive",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "WGRZ reports county executive Mark Poloncarz's account that the attack began around 2:30 a.m. on Saturday, December 19, 2026 through the internet-based phone system, spread to a server in the clerk's office and reached about 20 of 300 servers. No ransom was involved, systems are back online and employees need new passwords.",
+     "sources": [
+      "SRC-5e19258b19"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Mark Poloncarz, Erie County Executive",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "WGRZ and WKBW report that Poloncarz attributes the attack to an AI bot and not an individual. He said information was accessed and that it is not certain it was taken.",
+     "sources": [
+      "SRC-5e19258b19",
+      "SRC-9b43580439"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261219-erie-county-new-york"
   },
   {
    "id": "EV-20261219-libya-telecom-and-technology",
@@ -53807,6 +55991,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -53913,6 +56098,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -54083,6 +56269,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -54214,6 +56401,7 @@
    "first_seen": "2026-12-20",
    "last_updated": "2026-12-20",
    "last_verified": "2026-12-20",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -54419,6 +56607,7 @@
    "first_seen": "2026-12-25",
    "last_updated": "2026-12-25",
    "last_verified": "2026-12-25",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -54620,10 +56809,153 @@
    "first_seen": "2026-12-21",
    "last_updated": "2026-12-21",
    "last_verified": "2026-12-21",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-caixa-geral-de-depositos"
+  },
+  {
+   "id": "EV-20261220-interbank-peru",
+   "title": "Peru's Interbank shuts its channels after detecting an attack on its systems",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-interbank-peru",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Interbank (Peru)",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "PE"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-20",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-23",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Digital and branch banking channels"
+    ],
+    "data_types": [
+     "internal operating keys"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Interbank, the victim, says the threat it detected was powered by AI. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Interbank, a Peruvian bank, shut its channels on December 20, 2026 after detecting an attack it describes as AI-powered. The banking superintendent told Congress that the attack targeted internal operating keys, that early findings show no effect on customers' data or accounts, and that the bank must hold more capital.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Interbank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Gestión reports Interbank's statement that it detected an AI-powered threat in its systems and temporarily shut its channels to reinforce them, that verification took longer than expected and that accounts and products are secure. The bank said it should have explained the outage sooner.",
+     "sources": [
+      "SRC-f8c50e216f"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "Superintendency of Banking, Insurance and Pension Funds (SBS)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "El Comercio reports that superintendent Sergio Espinosa told a congressional committee that Interbank reported an outside security incident on December 20, 2026, that the attack targeted the bank's internal operating keys and not customers' credentials, and that early information shows no effect on customers' data or accounts.",
+     "sources": [
+      "SRC-a24f1fcc18"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C3",
+     "speaker": "Superintendency of Banking, Insurance and Pension Funds (SBS)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "El Comercio reports that the SBS required Interbank to hold more than 200 million soles in additional capital for operational risk.",
+     "sources": [
+      "SRC-a24f1fcc18"
+     ],
+     "date": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261220-interbank-peru"
   },
   {
    "id": "EV-20261220-japan-post-bank",
@@ -54770,6 +57102,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -54893,6 +57226,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -55031,6 +57365,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -55140,6 +57475,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -55265,10 +57601,151 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-diputacion-de-badajoz"
+  },
+  {
+   "id": "EV-20261221-eksi-sozluk",
+   "title": "Turkish forum Ekşi Sözlük says users' personal data was taken",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-eksi-sozluk",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Ekşi Sözlük",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TR"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-25",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "email addresses",
+     "usernames",
+     "dates of birth",
+     "IP addresses",
+     "reported private messages"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The forum's operator, the victim, says it believes the access was AI-assisted. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Ekşi Sözlük, a large Turkish online forum, says an intruder used a security flaw to take over an employee's session on December 21, 2026 and obtained some users' personal data. It says it believes the access was AI-assisted. Passwords and payment details were not taken, according to the operator.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Ekşi Sözlük",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The operator says, in a statement carried by LOG and Euronews, that it detected unauthorized access on December 22, 2026 at 00:38, ended it at 00:55, dates the attack to December 21 and believes it was AI-assisted. The attacker used a flaw to take over an employee's session.",
+     "sources": [
+      "SRC-3ca3972b35",
+      "SRC-ce91958bc6"
+     ],
+     "date": "2026-12-25"
+    },
+    {
+     "id": "C2",
+     "speaker": "Ekşi Sözlük",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The operator says some users' email addresses, usernames, dates of birth, twelve months of IP records and reported private messages were affected, and that passwords and payment information were not.",
+     "sources": [
+      "SRC-3ca3972b35",
+      "SRC-ce91958bc6"
+     ],
+     "date": "2026-12-25"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-eksi-sozluk"
   },
   {
    "id": "EV-20261221-erkapharm",
@@ -55413,6 +57890,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -55547,6 +58025,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "retail_consumer"
    ],
@@ -55719,6 +58198,7 @@
    "first_seen": "2026-12-25",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "health"
    ],
@@ -55865,6 +58345,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -56020,6 +58501,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "finance_insurance",
     "technology_telecom"
@@ -56147,6 +58629,7 @@
    "first_seen": "2026-12-22",
    "last_updated": "2026-12-22",
    "last_verified": "2026-12-22",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -56259,6 +58742,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "manufacturing_industrial"
    ],
@@ -56378,6 +58862,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-23",
    "last_verified": "2026-12-23",
+   "clients": [],
    "sector_groups": [
     "technology_telecom"
    ],
@@ -56532,10 +59017,148 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-zurich-life-insurance-japan"
+  },
+  {
+   "id": "EV-20261222-fimlab",
+   "title": "Finnish laboratory company Fimlab says data on about 500 order forms was downloaded",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-fimlab",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Fimlab",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "FI"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-22",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Online order form service"
+    ],
+    "data_types": [
+     "names",
+     "personal identity codes",
+     "contact details",
+     "order and sampling information"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Fimlab, the victim, says the intrusion mechanism was identified as AI-assisted. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Fimlab, a Finnish laboratory company, says an outside party downloaded data from its online order form service. About 500 forms filled in since October 1, 2025 are affected, with names, personal identity codes and contact details. Laboratory results were not on the forms. It says the intrusion was identified as AI-assisted.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Fimlab",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Fimlab says an outside party gained access to its online form service and downloaded data from about 500 forms filled in since October 1, 2025, holding names, personal identity codes, contact details and order information but no laboratory results. The service was shut down.",
+     "sources": [
+      "SRC-0a5036860e"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "Fimlab",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Fimlab says the way the intrusion was carried out was identified as AI-assisted, and that it notified the authorities and the police.",
+     "sources": [
+      "SRC-0a5036860e"
+     ],
+     "date": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261222-fimlab"
   },
   {
    "id": "EV-20261222-ikea-switzerland",
@@ -56684,6 +59307,7 @@
    "first_seen": "2026-12-25",
    "last_updated": "2026-12-25",
    "last_verified": "2026-12-25",
+   "clients": [],
    "sector_groups": [
     "retail_consumer",
     "technology_telecom"
@@ -56849,6 +59473,7 @@
    "first_seen": "2026-12-26",
    "last_updated": "2026-12-26",
    "last_verified": "2026-12-26",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -56977,6 +59602,7 @@
    "first_seen": "2026-12-24",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -57112,6 +59738,7 @@
    "first_seen": "2026-12-25",
    "last_updated": "2026-12-25",
    "last_verified": "2026-12-25",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -57250,6 +59877,7 @@
    "first_seen": "2026-12-23",
    "last_updated": "2026-12-24",
    "last_verified": "2026-12-24",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -57389,6 +60017,7 @@
    "first_seen": "2026-12-26",
    "last_updated": "2026-12-26",
    "last_verified": "2026-12-26",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -57510,6 +60139,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -57637,6 +60267,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -57750,6 +60381,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -57873,6 +60505,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "government"
    ],
@@ -57982,6 +60615,7 @@
    "first_seen": "2026-12-26",
    "last_updated": "2026-12-26",
    "last_verified": "2026-12-26",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],
@@ -58113,6 +60747,7 @@
    "first_seen": "2026-12-27",
    "last_updated": "2026-12-27",
    "last_verified": "2026-12-27",
+   "clients": [],
    "sector_groups": [
     "finance_insurance"
    ],

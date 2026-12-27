@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-27T16:45:52Z",
+  "generated": "2026-12-27T23:11:05Z",
   "data_cutoff": "2026-12-27",
   "counts": {
-   "events": 433,
+   "events": 446,
    "campaigns": 15,
-   "entities": 438,
-   "tools": 6,
+   "entities": 479,
+   "tools": 7,
    "vulnerabilities": 8,
    "observed": 4,
-   "sources": 866
+   "sources": 895
   }
  },
  "sources": [
@@ -423,6 +423,19 @@
    "via": null
   },
   {
+   "id": "SRC-08c04c8a26",
+   "url": "https://www.welingelichtekringen.nl/samenleving/ap-aantal-datalekken-door-cyberaanvallen-groeit-razendsnel",
+   "title": "AP: aantal datalekken door cyberaanvallen groeit razendsnel",
+   "publisher": "ANP (via Welingelichte Kringen)",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "nl",
+   "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-0909016fd7",
    "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/15-reunion-cerc.html",
    "title": "Réunion de la Cellule d'évaluation du risque cyber (CERC), communiqué of 15 December 2026",
@@ -471,6 +484,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0a5036860e",
+   "url": "https://fimlab.fi/ajankohtaista/fimlabin-lomakepalveluun-on-kohdistunut-tietomurto-ei-koske-tutkimustuloksia/",
+   "title": "Fimlabin lomakepalveluun on kohdistunut tietomurto - ei koske tutkimustuloksia",
+   "publisher": "Fimlab",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "A",
+   "language": "fi",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -737,6 +763,19 @@
    "via": null
   },
   {
+   "id": "SRC-0fce5cf379",
+   "url": "https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Vagaro-Individual-Notice-Template.pdf",
+   "title": "Vagaro individual notice of data security incident (Delaware Attorney General)",
+   "publisher": "Vagaro (Delaware Attorney General filing)",
+   "author": null,
+   "published": null,
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-0ffde06a15",
    "url": "https://www.esecurityplanet.com/threats/news-avant-data-breach-nearly-11-million/",
    "title": "Avant Data Breach Affects Nearly 11 Million: What to Check",
@@ -915,6 +954,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-14441ba262",
+   "url": "https://modat.io/blog/ai-agent-intrusion-campaign",
+   "title": "Modat and the Portuguese National Cybersecurity Centre Publish Analysis of an AI Agent's Intrusion Campaign",
+   "publisher": "Modat and CERT.PT",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -2924,6 +2976,19 @@
    "via": null
   },
   {
+   "id": "SRC-3ca3972b35",
+   "url": "https://www.log.com.tr/eksi-sozluk-platformunda-veri-sizintisi-yasandi/",
+   "title": "Ekşi Sözlük platformunda veri sızıntısı yaşandı",
+   "publisher": "LOG",
+   "author": null,
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "tr",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-3cb01c3108",
    "url": "https://ans.org/news/article-8624/lance-isr-operations-to-resume-following-cyberattack/",
    "title": "Lance ISR operations to resume following cyberattack",
@@ -3522,6 +3587,19 @@
    "via": null
   },
   {
+   "id": "SRC-4a3376ac36",
+   "url": "https://status.fortra.com/incidents/563daeea-043f-4ecb-9a16-f1dd19c77974",
+   "title": "Important Update Regarding Fortra Cobalt Strike",
+   "publisher": "Fortra",
+   "author": null,
+   "published": "2026-11-30",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4a4f6bab0e",
    "url": "https://www.bleepingcomputer.com/news/security/hermes-ai-agent-used-to-automate-attack-on-thai-finance-ministry/",
    "title": "Hermes AI agent used to automate attack on Thai Finance Ministry",
@@ -3622,6 +3700,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4c711c158d",
+   "url": "https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion",
+   "title": "Forty-four hours: Anatomy of a machine-speed intrusion",
+   "publisher": "Barracuda Networks",
+   "author": "Arve Kjoelen",
+   "published": "2026-11-11",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -3808,6 +3899,19 @@
    "via": null
   },
   {
+   "id": "SRC-5146d5c556",
+   "url": "https://lyceum.technology/blog/november-2026-security-incident/",
+   "title": "Update on the November 2026 security incident",
+   "publisher": "Lyceum Technology",
+   "author": "Max Niroomand",
+   "published": "2026-11-13",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-515a462ad9",
    "url": "https://oag.ca.gov/system/files/RevSpring_California%20Notification.pdf",
    "title": "RevSpring, California notification letter (California Attorney General breach list)",
@@ -3921,6 +4025,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-53fc7d5389",
+   "url": "https://theblock.co/news/business/2026-10-31-chainalysis-says-hacker-using-offensive-agentic-techniques-accessed-its-customers-names-and-emails-432244",
+   "title": "Chainalysis says hacker using 'offensive agentic techniques' accessed its customers' names and emails",
+   "publisher": "The Block",
+   "author": "Zack Abrams",
+   "published": "2026-10-31",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -4406,6 +4523,19 @@
    "via": null
   },
   {
+   "id": "SRC-5e19258b19",
+   "url": "https://www.wgrz.com/article/news/crime/cyberattack-causes-erie-county-service-delays/71-f66ac996-ceaf-47a5-bc6c-1bba8dfc3d50",
+   "title": "Erie County cyberattack infiltrated 20 servers, officials suspect AI bot",
+   "publisher": "WGRZ",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-5e230ac299",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88680",
    "title": "Fukoku Life: deposit balances for education and other policies also leaked",
@@ -4467,6 +4597,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-60fabf5d09",
+   "url": "https://nukib.gov.cz/cs/infoservis/aktuality/2498-vydali-jsme-prehled-kybernetickych-incidentu-za-listopad-2026/",
+   "title": "Vydali jsme přehled kybernetických incidentů za listopad 2026",
+   "publisher": "NÚKIB",
+   "author": null,
+   "published": "2026-12-01",
+   "tier": "A",
+   "language": "cs",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -4909,6 +5052,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6a9b71c213",
+   "url": "https://nos.nl/artikel/2644306-aantal-datalekken-schiet-omhoog-door-ai-ruim-500-in-een-week",
+   "title": "Aantal datalekken schiet omhoog door AI, ruim 500 in een week",
+   "publisher": "NOS",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "nl",
+   "accessed": "2026-12-19",
    "machine_written": false,
    "via": null
   },
@@ -5811,6 +5967,19 @@
    "via": null
   },
   {
+   "id": "SRC-7f5e52fa42",
+   "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen",
+   "title": "AP: veel meer datalekken door cyberaanvallen",
+   "publisher": "Autoriteit Persoonsgegevens",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "A",
+   "language": "nl",
+   "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-7fd269faa9",
    "url": "https://www.wsiu.org/state-of-illinois/2026-12-17/more-than-63-000-get-covered-illinois-customers-affected-in-security-breach-enrollment-for-coverage-extended",
    "title": "More than 63,000 Get Covered Illinois customers affected in security breach; enrollment for coverage extended",
@@ -6055,6 +6224,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-85560cc734",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/hacking-recyclageparken-nieuwste-lijst/",
+   "title": "142 gemeenten getroffen bij hack recyclageparken: Centrum voor Cybersecurity deelt nieuwe lijst",
+   "publisher": "VRT NWS",
+   "author": null,
+   "published": "2026-11-30",
+   "tier": "C",
+   "language": "nl",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -7066,6 +7248,19 @@
    "via": null
   },
   {
+   "id": "SRC-9b43580439",
+   "url": "https://www.wkbw.com/news/local-news/erie-county-investigating-ai-driven-cyberattack-that-infiltrated-dozens-of-county-servers",
+   "title": "Erie County investigating AI-driven cyberattack that infiltrated dozens of county servers",
+   "publisher": "WKBW",
+   "author": "Rhiannon Browning",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-9bd59a26ed",
    "url": "https://autopay.pl/baza-wiedzy/aktualnosci/informacja-autopay-s-a-dotyczaca-zdarzenia-zwiazanego-z-bezpieczenstwem-danych",
    "title": "Informacja Autopay S.A. dotycząca zdarzenia związanego z bezpieczeństwem danych [aktualizacja]",
@@ -7414,6 +7609,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a24f1fcc18",
+   "url": "https://elcomercio.pe/economia/peru/sergio-espinoza-superintendente-de-la-sbs-sobre-caso-interbank-no-ha-habido-afectacion-de-la-informacion-ni-de-las-cuentas-de-las-personas-noticia/",
+   "title": "Sergio Espinosa, superintendente de la SBS sobre caso Interbank",
+   "publisher": "El Comercio (Peru)",
+   "author": "Maritza Saenz",
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -7861,6 +8069,19 @@
    "via": null
   },
   {
+   "id": "SRC-ac0507f0f7",
+   "url": "https://www.mt.co.kr/finance/2026/11/26/2026112620485332875",
+   "title": "전북은행도 AI에이전트 해킹에 당했다",
+   "publisher": "Money Today",
+   "author": null,
+   "published": "2026-11-26",
+   "tier": "C",
+   "language": "ko",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ac678608d5",
    "url": "https://www.jcu.edu.sg/personal-data-breach-notice",
    "title": "Personal Data Breach Notice",
@@ -8221,6 +8442,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-b6d6855b13",
+   "url": "https://www.chainalysis.com/blog/security-incident-october-30/",
+   "title": "Chainalysis Security Incident Information",
+   "publisher": "Chainalysis",
+   "author": null,
+   "published": "2026-10-30",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -9169,6 +9403,19 @@
    "via": null
   },
   {
+   "id": "SRC-cd2d58ee4a",
+   "url": "https://www.yahoo.com/news/world/articles/switzerland-sees-record-number-reported-150935245.html",
+   "title": "Switzerland sees record number of reported cyber attacks in November",
+   "publisher": "Reuters (via Yahoo News)",
+   "author": "Marleen Kaesebier",
+   "published": "2026-12-08",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-cd7167aeb0",
    "url": "https://securityaffairs.com/201119/security/burger-king-japan-data-breach-impacted-11-million-customers.html",
    "title": "Burger King Japan Data Breach Impacted 11 Million Customers",
@@ -9204,6 +9451,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-ce91958bc6",
+   "url": "https://tr.euronews.com/2026/12/25/eksi-sozluke-siber-saldiri-kullanici-bilgileri-calindi",
+   "title": "Ekşi Sözlük'e siber saldırı: Kullanıcı bilgileri çalındı",
+   "publisher": "Euronews",
+   "author": null,
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "tr",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -9785,6 +10045,19 @@
    "via": null
   },
   {
+   "id": "SRC-dbc0ad4deb",
+   "url": "https://www.20min.ch/story/universitaet-betroffen-ki-hackt-schweizer-institutionen-drei-angriffe-erfolgreich-103677491",
+   "title": "KI-Cyberangriffe in der Schweiz: Drei Attacken erfolgreich",
+   "publisher": "20 Minuten",
+   "author": null,
+   "published": "2026-12-02",
+   "tier": "C",
+   "language": "de",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-dbf4266744",
    "url": "https://bleepingcomputer.com/news/security/coldcard-wallet-rng-flaw-likely-linked-to-88-million-bitcoin-theft",
    "title": "COLDCARD wallet RNG flaw likely linked to $88 million Bitcoin theft",
@@ -9990,6 +10263,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e0cd9ff0ec",
+   "url": "https://www.triplewhale.com/blog/security-incident-update",
+   "title": "An update on the Triple Whale security incident",
+   "publisher": "Triple Whale",
+   "author": "Maxx Blank",
+   "published": "2026-12-03",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -10567,6 +10853,19 @@
    "via": null
   },
   {
+   "id": "SRC-ebf6bec3b5",
+   "url": "https://www.laregione.ch/cantone/ticino/1963907/servizi",
+   "title": "Attacco hacker all'Università della Svizzera italiana",
+   "publisher": "laRegione",
+   "author": null,
+   "published": "2026-11-19",
+   "tier": "C",
+   "language": "it",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-eccee9094d",
    "url": "https://www.segye.com/newsView/20261221514708",
    "title": "전북도 출연기관 공동 업무시스템 해킹 (앞서 김제사랑상품권 운영 대행사도 유출 신고)",
@@ -10746,6 +11045,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f053a0836b",
+   "url": "https://secutec.com/en/news/ghost-hunters-hacking-group-steals-personal-data-12-million-flemish-residents-across-82",
+   "title": "Ghost Hunters hacking group steals personal data of 1.2 million Flemish residents across 82 municipalities and all five Flemish provinces",
+   "publisher": "Secutec",
+   "author": null,
+   "published": "2026-11-25",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -11063,6 +11375,19 @@
    "via": null
   },
   {
+   "id": "SRC-f8c50e216f",
+   "url": "https://gestion.pe/tu-dinero/finanzas-personales/interbank-revela-que-apago-sus-canales-tras-detectar-ciberataque-potenciado-por-ia-noticia/",
+   "title": "Interbank revela que apagó sus canales tras detectar ciberataque potenciado por IA",
+   "publisher": "Gestión",
+   "author": null,
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-f8f7dcf0b1",
    "url": "https://www.norad.no/en/news/news/2026/norad-beklager-sikkerhetsbrudd-i-tilskuddsportalen/",
    "title": "Norad apologises for security breach in its grants portal",
@@ -11089,6 +11414,19 @@
    "via": null
   },
   {
+   "id": "SRC-f935337c55",
+   "url": "https://www.aa.com.tr/en/europe/belgian-municipalities-hit-by-data-breach-affecting-12m-people/4137063",
+   "title": "Belgian municipalities hit by data breach affecting 1.2M people",
+   "publisher": "Anadolu Agency",
+   "author": null,
+   "published": "2026-11-25",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-f955a9372a",
    "url": "https://www.theblock.co/post/396010/crypto-hack-exploit-losses-52-million",
    "title": "Crypto hack, exploit losses reach $52 million in March: PeckShield",
@@ -11098,6 +11436,32 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f9b57f5984",
+   "url": "https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/",
+   "title": "Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks",
+   "publisher": "SecurityWeek",
+   "author": "Ionut Arghire",
+   "published": "2026-11-16",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f9dc96f7fa",
+   "url": "https://modat.io/blog/when-the-attacker-is-an-ai-agent/",
+   "title": "How an AI Agent Broke Into Portugal's Public Sector With Old Tricks",
+   "publisher": "Modat and CERT.PT",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -11281,6 +11645,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-fe9d7f58da",
+   "url": "https://finance.biggo.com/news/3917d0ac-f94b-4d27-9f3d-907dc6816206",
+   "title": "Japan's Reported Cyberattack Incidents Double to 1,285 in 2026",
+   "publisher": "BigGo Finance",
+   "author": null,
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },

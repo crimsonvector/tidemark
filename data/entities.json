@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-27T16:45:52Z",
+  "generated": "2026-12-27T23:11:05Z",
   "data_cutoff": "2026-12-27",
   "counts": {
-   "events": 433,
+   "events": 446,
    "campaigns": 15,
-   "entities": 438,
-   "tools": 6,
+   "entities": 479,
+   "tools": 7,
    "vulnerabilities": 8,
    "observed": 4,
-   "sources": 866
+   "sources": 895
   }
  },
  "entities": [
@@ -172,6 +172,18 @@
    "sector_group": "health",
    "naics": null,
    "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-adidas",
+   "name": "adidas",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "DE",
    "public_company": null,
    "ticker": null
   },
@@ -763,6 +775,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-barracuda-networks",
+   "name": "Barracuda Networks",
+   "aliases": [
+    "Barracuda"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-baylor-genetics",
    "name": "Baylor Genetics",
    "aliases": [],
@@ -1066,6 +1092,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-campfire-japan",
+   "name": "CAMPFIRE",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-carecloud",
    "name": "CareCloud",
    "aliases": [
@@ -1091,6 +1129,18 @@
    "naics": "61",
    "country": "US",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-cathay-pacific",
+   "name": "Cathay Pacific",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "HK",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -1136,6 +1186,18 @@
    "country": "CA",
    "public_company": true,
    "ticker": "GIB"
+  },
+  {
+   "id": "ORG-chainalysis",
+   "name": "Chainalysis",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-chainflip",
@@ -1453,6 +1515,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-ctbc-brothers",
+   "name": "CTBC Brothers",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "TW",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-cyber-folks",
    "name": "cyber_Folks S.A.",
    "aliases": [
@@ -1726,6 +1800,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-eksi-sozluk",
+   "name": "Ekşi Sözlük",
+   "aliases": [
+    "Eksi Sozluk"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "TR",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-elmet-group",
    "name": "Elmet Group",
    "aliases": [
@@ -1782,6 +1870,18 @@
    "naics": null,
    "country": "HK",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-erie-county-new-york",
+   "name": "Erie County, New York",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "local",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -1857,6 +1957,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-familymart-taiwan",
+   "name": "FamilyMart (Taiwan)",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "TW",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-federal-aviation-administration",
    "name": "Federal Aviation Administration",
    "aliases": [
@@ -1885,6 +1997,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-fimlab",
+   "name": "Fimlab",
+   "aliases": [
+    "Fimlab Laboratoriot"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "health",
+   "naics": null,
+   "country": "FI",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-fincen",
    "name": "Financial Crimes Enforcement Network (US Treasury)",
    "aliases": [
@@ -1895,6 +2021,18 @@
    "sector_group": "government",
    "naics": null,
    "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-flemish-municipalities-recycling-centres",
+   "name": "Flemish municipalities (recycling centre data)",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "local",
+   "sector_group": "government",
+   "naics": null,
+   "country": "BE",
    "public_company": null,
    "ticker": null
   },
@@ -1935,6 +2073,18 @@
    "sector_group": "other",
    "naics": null,
    "country": "GB",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-fortra",
+   "name": "Fortra",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
    "public_company": null,
    "ticker": null
   },
@@ -1993,6 +2143,18 @@
    "sector_group": "government",
    "naics": null,
    "country": "FR",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-fubon-guardians",
+   "name": "Fubon Guardians",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "TW",
    "public_company": null,
    "ticker": null
   },
@@ -2416,6 +2578,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-ibm",
+   "name": "IBM",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-ikea-switzerland",
    "name": "IKEA Switzerland",
    "aliases": [
@@ -2493,6 +2667,20 @@
    "sector_group": "finance_insurance",
    "naics": null,
    "country": "CA",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-interbank-peru",
+   "name": "Interbank (Peru)",
+   "aliases": [
+    "Interbank"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "PE",
    "public_company": null,
    "ticker": null
   },
@@ -2616,6 +2804,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-japan-airlines",
+   "name": "Japan Airlines",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-japan-post-bank",
    "name": "Japan Post Bank",
    "aliases": [
@@ -2675,6 +2875,18 @@
    "country": "GB",
    "public_company": true,
    "ticker": "JET2"
+  },
+  {
+   "id": "ORG-jins",
+   "name": "JINS",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-justsystems",
@@ -2761,6 +2973,18 @@
    "sector_group": "health",
    "naics": null,
    "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-kham-arts",
+   "name": "Kham Arts",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "TW",
    "public_company": null,
    "ticker": null
   },
@@ -3183,6 +3407,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-lyceum-technology",
+   "name": "Lyceum Technology",
+   "aliases": [
+    "Lyceum"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "DE",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-madera-community-hospital",
    "name": "Madera Community Hospital",
    "aliases": [],
@@ -3486,6 +3724,18 @@
    "ticker": "8725"
   },
   {
+   "id": "ORG-muji",
+   "name": "Muji",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-munich-re",
    "name": "Munich Re Group",
    "aliases": [
@@ -3718,6 +3968,18 @@
    "country": "AU",
    "public_company": true,
    "ticker": "NCK"
+  },
+  {
+   "id": "ORG-nippon-columbia",
+   "name": "Nippon Columbia",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-nippon-kfc",
@@ -3974,6 +4236,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-oriental-land",
+   "name": "Oriental Land",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-origin-energy",
    "name": "Origin Energy Limited",
    "aliases": [
@@ -4040,6 +4314,18 @@
    "naics": "52",
    "country": "ZZ",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-outsystems",
+   "name": "OutSystems",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "PT",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -4201,6 +4487,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-poya",
+   "name": "Poya",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "TW",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-praemium",
    "name": "Praemium",
    "aliases": [
@@ -4337,6 +4635,18 @@
    "country": "ZA",
    "public_company": true,
    "ticker": "JSE: KST"
+  },
+  {
+   "id": "ORG-puma",
+   "name": "PUMA",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "DE",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-qualderm-partners",
@@ -4719,6 +5029,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-rizap",
+   "name": "RIZAP",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-ryanair",
    "name": "Ryanair",
    "aliases": [
@@ -4843,6 +5165,18 @@
    "sector_group": "health",
    "naics": null,
    "country": "ES",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-shimamura",
+   "name": "Shimamura",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
    "public_company": null,
    "ticker": null
   },
@@ -5040,8 +5374,68 @@
    "ticker": null
   },
   {
+   "id": "ORG-state-of-arizona",
+   "name": "State of Arizona",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-state-of-colorado",
+   "name": "State of Colorado",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-state-of-illinois",
+   "name": "State of Illinois",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-state-of-iowa",
    "name": "State of Iowa",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-state-of-michigan",
+   "name": "State of Michigan",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "state",
+   "sector_group": "government",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-state-of-utah",
+   "name": "State of Utah",
    "aliases": [],
    "kind": "government",
    "government_level": "state",
@@ -5361,6 +5755,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-the-north-face",
+   "name": "The North Face",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-thirdwave",
    "name": "Thirdwave",
    "aliases": [
@@ -5387,6 +5793,18 @@
    "sector_group": "finance_insurance",
    "naics": null,
    "country": "ZZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-timberland",
+   "name": "Timberland",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "US",
    "public_company": null,
    "ticker": null
   },
@@ -5522,6 +5940,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-triple-whale",
+   "name": "Triple Whale",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-trizetto-provider-solutions",
    "name": "TriZetto Provider Solutions",
    "aliases": [],
@@ -5633,6 +6063,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-under-armour",
+   "name": "Under Armour",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-united-states-postal-service",
    "name": "United States Postal Service",
    "aliases": [
@@ -5660,6 +6102,20 @@
    "country": "AU",
    "public_company": true,
    "ticker": "UNI"
+  },
+  {
+   "id": "ORG-universita-della-svizzera-italiana",
+   "name": "Università della Svizzera italiana",
+   "aliases": [
+    "USI"
+   ],
+   "kind": "education",
+   "government_level": null,
+   "sector_group": "education_research",
+   "naics": null,
+   "country": "CH",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-university-of-mississippi-medical-center",
@@ -5710,6 +6166,18 @@
    "sector_group": "technology_telecom",
    "naics": null,
    "country": "ZZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-unnamed-portuguese-organizations",
+   "name": "Unnamed Portuguese public bodies and hosting provider",
+   "aliases": [],
+   "kind": "government",
+   "government_level": null,
+   "sector_group": "government",
+   "naics": null,
+   "country": "PT",
    "public_company": null,
    "ticker": null
   },
@@ -5851,6 +6319,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-vagaro",
+   "name": "Vagaro",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-valley-health-team",
    "name": "Valley Health Team",
    "aliases": [
@@ -5904,6 +6384,18 @@
    "sector_group": "technology_telecom",
    "naics": null,
    "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-virgin-atlantic",
+   "name": "Virgin Atlantic",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "energy_utilities_transport",
+   "naics": null,
+   "country": "GB",
    "public_company": null,
    "ticker": null
   },
@@ -6006,6 +6498,18 @@
    "country": "TW",
    "public_company": true,
    "ticker": "6776"
+  },
+  {
+   "id": "ORG-wei-chuan-dragons",
+   "name": "Wei Chuan Dragons",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "TW",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-wellington-it",

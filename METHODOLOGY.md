@@ -35,12 +35,13 @@ Out of scope: incidents with no public report; private disclosures; material fro
 |---|---|---|
 | Event | `EV-YYYYMMDD-slug` | One incident at one victim (or one tightly bounded multi-victim incident such as a shared platform breach). Date is the earliest known start, else first public report. |
 | Campaign | `CMP-slug` | Kind `operator`: events tied by a shared operator or tool, as stated by a cited party. Kind `wave`: events exploiting a shared vulnerability or target list, possibly by several operators. A wave's AI link describes the wave and never passes to its member events. |
-| Entity | `ORG-slug` | A victim, vendor, provider, regulator or researcher organization. |
+| Entity | `ORG-slug` | A victim, vendor, provider, regulator or researcher organization. In an event, `victim` is the organization attacked, `provider` a named supplier whose breach reached the victim, and `client` a named organization affected through the victim, its supplier. Suppliers and clients are linked only when a claim on the record names them. |
 | Tool | `TOOL-slug` | An agentic offensive framework, AI model used offensively, or AI-enabled tool. |
 | Vulnerability | `CVE-YYYY-NNNNN` or `VULN-slug` | A flaw exploited in an event or campaign. |
 | Source | `SRC-<10 hex>` | A cited document. The hex is the first 10 characters of the SHA-1 of the normalized URL. |
 | Claim | `<record id>#C<n>` | One attributed statement inside an event or campaign, tied to one or more sources. |
-| Observed figure | `OBS-slug` | A count published by a security firm, insurer or agency (for example, intrusions it observed in a period), with its metric, value, time window, optional sector and an attributed statement. Shown beside Tidemark's own count for the same window; never turned into events. |
+| Observed figure | `OBS-slug` | A count published by a security firm, insurer or agency (for example, intrusions it observed in a period), with its metric, value, time window, optional sector and an attributed statement. Shown beside Tidemark's own count for the same window; never turned into events. `basis: all_incidents` with a `country` marks a national count of all incidents, exported apart from counts of AI-assisted activity. |
+| Accuracy check | `ACC-YYYY-MM-DD` | The result of one weekly check: a random sample of published claims, each compared with one of its sources. Published in full, including failures. |
 
 An event lists each campaign it belongs to together with the claim that ties it there (`campaigns: [{campaign, claims}]`). A victim joins an operator campaign only when a source ties it to that operator; exploiting the same flaw is wave membership, not operator membership.
 

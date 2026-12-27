@@ -1,0 +1,22 @@
+{
+ "meta": {
+  "title": "Tidemark",
+  "publisher": "CrimsonVector",
+  "attribution": "Tidemark, CrimsonVector",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "site": "https://crimsonvector.com/tidemark/",
+  "generated": "2026-12-27T23:11:05Z",
+  "data_cutoff": "2026-12-27",
+  "counts": {
+   "events": 446,
+   "campaigns": 15,
+   "entities": 479,
+   "tools": 7,
+   "vulnerabilities": 8,
+   "observed": 4,
+   "sources": 895
+  }
+ },
+ "accuracy": []
+}

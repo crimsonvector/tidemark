@@ -2,6 +2,32 @@
 
 ## 2026-12-27
 
+- Added: EV-20260925-portugal-public-bodies, AI agent broke into five Portuguese organizations, Modat and CERT.PT report
+- Added: EV-20261023-vagaro, Vagaro says an intruder took account details and login credentials
+- Added: EV-20261030-chainalysis, Chainalysis takes its products offline after an intruder obtains customer login data
+- Added: EV-20261031-triple-whale, Triple Whale says attackers using ARTEX reached shoppers' data at client brands
+- Added: EV-20261101-barracuda-networks, Barracuda says a 44-hour cloud intrusion matched the ARTEX framework
+- Added: EV-20261107-flemish-recycling-centres, Recycling centre data on about 1.2 million Flemish residents stolen from one server
+- Added: EV-20261109-lyceum-technology, Lyceum shuts its computing platform after an intruder reaches its user database
+- Added: EV-20261109-universita-della-svizzera-italiana, Swiss university USI says data of about 8,000 users was taken from a form server
+- Added: EV-20261130-fortra, Fortra takes Cobalt Strike downloads offline and issues new license keys
+- Added: EV-20261219-erie-county-new-york, Erie County, New York says about 20 servers were breached through its phone system
+- Added: EV-20261220-interbank-peru, Peru's Interbank shuts its channels after detecting an attack on its systems
+- Added: EV-20261221-eksi-sozluk, Turkish forum Ekşi Sözlük says users' personal data was taken
+- Added: EV-20261222-fimlab, Finnish laboratory company Fimlab says data on about 500 order forms was downloaded
+- Updated: EV-20260703-singapore-land-authority, Singapore Land Authority says vendor test environment breach exposed about 70,000 people
+- Updated: EV-20261001-daiichi-kosho, Malware at contractor Nippon Columbia may have exposed 8.7 million Daiichi Kosho records
+- Updated: EV-20261002-daiwa-securities, Daiwa Securities says contractor breach may have exposed data on about 110,000 customers
+- Updated: EV-20261020-amadeus, Amadeus says a compromised system account exposed airline reservation records
+- Updated: EV-20261113-plaid-karte, Breach of Plaid's KARTE platform leaks customer data held for hundreds of client companies
+- Updated: EV-20261203-apexx-global, Breach at payment platform APEXX exposes data of about 575,000 Ryanair and Jet2 customers
+- Updated: EV-20261208-cgi, CGI takes hosted Advantage systems offline, disrupting payroll in seven US states
+- Updated: EV-20261211-bravesoft, bravesoft says about 1.98 million records may have leaked from its event service
+- Updated: EV-20261213-research-council-of-norway, Research Council of Norway says supplier breach exposed data on about 28,000 people
+- Updated: EV-20261214-acer-e-enabling-service-business, Acer IT services unit AEB says ticketing platform it runs for clients was breached
+
+## 2026-12-27
+
 - Added: EV-20261202-new-jersey-department-of-labor, New Jersey takes labor and benefits systems offline; 112 people's data compromised
 - Added: EV-20261205-missouri-department-of-labor, Missouri restricts its unemployment system after attempted unauthorized access
 - Added: EV-20261208-maryland-department-of-labor, Maryland takes its unemployment portal offline and declares a state of emergency
