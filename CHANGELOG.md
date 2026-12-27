@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026-12-27
+
+- Added: EV-20260716-hugging-face, Hugging Face says an intruder reached internal clusters, datasets and service credentials
+- Added: EV-20261003-91app, 91APP says an ARTEX attack reached an order database covering 4.8 million consumers
+- Added: EV-20261028-matsuya-foods, Matsuya Foods says app system access exposed data of up to about 2.38 million customers
+- Added: EV-20261207-queensland-health, Queensland Health says a licensing platform run by a supplier was accessed
+- Added: EV-20261216-thirdwave-yotpo, Thirdwave says a breach at vendor Yotpo may have exposed 907,217 customer email addresses
+- Added: EV-20261219-dicker-data, Dicker Data says an intruder used its partner admin access to reach 57 Microsoft tenancies
+- Added: EV-20261220-japan-post-bank, Japan Post Bank suspends its international remittance site after unauthorized access
+- Added: EV-20261221-hellofresh, HelloFresh says some customer information was accessed across its brands
+- Added: EV-20261221-zurich-life-insurance-japan, Zurich Life Japan suspends web services after access exposing up to 1.5 million records
+- Added: EV-20261224-antai, French fines agency data on about 2.7 million fines posted online; payments suspended
+- Added: EV-20261224-bank-of-india, Bank of India suspends online fund transfers after a suspected cyber incident
+- Added: EV-20261224-csb-bank, CSB Bank reports unauthorised transactions in customer accounts after a cyber incident
+- Added: EV-20261224-france-ministry-of-the-interior, French Interior Ministry shuts its staff mobile phone system after suspicious connections
+- Added: EV-20261225-coinbase, Coinbase says a deposit-processing bug let an attacker take corporate funds
+- Updated: EV-20261219-digital-agency-japan-mynaportal, Japan's Digital Agency suspends Mynaportal application services after unauthorized access
+- Updated: EV-20261221-orlando-health, Orlando Health systems and phone lines disrupted by a cyber incident
+
 ## 2026-12-26
 
 - Updated: EV-20261204-spain-agencia-tributaria, Spanish Tax Agency reports mass unauthorized lookups of taxpayer names by tax ID

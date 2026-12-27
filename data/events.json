@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-26T12:29:39Z",
-  "data_cutoff": "2026-12-26",
+  "generated": "2026-12-27T11:47:18Z",
+  "data_cutoff": "2026-12-27",
   "counts": {
-   "events": 414,
+   "events": 428,
    "campaigns": 14,
-   "entities": 420,
+   "entities": 433,
    "tools": 6,
    "vulnerabilities": 8,
    "observed": 4,
-   "sources": 824
+   "sources": 858
   }
  },
  "events": [
@@ -8972,6 +8972,136 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260716-dentaquest"
   },
   {
+   "id": "EV-20260716-hugging-face",
+   "title": "Hugging Face says an intruder reached internal clusters, datasets and service credentials",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-hugging-face",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Hugging Face",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-07-16",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-07-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "dataset processing workers and internal clusters"
+    ],
+    "data_types": [
+     "internal datasets",
+     "service credentials"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": true,
+    "rationale": "Hugging Face, the victim, states that the campaign was run by an autonomous agent framework. It says it does not know which model powered the attacker's agents and names no tool or framework, so the L3 test is not met. Its own use of an open-weight model for forensics is defender use.",
+    "claims": [
+     "#C1",
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Hugging Face said on July 16, 2026 that a malicious dataset let an intruder run code on a processing worker, harvest cloud and cluster credentials and reach several internal clusters, a limited set of internal datasets and service credentials. It says an autonomous agent framework ran the campaign and found no tampering with public models or datasets.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Hugging Face",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Hugging Face states in its disclosure of July 16, 2026 that earlier that week it detected an intrusion in which a malicious dataset abused two code-execution paths to run code on a processing worker, after which the actor harvested cloud and cluster credentials, moved into several internal clusters and reached a limited set of internal datasets and several service credentials; it found no tampering with public models, datasets or Spaces and reported the incident to law enforcement.",
+     "sources": [
+      "SRC-d8ed319939",
+      "SRC-41bdc8ff13"
+     ],
+     "date": "2026-07-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "Hugging Face",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Hugging Face states that \"The campaign was run by an autonomous agent framework\", which appeared to be built on an agentic security-research harness, recorded in more than 17,000 events; it says it does not know which model powered the attacker's agents, and that it ran its forensic analysis with an open-weight model after hosted models were blocked by provider guardrails.",
+     "sources": [
+      "SRC-d8ed319939"
+     ],
+     "date": "2026-07-16"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260716-hugging-face"
+  },
+  {
    "id": "EV-20260716-lifespan-physician-group-of-massachusetts",
    "title": "Lifespan Physician Group of Massachusetts reports health data breach of 311,760 people",
    "status": "published",
@@ -16033,6 +16163,186 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261002-ofx-group"
   },
   {
+   "id": "EV-20261003-91app",
+   "title": "91APP says an ARTEX attack reached an order database covering 4.8 million consumers",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-91app",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "91APP",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-03",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "detected": {
+     "date": "2026-10-14",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 4798255,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "services": [
+     "91APP Commerce Cloud order database serving brand online stores"
+    ],
+    "data_types": [
+     "names",
+     "phone numbers",
+     "delivery addresses",
+     "email addresses",
+     "order records"
+    ]
+   },
+   "ai_link": {
+    "level": 5,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "91APP, the victim, states in its own investigation reports that traces of ARTEX were found in its systems and that the attacker used ARTEX automated attacks. It cites no published logs or indicators.",
+    "claims": [
+     "#C2",
+     "#C3"
+    ],
+    "level_name": "Confirmed",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "91APP says an attacker entered its internal network on October 3, 2026 through an unpatched third-party tool, took a database key from GitLab and reached a Commerce Cloud order database. Its reports name ARTEX. The maximum scope is 1,329 brands and 4,798,255 consumers; no payment data was involved.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "91APP",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "91APP said on October 16, 2026 that a Commerce Cloud database was subjected to an automated attack, that some information was illegally taken, that the database was brought under control, and that it reported the incident to police and to the competent authorities.",
+     "sources": [
+      "SRC-d9e28e6343"
+     ],
+     "date": "2026-10-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "91APP",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "91APP states in its 18-day investigation report that one Commerce Cloud order database was attacked with an AI automated penetration tool at 11:00 on October 3, 2026, after the attacker entered through an unpatched Appsmith tool and took a database key from GitLab; that the access was fully blocked at 23:00 on October 14; that it notified the authority on October 15; and that traces of tools including ARTEX were found in its systems.",
+     "sources": [
+      "SRC-14d231f8ae",
+      "SRC-b060fe57f7"
+     ],
+     "date": "2026-10-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "91APP",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "91APP states in its 25-day investigation report that the investigation confirmed the attacker used ARTEX automated attacks (攻擊者利用 ARTEX 自動化攻擊), that at most 1,329 brands and 4,798,255 consumers with orders from April 4, 2025 to October 14, 2026 are in scope, and that names, phone numbers, delivery addresses, email addresses and order records, but no passwords or payment data, were involved.",
+     "sources": [
+      "SRC-1145178a1f",
+      "SRC-483807d260"
+     ],
+     "date": "2026-10-29"
+    },
+    {
+     "id": "C4",
+     "speaker": "Business Today (今周刊)",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Business Today reports that 91APP named 奧義智慧科技 (CyCraft) as the third-party investigator, that affected brands include FamilyMart's mobile shop, Poya, Muji, adidas, PUMA, Under Armour, The North Face and Timberland, and that 91APP compared the toolchain with ARTEX attacks on Korean banks and Japanese companies in September and October 2026.",
+     "sources": [
+      "SRC-a07a509470"
+     ],
+     "date": "2026-11-10"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261003-91app"
+  },
+  {
    "id": "EV-20261003-irhythm-technologies",
    "title": "iRhythm Technologies reports a health data breach affecting 8.18 million people",
    "status": "published",
@@ -18854,6 +19164,149 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261028-arara"
+  },
+  {
+   "id": "EV-20261028-matsuya-foods",
+   "title": "Matsuya Foods says app system access exposed data of up to about 2.38 million customers",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-matsuya-foods",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Matsuya Foods Holdings",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-28",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-30",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "max": 2380000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "services": [
+     "Matsuya official app",
+     "Matsuben-net, mobile order and Matsuben delivery services"
+    ],
+    "data_types": [
+     "member IDs",
+     "names",
+     "phone numbers",
+     "delivery addresses",
+     "dates of birth",
+     "email addresses",
+     "encrypted passwords",
+     "points balances"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported in the sources read.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Matsuya Foods Holdings said on October 30, 2026 that a third party accessed the management system of its official app on October 28 and that customer data leaked: 2,377,127 records from its ordering services and 2,000 to 3,000 full app profiles, about 2.38 million in all. The app and websites were suspended; no card data was held.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Matsuya Foods Holdings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Matsuya Foods Holdings said on October 30, 2026, as Kyodo News reports, that the management system of its official app was accessed without authorization and that customer information of up to about 2.38 million people, names and phone numbers of registered users, leaked; the app and website were suspended and it holds no card data.",
+     "sources": [
+      "SRC-1f45e92fd6"
+     ],
+     "date": "2026-10-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "Matsuya Foods Holdings",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Matsuya Foods Holdings said, as INTERNET Watch reports on October 30, 2026, that on October 28 a third party accessed the management system for its official app and ordering services and member information leaked: 2,377,127 records of ordering-service users with member ID, delivery address, name, phone number and points, and 2,000 records, possibly up to 3,000, of app members with fuller profiles including encrypted passwords.",
+     "sources": [
+      "SRC-3f714396cf"
+     ],
+     "date": "2026-10-30"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261028-matsuya-foods"
   },
   {
    "id": "EV-20261029-binance",
@@ -37184,6 +37637,162 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261207-lg-energy-solution"
   },
   {
+   "id": "EV-20261207-queensland-health",
+   "title": "Queensland Health says a licensing platform run by a supplier was accessed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-queensland-health",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Queensland Health",
+     "kind": "government",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": "state"
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-07",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "people_affected": {
+     "value": 28965,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "services": [
+     "MAPLE licensing and regulatory compliance platform"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "addresses",
+     "phone numbers",
+     "email addresses",
+     "licence details"
+    ]
+   },
+   "ai_link": {
+    "level": 1,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Australia's prime minister, in his own words, ties the surge of hacks the country was experiencing in December 2026 to attackers' use of AI. Nothing ties AI to this event specifically.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Contextual",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Queensland Health said on December 22, 2026 that an unauthorised user accessed MAPLE, a platform run by a third-party provider for its licensing and regulatory compliance work, between December 7 and 10. Preliminary figures are 28,965 individuals and 6,841 businesses. It said there was no evidence its own network was breached and no patient records were accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Queensland Health",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "A Queensland Health spokesperson said on December 22, 2026 that an unauthorised user accessed MAPLE, a third-party technology platform supporting its licensing and regulatory compliance functions, between December 7 and 10, that preliminary findings indicate 28,965 individuals and 6,841 businesses are affected, that the data includes names, dates of birth, addresses, phone numbers, email addresses and licence details, and that there was no evidence the Queensland Health network was breached or that patient or clinical records were accessed, as Intelligent CIO reports.",
+     "sources": [
+      "SRC-16d806793f"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anthony Albanese, Prime Minister of Australia",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Prime Minister Anthony Albanese told reporters at the G20 summit in Miami on December 15, 2026: \"We are experiencing a sharp global surge in cyber hacks using AI.\" The Record, which reports the remark, lists breaches at Australian organisations from December 4. He named no organisation in the remark reported.",
+     "sources": [
+      "SRC-341b9d0a6d"
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "C3",
+     "speaker": "Queensland Health",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Queensland Health states in its media statement of December 22, 2026 that an unauthorised user accessed MAPLE, the third-party platform behind its licensing and regulatory compliance functions, between December 7 and 10; that 6,841 businesses and 28,965 individuals are affected on early advice; that names, dates of birth, addresses, phone numbers, emails and licence details were accessed; and that no patient or clinical records were accessed.",
+     "sources": [
+      "SRC-49796ac792"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261207-queensland-health"
+  },
+  {
    "id": "EV-20261208-cgi",
    "title": "CGI takes hosted Advantage systems offline, disrupting payroll in seven US states",
    "status": "published",
@@ -49052,6 +49661,142 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261216-sbi-neobanking"
   },
   {
+   "id": "EV-20261216-thirdwave-yotpo",
+   "title": "Thirdwave says a breach at vendor Yotpo may have exposed 907,217 customer email addresses",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-thirdwave",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Thirdwave",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-yotpo",
+     "role": "provider",
+     "identification": "named_by_victim",
+     "name": "Yotpo",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-13",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 907217,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "services": [
+     "Dospara product reviews and messaging run by Yotpo"
+    ],
+    "data_types": [
+     "email addresses",
+     "nicknames",
+     "order dates",
+     "order numbers",
+     "product names"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported in the sources read.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Thirdwave, operator of the Dospara PC chain, said on December 16, 2026 that Yotpo told it on December 13 that a third party had accessed Yotpo's internal data system. 907,217 email addresses, 75,258 nicknames and order details from December 2015 to November 2026 may have leaked; card data and passwords were not included.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Thirdwave",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Thirdwave states in a notice of December 16, 2026 that Yotpo reported on December 13 that a third party had accessed Yotpo's internal data system, and that 907,217 email addresses, 75,258 nicknames and order dates, numbers and product names for orders from December 28, 2015 to November 20, 2026 may have leaked; names, addresses, bank accounts, card data and Dospara passwords were not included.",
+     "sources": [
+      "SRC-9184901a53"
+     ],
+     "date": "2026-12-16"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "retail_consumer",
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261216-thirdwave-yotpo"
+  },
+  {
    "id": "EV-20261217-advancedmd",
    "title": "AdvancedMD takes its practice software offline over a security concern",
    "status": "published",
@@ -51678,6 +52423,135 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261218-thirdwave"
   },
   {
+   "id": "EV-20261219-dicker-data",
+   "title": "Dicker Data says an intruder used its partner admin access to reach 57 Microsoft tenancies",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-dicker-data",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Dicker Data",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-19",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "Microsoft Cloud Solution Provider management environments for partners in Australia and New Zealand"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported in the sources read.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Dicker Data told the ASX on December 22, 2026 that on December 19 and 20 an unauthorised party used compromised application credentials to enter the environments it uses to manage Microsoft cloud services for partners, then used its delegated administrative access to reach 57 tenancies of 48 partners and their customers.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Dicker Data",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Dicker Data states in an ASX announcement of December 22, 2026 that between December 19 and 20 an unauthorised third party used compromised application credentials to access the environments it uses to manage Microsoft CSP services for partners in Australia and New Zealand, then used its delegated administrative access to access 57 Microsoft tenancies belonging to 48 partners and their end customers; it found the activity on December 20, notified the ACSC and does not consider the incident material.",
+     "sources": [
+      "SRC-57d57e320a"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Dicker Data",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Dicker Data said, as BleepingComputer reports, that the intruder bypassed multi-factor authentication with Temporary Access Passes and created accounts, assigned administrator rights and reset passwords in affected tenancies, and that it had found no evidence of data theft. BleepingComputer gives 62 tenancies of 53 partners as targeted.",
+     "sources": [
+      "SRC-17e9cae0bc"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261219-dicker-data"
+  },
+  {
    "id": "EV-20261219-digital-agency-japan-mynaportal",
    "title": "Japan's Digital Agency suspends Mynaportal application services after unauthorized access",
    "status": "published",
@@ -51733,7 +52607,20 @@
      "Mynaportal electronic applications to local governments",
      "one-stop corporate registration service"
     ],
-    "data_types": []
+    "data_types": [
+     "Individual Number (some)",
+     "addresses",
+     "bank account numbers (some)",
+     "email addresses",
+     "names",
+     "phone numbers"
+    ],
+    "people_affected": {
+     "value": 300000,
+     "claims": [
+      "#C3"
+     ]
+    }
    },
    "ai_link": {
     "level": 0,
@@ -51768,8 +52655,10 @@
      ]
     },
     "data": {
-     "score": null,
-     "claims": []
+     "score": 3,
+     "claims": [
+      "#C3"
+     ]
     },
     "consequence": {
      "score": null,
@@ -51800,11 +52689,22 @@
       "SRC-0660efaae4"
      ],
      "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "Digital Agency (Japan)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Digital Agency states in a release of December 25, 2026 that unauthorized access to the electronic application system using Mynaportal and the one-stop service for incorporation, found after errors on December 19, may have leaked personal information of about 300,000 people in total, including Individual Number for about 9,000 and account numbers for about 11,000, and that services are to resume as early as possible in January.",
+     "sources": [
+      "SRC-1620210cc1"
+     ],
+     "date": "2026-12-25"
     }
    ],
    "first_seen": "2026-12-25",
-   "last_updated": "2026-12-25",
-   "last_verified": "2026-12-25",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
    "sector_groups": [
     "government"
    ],
@@ -52894,6 +53794,156 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-caixa-geral-de-depositos"
   },
   {
+   "id": "EV-20261220-japan-post-bank",
+   "title": "Japan Post Bank suspends its international remittance site after unauthorized access",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-japan-post-bank",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Japan Post Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "impact_began": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "ゆうちょの国際送金 (online international remittance service)"
+    ],
+    "data_types": [
+     "names in Latin script",
+     "addresses",
+     "account numbers",
+     "phone numbers",
+     "remittance details"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported in the sources read.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Japan Post Bank said on December 25, 2026 that a third party accessed its online international remittance service on December 20 and 21, that it found the access on December 24 and suspended the service, and that data of 379 senders and 360 recipients had leaked so far. No unauthorized remittances were found.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Japan Post Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Japan Post Bank states in a release of December 25, 2026 that a third party accessed the system of its online international remittance service on December 20 and 21, that it found the access on December 24 and cut external communication and suspended the service that day, that registered data of 379 senders and 360 recipients is confirmed as leaked out of about 45,000 registered users, that no unauthorized remittances were made, and that it reported to the authorities and consulted the police.",
+     "sources": [
+      "SRC-da5cccb2e7"
+     ],
+     "date": "2026-12-25"
+    },
+    {
+     "id": "C2",
+     "speaker": "FinTech Journal (ビジネス+IT)",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "FinTech Journal reports on December 26, 2026 that the remittance website has been suspended since December 24 with no date set for resumption, and, citing Kyodo News, that sender-side data of about 45,000 people may have leaked.",
+     "sources": [
+      "SRC-e1958d34f3"
+     ],
+     "date": "2026-12-26"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261220-japan-post-bank"
+  },
+  {
    "id": "EV-20261220-luxembourg-act",
    "title": "Luxembourg cadastre administration suspends all IT services after servers compromised",
    "status": "published",
@@ -53537,10 +54587,144 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-erkapharm"
   },
   {
+   "id": "EV-20261221-hellofresh",
+   "title": "HelloFresh says some customer information was accessed across its brands",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-hellofresh",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "HelloFresh",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "customer accounts across HelloFresh Group brands"
+    ],
+    "data_types": [
+     "names",
+     "order information",
+     "email addresses",
+     "phone numbers",
+     "mailing addresses",
+     "billing addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "HelloFresh, the victim, said that unauthorized actors used AI-powered methods to gain access, as Global News reports its release. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "HelloFresh said on December 24, 2026 that it became aware on December 21 that unauthorized actors had used AI-powered methods to access some customer information across all its brands, including names, contact and billing details and order information. It said full payment details and passwords were not exposed and gave no count.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "HelloFresh",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "HelloFresh said in a news release and customer emails, as Global News reports on December 24, 2026, that it became aware on December 21 that unauthorized actors used AI-powered methods to access some customer information across all brands, including names, order information, email, phone, mailing and billing addresses, that full payment details and passwords were not exposed, and that operations were unaffected.",
+     "sources": [
+      "SRC-d877151c23"
+     ],
+     "date": "2026-12-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "La Libre Belgique",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "La Libre reports on December 24, 2026 that HelloFresh confirmed an intrusion discovered on December 21 affecting French customers, that names, addresses, emails, phone numbers and order data were involved, that the number affected is not yet known, and that the site FrenchBreaches says the attackers reportedly used AI tools.",
+     "sources": [
+      "SRC-dbf5e57c14"
+     ],
+     "date": "2026-12-24"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-hellofresh"
+  },
+  {
    "id": "EV-20261221-orlando-health",
    "title": "Orlando Health systems and phone lines disrupted by a cyber incident",
    "status": "published",
-   "lane": "B",
+   "lane": "A",
    "event_types": [
     "intrusion",
     "outage"
@@ -53564,11 +54748,10 @@
    ],
    "dates": {
     "impact_began": {
-     "date": "2026-12-21",
+     "date": "2026-12-20",
      "precision": "day",
      "claims": [
-      "#C1",
-      "#C2"
+      "#C3"
      ]
     },
     "disclosed": {
@@ -53590,23 +54773,33 @@
     "data_types": []
    },
    "ai_link": {
-    "level": 0,
+    "level": 5,
     "modifiers": [],
-    "roles": [],
-    "tools": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported.",
-    "claims": [],
-    "level_name": "None",
-    "tool_names": []
+    "rationale": "Orlando Health, the victim, names Artex in its own updates page as the AI-enabled hacking tool behind the attack it is defending against. It gives no technical basis, its spokesman cited press reports, and no role is stated, so the role is unspecified.",
+    "claims": [
+     "#C3",
+     "#C4"
+    ],
+    "level_name": "Confirmed",
+    "tool_names": [
+     "ARTEX"
+    ]
    },
    "campaigns": [],
    "severity": {
     "duration": {
      "score": 2,
      "claims": [
-      "#C2"
+      "#C2",
+      "#C3"
      ]
     },
     "reach": {
@@ -53632,7 +54825,7 @@
     }
    },
    "confidence": "High",
-   "summary": "Orlando Health said on December 21, 2026 that it experienced a cyber event affecting electronic systems and phone lines. On December 22 it said a cyber incident had occurred and recovery was under way; providers moved to paper records, some surgeries were postponed and the patient portal was offline.",
+   "summary": "Orlando Health took select systems offline on the evening of December 20, 2026 and says it is defending against Artex, an AI-enabled hacking tool. Staff moved to paper, MyChart returned only in part, and on December 26 the health system said the incident was believed contained. It has made no statement on patient data.",
    "claims": [
     {
      "id": "C1",
@@ -53655,11 +54848,45 @@
       "SRC-c85e00292e"
      ],
      "date": "2026-12-22"
+    },
+    {
+     "id": "C3",
+     "speaker": "Orlando Health",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Orlando Health states on its own updates page that it took select systems offline on the evening of December 20, 2026, that it is \"actively defending select systems against Artex, an AI-enabled hacking tool\", that its FAQ describes a cyberattack by Artex affecting organizations worldwide, that on December 25 it was containing the Artex threat, and that on December 26 the incident was believed contained and restoration planning awaited a clean attestation; it makes no statement on patient data.",
+     "sources": [
+      "SRC-1f72416c06"
+     ],
+     "date": "2026-12-26"
+    },
+    {
+     "id": "C4",
+     "speaker": "Orlando Health",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Orlando Health spokesman Bill Kallus said in a statement on December 24, 2026 that it was actively defending select systems against Artex, an AI-enabled hacking tool, and was working with industry experts to restore systems; FOX 35 reports that he cited reports by CNN, The New York Times and The Wall Street Journal, and Spectrum News carries the same statement.",
+     "sources": [
+      "SRC-5d04e1dbe7",
+      "SRC-52629f6f02"
+     ],
+     "date": "2026-12-24"
+    },
+    {
+     "id": "C5",
+     "speaker": "Infobae",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Infobae reports that Orlando Health did not explain how it established that Artex was behind the attack, that the disruption entered its fifth day on December 25, 2026 with scheduling, bill payment and refill requests in MyChart still unavailable, and that the company has not said whether patient data was stolen.",
+     "sources": [
+      "SRC-a0578c8514"
+     ],
+     "date": "2026-12-25"
     }
    ],
    "first_seen": "2026-12-25",
-   "last_updated": "2026-12-25",
-   "last_verified": "2026-12-25",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
    "sector_groups": [
     "health"
    ],
@@ -54323,6 +55550,160 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-weblink-international"
+  },
+  {
+   "id": "EV-20261221-zurich-life-insurance-japan",
+   "title": "Zurich Life Japan suspends web services after access exposing up to 1.5 million records",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-zurich-life-insurance-japan",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Zurich Life Insurance Company Ltd. (Japan)",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "impact_began": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Z-Life customer site",
+     "Z-Navi agency site",
+     "online quotes, applications and claims"
+    ],
+    "data_types": [
+     "policy numbers",
+     "names",
+     "dates of birth",
+     "phone numbers",
+     "addresses",
+     "email addresses",
+     "customer numbers",
+     "agent codes"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported in the sources read.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Zurich Life Insurance Japan said on December 25, 2026 that a third party accessed its customer and agency sites from 19:00 on December 21 to 15:00 on December 22, that up to 1.5 million records of current and former customers, applicants and agents may have leaked, and that all online procedures stayed suspended with no restart date.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Zurich Life Insurance Japan",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Zurich Life Insurance Japan said on December 25, 2026, as ITmedia and TechnoEdge report, that its systems were accessed by a third party from 19:00 on December 21 to 15:00 on December 22, that it found the access on December 22 and stopped its customer site Z-Life and agency site Z-Navi, and that up to 1.5 million data records, a count it says differs from the number of people, may have leaked; account, card, Individual Number and health data were not included.",
+     "sources": [
+      "SRC-873d4c50c0",
+      "SRC-9c0403d5cb"
+     ],
+     "date": "2026-12-25"
+    },
+    {
+     "id": "C2",
+     "speaker": "TechnoEdge",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "TechnoEdge reports that online quotes, applications, the customer site, web claims and the agency portal remained unavailable with no restart date as of December 25, 2026, that phone handling continued and insurance payments were unaffected, and that the company reported the case to the police.",
+     "sources": [
+      "SRC-9c0403d5cb"
+     ],
+     "date": "2026-12-25"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-zurich-life-insurance-japan"
   },
   {
    "id": "EV-20261222-ikea-switzerland",
@@ -55182,6 +56563,490 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261223-asic"
   },
   {
+   "id": "EV-20261224-antai",
+   "title": "French fines agency data on about 2.7 million fines posted online; payments suspended",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "data_breach",
+    "outage",
+    "supply_chain"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-antai",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "Agence nationale de traitement automatisé des infractions (ANTAI)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "amendes.gouv.fr online fines payment"
+    ],
+    "data_types": [
+     "fine references",
+     "payment histories",
+     "partially masked card numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported in the sources read.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "The Paris prosecutor opened an inquiry on December 24, 2026 after data on about 2.7 million traffic fines held by a provider of ANTAI, France's fines agency, was posted on a cybercrime forum; ANSSI confirmed the compromise. The Interior Ministry suspended online payment and said no personal data was concerned at that stage.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Paris public prosecutor",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Paris prosecutor opened an investigation on December 24, 2026 after data on about 2.7 million fines was posted on a cybercrime forum and said ANSSI confirmed the compromise of ANTAI data, as Le Monde Informatique (citing Le Monde) and Clubic (citing Ouest-France) report; the Interior Ministry suspended online payment, said the data was hosted by an ANTAI provider and said no personal data was concerned at that stage.",
+     "sources": [
+      "SRC-08a88ea0a0",
+      "SRC-0df821cba0"
+     ],
+     "date": "2026-12-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "FrenchBreaches",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "The site FrenchBreaches counted 2,731,067 distinct fine references in a 6.3 GB archive, with payment histories and partially masked card numbers, as Le Monde Informatique reports; the ministry's statement that no personal data is concerned disputes the personal nature of these details.",
+     "sources": [
+      "SRC-08a88ea0a0"
+     ],
+     "date": "2026-12-25"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261224-antai"
+  },
+  {
+   "id": "EV-20261224-bank-of-india",
+   "title": "Bank of India suspends online fund transfers after a suspected cyber incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_suspected",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-bank-of-india",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Bank of India",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "IN"
+   ],
+   "dates": {
+    "impact_began": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "fund transfer and beneficiary addition in retail and corporate internet banking and mobile banking",
+     "QR payments"
+    ],
+    "data_types": [
+     "customer credentials (suspected)"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported in the sources read.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Bank of India told the stock exchanges on December 24, 2026 that it detected an attempted cyber incident in the transaction flow of its Universal Application, that credentials of a few customers were suspected to be compromised, and that it temporarily suspended fund transfer and beneficiary addition in internet and mobile banking.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Bank of India",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Bank of India disclosed to the stock exchanges on December 24, 2026, under SEBI's disclosure rules, that it detected an attempted cyber incident in the transaction flow of its Universal Application, that credentials of a few customers were suspected to have been compromised, and that it made a \"temporary suspension of fund transfer & beneficiary addition services\", with no material impact found, as Outlook Money and the Free Press Journal report.",
+     "sources": [
+      "SRC-41099916f1",
+      "SRC-965748fe3f"
+     ],
+     "date": "2026-12-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "Bank of India",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bank of India told customers, as the Free Press Journal reports citing PTI, that Omni retail and corporate internet banking would remain unavailable until further notice, that transactions in the Omni Neo app and QR payments were disabled, and that technical teams were working to restore services.",
+     "sources": [
+      "SRC-965748fe3f"
+     ],
+     "date": "2026-12-25"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261224-bank-of-india"
+  },
+  {
+   "id": "EV-20261224-csb-bank",
+   "title": "CSB Bank reports unauthorised transactions in customer accounts after a cyber incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "fraud",
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_suspected",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-csb-bank",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "CSB Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "IN"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "restored": {
+     "date": "2026-12-24",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "certain digital banking services"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported in the sources read.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "CSB Bank told the stock exchanges on December 24, 2026 that it detected unauthorised transactions in certain customer accounts that its assessment suggests resulted from a cyber incident, that it temporarily suspended some digital banking services, since restored, and that it found no material impact on the bank.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "CSB Bank",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "CSB Bank disclosed to the stock exchanges on December 24, 2026 that it detected unauthorised transactions in certain customer accounts, that its assessment indicated they may have resulted from a cyber incident, that it temporarily suspended certain digital banking services that have since been restored, and that there was no material impact on the bank, as Inc42 and Outlook Money report.",
+     "sources": [
+      "SRC-3ab638b0f0",
+      "SRC-41099916f1"
+     ],
+     "date": "2026-12-24"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261224-csb-bank"
+  },
+  {
+   "id": "EV-20261224-france-ministry-of-the-interior",
+   "title": "French Interior Ministry shuts its staff mobile phone system after suspicious connections",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-france-ministry-of-the-interior",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "French Ministry of the Interior",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-24",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "HESPERIS management system for professional mobile phones and their email access"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported in the sources read.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "France's Interior Ministry said on December 24, 2026 that ANSSI alerted it to suspicious malicious connections to HESPERIS, the system managing staff mobile phones and their email access, and that it shut the system down as a precaution. It said police and gendarmerie operations were not affected; the Paris prosecutor opened an inquiry.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "French Ministry of the Interior",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The French Ministry of the Interior said on December 24, 2026 that ANSSI alerted it to suspicious malicious connections to HESPERIS, the management system for professional mobile phones giving access to email, mostly used by administrative staff; that it interrupted the system as a precaution and renewed the affected accounts' certificates; that operational means of police and gendarmes are not concerned; and that the prosecutor and the CNIL were informed.",
+     "sources": [
+      "SRC-95a8c8c7b7"
+     ],
+     "date": "2026-12-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "French Ministry of the Interior",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The ministry put the first count at fewer than twenty accounts out of 15,000, as Clubic and Le Monde Informatique report citing AFP; Clubic reports that the Paris prosecutor referred the case to the DGSI for organised attacks on an information system and breach of correspondence, including on the hypothesis of serving a foreign power, with no country named.",
+     "sources": [
+      "SRC-0df821cba0",
+      "SRC-08a88ea0a0"
+     ],
+     "date": "2026-12-25"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261224-france-ministry-of-the-interior"
+  },
+  {
    "id": "EV-20261224-praemium",
    "title": "Praemium reports unauthorized access to a secondary data environment for Powerwrap",
    "status": "published",
@@ -55289,6 +57154,137 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261224-praemium"
+  },
+  {
+   "id": "EV-20261225-coinbase",
+   "title": "Coinbase says a deposit-processing bug let an attacker take corporate funds",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "fraud",
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-coinbase",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Coinbase",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "deposit processing"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported in the sources read.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Coinbase said on December 25, 2026 that a small amount of corporate cash was taken through a bug in its deposit processing, that the bug was patched and that customer funds were not affected. Blockchain investigators traced about US$80 million to US$85.6 million in withdrawals; Coinbase has not confirmed a figure.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Coinbase",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Coinbase said on December 25, 2026, in a post by its support account quoted by Security Affairs and CryptoSlate, that \"A small amount of Coinbase corporate cash was taken through a bug in the platform\", that the bug was patched and there was no access to systems or customer accounts; chief security officer Jeff Lunglhofer said customer funds were not affected.",
+     "sources": [
+      "SRC-698ce05f7a",
+      "SRC-8b7c26140d"
+     ],
+     "date": "2026-12-25"
+    },
+    {
+     "id": "C2",
+     "speaker": "PeckShield",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "PeckShield traced about US$80 million in withdrawals from Coinbase over several hours, mostly USDC, and Lookonchain estimated US$85.6 million across 40 linked wallets, converted into ETH and DAI, as CryptoSlate and Security Affairs report; the investigator MLM Onchain first flagged the withdrawals. Coinbase has not confirmed either figure.",
+     "sources": [
+      "SRC-8b7c26140d",
+      "SRC-698ce05f7a"
+     ],
+     "date": "2026-12-25"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "last_verified": "2026-12-27",
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261225-coinbase"
   }
  ]
 }

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-26T12:29:39Z",
-  "data_cutoff": "2026-12-26",
+  "generated": "2026-12-27T11:47:04Z",
+  "data_cutoff": "2026-12-27",
   "counts": {
-   "events": 414,
+   "events": 428,
    "campaigns": 14,
-   "entities": 420,
+   "entities": 433,
    "tools": 6,
    "vulnerabilities": 8,
    "observed": 4,
-   "sources": 824
+   "sources": 858
   }
  },
  "sources": [
@@ -397,6 +397,19 @@
    "via": null
   },
   {
+   "id": "SRC-08a88ea0a0",
+   "url": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+   "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+   "publisher": "Le Monde Informatique",
+   "author": "Mohamed Ali Souissi",
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-08b3d6dd92",
    "url": "https://beinsure.com/news/credit-mutuel-arkea-cyberattack-losses-could-reach-e220-mn-as-probe-expands/",
    "title": "Crédit Mutuel Arkéa cyberattack losses could reach €220 mn as probe expands",
@@ -619,6 +632,19 @@
    "via": null
   },
   {
+   "id": "SRC-0df821cba0",
+   "url": "https://www.clubic.com/actualite-645754-ministere-interieur-hesperis-cyberattaque-emails-telephones-agents-dgsi.html",
+   "title": "Cyberattaque au ministère de l'Intérieur : le système Hesperis est suspendu et la DGSI est chargée de l'enquête",
+   "publisher": "Clubic",
+   "author": "Mélina Loupia",
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-0e19056923",
    "url": "https://www.esecurityplanet.com/threats/news-burger-king-japan-data-breach-11-million-records-apac/",
    "title": "Burger King Japan Confirms Data Breach Exposing 11.18 Million Customer Records",
@@ -776,6 +802,19 @@
    "via": null
   },
   {
+   "id": "SRC-1145178a1f",
+   "url": "https://91app.com/blog/91app-202610-security-incident-2/",
+   "title": "91APP公布《91APP被駭事件：25天調查報告》",
+   "publisher": "91APP",
+   "author": "Rachel Chiang",
+   "published": "2026-10-29",
+   "tier": "A",
+   "language": "zh",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-125e70a955",
    "url": "https://www.ceskenoviny.cz/zpravy/-kyberutok-je-podle-babise-zasadni-ohrozeni-statu/2914890",
    "title": "Kyberútok je podle Babiše zásadní ohrožení státu",
@@ -893,6 +932,19 @@
    "via": null
   },
   {
+   "id": "SRC-14d231f8ae",
+   "url": "https://91app.com/blog/91app-202610-security-incident/",
+   "title": "91APP公布《2026 遭受駭客攻擊事件 18 天調查報告》",
+   "publisher": "91APP",
+   "author": "Rachel Chiang",
+   "published": "2026-10-22",
+   "tier": "A",
+   "language": "zh",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-14e2b0429f",
    "url": "https://tw.news.yahoo.com/%E5%A2%83%E5%A4%96%E9%A7%AD%E5%AE%A2%E7%99%BC%E5%8B%95ai-agent%E6%94%BB%E6%93%8A%E6%94%BF%E5%BA%9C%E6%A9%9F%E9%97%9C-%E6%95%B8%E7%99%BC%E9%83%A8%E5%95%9F%E5%8B%95%E6%87%89%E8%AE%8A%E8%81%AF%E9%98%B2-033426220.html",
    "title": "境外駭客發動AI Agent攻擊政府機關 數發部啟動應變聯防",
@@ -958,6 +1010,19 @@
    "via": null
   },
   {
+   "id": "SRC-1620210cc1",
+   "url": "https://digital.go.jp/press/20261225_01",
+   "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
+   "publisher": "Digital Agency (Japan)",
+   "author": null,
+   "published": "2026-12-25",
+   "tier": "A",
+   "language": "ja",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-168e92bcd1",
    "url": "https://www.dimsumdaily.hk/old-security-mistakes-are-meeting-new-machines-in-hong-kong/",
    "title": "Old security mistakes are meeting new machines in Hong Kong",
@@ -993,6 +1058,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-16d806793f",
+   "url": "https://www.intelligentcio.com/apac/2026/12/22/queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+   "title": "Queensland Health confirms data breach affecting nearly 29,000 individuals",
+   "publisher": "Intelligent CIO",
+   "author": "Mark Bowen",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
   },
@@ -1045,6 +1123,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-16",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-17e9cae0bc",
+   "url": "https://bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "publisher": "BleepingComputer",
+   "author": "Bill Toulas",
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -1270,6 +1361,20 @@
    "via": null
   },
   {
+   "id": "SRC-1f45e92fd6",
+   "url": "https://kumanichi.com/articles/2052514",
+   "title": "松屋で漏えい238万人分 アプリ管理に不正アクセス",
+   "publisher": "Kumamoto Nichinichi Shimbun",
+   "author": null,
+   "published": "2026-10-30",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null,
+   "origin": "Kyodo News"
+  },
+  {
    "id": "SRC-1f615a1b8e",
    "url": "https://news.theonlinecitizen.com/2026/12/10/james-cook-university-says-student-data-accessed-in-singapore-cyberattack-showing-signs-of-ai-agent-use",
    "title": "James Cook University says student data accessed in Singapore cyberattack showing signs of AI agent use",
@@ -1279,6 +1384,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-1f72416c06",
+   "url": "https://www.orlandohealth.com/updates",
+   "title": "Updates",
+   "publisher": "Orlando Health",
+   "author": null,
+   "published": "2026-12-26",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -2650,6 +2768,19 @@
    "via": null
   },
   {
+   "id": "SRC-3ab638b0f0",
+   "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+   "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+   "publisher": "Inc42",
+   "author": "Anne Florentyna",
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-3acf350ad4",
    "url": "https://beebom.com/konami-online-japan-store-breach-hits-over-2-million-accounts/",
    "title": "Konami Suffers Major Data Breach Affecting Over 2 Million Accounts on Its Japan Online Store",
@@ -2845,6 +2976,19 @@
    "via": null
   },
   {
+   "id": "SRC-3f714396cf",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2152679.html",
+   "title": "松屋公式アプリなどに不正アクセス、約238万件の個人情報が漏えい",
+   "publisher": "INTERNET Watch",
+   "author": "山田貞幸",
+   "published": "2026-10-30",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-3fba102cbb",
    "url": "https://hackread.com/japanese-car-sharing-site-times-car-data-breach/",
    "title": "Japanese Car-Sharing Site Times Car Data Breach Affects 6.6 Million Customers",
@@ -2945,6 +3089,32 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-41099916f1",
+   "url": "https://www.outlookmoney.com/banking/boi-csb-bank-flag-cyber-incidents-over-suspicious-banking-transactions",
+   "title": "BOI, CSB Bank Flag Cyber Incidents Over Suspicious Banking Transactions",
+   "publisher": "Outlook Money",
+   "author": null,
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-41bdc8ff13",
+   "url": "https://www.bleepingcomputer.com/news/security/hugging-face-breach-autonomous-ai-agent-system-internal-datasets-credentials/",
+   "title": "Hugging Face warns an autonomous AI agent hacked its network",
+   "publisher": "BleepingComputer",
+   "author": "Sergiu Gatlan",
+   "published": "2026-07-20",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -3222,6 +3392,19 @@
    "via": null
   },
   {
+   "id": "SRC-483807d260",
+   "url": "https://wantrich.chinatimes.com/news/20261029900479-420101",
+   "title": "91APP重訊記者會：涉及品牌1,329家、消費者479.8萬人",
+   "publisher": "Wantrich (China Times)",
+   "author": "林淑惠",
+   "published": "2026-10-29",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-486fcbae8e",
    "url": "https://observador.pt/2026/12/21/caixa-geral-de-depositos-alvo-de-ciberataque-banco-suspende-site-e-aplicacao/",
    "title": "Caixa Geral de Depósitos alvo de ciberataque. Governador do Banco de Portugal fala em \"ataques sem precedentes\"",
@@ -3257,6 +3440,19 @@
    "tier": "C",
    "language": "pl",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-49796ac792",
+   "url": "https://www.health.qld.gov.au/newsroom/doh-media-releases/queensland-health-media-statement",
+   "title": "Queensland Health media statement",
+   "publisher": "Queensland Health",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -3612,6 +3808,19 @@
    "via": null
   },
   {
+   "id": "SRC-52629f6f02",
+   "url": "https://mynews13.com/fl/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack",
+   "title": "Orlando Health confirms it defended against cyberattack",
+   "publisher": "Spectrum News 13",
+   "author": "Alex Henley",
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-532a2b6c7f",
    "url": "https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data/",
    "title": "Transport for London breach exposes 265,000 Oyster card users' data",
@@ -3846,6 +4055,19 @@
    "via": null
   },
   {
+   "id": "SRC-57d57e320a",
+   "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf",
+   "title": "Cyber Security Incident",
+   "publisher": "Dicker Data",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-57db85a035",
    "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
    "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
@@ -4024,6 +4246,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-5d04e1dbe7",
+   "url": "https://fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft",
+   "title": "Orlando Health cyberattack disrupts care, patient claims, as lawsuits allege data theft",
+   "publisher": "FOX 35 Orlando",
+   "author": null,
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -4505,6 +4740,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-26",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-698ce05f7a",
+   "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html",
+   "title": "Attackers Exploit Coinbase Software Flaw to Steal $85 million",
+   "publisher": "Security Affairs",
+   "author": "Pierluigi Paganini",
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -5904,6 +6152,19 @@
    "via": null
   },
   {
+   "id": "SRC-873d4c50c0",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
+   "title": "チューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象",
+   "publisher": "ITmedia NEWS",
+   "author": "岡田有花",
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-874cc0dee3",
    "url": "https://announcements.asx.com.au/asxpdf/20260505/pdf/06z7kdmgl5ft2g.pdf",
    "title": "Cyber Security Incident",
@@ -6082,6 +6343,19 @@
    "tier": "A",
    "language": "ja",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-8b7c26140d",
+   "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+   "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+   "publisher": "CryptoSlate",
+   "author": "Oluwapelumi Adejumo",
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -6335,6 +6609,19 @@
    "via": null
   },
   {
+   "id": "SRC-9184901a53",
+   "url": "https://www.dospara.co.jp/event/info-261216.html",
+   "title": "【重要なお知らせ】外部サービス「Yotpo」への不正アクセスによるお客様情報の漏えいの可能性について",
+   "publisher": "Thirdwave",
+   "author": null,
+   "published": "2026-12-16",
+   "tier": "A",
+   "language": "ja",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-9196649957",
    "url": "https://www.thestandard.com.hk/world/article/351184/Trump-orders-federal-agencies-to-hunt-down-cyber-vulnerabilities-amid-AI-fueled-risks",
    "title": "Trump orders federal agencies to hunt down cyber vulnerabilities amid AI-fueled risks",
@@ -6492,6 +6779,19 @@
    "via": null
   },
   {
+   "id": "SRC-95a8c8c7b7",
+   "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion",
+   "title": "Découverte de connexions suspectes malveillantes à destination du système d’information de gestion des téléphones mobiles professionnels (HESPERIS)",
+   "publisher": "French Ministry of the Interior",
+   "author": null,
+   "published": "2026-12-24",
+   "tier": "A",
+   "language": "fr",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-95d4efdc76",
    "url": "https://www.mobiflip.de/kontist-seit-tagen-offline-das-sind-die-bekannten-details-zum-vorfall/amp/",
    "title": "Kontist seit Tagen offline: Das sind die bekannten Details zum Vorfall",
@@ -6514,6 +6814,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-965748fe3f",
+   "url": "https://freepressjournal.in/business/bank-of-india-suspends-digital-banking-services-after-suspected-cyberattack",
+   "title": "Bank Of India Suspends Digital Banking Services After Suspected Cyberattack",
+   "publisher": "Free Press Journal",
+   "author": null,
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -6697,6 +7010,19 @@
    "tier": "A",
    "language": "pl",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-9c0403d5cb",
+   "url": "https://www.techno-edge.net/article/2026/12/25/6163.html",
+   "title": "チューリッヒ生命、不正アクセスで最大150万件の顧客情報が漏えい",
+   "publisher": "TechnoEdge",
+   "author": null,
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -6893,6 +7219,32 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a0578c8514",
+   "url": "https://infobae.com/estados-unidos/2026/12/25/orlando-health-confirmo-que-un-ciberataque-con-una-herramienta-de-ia-lleva-cinco-dias-afectando-sus-sistemas",
+   "title": "Orlando Health confirmó que un ciberataque con una herramienta de IA lleva cinco días afectando sus sistemas",
+   "publisher": "Infobae",
+   "author": null,
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a07a509470",
+   "url": "https://www.businesstoday.com.tw/article/category/183030/post/202610300008/",
+   "title": "91APP個資外洩事件整理",
+   "publisher": "Business Today (今周刊)",
+   "author": "陳彥澐",
+   "published": "2026-11-10",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -7661,6 +8013,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-b060fe57f7",
+   "url": "https://www.ithome.com.tw/news/179923",
+   "title": "91APP公布18天調查報告",
+   "publisher": "iThome",
+   "author": "羅正漢",
+   "published": "2026-10-23",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -9172,6 +9537,32 @@
    "origin": "Kyodo News"
   },
   {
+   "id": "SRC-d877151c23",
+   "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+   "title": "HelloFresh says some customer information accessed in AI cyberattack",
+   "publisher": "Global News",
+   "author": "Tavi Dhillon",
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-d8ed319939",
+   "url": "https://huggingface.co/blog/security-incident-july-2026",
+   "title": "Security incident disclosure, July 2026",
+   "publisher": "Hugging Face",
+   "author": null,
+   "published": "2026-07-16",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-d90163c79f",
    "url": "https://oag.ca.gov/system/files/Exact%20Sciences%20-%20Template%20Notification%20Letter.pdf",
    "title": "Exact Sciences, template notification letter (California Attorney General breach list)",
@@ -9237,6 +9628,19 @@
    "via": null
   },
   {
+   "id": "SRC-d9e28e6343",
+   "url": "https://91app.com/blog/91app-202610-security/",
+   "title": "【91APP資安調查】本公司Commerce Cloud資料庫受到自動化攻擊事件說明",
+   "publisher": "91APP",
+   "author": "Rachel Chiang",
+   "published": "2026-10-16",
+   "tier": "A",
+   "language": "zh",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-da1b41cca7",
    "url": "https://kumanichi.com/articles/2043152",
    "title": "大和証、22万件漏えいか 不正アクセス、個人情報も",
@@ -9264,6 +9668,19 @@
    "via": null
   },
   {
+   "id": "SRC-da5cccb2e7",
+   "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf",
+   "title": "「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について",
+   "publisher": "Japan Post Bank",
+   "author": null,
+   "published": "2026-12-25",
+   "tier": "A",
+   "language": "ja",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-db168fda77",
    "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123746/ea031320701ex99-1.htm",
    "title": "Elmet Group Co., Form 8-K, Exhibit 99.1 (filed Nov 24, 2026)",
@@ -9286,6 +9703,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-dbf5e57c14",
+   "url": "https://lalibre.be/economie/entreprises-startup/2026/12/24/les-clients-francais-dhellofresh-cibles-par-une-cyberattaque-et-les-clients-belges-VGWWHNM2BZBZZCKVJPDDI7JUII",
+   "title": "Les clients français d'HelloFresh ciblés par une cyberattaque : Et les clients belges ?",
+   "publisher": "La Libre Belgique",
+   "author": null,
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -9508,6 +9938,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e1958d34f3",
+   "url": "https://www.sbbit.jp/article/fj/189706",
+   "title": "ゆうちょ銀行、国際送金サイトを24日から停止 送金側で約4万5千人分漏えいの可能性",
+   "publisher": "FinTech Journal (ビジネス+IT)",
+   "author": null,
+   "published": "2026-12-26",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
