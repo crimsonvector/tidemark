@@ -2,6 +2,18 @@
 
 ## 2026-12-27
 
+- Added: EV-20261202-new-jersey-department-of-labor, New Jersey takes labor and benefits systems offline; 112 people's data compromised
+- Added: EV-20261205-missouri-department-of-labor, Missouri restricts its unemployment system after attempted unauthorized access
+- Added: EV-20261208-maryland-department-of-labor, Maryland takes its unemployment portal offline and declares a state of emergency
+- Added: EV-20261213-connecticut-department-of-labor, Connecticut shuts its unemployment system after an attack exposes 66,399 filers' data
+- Added: EV-20261213-mississippi-department-of-employment-security, Mississippi takes its unemployment system offline after a coordinated cyberattack
+- Updated: EV-20261130-texas-workforce-commission, Texas Workforce Commission confirms a cyber incident after its benefits portals go offline
+- Updated: EV-20261204-us-state-unemployment-systems, Attacks hit unemployment systems in over 30 US states, by Kansas's count
+- Updated: EV-20261207-kansas-department-of-labor, Kansas Department of Labor shuts its unemployment system after unauthorized access
+- Withdrawn: EV-20261204-us-state-unemployment-systems, Attacks hit unemployment systems in over 30 US states, by Kansas's count
+
+## 2026-12-27
+
 - Added: EV-20260716-hugging-face, Hugging Face says an intruder reached internal clusters, datasets and service credentials
 - Added: EV-20261003-91app, 91APP says an ARTEX attack reached an order database covering 4.8 million consumers
 - Added: EV-20261028-matsuya-foods, Matsuya Foods says app system access exposed data of up to about 2.38 million customers

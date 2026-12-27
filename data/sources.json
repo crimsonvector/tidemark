@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-27T11:47:04Z",
+  "generated": "2026-12-27T16:45:52Z",
   "data_cutoff": "2026-12-27",
   "counts": {
-   "events": 428,
-   "campaigns": 14,
-   "entities": 433,
+   "events": 433,
+   "campaigns": 15,
+   "entities": 438,
    "tools": 6,
    "vulnerabilities": 8,
    "observed": 4,
-   "sources": 858
+   "sources": 866
   }
  },
  "sources": [
@@ -1010,6 +1010,19 @@
    "via": null
   },
   {
+   "id": "SRC-15cd0f5cae",
+   "url": "https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-launch-delayed-due-to-critical-issues-during-testing",
+   "title": "CT Dept. of Labor ReEmployCT Launch Delayed Due to Critical Issues During Testing",
+   "publisher": "Connecticut Department of Labor",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-1620210cc1",
    "url": "https://digital.go.jp/press/20261225_01",
    "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
@@ -1414,6 +1427,19 @@
    "via": null
   },
   {
+   "id": "SRC-20165d44d1",
+   "url": "https://www.nj.gov/labor/lwdhome/press/2026/20261210_cybersecurity_incident.shtml",
+   "title": "New Jersey Department of Labor release on a systems incident, December 10, 2026",
+   "publisher": "New Jersey Department of Labor and Workforce Development",
+   "author": null,
+   "published": "2026-12-10",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-202750cc64",
    "url": "https://www.ers.texas.gov/",
    "title": "ERS home page banner (viewed in browser Dec 8)",
@@ -1700,6 +1726,19 @@
    "via": null
   },
   {
+   "id": "SRC-260612131a",
+   "url": "https://www.wfsb.com/2026/12/14/connecticut-shuts-down-unemployment-system-after-suspicious-activity-some-claimant-data-may-be-exposed/",
+   "title": "ReEmployCT cyberattack exposed data of 66,399 filers, Connecticut Department of Labor says",
+   "publisher": "WFSB",
+   "author": "Zoe Strothers, Katie Coen, Susan Raff",
+   "published": "2026-12-16",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-262750a940",
    "url": "https://pakobserver.net/bank-of-khyber-customers-lose-rs300-million-in-suspected-cyberattack-as-digital-services-suspended/",
    "title": "Bank of Khyber customers 'lose Rs300 million' in suspected cyberattack (unnamed sources)",
@@ -1853,6 +1892,19 @@
    "tier": "C",
    "language": "ko",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-28217ca8c0",
+   "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+   "title": "Governor Moore Declares State of Emergency to Protect Marylanders Against Recent AI-Driven Cyber Incidents",
+   "publisher": "Office of Governor Wes Moore",
+   "author": null,
+   "published": "2026-12-11",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -3141,6 +3193,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4263c239e4",
+   "url": "https://www.kctv5.com/2026/12/10/missouri-governor-details-state-cybersecurity-efforts-after-unemployment-system-attack/",
+   "title": "Missouri governor details state cybersecurity efforts after unemployment system attack",
+   "publisher": "KCTV",
+   "author": "Natalie Dattilio",
+   "published": "2026-12-10",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -7965,6 +8030,19 @@
    "via": null
   },
   {
+   "id": "SRC-afbdc82312",
+   "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+   "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
+   "publisher": "StateScoop",
+   "author": "Keely Quinlan",
+   "published": "2026-12-10",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-afbf4cccdf",
    "url": "https://ppc.land/nestle-faces-80m-ransom-demand-after-hackers-reach-staff-and-consumer-data/",
    "title": "Nestlé faces $80M ransom demand after hackers reach staff and consumer data",
@@ -8300,6 +8378,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-bbcf466728",
+   "url": "https://www.nj.gov/labor/lwdhome/press/2026/20261218_uirestored.shtml",
+   "title": "New Jersey Department of Labor Restores UI Platform for All Garden State Workers and Families",
+   "publisher": "New Jersey Department of Labor and Workforce Development",
+   "author": null,
+   "published": "2026-12-18",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -10147,6 +10238,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e5e871dad4",
+   "url": "https://www.newsfromthestates.com/node/442191",
+   "title": "Moore declares state of emergency following AI attack on unemployment insurance site",
+   "publisher": "Maryland Matters",
+   "author": "Bryan P. Sears",
+   "published": "2026-12-11",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },

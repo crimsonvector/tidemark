@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--966ec215-58cd-54ac-8641-0eb1dfc34e51",
+ "id": "bundle--e0d14eeb-07e4-5dee-b546-aaa7cd225812",
  "objects": [
   {
    "type": "identity",
@@ -1463,6 +1463,22 @@
    "identity_class": "organization",
    "sectors": [
     "manufacturing_industrial"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--c222d141-ef08-516d-81b3-07a0e316a534",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Connecticut Department of Labor",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3614,6 +3630,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--4bfd6159-a376-55a8-ae22-8ebd43b1e7dc",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Maryland Department of Labor",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--e82eca3a-45d8-5197-a797-6464fa46fdea",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -3774,12 +3806,44 @@
   },
   {
    "type": "identity",
+   "id": "identity--bf712e63-ee5f-57df-bf0c-4857b77b0c1a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Mississippi Department of Employment Security",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--9c8085a3-817f-5b69-bfc7-910738eb4bd2",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Mississippi Department of Transportation",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--b5b58b01-dc05-51d2-bf6e-700a21394d9b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Missouri Department of Labor and Industrial Relations",
    "identity_class": "organization",
    "sectors": [
     "government"
@@ -4004,6 +4068,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Nevada Health Link",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--a2496826-8e7e-5351-8e4e-2c12ac32c5d1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "New Jersey Department of Labor and Workforce Development",
    "identity_class": "organization",
    "sectors": [
     "government"
@@ -7456,6 +7536,30 @@
    "labels": [
     "ai-link-l3",
     "kind-operator"
+   ]
+  },
+  {
+   "type": "campaign",
+   "id": "campaign--b6ae93a9-e848-5c09-bb74-65d8292a920b",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Attacks on US state unemployment insurance systems",
+   "description": "Attacks since early December 2026 hit unemployment insurance systems across US states. An official told the Associated Press that at least 17 states were hit; a Kansas executive order counts over thirty and calls the attacks AI-powered. Kansas, Connecticut and Maryland each describe the attack on their own system as AI-driven. No operator or tool is named.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "CMP-us-state-unemployment-systems-2026",
+     "url": "https://crimsonvector.com/tidemark/#CMP-us-state-unemployment-systems-2026"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "kind-wave"
    ]
   },
   {
@@ -25008,7 +25112,7 @@
    "id": "incident--cb8d3f48-d583-5c37-a6be-db822c8328e0",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -25034,7 +25138,7 @@
    "id": "note--5bc4acf1-0de3-55ba-bad1-aa0f84709bd0",
    "spec_version": "2.1",
    "created": "2026-12-08T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "BleepingComputer (asserts)",
    "content": "BleepingComputer reports that Texas Workforce Commission unemployment systems were down for days under an emergency maintenance notice amid claimant reports of account hijacking.",
@@ -25053,7 +25157,7 @@
    "id": "note--5e7d2eec-386e-592d-be59-9414058015a1",
    "spec_version": "2.1",
    "created": "2026-12-10T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Texas Workforce Commission (asserts)",
    "content": "The Texas Workforce Commission confirms a cyber incident and says it is doing emergency maintenance on its benefits and unemployment tax systems.",
@@ -25072,12 +25176,31 @@
    "id": "note--7357b1b1-1d4c-5d8e-877c-d7d6ae48276d",
    "spec_version": "2.1",
    "created": "2026-12-11T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Wes Moore, Governor of Maryland (asserts)",
    "content": "Maryland Governor Wes Moore reported \"coordinated AI-driven cybersecurity incidents\" in several states, in a statement on the attacks on state unemployment insurance systems, as reported by AFP on December 12, 2026. He did not speak about Texas.",
    "authors": [
     "Wes Moore, Governor of Maryland"
+   ],
+   "object_refs": [
+    "incident--cb8d3f48-d583-5c37-a6be-db822c8328e0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--92b4d965-5f39-51cf-9c61-5953706d03d0",
+   "spec_version": "2.1",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Washington Post (asserts)",
+   "content": "The Washington Post reports that Texas was among the states whose unemployment insurance websites were offline as attacks hit state unemployment systems.",
+   "authors": [
+    "The Washington Post"
    ],
    "object_refs": [
     "incident--cb8d3f48-d583-5c37-a6be-db822c8328e0"
@@ -26117,6 +26240,71 @@
   },
   {
    "type": "incident",
+   "id": "incident--e88339c5-bec7-55e9-8b59-75947b9d72d0",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "New Jersey takes labor and benefits systems offline; 112 people's data compromised",
+   "description": "The New Jersey Department of Labor took its unemployment, disability, family leave and workers' compensation systems offline on December 2, 2026 after unusual activity on its single sign-on servers. It notified 112 people whose personal information was compromised. The unemployment platform was fully restored on December 17. The department does not mention AI.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261202-new-jersey-department-of-labor",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261202-new-jersey-department-of-labor"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--03bc0832-4608-5757-b38a-9e48259a13c6",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "New Jersey Department of Labor and Workforce Development (asserts)",
+   "content": "The New Jersey Department of Labor and Workforce Development says in its release of December 10, 2026 that it took unemployment, temporary disability, family leave and workers' compensation systems offline on the evening of December 2 after unusual activity on its single sign-on servers, that 112 people whose personal information was compromised were notified, that no bank account information was exposed, and that more than a dozen state labor departments have been targeted.",
+   "authors": [
+    "New Jersey Department of Labor and Workforce Development"
+   ],
+   "object_refs": [
+    "incident--e88339c5-bec7-55e9-8b59-75947b9d72d0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cf7311db-4387-5678-a98f-e0e8bc8b163a",
+   "spec_version": "2.1",
+   "created": "2026-12-18T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "New Jersey Department of Labor and Workforce Development (asserts)",
+   "content": "The department says in its release of December 18, 2026 that access to the entire unemployment insurance platform was restored for all users on the evening of December 17.",
+   "authors": [
+    "New Jersey Department of Labor and Workforce Development"
+   ],
+   "object_refs": [
+    "incident--e88339c5-bec7-55e9-8b59-75947b9d72d0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--69e62da7-9ecf-5371-81b4-a4323935405b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -27148,7 +27336,7 @@
    "id": "incident--466b62b6-4519-57f9-8843-2dd52d3e74de",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -27176,7 +27364,7 @@
    "id": "note--b25e0ff8-0569-56bb-b8b9-e7409e4c8913",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Associated Press (asserts)",
    "content": "The Associated Press reports that an official in an affected state said attacks since December 4 have hit at least 17 states' unemployment systems, that at least seven took portals offline, and that the official called them artificial intelligence attacks.",
@@ -27195,7 +27383,7 @@
    "id": "note--8a4b59ad-5e42-5f0a-a2fc-cb5e095c07f6",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "The Washington Post (asserts)",
    "content": "The Washington Post reports that Texas, New Jersey, Kansas, Wisconsin and Maryland took unemployment sites offline.",
@@ -27214,7 +27402,7 @@
    "id": "note--0422e768-a4aa-5161-a853-37fc68c84631",
    "spec_version": "2.1",
    "created": "2026-12-13T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Mississippi Department of Employment Security (asserts)",
    "content": "The Mississippi Department of Employment Security says it identified a coordinated cyberattack on its unemployment insurance system, part of broader activity affecting unemployment systems across the country, took the system offline on December 13, 2026 as a precaution, and had not identified a data breach.",
@@ -27233,7 +27421,7 @@
    "id": "note--c0443e87-4762-5b2a-8396-2e16edf55a5e",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Connecticut Department of Labor (asserts)",
    "content": "The Connecticut Department of Labor says it shut down the ReEmployCT unemployment system on Sunday, December 13, 2026 after a cyberattack, that some filers' information was exposed and those filers will be notified, that payments resumed first for claims filed December 11 to 13, and that it expected to relaunch the system on December 22, 2026.",
@@ -27252,7 +27440,7 @@
    "id": "note--b30a4d58-f41c-562c-88ed-b196cafe0b62",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "CT Mirror (asserts)",
    "content": "CT Mirror reports that the Connecticut Department of Labor took ReEmployCT offline after detecting fraudulent activity, that roughly 66,000 accounts, about 3 percent of current and former accounts, may be affected, that the perpetrators had not been identified though states believe the attackers used artificial intelligence, and that national reports count at least 17 states affected.",
@@ -27271,7 +27459,7 @@
    "id": "note--f0e63d7c-7a0f-540e-a0c0-224658f42c18",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Governor Laura Kelly (asserts)",
    "content": "Kansas Governor Laura Kelly declared a state of disaster emergency on December 21, 2026 and issued Executive Order 26-08, which lets the Kansas Department of Labor accept unemployment claims outside the usual two-week filing window. Her statement refers to \"the AI-driven cyberattack on KDOL\", as KCUR and KSHB report. It names no tool or method.",
@@ -27290,7 +27478,7 @@
    "id": "note--da801bb3-cccb-5ce9-a2e9-3af44932208d",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Governor Laura Kelly (asserts)",
    "content": "The Record reports that the Kansas executive order says unemployment insurance systems in over thirty states have been attacked since December 7, 2026 and describes the attacks as \"powered by artificial intelligence\".",
@@ -27309,7 +27497,7 @@
    "id": "note--2a8e3061-53b6-5ff9-b5e2-ad75daa8a845",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Kansas Department of Labor (asserts)",
    "content": "The Kansas Department of Labor says personal information of people who filed unemployment claims between July 1, 2018 and December 9, 2026 may have been accessed, including names, dates of birth, contact information, Social Security numbers and bank account details, that the attack is contained, and that it has no estimated date for restoring full public access, as KCUR and KSHB report. The attack was first disclosed on December 8. KSHB reports that Kansas investigators say the attack targeted 30 other states.",
@@ -27328,7 +27516,7 @@
    "id": "note--7d2622b3-49a9-577c-95fe-1be03ccd8cd6",
    "spec_version": "2.1",
    "created": "2026-12-15T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Governor Mike Kehoe (asserts)",
    "content": "Missouri Governor Mike Kehoe declared a state of emergency on December 15, 2026 under Executive Order 26-23, in force until March 31, 2027. The governor's office said the order follows recent AI-driven cyber incidents on public and private networks across the country. Missouri's unemployment system, UInteract, detected suspicious activity and an attempted unauthorized access, and the state disabled some features, KCTV reports.",
@@ -27347,7 +27535,7 @@
    "id": "note--9a3582b0-8812-558d-b2d4-deda67a1203b",
    "spec_version": "2.1",
    "created": "2026-12-23T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "KCUR (asserts)",
    "content": "KCUR reports that Maryland and Missouri have also declared states of emergency. The Record reports that Kansas was the third state to do so and that Wyoming's governor said unauthorized activity on state web servers forced systems offline.",
@@ -27366,7 +27554,7 @@
    "id": "note--5d3f282d-2675-5f23-b6fe-c5c5e925e70e",
    "spec_version": "2.1",
    "created": "2026-12-11T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Wes Moore, Governor of Maryland (asserts)",
    "content": "Maryland Governor Wes Moore reported \"coordinated AI-driven cybersecurity incidents\" in several states, in a statement on the attacks on state unemployment insurance systems, as reported by AFP on December 12, 2026.",
@@ -27385,7 +27573,7 @@
    "id": "note--5c21d500-b9ea-58bf-802f-d8993f5da6f8",
    "spec_version": "2.1",
    "created": "2026-12-15T00:00:00.000Z",
-   "modified": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Kansas Department of Labor (asserts)",
    "content": "The Kansas Department of Labor said in its notice of December 15, 2026 that its investigation had confirmed that AI was used to gain unauthorized access to its unemployment insurance system, that the attack has been contained, and that there are no indications that claim records were changed, accounts taken over or fraudulent claims filed.",
@@ -27739,6 +27927,107 @@
    ],
    "object_refs": [
     "incident--44a44db4-4b52-5804-bd97-5d25891926b0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--43a087ac-6cae-5f75-9acd-f5d455983b81",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Missouri restricts its unemployment system after attempted unauthorized access",
+   "description": "Missouri restricted access to its unemployment insurance system, UInteract, in early December 2026 after security tools detected suspicious activity and attempted unauthorized access. The state's chief information officer said there was no breach. The governor declared a state of emergency on December 15. The system was briefly offline and has been restored.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261205-missouri-department-of-labor",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261205-missouri-department-of-labor"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3149e5a1-5bfb-5eb4-9d21-9cb9eb3830cb",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Governor Mike Kehoe (asserts)",
+   "content": "KCTV reports that Governor Mike Kehoe said on December 10, 2026 that the state restricted access to its unemployment insurance system late the week before, after security tools detected suspicious activity and attempted unauthorized access, that the system was briefly offline while controls were added, and that it has been restored.",
+   "authors": [
+    "Governor Mike Kehoe"
+   ],
+   "object_refs": [
+    "incident--43a087ac-6cae-5f75-9acd-f5d455983b81"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d1c7faf2-8d89-5991-8887-ee280a35b51e",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "John Laurent, Missouri chief information officer (asserts)",
+   "content": "StateScoop reports that Missouri's chief information officer, John Laurent, said the state appears to be experiencing the same attacks as other states and has not had a breach.",
+   "authors": [
+    "John Laurent, Missouri chief information officer"
+   ],
+   "object_refs": [
+    "incident--43a087ac-6cae-5f75-9acd-f5d455983b81"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4cba9314-eab0-50b0-b161-a24d78ceb622",
+   "spec_version": "2.1",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Governor Mike Kehoe (asserts)",
+   "content": "Missouri Governor Mike Kehoe declared a state of emergency on December 15, 2026 under Executive Order 26-23, in force until March 31, 2027. The governor's office said the order follows recent AI-driven cyber incidents on public and private networks across the country. Missouri's unemployment system, UInteract, detected suspicious activity and an attempted unauthorized access, and the state disabled some features, KCTV reports.",
+   "authors": [
+    "Governor Mike Kehoe"
+   ],
+   "object_refs": [
+    "incident--43a087ac-6cae-5f75-9acd-f5d455983b81"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a327fd6d-0093-52ed-bad5-6a0c3d68b801",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Wes Moore, Governor of Maryland (asserts)",
+   "content": "Maryland Governor Wes Moore reported \"coordinated AI-driven cybersecurity incidents\" in several states, in a statement on the attacks on state unemployment insurance systems, as reported by AFP on December 12, 2026. He did not speak about Missouri.",
+   "authors": [
+    "Wes Moore, Governor of Maryland"
+   ],
+   "object_refs": [
+    "incident--43a087ac-6cae-5f75-9acd-f5d455983b81"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -28299,7 +28588,7 @@
    "id": "incident--c66a71d0-d6e4-52fb-94f3-175ed7c03cbd",
    "spec_version": "2.1",
    "created": "2026-12-24T00:00:00.000Z",
-   "modified": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -28326,7 +28615,7 @@
    "id": "note--8e2db5a9-a978-5dd7-b336-f4752dfd870e",
    "spec_version": "2.1",
    "created": "2026-12-12T00:00:00.000Z",
-   "modified": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Kansas Department of Labor (asserts)",
    "content": "The Kansas Department of Labor says its cybersecurity staff found suspicious activity in the Unemployment Insurance system on Monday, December 7, 2026 and began an investigation, and that public access was shut down on Tuesday, December 8 to protect the system and the personal information of claimants and employers. Its notice of December 10 says it was aware of similar incidents in other states and was in communication with the U.S. Department of Labor. On December 12 it said it did not know when the system would be back online.",
@@ -28345,7 +28634,7 @@
    "id": "note--6c199344-43a5-5e26-bf3c-fe785de48dd5",
    "spec_version": "2.1",
    "created": "2026-12-15T00:00:00.000Z",
-   "modified": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Kansas Department of Labor (asserts)",
    "content": "The Kansas Department of Labor said on December 15, 2026 that its investigation had confirmed that \"artificial intelligence (AI) was used to gain unauthorized access to the UI system\", that the attack has been contained, that there are no indications that claim records were changed, accounts taken over or fraudulent claims filed, and that the full extent of the intrusion was still being determined. Staff access was also disabled, and the Workers Compensation system OSCAR was taken offline to external users.",
@@ -28364,7 +28653,7 @@
    "id": "note--c5a38a64-ef61-52b5-a7e4-74144bb5f4d5",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Governor Laura Kelly (asserts)",
    "content": "Kansas Governor Laura Kelly declared a state of disaster emergency on December 21, 2026 and issued Executive Order 26-08, which lets the Kansas Department of Labor accept unemployment claims outside the usual two-week filing window. Her statement refers to \"the AI-driven cyberattack on KDOL\", as KCUR and KSHB report.",
@@ -28383,7 +28672,7 @@
    "id": "note--607365a7-ea6c-551d-b27a-0836f82b07b8",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Kansas Department of Labor (asserts)",
    "content": "The Kansas Department of Labor says personal information of people who filed unemployment claims between July 1, 2018 and December 9, 2026 may have been accessed, including names, dates of birth, contact information, Social Security numbers and bank account details, and that it has no estimated date for restoring full public access, as KCUR and KSHB report on December 21, 2026. KSHB reports that the attack was first disclosed on December 8 and that the Labor Secretary also described the threats as AI-driven.",
@@ -28402,7 +28691,7 @@
    "id": "note--14c347d4-66d2-5898-ac31-0dadd1fee28e",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Governor Laura Kelly (asserts)",
    "content": "The Record reports that the Kansas executive order says unemployment insurance systems in over thirty states have been attacked since December 7, 2026 and describes the attacks as \"powered by artificial intelligence\".",
@@ -28421,12 +28710,31 @@
    "id": "note--ccbfca71-7084-5fe0-8a1b-c5b077467cc2",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
-   "modified": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Kansas Department of Labor (asserts)",
    "content": "The Kansas Department of Labor said on December 22, 2026 that it resumed unemployment benefit payments on December 21 after the \"recent AI-driven cyberattack\", issuing $2,577,396 to 2,930 claimants, that weekly certifications could be filed through an alternative option launched on December 19, that new claims by phone would resume on December 23, and that it had no estimated date for restoring full public access to the unemployment website, which went offline on December 8.",
    "authors": [
     "Kansas Department of Labor"
+   ],
+   "object_refs": [
+    "incident--c66a71d0-d6e4-52fb-94f3-175ed7c03cbd"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7e350043-b9b8-5b16-8f25-85ba9191a79c",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Governor Laura Kelly (asserts)",
+   "content": "The Record reports that the Kansas executive order of December 21, 2026 describes Kansas as one of \"over thirty states affected by cybersecurity attacks powered by artificial intelligence\" aimed at unemployment systems. The start date of December 7 is The Record's own wording, not the order's. This corrects the dating in the earlier claim C5.",
+   "authors": [
+    "Governor Laura Kelly"
    ],
    "object_refs": [
     "incident--c66a71d0-d6e4-52fb-94f3-175ed7c03cbd"
@@ -28846,6 +29154,108 @@
    ],
    "object_refs": [
     "incident--a9825b69-97f2-5738-9658-34d2554b2a31"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--d434a468-9b67-55f6-b88f-be229eb9c433",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Maryland takes its unemployment portal offline and declares a state of emergency",
+   "description": "Maryland took its online unemployment insurance portal offline on December 8, 2026 after a cybersecurity incident. Governor Wes Moore declared a state of emergency on December 11 and called it an AI-driven incident targeting the state's unemployment systems. Officials said it was not known what information the attackers may have obtained.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261208-maryland-department-of-labor",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261208-maryland-department-of-labor"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--dbd34053-a3f1-546f-b0b4-4e689fb3aaaf",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Wes Moore, Governor of Maryland (asserts)",
+   "content": "Maryland Matters reports that Governor Wes Moore, declaring a state of emergency on December 11, 2026, called the incident \"a coordinated AI-driven cybersecurity incident targeting our unemployment insurance systems\". Officials took the portal offline on Tuesday, December 8, gave no restoration date, and had not established what information the attackers may have obtained.",
+   "authors": [
+    "Wes Moore, Governor of Maryland"
+   ],
+   "object_refs": [
+    "incident--d434a468-9b67-55f6-b88f-be229eb9c433"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ba9bb5ba-40b1-54cf-9591-af03ae57505b",
+   "spec_version": "2.1",
+   "created": "2026-12-10T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Maryland Department of Labor (asserts)",
+   "content": "StateScoop reports that the Maryland Department of Labor's website said the BEACON portal was temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system.",
+   "authors": [
+    "Maryland Department of Labor"
+   ],
+   "object_refs": [
+    "incident--d434a468-9b67-55f6-b88f-be229eb9c433"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--17f3530a-17a1-594a-a9e9-dd37dc41cdf0",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Wes Moore, Governor of Maryland (asserts)",
+   "content": "Maryland Governor Wes Moore reported \"coordinated AI-driven cybersecurity incidents\" in several states, in a statement on the attacks on state unemployment insurance systems, as reported by AFP on December 12, 2026.",
+   "authors": [
+    "Wes Moore, Governor of Maryland"
+   ],
+   "object_refs": [
+    "incident--d434a468-9b67-55f6-b88f-be229eb9c433"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c1b7f6f0-104b-5da2-a8d8-0033a9d1551e",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Office of Governor Wes Moore (asserts)",
+   "content": "The governor's office says in its release of December 11, 2026 that a wave of AI-driven cybersecurity incidents includes one affecting Maryland's unemployment insurance system, BEACON, that the system is offline to safeguard data while agencies investigate, and that claims and weekly certifications are paused. It names no tool or attacker and does not say whether data was taken.",
+   "authors": [
+    "Office of Governor Wes Moore"
+   ],
+   "object_refs": [
+    "incident--d434a468-9b67-55f6-b88f-be229eb9c433"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -32100,6 +32510,110 @@
   },
   {
    "type": "incident",
+   "id": "incident--7eaaa96a-7e5a-5c9e-a2eb-3eed2e70e2c5",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Connecticut shuts its unemployment system after an attack exposes 66,399 filers' data",
+   "description": "The Connecticut Department of Labor shut down its unemployment and tax system, ReEmployCT, on December 13, 2026 after what it calls an AI cyberattack. It says data of 66,399 current and former filers was exposed and that no unemployment funds were stolen. A relaunch planned for December 22 was delayed after testing found critical issues.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261213-connecticut-department-of-labor",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261213-connecticut-department-of-labor"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "fraud",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--97c056e1-b57f-58c5-a2f3-4c880192f8f0",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Connecticut Department of Labor (asserts)",
+   "content": "The Connecticut Department of Labor says in a release of December 22, 2026 that it shut ReEmployCT down on December 13 to prevent theft and fraud in the wake of an \"AI cyberattack\", that the relaunch planned for December 22 is delayed because testing found critical issues, and that no new date is set. It names no tool or attacker.",
+   "authors": [
+    "Connecticut Department of Labor"
+   ],
+   "object_refs": [
+    "incident--7eaaa96a-7e5a-5c9e-a2eb-3eed2e70e2c5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3d15d60b-89c1-54f3-96f0-5c1548cbbcc2",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Connecticut Department of Labor (asserts)",
+   "content": "WFSB reports the Connecticut Department of Labor's count of 66,399 past and present filers whose data was exposed, including personal and banking information, and its statement that the shutdown prevented the theft of unemployment funds. WFSB says the attack affects unemployment systems in 17 states, including Connecticut.",
+   "authors": [
+    "Connecticut Department of Labor"
+   ],
+   "object_refs": [
+    "incident--7eaaa96a-7e5a-5c9e-a2eb-3eed2e70e2c5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--288f82d5-e0e6-5e72-9982-ccdc11e28f24",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Connecticut Department of Labor (asserts)",
+   "content": "The Connecticut Department of Labor says on its recovery page of December 21, 2026 that some filers' information was exposed and those filers will be notified, and that payments resumed first for claims filed December 11 to 13.",
+   "authors": [
+    "Connecticut Department of Labor"
+   ],
+   "object_refs": [
+    "incident--7eaaa96a-7e5a-5c9e-a2eb-3eed2e70e2c5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--272c237f-0a71-585b-a277-be9630ca585f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CT Mirror (asserts)",
+   "content": "CT Mirror reports that the department took ReEmployCT offline after detecting fraudulent activity, that roughly 66,000 accounts may be affected, and that the perpetrators had not been identified though states believe the attackers used artificial intelligence.",
+   "authors": [
+    "CT Mirror"
+   ],
+   "object_refs": [
+    "incident--7eaaa96a-7e5a-5c9e-a2eb-3eed2e70e2c5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--cc54218c-b732-501e-8d56-8a7323aa488a",
    "spec_version": "2.1",
    "created": "2026-12-19T00:00:00.000Z",
@@ -32259,6 +32773,70 @@
    ],
    "object_refs": [
     "incident--9992ee7f-99c2-584c-bc85-ceea48354a62"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--fe8f40ce-b6bc-5707-a9b6-1f5cc248238e",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Mississippi takes its unemployment system offline after a coordinated cyberattack",
+   "description": "The Mississippi Department of Employment Security took its unemployment insurance system offline on December 13, 2026 after identifying a coordinated cyberattack, which it called part of broader activity affecting unemployment systems across the country. It had not identified a data breach. No restoration date was given.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261213-mississippi-department-of-employment-security",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261213-mississippi-department-of-employment-security"
+    }
+   ],
+   "labels": [
+    "ai-link-l1",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2a677a7c-2b61-5cdd-93d3-ef2a74f17923",
+   "spec_version": "2.1",
+   "created": "2026-12-13T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Mississippi Department of Employment Security (asserts)",
+   "content": "The Mississippi Department of Employment Security says it identified a coordinated cyberattack on its unemployment insurance system, part of broader activity affecting unemployment systems across the country, took the system offline on December 13, 2026 as a precaution, and had not identified a data breach.",
+   "authors": [
+    "Mississippi Department of Employment Security"
+   ],
+   "object_refs": [
+    "incident--fe8f40ce-b6bc-5707-a9b6-1f5cc248238e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--277bb309-1aed-5610-a06a-d87c3b3de865",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Governor Laura Kelly (asserts)",
+   "content": "The Record reports that the Kansas executive order of December 21, 2026 describes Kansas as one of \"over thirty states affected by cybersecurity attacks powered by artificial intelligence\" aimed at unemployment systems. The start date of December 7 is The Record's own wording, not the order's. It does not name Mississippi.",
+   "authors": [
+    "Governor Laura Kelly"
+   ],
+   "object_refs": [
+    "incident--fe8f40ce-b6bc-5707-a9b6-1f5cc248238e"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -44501,6 +45079,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--85b6a573-b683-5243-a9cf-f645e47ef790",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--cb8d3f48-d583-5c37-a6be-db822c8328e0",
+   "target_ref": "campaign--b6ae93a9-e848-5c09-bb74-65d8292a920b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--02f4354d-9c18-5ca7-85bf-5075dab8768d",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -44663,6 +45255,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--ca9f5ef0-0468-5ee0-8861-23b202621185",
    "target_ref": "identity--a818cdd6-1a9c-554f-899d-8de7d81ba172",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--a0ce394e-9131-57f2-8a1b-3cc2bdf57141",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--e88339c5-bec7-55e9-8b59-75947b9d72d0",
+   "target_ref": "identity--a2496826-8e7e-5351-8e4e-2c12ac32c5d1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--01ce3a49-d196-5b17-b63c-f81e98ee9093",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--e88339c5-bec7-55e9-8b59-75947b9d72d0",
+   "target_ref": "campaign--b6ae93a9-e848-5c09-bb74-65d8292a920b",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -44963,6 +45583,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--070e7349-1c02-5e81-83d3-ba106b5cc656",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--43a087ac-6cae-5f75-9acd-f5d455983b81",
+   "target_ref": "identity--b5b58b01-dc05-51d2-bf6e-700a21394d9b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--cc003f6d-aced-5e2c-9ceb-3f7985be4231",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--43a087ac-6cae-5f75-9acd-f5d455983b81",
+   "target_ref": "campaign--b6ae93a9-e848-5c09-bb74-65d8292a920b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--bf965dcd-e365-5355-a696-26062b22568b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -45117,6 +45765,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--97153cdd-f221-52ae-9154-92fac5acd05e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--c66a71d0-d6e4-52fb-94f3-175ed7c03cbd",
+   "target_ref": "campaign--b6ae93a9-e848-5c09-bb74-65d8292a920b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--66e5405f-be20-5998-a88e-fc240e75f431",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -45209,6 +45871,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--a9825b69-97f2-5738-9658-34d2554b2a31",
    "target_ref": "identity--2c9867cf-c5e2-56ef-b068-543eb63fa4ff",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--b1689149-61ca-538f-b417-82cf4beb7131",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d434a468-9b67-55f6-b88f-be229eb9c433",
+   "target_ref": "identity--4bfd6159-a376-55a8-ae22-8ebd43b1e7dc",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--b736e06c-7910-5b1a-8094-c4244b08c271",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d434a468-9b67-55f6-b88f-be229eb9c433",
+   "target_ref": "campaign--b6ae93a9-e848-5c09-bb74-65d8292a920b",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -45831,6 +46521,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--2cdfa664-2947-5335-be87-14173efac084",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--7eaaa96a-7e5a-5c9e-a2eb-3eed2e70e2c5",
+   "target_ref": "identity--c222d141-ef08-516d-81b3-07a0e316a534",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--1e09dc6f-138a-58f5-bb32-488f63099dce",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--7eaaa96a-7e5a-5c9e-a2eb-3eed2e70e2c5",
+   "target_ref": "campaign--b6ae93a9-e848-5c09-bb74-65d8292a920b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--b8d4e57e-0a6b-5196-9726-5bc3c740d2b9",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -45867,6 +46585,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--9992ee7f-99c2-584c-bc85-ceea48354a62",
    "target_ref": "identity--c00793ef-6971-519b-9c94-bac0a2387ba9",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--de63cf5c-0616-5de2-9140-2dbb01e7d0e1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--fe8f40ce-b6bc-5707-a9b6-1f5cc248238e",
+   "target_ref": "identity--bf712e63-ee5f-57df-bf0c-4857b77b0c1a",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--cd118033-d329-5629-860c-9b2beb6270b7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--fe8f40ce-b6bc-5707-a9b6-1f5cc248238e",
+   "target_ref": "campaign--b6ae93a9-e848-5c09-bb74-65d8292a920b",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

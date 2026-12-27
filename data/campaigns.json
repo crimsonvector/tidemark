@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-27T11:47:04Z",
+  "generated": "2026-12-27T16:46:00Z",
   "data_cutoff": "2026-12-27",
   "counts": {
-   "events": 428,
-   "campaigns": 14,
-   "entities": 433,
+   "events": 433,
+   "campaigns": 15,
+   "entities": 438,
    "tools": 6,
    "vulnerabilities": 8,
    "observed": 4,
-   "sources": 858
+   "sources": 866
   }
  },
  "campaigns": [
@@ -1151,6 +1151,128 @@
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
    "members": []
+  },
+  {
+   "id": "CMP-us-state-unemployment-systems-2026",
+   "name": "Attacks on US state unemployment insurance systems",
+   "kind": "wave",
+   "status": "published",
+   "first_public": {
+    "date": "2026-12-09",
+    "precision": "on_or_before",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [],
+   "tools": [],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The governors of Kansas and Maryland describe the attacks on state unemployment systems as AI-powered or AI-driven, and an unnamed official told the Associated Press the same. No tool, model or method is named, so the L3 test is not met. The level describes the wave and does not pass to member events.",
+    "claims": [
+     "#C1",
+     "#C3",
+     "#C4"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "scale": {
+    "min": 31,
+    "claims": [
+     "#C3"
+    ]
+   },
+   "summary": "Attacks since early December 2026 hit unemployment insurance systems across US states. An official told the Associated Press that at least 17 states were hit; a Kansas executive order counts over thirty and calls the attacks AI-powered. Kansas, Connecticut and Maryland each describe the attack on their own system as AI-driven. No operator or tool is named.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Associated Press",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Associated Press reports that an official in an affected state said attacks since December 4 have hit at least 17 states' unemployment systems, that at least seven took portals offline, and that the official called them artificial intelligence attacks.",
+     "sources": [
+      "SRC-2bfb691730"
+     ],
+     "date": "2026-12-09"
+    },
+    {
+     "id": "C2",
+     "speaker": "The Washington Post",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Washington Post reports that Texas, New Jersey, Kansas, Wisconsin and Maryland took unemployment sites offline.",
+     "sources": [
+      "SRC-003e4bc20b"
+     ],
+     "date": "2026-12-09"
+    },
+    {
+     "id": "C3",
+     "speaker": "Governor Laura Kelly",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Record reports that the Kansas executive order of December 21, 2026 describes Kansas as one of \"over thirty states affected by cybersecurity attacks powered by artificial intelligence\" aimed at unemployment systems. The start date of December 7 is The Record's own wording, not the order's.",
+     "sources": [
+      "SRC-0754c25319"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C4",
+     "speaker": "Wes Moore, Governor of Maryland",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Maryland Governor Wes Moore reported \"coordinated AI-driven cybersecurity incidents\" in several states, in a statement on the attacks on state unemployment insurance systems, as reported by AFP on December 12, 2026. The governor's own release of December 11 describes the wave in the same terms.",
+     "sources": [
+      "SRC-9196649957",
+      "SRC-28217ca8c0"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C5",
+     "speaker": "New Jersey Department of Labor and Workforce Development",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The New Jersey Department of Labor and Workforce Development says in its release of December 10, 2026 that more than a dozen state departments of labor across the country have been targeted by threat actors.",
+     "sources": [
+      "SRC-20165d44d1"
+     ],
+     "date": "2026-12-10"
+    },
+    {
+     "id": "C6",
+     "speaker": "KCUR",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "KCUR reports that Kansas, Maryland and Missouri have declared states of emergency over the attacks; The Record reports that Kansas was the third state to do so.",
+     "sources": [
+      "SRC-d35d6aaa5c",
+      "SRC-0754c25319"
+     ],
+     "date": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "members": [
+    "EV-20261130-texas-workforce-commission",
+    "EV-20261202-new-jersey-department-of-labor",
+    "EV-20261205-missouri-department-of-labor",
+    "EV-20261207-kansas-department-of-labor",
+    "EV-20261208-maryland-department-of-labor",
+    "EV-20261213-connecticut-department-of-labor",
+    "EV-20261213-mississippi-department-of-employment-security"
+   ]
   },
   {
    "id": "CMP-vapor-panda",
