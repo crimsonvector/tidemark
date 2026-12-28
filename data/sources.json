@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T07:13:29Z",
+  "generated": "2026-12-28T07:21:34Z",
   "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 448,
+   "events": 449,
    "campaigns": 16,
-   "entities": 481,
+   "entities": 482,
    "tools": 10,
    "vulnerabilities": 9,
    "observed": 4,
-   "sources": 902
+   "sources": 904
   }
  },
  "sources": [
@@ -6241,6 +6241,19 @@
    "via": null
   },
   {
+   "id": "SRC-848809bd69",
+   "url": "https://www.elcomercio.com/actualidad/ecuador/registro-civil-ataque-cibernetico-cedulas/",
+   "title": "¿Qué se sabe del supuesto ataque informático al Registro Civil de Ecuador?",
+   "publisher": "El Comercio",
+   "author": null,
+   "published": "2026-12-27",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-84a45d7520",
    "url": "https://gambit.security/blog-posts/a-single-operator-two-ai-platforms-nine-government-agencies-the-full-technical-report",
    "title": "A Single Operator, Two AI Platforms, Nine Government Agencies: The Full Technical Report",
@@ -7830,6 +7843,19 @@
    "tier": "B",
    "language": "ru",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-a5c4f32026",
+   "url": "https://www.registrocivil.gob.ec/registro-civil-del-ecuador-activa-protocolos-de-emergencia-ante-ataque-cibernetico-y-adopta-medidas-para-la-atencion-ciudadana",
+   "title": "Registro Civil del Ecuador activa protocolos de emergencia ante ataque cibernético y adopta medidas para la atención ciudadana",
+   "publisher": "Registro Civil del Ecuador",
+   "author": null,
+   "published": "2026-12-27",
+   "tier": "A",
+   "language": "es",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },

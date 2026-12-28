@@ -2,6 +2,10 @@
 
 ## 2026-12-28
 
+- Added: EV-20261226-ecuador-civil-registry, Ecuador's civil registry halts identity cards and passports after a cyberattack
+
+## 2026-12-28
+
 - Added: EV-20261020-railway, Railway says an intruder decrypted stored secrets of up to 1.85% of workspaces
 
 ## 2026-12-28

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T07:13:36Z",
+  "generated": "2026-12-28T07:21:41Z",
   "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 448,
+   "events": 449,
    "campaigns": 16,
-   "entities": 481,
+   "entities": 482,
    "tools": 10,
    "vulnerabilities": 9,
    "observed": 4,
-   "sources": 902
+   "sources": 904
   }
  },
  "events": [
@@ -61052,6 +61052,136 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261225-coinbase"
+  },
+  {
+   "id": "EV-20261226-ecuador-civil-registry",
+   "title": "Ecuador's civil registry halts identity cards and passports after a cyberattack",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "intrusion"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-ecuador-civil-registry",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Civil Registry of Ecuador",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "EC"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-26",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-27",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Identity cards",
+     "Passports",
+     "Online registry services"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Ecuador's civil registry says a cyberattack in the early hours of December 26, 2026 hit its systems and suspended identity cards, passports and online services nationwide and at consulates. Births and deaths can still be registered. The registry's statement does not address a claim, circulating online, that biometric records were taken.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Civil Registry of Ecuador",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Ecuador's civil registry says a cyberattack in the early hours of December 26, 2026 affected its systems, that identity cards, passports and its online agency are suspended in the country and at consulates, that expired cards stay valid until January 31, 2027, and that it filed a complaint with the prosecutor's office.",
+     "sources": [
+      "SRC-a5c4f32026"
+     ],
+     "date": "2026-12-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "El Comercio",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "El Comercio reports that the registry issued its statement on December 27, 2026 and that a claim relayed by a dark web monitoring account, of access to millions of biometric records, is not confirmed in it.",
+     "sources": [
+      "SRC-848809bd69"
+     ],
+     "date": "2026-12-27"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261226-ecuador-civil-registry"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--c6322267-7af6-55f4-ac5f-2a944f571853",
+ "id": "bundle--a6ac01d9-7b42-51ed-916b-7889432bd2cc",
  "objects": [
   {
    "type": "identity",
@@ -2039,6 +2039,22 @@
    "identity_class": "organization",
    "sectors": [
     "education_research"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--b4f423bc-b834-5ab5-a77c-1f772f3986a1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Civil Registry of Ecuador",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -42892,6 +42908,70 @@
    ]
   },
   {
+   "type": "incident",
+   "id": "incident--ad3b267b-6a8f-59e1-8aa1-55d55b456338",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Ecuador's civil registry halts identity cards and passports after a cyberattack",
+   "description": "Ecuador's civil registry says a cyberattack in the early hours of December 26, 2026 hit its systems and suspended identity cards, passports and online services nationwide and at consulates. Births and deaths can still be registered. The registry's statement does not address a claim, circulating online, that biometric records were taken.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261226-ecuador-civil-registry",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261226-ecuador-civil-registry"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--10aa8b22-74ed-59e9-b169-56200d3a1e96",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Civil Registry of Ecuador (asserts)",
+   "content": "Ecuador's civil registry says a cyberattack in the early hours of December 26, 2026 affected its systems, that identity cards, passports and its online agency are suspended in the country and at consulates, that expired cards stay valid until January 31, 2027, and that it filed a complaint with the prosecutor's office.",
+   "authors": [
+    "Civil Registry of Ecuador"
+   ],
+   "object_refs": [
+    "incident--ad3b267b-6a8f-59e1-8aa1-55d55b456338"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2b13a2c8-fd04-5916-9cf6-e31e0ee0a098",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "El Comercio (asserts)",
+   "content": "El Comercio reports that the registry issued its statement on December 27, 2026 and that a claim relayed by a dark web monitoring account, of access to millions of biometric records, is not confirmed in it.",
+   "authors": [
+    "El Comercio"
+   ],
+   "object_refs": [
+    "incident--ad3b267b-6a8f-59e1-8aa1-55d55b456338"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
    "type": "relationship",
    "id": "relationship--26c72fd0-57ac-54b8-92b0-8e955fdffede",
    "spec_version": "2.1",
@@ -50643,6 +50723,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--61fe2aa9-bbd0-5de7-aedd-0599a8a8c62c",
    "target_ref": "identity--5c68a32b-8ce5-5983-9231-bfab3049fe05",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--6831ffba-3332-530f-b6d5-703fd9358d57",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ad3b267b-6a8f-59e1-8aa1-55d55b456338",
+   "target_ref": "identity--b4f423bc-b834-5ab5-a77c-1f772f3986a1",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
