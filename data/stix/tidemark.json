@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--c7441abd-cde9-5ed3-819a-5daa3c6318df",
+ "id": "bundle--9fa5ebed-2f45-52ab-9323-e7b58b8bbbb5",
  "objects": [
   {
    "type": "identity",
@@ -5444,6 +5444,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Quest Diagnostics Incorporated",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--c7c58cbc-039a-5f5e-9850-1b6b77c56e40",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Quirónsalud",
    "identity_class": "organization",
    "sectors": [
     "health"
@@ -21963,6 +21979,70 @@
    ],
    "object_refs": [
     "incident--66ab0eb9-8f7c-5500-9158-5b6213b57a6e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--ad7efaab-5f1d-5c84-87fd-1823309c4187",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Quirónsalud says email addresses were taken from its patient portal",
+   "description": "Quirónsalud, a Spanish hospital group, told patients that an unauthorized access on November 16, 2026 took their email addresses from its patient portal. It says the portal holds no clinical data. elDiario.es reports that the company's forensic investigation identified the ARTEX framework in the attack.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261116-quironsalud",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261116-quironsalud"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--73d76e66-55bd-54d5-a907-29825bfc0833",
+   "spec_version": "2.1",
+   "created": "2026-11-21T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Quirónsalud (asserts)",
+   "content": "El Digital de Albacete reports Quirónsalud's notice that an unauthorized access on November 16, 2026 extracted email addresses, that the incident is contained and that the police and the data protection agency were informed.",
+   "authors": [
+    "Quirónsalud"
+   ],
+   "object_refs": [
+    "incident--ad7efaab-5f1d-5c84-87fd-1823309c4187"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--78acd9ca-92fb-5fb5-836e-18f96e1b8830",
+   "spec_version": "2.1",
+   "created": "2026-11-24T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Quirónsalud (asserts)",
+   "content": "elDiario.es reports that Quirónsalud's forensic investigation identified the \"marco de trabajo ARTEX AI\" as part of the attack, that sources place the entry on a portal in Colombia and that the portal holds no clinical or medical data.",
+   "authors": [
+    "Quirónsalud"
+   ],
+   "object_refs": [
+    "incident--ad7efaab-5f1d-5c84-87fd-1823309c4187"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -46158,6 +46238,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--66ab0eb9-8f7c-5500-9158-5b6213b57a6e",
    "target_ref": "identity--e9473035-6b47-5e6c-8865-88489c6374ad",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--70b91300-82dc-59c9-b8c7-e70bd9568040",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ad7efaab-5f1d-5c84-87fd-1823309c4187",
+   "target_ref": "identity--c7c58cbc-039a-5f5e-9850-1b6b77c56e40",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

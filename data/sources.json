@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-27T23:11:05Z",
-  "data_cutoff": "2026-12-27",
+  "generated": "2026-12-28T06:53:26Z",
+  "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 446,
+   "events": 447,
    "campaigns": 15,
-   "entities": 479,
+   "entities": 480,
    "tools": 7,
    "vulnerabilities": 8,
    "observed": 4,
-   "sources": 895
+   "sources": 897
   }
  },
  "sources": [
@@ -3561,6 +3561,19 @@
    "via": null
   },
   {
+   "id": "SRC-493ea5ae45",
+   "url": "https://www.eldiario.es/tecnologia/ciberataque-ia-quironsalud-roba-correos-pacientes-sanidad-publica_1_13689349.html",
+   "title": "Un ciberataque con IA a Quirónsalud roba correos de pacientes de la sanidad pública",
+   "publisher": "elDiario.es",
+   "author": "Carlos del Castillo",
+   "published": "2026-11-24",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-494674f030",
    "url": "https://pcformat.pl/wyciek-z-hurtowni-danych-ceidg/",
    "title": "Wyciek z Hurtowni Danych CEIDG potwierdzony. Naruszono poufność m.in. numerów PESEL oraz imion i nazwisk",
@@ -6512,6 +6525,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-89552da8ee",
+   "url": "https://www.eldigitaldealbacete.com/2026/11/21/filtracion-de-datos-en-quironsalud-podrian-recibir-intentos-de-suplantacion/",
+   "title": "Filtración de datos en Quirónsalud",
+   "publisher": "El Digital de Albacete",
+   "author": null,
+   "published": "2026-11-21",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },

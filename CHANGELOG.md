@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28
+
+- Added: EV-20261116-quironsalud, Quirónsalud says email addresses were taken from its patient portal
+
 ## 2026-12-27
 
 - Added: EV-20260925-portugal-public-bodies, AI agent broke into five Portuguese organizations, Modat and CERT.PT report
