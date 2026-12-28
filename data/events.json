@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T07:21:41Z",
+  "generated": "2026-12-28T11:52:42Z",
   "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 449,
+   "events": 461,
    "campaigns": 16,
-   "entities": 482,
+   "entities": 494,
    "tools": 10,
    "vulnerabilities": 9,
    "observed": 4,
-   "sources": 904
+   "sources": 926
   }
  },
  "events": [
@@ -10774,6 +10774,157 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20260803-accesso"
   },
   {
+   "id": "EV-20260803-fireworks-ai",
+   "title": "Fireworks says stolen credentials and a flaw gave access to some customers' secrets",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-fireworks-ai",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Fireworks AI",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-08-03",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "detected": {
+     "date": "2026-10-06",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Evaluation jobs"
+    ],
+    "data_types": [
+     "API keys",
+     "tokens",
+     "model files",
+     "datasets"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Wiz reports that Fireworks AI, the victim, reported indications of an agent swarm attack. Fireworks' own bulletins do not mention AI, and no tool, model or method is named, so the L3 test is not met.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Fireworks AI says an unauthorized party probed its systems from August 3, 2026 and, using stolen Fireworks credentials and a flaw in one of its services, reached secrets, model files and datasets of a small number of customers before containment on October 7. Wiz reports that Fireworks reported signs of an agent swarm attack.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Fireworks AI",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Fireworks AI says in its bulletin of October 9, 2026 that it identified a security incident on October 6 involving unauthorized use of internal credentials, and that environment variables of evaluation jobs, including API keys and tokens stored as secrets, were captured in a limited number of customer accounts.",
+     "sources": [
+      "SRC-56aecd74a7"
+     ],
+     "date": "2026-10-09"
+    },
+    {
+     "id": "C2",
+     "speaker": "Fireworks AI",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Fireworks AI says in its update of November 17, 2026 that between August 3 and October 7 an unauthorized party probed and then entered its systems using stolen credentials and a vulnerability in one of its services, reaching secrets, model files and datasets of a small number of customers, and that a second, separate incident ran from October 23 to 30 through a breached cloud provider.",
+     "sources": [
+      "SRC-d654e2a125"
+     ],
+     "date": "2026-11-17"
+    },
+    {
+     "id": "C3",
+     "speaker": "Fireworks AI",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Wiz reports that Fireworks AI disclosed the incident on October 6, 2026 and reported indications of an agent swarm attack, citing a post by the company's chief executive.",
+     "sources": [
+      "SRC-4bdccd60bf"
+     ],
+     "date": "2026-10-30"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260803-fireworks-ai"
+  },
+  {
    "id": "EV-20260807-american-addiction-centers",
    "title": "American Addiction Centers reports a health data breach affecting 327,754 people",
    "status": "published",
@@ -18191,6 +18342,147 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261017-bullhorn"
   },
   {
+   "id": "EV-20261017-opencode",
+   "title": "OpenCode says stored API keys of 1.4% of console users were exposed in a breach",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-opencode",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "OpenCode",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-17",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "OpenCode Console"
+    ],
+    "data_types": [
+     "API keys"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "OpenCode's co-founder Dax Raad, for the victim, says attackers used AI agents against the company's systems. No tool, model or method is named, so the L3 test is not met. OpenCode's description of a distillation attack concerns the attackers' aim, not their method.",
+    "claims": [
+     "#C2",
+     "#C3"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "OpenCode says a breach linked to a large-scale distillation attack exposed stored API keys for external AI providers of 1.4% of its console users, with exposure possible from October 17, 2026. Co-founder Dax Raad says attackers used AI agents against its systems for at least 48 hours.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "OpenCode",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports OpenCode's statement on its account on X that a breach the night before, related to a large-scale distillation attack, affected 1.4% of OpenCode Console users, and its notice to users that stored API keys for external providers may have been exposed from October 17, 2026 at 00:30 UTC.",
+     "sources": [
+      "SRC-0c662ba832"
+     ],
+     "date": "2026-10-17"
+    },
+    {
+     "id": "C2",
+     "speaker": "Dax Raad, co-founder of OpenCode",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports co-founder Dax Raad's account on X that attackers had targeted the company's systems for at least 48 hours using AI agents.",
+     "sources": [
+      "SRC-0c662ba832"
+     ],
+     "date": "2026-10-18"
+    },
+    {
+     "id": "C3",
+     "speaker": "Dax Raad, co-founder of OpenCode",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Wiz reports that OpenCode reported indications of an agent swarm attack, citing co-founder Dax Raad's post, and that OpenCode attributed the incident to an attempt at distillation.",
+     "sources": [
+      "SRC-4bdccd60bf"
+     ],
+     "date": "2026-10-30"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261017-opencode"
+  },
+  {
    "id": "EV-20261019-sony-network-communications",
    "title": "Sony's internet provider says 2.59 million So-net and plala member records leaked",
    "status": "published",
@@ -19645,6 +19937,137 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261023-valley-health-team"
+  },
+  {
+   "id": "EV-20261023-warp",
+   "title": "Warp says about 1% of users may be affected by a breach through a vendor",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-warp",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Warp",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-23",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-23",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Warp"
+    ],
+    "data_types": [
+     "agent traces",
+     "telemetry"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Wiz reports that Warp, the victim, reported indications of an agent swarm attack in its chief executive's post. No tool, model or method is named, so the L3 test is not met.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Warp's chief executive Zach Lloyd says the company found, on Friday, October 23, 2026, a narrow exploitation of a vendor in its infrastructure, detected and contained within hours, and that roughly 1% of users may be affected. Wiz reports that Warp reported indications of an agent swarm attack.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Zach Lloyd, chief executive of Warp",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports chief executive Zach Lloyd's post on X that Warp became aware on a Friday of an active, narrow exploitation of a vendor in its infrastructure, detected it within hours, and estimates that roughly 1% of Warp users may have been affected; agent traces and telemetry were identified as potentially affected data.",
+     "sources": [
+      "SRC-b6dff67ff7"
+     ],
+     "date": "2026-10-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "Zach Lloyd, chief executive of Warp",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Wiz reports that Warp disclosed the incident on October 23, 2026, that its root cause was a third-party vendor dependency, and that Warp reported indications of an agent swarm attack, citing chief executive Zach Lloyd's post.",
+     "sources": [
+      "SRC-4bdccd60bf"
+     ],
+     "date": "2026-10-30"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261023-warp"
   },
   {
    "id": "EV-20261026-best-egg",
@@ -25960,6 +26383,155 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261115-agco"
   },
   {
+   "id": "EV-20261115-yazio",
+   "title": "Diet app maker Yazio says data of 26.5 million users was exposed from an analytics system",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-yazio",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Yazio",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-15",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "detected": {
+     "date": "2026-11-18",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-02",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 26500000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "names",
+     "email addresses",
+     "dates of birth",
+     "weight and height",
+     "dietary goals",
+     "subscription and invoice information",
+     "city and postal code"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Yazio, a German calorie-tracking app, says an attacker using compromised login credentials reached an internal data analytics system on November 15 and 16, 2026, exposing names, contact details, birth dates, weight, height and dietary goals of about 26.5 million users. It found the breach on November 18 and says it did not pay a demand.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Yazio",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports Yazio's notice of December 2, 2026 and its sample letters to the California and Texas attorneys general that a compromise of an internal data analytics environment on November 15, found three days later, exposed names, email addresses, dates of birth, weight, height, dietary goals and subscription data of about 26.5 million users, and that passwords and full card numbers were not taken.",
+     "sources": [
+      "SRC-d4ab6c418a"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Yazio",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Malwarebytes reports Yazio's account that an attacker used compromised login credentials to reach an internal data analytics system on November 15 and 16, 2026, that the breach was found on November 18, and that the Texas filing lists 26.5 million people; it reports Yazio's statement to Business Insider that the attacker demanded money and was not paid.",
+     "sources": [
+      "SRC-ed8b750a8f"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261115-yazio"
+  },
+  {
    "id": "EV-20261116-gratifii",
    "title": "Gratifii pulls gift cards from its rewards platform after an industry-wide incident",
    "status": "published",
@@ -26859,6 +27431,142 @@
     "energy_utilities_transport"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261116-transport-for-london"
+  },
+  {
+   "id": "EV-20261117-bell-canada",
+   "title": "Bell Canada says enterprise customers' contact details were taken from a test system",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-bell-canada",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Bell Canada",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-20",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "business contact details",
+     "IP addresses",
+     "names",
+     "mailing addresses",
+     "phone numbers",
+     "email addresses",
+     "account numbers",
+     "date and amount of last payment"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Bell, the victim, describes an agentic threat actor. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C1",
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Bell Canada says an attacker it calls an agentic threat actor accessed several systems on November 17, 2026, including a pre-production environment used to order business circuits. Business contact details, ticket titles and some IP addresses were taken. It does not know who was responsible.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Bell Canada",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports Bell's statement that an \"agentic threat actor\" accessed several systems on November 17, 2026, including a pre-production environment of its circuit ordering system, and took business contact details, ticket titles and some IP addresses. Bell says it does not know the attribution.",
+     "sources": [
+      "SRC-ed218ddac5"
+     ],
+     "date": "2026-11-20"
+    },
+    {
+     "id": "C2",
+     "speaker": "Bell Canada",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BetaKit reports Bell's statements, in an email to customers and an email to BetaKit, that an unknown party gained unauthorized access to an internal system holding customer information on November 17, 2026, that an agentic threat actor carried out the breach, that Bell Aliant, Bell MTS, Virgin Plus and Lucky Mobile were also affected, and that card and bank account details were not affected.",
+     "sources": [
+      "SRC-1b383477c1"
+     ],
+     "date": "2026-11-23"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261117-bell-canada"
   },
   {
    "id": "EV-20261117-korea-post",
@@ -29403,6 +30111,142 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261121-chainflip"
+  },
+  {
+   "id": "EV-20261123-chu-de-bordeaux",
+   "title": "Bordeaux university hospital says nearly four million people are affected by a data theft",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-chu-de-bordeaux",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "CHU de Bordeaux",
+     "kind": "other",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-23",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-29",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 4000000,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "civil status data",
+     "contact details",
+     "social security numbers",
+     "health data"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "The Bordeaux university hospital says an intrusion it noticed on November 23, 2026 led to the theft of about 30 GB, including 2 GB from the electronic patient record. On December 4 it estimated, provisionally, that nearly four million people are affected. It filed a complaint and informed the CNIL and ANSSI.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "CHU de Bordeaux",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Le Quotidien du Médecin reports the hospital's statement of November 29, 2026 that it was hacked on November 23, that about 30 GB were taken, 28 GB of administrative, contractual and legal documents and 2 GB from the electronic patient record, that the number of people concerned was still unknown, and that it informed ANSSI and the CNIL and filed a complaint.",
+     "sources": [
+      "SRC-0b662771e6"
+     ],
+     "date": "2026-11-29"
+    },
+    {
+     "id": "C2",
+     "speaker": "CHU de Bordeaux",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Caducée.net reports the hospital's notice of December 4, 2026 giving a provisional estimate of nearly four million people affected, with civil status data, contact details, social security numbers and health data, and that the intrusion used a flaw in third-party software.",
+     "sources": [
+      "SRC-6cf813f129"
+     ],
+     "date": "2026-12-04"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261123-chu-de-bordeaux"
   },
   {
    "id": "EV-20261123-interac",
@@ -32451,6 +33295,156 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261128-aarp"
   },
   {
+   "id": "EV-20261128-tops-telecommunications",
+   "title": "Canadian phone provider TOPS restores service after an attack through a vendor's software",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "supply_chain"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-tops-telecommunications",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "TOPS Telecommunications",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-29",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-03",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "restored": {
+     "date": "2026-12-03",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Business phone service"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The company's vice-president, for the victim, says AI agents carried out the attack. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C1",
+     "#C3"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "TOPS Telecommunications, a phone provider in British Columbia, says AI agents entered through a vendor's phone software on the last weekend of November 2026 and again days later. It took systems offline and restored core services by December 3. It says the attacker used an unknown flaw and that no sensitive data appears to be stolen.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Brad Fair, vice-president of TOPS Telecommunications",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "iNFOnews reports vice-president Brad Fair's account that AI agents moved through the company's systems at a non-human pace, entering through a vendor's phone software, that the attack returned when staff worked on the repair, and that core services were restored by December 3, 2026.",
+     "sources": [
+      "SRC-6ebd975c2e"
+     ],
+     "date": "2026-12-03"
+    },
+    {
+     "id": "C2",
+     "speaker": "Brad Fair, vice-president of TOPS Telecommunications",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Fair says the company was the victim of a zero-day exploit, reported the flaw to the vendor and found no evidence that sensitive internal data was stolen. The vendor is not named.",
+     "sources": [
+      "SRC-6ebd975c2e"
+     ],
+     "date": "2026-12-03"
+    },
+    {
+     "id": "C3",
+     "speaker": "Brad Fair, vice-president of TOPS Telecommunications",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Castanet reports the company's account, given to Castanet, that the attack on November 29 and 30, 2026 exploited a previously undisclosed flaw in a vendor's phone system software, that affected systems were taken offline and rebuilt systems were targeted again on December 1, and that vice-president Brad Fair says the attack was AI-driven, with thousands of automated attempts.",
+     "sources": [
+      "SRC-38a2e440c2"
+     ],
+     "date": "2026-12-03"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261128-tops-telecommunications"
+  },
+  {
    "id": "EV-20261129-banks-in-ghana",
    "title": "Ghanaian banks lose mobile and instant-payment channels after cyberattacks",
    "status": "published",
@@ -32708,6 +33702,156 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261129-ionos"
   },
   {
+   "id": "EV-20261129-shadow",
+   "title": "French cloud PC service Shadow goes down for four days after an attack",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-shadow",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Shadow",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-29",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-02",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "restored": {
+     "date": "2026-12-03",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Shadow PC",
+     "Shadow Drive"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Shadow's technical director, for the victim, says AI agents carried out a coordinated attack. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C1",
+     "#C3"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Shadow, a French service that rents cloud PCs, was offline from November 29 to December 3, 2026. Its technical director says AI agents carried out a coordinated attack that tried to use its graphics processors to mine cryptocurrency, and that no customer data was accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Yohann Prigent, technical director of Shadow",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Next reports technical director Yohann Prigent's account that a coordinated attack by AI agents began on Sunday, November 29, 2026, that the attackers tried to use graphics processors to mine cryptocurrency, that no customer data was accessed and that 5,000 servers had to be checked one by one.",
+     "sources": [
+      "SRC-2a05cc4c8c"
+     ],
+     "date": "2026-12-02"
+    },
+    {
+     "id": "C2",
+     "speaker": "Shadow",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Next reports from Shadow's status page that the incident ended on December 3, 2026, with all six data centers restarted.",
+     "sources": [
+      "SRC-2a05cc4c8c"
+     ],
+     "date": "2026-12-03"
+    },
+    {
+     "id": "C3",
+     "speaker": "Yohann Prigent, technical director of Shadow",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "IT-Connect reports technical director Yohann Prigent's account that a coordinated attack carried out by AI agents led Shadow to shut down all services on the evening of November 29, 2026 across six data centers in Europe and North America, that the attackers mainly sought graphics processors to mine cryptocurrency and that no customer data was accessed.",
+     "sources": [
+      "SRC-41e92a9313"
+     ],
+     "date": "2026-12-02"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261129-shadow"
+  },
+  {
    "id": "EV-20261130-bangladesh-agricultural-research-council",
    "title": "Bangladesh government servers breached through a research council's GeoServer",
    "status": "published",
@@ -32859,6 +34003,145 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261130-bangladesh-agricultural-research-council"
   },
   {
+   "id": "EV-20261130-chunghwa-telecom",
+   "title": "Chunghwa Telecom reports possible access to 46,000 prize draw records",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-chunghwa-telecom",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Chunghwa Telecom",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-30",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "people_affected": {
+     "value": 46000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "services": [],
+    "data_types": [
+     "names",
+     "national ID numbers",
+     "phone numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Chunghwa Telecom, the victim, told the stock exchange that attackers used AI. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C1",
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Chunghwa Telecom told the Taiwan stock exchange on November 30, 2026 that attackers used AI against one of its non-critical systems. About 46,000 records from past prize draws may have been accessed, including names, national ID numbers and phone numbers.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Chunghwa Telecom",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "iThome reports Chunghwa Telecom's stock exchange notice of November 30, 2026 that outside attackers used AI against a system that is not critical infrastructure, and that about 46,000 records from past prize draws, with names, national ID numbers and phone numbers, may have been accessed without authorization.",
+     "sources": [
+      "SRC-f0c455b0aa"
+     ],
+     "date": "2026-11-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "Chunghwa Telecom",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Central News Agency reports Chunghwa Telecom's announcement of November 30, 2026 that its monitoring found outside attackers using AI automation tools against systems that are not telecom critical infrastructure, and that a forensic firm found about 46,000 prize draw records with names, national ID numbers and phone numbers may have been accessed without authorization.",
+     "sources": [
+      "SRC-0df4069512"
+     ],
+     "date": "2026-11-30"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261130-chunghwa-telecom"
+  },
+  {
    "id": "EV-20261130-college-board",
    "title": "College Board limits services while investigating a security incident",
    "status": "published",
@@ -32984,6 +34267,141 @@
     "education_research"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261130-college-board"
+  },
+  {
+   "id": "EV-20261130-finnish-customs",
+   "title": "Finnish Customs reports a breach of two image banks",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-finnish-customs",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Finnish Customs",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "FI"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-30",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Image banks"
+    ],
+    "data_types": [
+     "image files",
+     "user data"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Yle describes the attack as AI-assisted in its own words. The article does not quote Finnish Customs on AI, and a press claim alone does not support a link.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Finnish Customs says an attacker downloaded mostly public image files and some user data, chiefly of its own staff, from two image banks run by an outside provider in November 2026. Customer data was not at risk, it says. It filed a criminal report and both image banks have reopened.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Finnish Customs",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Yle reports Finnish Customs' account that a breach in November 2026 reached two image banks run by an outside provider, that mostly public images and some user data, chiefly of staff, were downloaded, that customer data was not at risk and that a criminal report was filed.",
+     "sources": [
+      "SRC-11bcd6deb5"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Yle",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Yle describes the attack as AI-assisted.",
+     "sources": [
+      "SRC-11bcd6deb5"
+     ],
+     "date": "2026-12-14"
+    },
+    {
+     "id": "C3",
+     "speaker": "Finnish Customs",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "STT, in a report carried by Kaleva, says Finnish Customs announced on December 14, 2026 that an intruder entered its internal image bank and an image bank for the media in November 2026 and mainly downloaded public images and user data, that most of the data concerned its own staff, that customer data was not at risk, and that it filed a criminal report.",
+     "sources": [
+      "SRC-5b4fe84699"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261130-finnish-customs"
   },
   {
    "id": "EV-20261130-fortra",
@@ -49003,11 +50421,33 @@
       "SRC-de7d6d2651"
      ],
      "date": "2026-12-20"
+    },
+    {
+     "id": "C5",
+     "speaker": "Pune Police",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Pune police said on Saturday, December 19, 2026, as Moneylife reports citing The Indian Express, that about Rs 92.5 crore was siphoned from multiple accounts, including about Rs 88 crore from one account and about Rs 3.5 crore from the BCCI's account.",
+     "sources": [
+      "SRC-de7d6d2651"
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": "C6",
+     "speaker": "Board of Control for Cricket in India",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "The Board of Control for Cricket in India said in a media advisory on Saturday, December 19, 2026 that the bank had reversed the entire Rs 3.92 crore debited from its account and that it suffered no financial loss, as reported by Moneylife.",
+     "sources": [
+      "SRC-de7d6d2651"
+     ],
+     "date": "2026-12-19"
     }
    ],
    "first_seen": "2026-12-22",
-   "last_updated": "2026-12-22",
-   "last_verified": "2026-12-22",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
    "clients": [],
    "sector_groups": [
     "finance_insurance"
@@ -57409,6 +58849,143 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-japan-post-bank"
   },
   {
+   "id": "EV-20261220-kelag",
+   "title": "Austrian energy firm Kelag says up to 240,000 customer records were hit by an attack",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-kelag",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Kelag",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "AT"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "value": 240000,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "services": [
+     "Customer portals"
+    ],
+    "data_types": [
+     "customer data",
+     "bank details"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Kelag, an Austrian electricity, gas and heating supplier, says attackers reached its customer database on December 20, 2026, affecting up to 240,000 customer records, including bank details of 121 customers. It took customer portals offline for a time and says energy supply was not affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Kelag",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Der Standard reports Kelag's statement of December 23, 2026 that an attack on its customer database on the preceding Sunday may, on current assessment, cover up to 240,000 customer records, and that bank details of 121 customers were also taken.",
+     "sources": [
+      "SRC-4d90b887ac"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "Kelag",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Anadolu Agency reports Kelag's statement that unidentified attackers gained access on December 20, 2026, that up to 240,000 customer records including bank details of 121 customers may be compromised, that customer portals were taken offline for a time, that it reported the incident under the network security act on December 22, and that operations and energy supply were not affected.",
+     "sources": [
+      "SRC-36c1c33eb2"
+     ],
+     "date": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261220-kelag"
+  },
+  {
    "id": "EV-20261220-luxembourg-act",
    "title": "Luxembourg cadastre administration suspends all IT services after servers compromised",
    "status": "published",
@@ -60322,6 +61899,139 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261223-asic"
+  },
+  {
+   "id": "EV-20261223-totalenergies-power-gas-belgium",
+   "title": "TotalEnergies Power & Gas Belgium shuts customer site and app after unauthorised access",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-totalenergies-power-gas-belgium",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "TotalEnergies Power & Gas Belgium",
+     "kind": "company",
+     "sector_group": "energy_utilities_transport",
+     "sector_name": "Energy, utilities and transport",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "BE"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-23",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-25",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Customer website",
+     "Mobile app"
+    ],
+    "data_types": [
+     "names",
+     "email addresses",
+     "customer references"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported for this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "TotalEnergies Power & Gas Belgium says it found unauthorised access to its customer area on December 23, 2026 and closed the customer website and app, which were still closed on December 25. Names, email addresses and customer references may have been taken; the company has not given a count.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "TotalEnergies Power & Gas Belgium",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Belga, as carried by RTBF, reports the company's email to customers that it found unauthorised access to the customer area of TotalEnergies Power & Gas Belgium on December 23, 2026 and immediately closed it, that customers cannot log in to the website or app until the problem is resolved, and that names, email addresses and customer references may have been taken.",
+     "sources": [
+      "SRC-dad1ba6672"
+     ],
+     "date": "2026-12-25"
+    },
+    {
+     "id": "C2",
+     "speaker": "TotalEnergies Power & Gas Belgium",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Le Monde Informatique reports that the company suspended its web portal and mobile app immediately after finding unauthorised access from December 23, 2026, alerted only Belgian customers, and did not say how many people were concerned or whether data was taken.",
+     "sources": [
+      "SRC-08a88ea0a0"
+     ],
+     "date": "2026-12-25"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "energy_utilities_transport"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261223-totalenergies-power-gas-belgium"
   },
   {
    "id": "EV-20261224-antai",

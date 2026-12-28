@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--a6ac01d9-7b42-51ed-916b-7889432bd2cc",
+ "id": "bundle--0c3db00b-7f0b-532c-acbb-78cae9319a02",
  "objects": [
   {
    "type": "identity",
@@ -926,6 +926,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--2a9d0c11-21d1-5db6-8352-e767e8cfc044",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Bell Canada",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--70608cdd-19da-5db3-b36c-30c9d2893f60",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1399,6 +1415,38 @@
    "identity_class": "organization",
    "sectors": [
     "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--78aedfd1-f523-5eae-bcb8-08c73e2194e3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "CHU de Bordeaux",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--48213a33-0699-57e7-8761-4d6e1ca4aafd",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Chunghwa Telecom",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2311,6 +2359,38 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--ac19b45f-923c-5f0b-a11a-4d237560c277",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Finnish Customs",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--c8ec1cd2-8ac0-52d3-a798-5f9886cf6ebe",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Fireworks AI",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3335,6 +3415,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--6d74617b-c62b-564c-80f6-2dc9666ffb82",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Kelag",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -4798,6 +4894,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--bb472de1-6bd5-5c97-9b71-ecdb83f49ed5",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "OpenCode",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--1e9fc74b-556e-57e2-bf55-ff110a31a0ab",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -5934,6 +6046,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--16ae78a1-3cb1-5e4b-9199-32e0c2e9ddfa",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Shadow",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--60c6e814-a32f-5372-be01-b0ff1c67117c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -6734,6 +6862,38 @@
   },
   {
    "type": "identity",
+   "id": "identity--06bd75e2-5bbd-5869-bd24-256d8f4702e3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "TOPS Telecommunications",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--7ceb8b27-b3ac-5d89-9d6e-312c36e7aa84",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "TotalEnergies Power & Gas Belgium",
+   "identity_class": "organization",
+   "sectors": [
+    "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--f3419f19-640b-5bac-b3b2-07ee80bb3d44",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -7454,6 +7614,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--5ab7d240-d00d-5607-b711-64ee39258a80",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Warp",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--d678ca03-81be-59ff-97e3-a6fcd9c2ad3d",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -7639,6 +7815,22 @@
    "identity_class": "organization",
    "sectors": [
     "manufacturing_industrial"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--d2df453e-968b-5877-990e-349572c6fe4d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Yazio",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -13889,6 +14081,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--ca6fcdaa-72d3-59cd-9626-dd77efd32592",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Fireworks says stolen credentials and a flaw gave access to some customers' secrets",
+   "description": "Fireworks AI says an unauthorized party probed its systems from August 3, 2026 and, using stolen Fireworks credentials and a flaw in one of its services, reached secrets, model files and datasets of a small number of customers before containment on October 7. Wiz reports that Fireworks reported signs of an agent swarm attack.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260803-fireworks-ai",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260803-fireworks-ai"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ca964b4f-9c4e-53f2-9440-bae76693d2f4",
+   "spec_version": "2.1",
+   "created": "2026-10-09T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Fireworks AI (asserts)",
+   "content": "Fireworks AI says in its bulletin of October 9, 2026 that it identified a security incident on October 6 involving unauthorized use of internal credentials, and that environment variables of evaluation jobs, including API keys and tokens stored as secrets, were captured in a limited number of customer accounts.",
+   "authors": [
+    "Fireworks AI"
+   ],
+   "object_refs": [
+    "incident--ca6fcdaa-72d3-59cd-9626-dd77efd32592"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d0e43fee-6b6f-5841-8034-ebf472518412",
+   "spec_version": "2.1",
+   "created": "2026-11-17T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Fireworks AI (asserts)",
+   "content": "Fireworks AI says in its update of November 17, 2026 that between August 3 and October 7 an unauthorized party probed and then entered its systems using stolen credentials and a vulnerability in one of its services, reaching secrets, model files and datasets of a small number of customers, and that a second, separate incident ran from October 23 to 30 through a breached cloud provider.",
+   "authors": [
+    "Fireworks AI"
+   ],
+   "object_refs": [
+    "incident--ca6fcdaa-72d3-59cd-9626-dd77efd32592"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7ab736b6-0bfe-5728-ac92-d6697a04ea10",
+   "spec_version": "2.1",
+   "created": "2026-10-30T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Fireworks AI (asserts)",
+   "content": "Wiz reports that Fireworks AI disclosed the incident on October 6, 2026 and reported indications of an agent swarm attack, citing a post by the company's chief executive.",
+   "authors": [
+    "Fireworks AI"
+   ],
+   "object_refs": [
+    "incident--ca6fcdaa-72d3-59cd-9626-dd77efd32592"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--7f9b399b-5b3b-518b-bfac-cdb28c8c163e",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -17715,6 +17990,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--d170a261-3cd9-534c-886e-7ebffe70bbdd",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "OpenCode says stored API keys of 1.4% of console users were exposed in a breach",
+   "description": "OpenCode says a breach linked to a large-scale distillation attack exposed stored API keys for external AI providers of 1.4% of its console users, with exposure possible from October 17, 2026. Co-founder Dax Raad says attackers used AI agents against its systems for at least 48 hours.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261017-opencode",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261017-opencode"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--53395c52-ed47-58de-93df-911901584da9",
+   "spec_version": "2.1",
+   "created": "2026-10-17T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "OpenCode (asserts)",
+   "content": "BleepingComputer reports OpenCode's statement on its account on X that a breach the night before, related to a large-scale distillation attack, affected 1.4% of OpenCode Console users, and its notice to users that stored API keys for external providers may have been exposed from October 17, 2026 at 00:30 UTC.",
+   "authors": [
+    "OpenCode"
+   ],
+   "object_refs": [
+    "incident--d170a261-3cd9-534c-886e-7ebffe70bbdd"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2bc54851-d399-5387-bed6-25b70204ebca",
+   "spec_version": "2.1",
+   "created": "2026-10-18T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Dax Raad, co-founder of OpenCode (asserts)",
+   "content": "BleepingComputer reports co-founder Dax Raad's account on X that attackers had targeted the company's systems for at least 48 hours using AI agents.",
+   "authors": [
+    "Dax Raad, co-founder of OpenCode"
+   ],
+   "object_refs": [
+    "incident--d170a261-3cd9-534c-886e-7ebffe70bbdd"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7f424b22-773b-5316-8d69-46f3a028a81b",
+   "spec_version": "2.1",
+   "created": "2026-10-30T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Dax Raad, co-founder of OpenCode (asserts)",
+   "content": "Wiz reports that OpenCode reported indications of an agent swarm attack, citing co-founder Dax Raad's post, and that OpenCode attributed the incident to an attempt at distillation.",
+   "authors": [
+    "Dax Raad, co-founder of OpenCode"
+   ],
+   "object_refs": [
+    "incident--d170a261-3cd9-534c-886e-7ebffe70bbdd"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--57746e15-3593-5329-9931-3aee3650d750",
    "spec_version": "2.1",
    "created": "2026-12-23T00:00:00.000Z",
@@ -18452,6 +18810,71 @@
    ],
    "object_refs": [
     "incident--318ef407-4187-549d-b1d0-0cc8f821d7e2"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--590f8061-62dd-5ea5-b9f5-827d402cf073",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Warp says about 1% of users may be affected by a breach through a vendor",
+   "description": "Warp's chief executive Zach Lloyd says the company found, on Friday, October 23, 2026, a narrow exploitation of a vendor in its infrastructure, detected and contained within hours, and that roughly 1% of users may be affected. Wiz reports that Warp reported indications of an agent swarm attack.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261023-warp",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261023-warp"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--41c9ddb2-c46f-5383-8f75-4c6dd5db83e9",
+   "spec_version": "2.1",
+   "created": "2026-10-27T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Zach Lloyd, chief executive of Warp (asserts)",
+   "content": "BleepingComputer reports chief executive Zach Lloyd's post on X that Warp became aware on a Friday of an active, narrow exploitation of a vendor in its infrastructure, detected it within hours, and estimates that roughly 1% of Warp users may have been affected; agent traces and telemetry were identified as potentially affected data.",
+   "authors": [
+    "Zach Lloyd, chief executive of Warp"
+   ],
+   "object_refs": [
+    "incident--590f8061-62dd-5ea5-b9f5-827d402cf073"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--652d915e-9697-53d0-8b4c-258ca3f1ba66",
+   "spec_version": "2.1",
+   "created": "2026-10-30T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Zach Lloyd, chief executive of Warp (asserts)",
+   "content": "Wiz reports that Warp disclosed the incident on October 23, 2026, that its root cause was a third-party vendor dependency, and that Warp reported indications of an agent swarm attack, citing chief executive Zach Lloyd's post.",
+   "authors": [
+    "Zach Lloyd, chief executive of Warp"
+   ],
+   "object_refs": [
+    "incident--590f8061-62dd-5ea5-b9f5-827d402cf073"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -21952,6 +22375,71 @@
   },
   {
    "type": "incident",
+   "id": "incident--84431774-1d82-5216-b398-fa40b177df63",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Diet app maker Yazio says data of 26.5 million users was exposed from an analytics system",
+   "description": "Yazio, a German calorie-tracking app, says an attacker using compromised login credentials reached an internal data analytics system on November 15 and 16, 2026, exposing names, contact details, birth dates, weight, height and dietary goals of about 26.5 million users. It found the breach on November 18 and says it did not pay a demand.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261115-yazio",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261115-yazio"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--48c52ba7-e4b4-5266-973d-4fd5db1002d5",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Yazio (asserts)",
+   "content": "BleepingComputer reports Yazio's notice of December 2, 2026 and its sample letters to the California and Texas attorneys general that a compromise of an internal data analytics environment on November 15, found three days later, exposed names, email addresses, dates of birth, weight, height, dietary goals and subscription data of about 26.5 million users, and that passwords and full card numbers were not taken.",
+   "authors": [
+    "Yazio"
+   ],
+   "object_refs": [
+    "incident--84431774-1d82-5216-b398-fa40b177df63"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c66f6370-14e0-5b43-9417-0dd675bbfe2a",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Yazio (asserts)",
+   "content": "Malwarebytes reports Yazio's account that an attacker used compromised login credentials to reach an internal data analytics system on November 15 and 16, 2026, that the breach was found on November 18, and that the Texas filing lists 26.5 million people; it reports Yazio's statement to Business Insider that the attacker demanded money and was not paid.",
+   "authors": [
+    "Yazio"
+   ],
+   "object_refs": [
+    "incident--84431774-1d82-5216-b398-fa40b177df63"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--b71b94e0-8377-5fef-9c2b-6f7f76afcbd0",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -22393,6 +22881,70 @@
    ],
    "object_refs": [
     "incident--a84a0fc8-d9f9-578b-9d46-6160f174ea1e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--95a5bc84-0b2a-5856-821f-8e15dbed9e1c",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Bell Canada says enterprise customers' contact details were taken from a test system",
+   "description": "Bell Canada says an attacker it calls an agentic threat actor accessed several systems on November 17, 2026, including a pre-production environment used to order business circuits. Business contact details, ticket titles and some IP addresses were taken. It does not know who was responsible.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261117-bell-canada",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261117-bell-canada"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b57a39b8-80ee-5b69-817a-f010c31814de",
+   "spec_version": "2.1",
+   "created": "2026-11-20T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bell Canada (asserts)",
+   "content": "BleepingComputer reports Bell's statement that an \"agentic threat actor\" accessed several systems on November 17, 2026, including a pre-production environment of its circuit ordering system, and took business contact details, ticket titles and some IP addresses. Bell says it does not know the attribution.",
+   "authors": [
+    "Bell Canada"
+   ],
+   "object_refs": [
+    "incident--95a5bc84-0b2a-5856-821f-8e15dbed9e1c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d2c78b65-94bb-5543-a4af-4a272b693a12",
+   "spec_version": "2.1",
+   "created": "2026-11-23T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bell Canada (asserts)",
+   "content": "BetaKit reports Bell's statements, in an email to customers and an email to BetaKit, that an unknown party gained unauthorized access to an internal system holding customer information on November 17, 2026, that an agentic threat actor carried out the breach, that Bell Aliant, Bell MTS, Virgin Plus and Lucky Mobile were also affected, and that card and bank account details were not affected.",
+   "authors": [
+    "Bell Canada"
+   ],
+   "object_refs": [
+    "incident--95a5bc84-0b2a-5856-821f-8e15dbed9e1c"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -24074,6 +24626,71 @@
    ],
    "object_refs": [
     "incident--e38641ca-a735-54bc-b578-fcfb827e0529"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--694bab5e-a732-5c00-b014-0f34dcd6adb0",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Bordeaux university hospital says nearly four million people are affected by a data theft",
+   "description": "The Bordeaux university hospital says an intrusion it noticed on November 23, 2026 led to the theft of about 30 GB, including 2 GB from the electronic patient record. On December 4 it estimated, provisionally, that nearly four million people are affected. It filed a complaint and informed the CNIL and ANSSI.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261123-chu-de-bordeaux",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261123-chu-de-bordeaux"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--53e1de3a-1877-560f-a08e-f7fe7d92c159",
+   "spec_version": "2.1",
+   "created": "2026-11-29T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CHU de Bordeaux (asserts)",
+   "content": "Le Quotidien du Médecin reports the hospital's statement of November 29, 2026 that it was hacked on November 23, that about 30 GB were taken, 28 GB of administrative, contractual and legal documents and 2 GB from the electronic patient record, that the number of people concerned was still unknown, and that it informed ANSSI and the CNIL and filed a complaint.",
+   "authors": [
+    "CHU de Bordeaux"
+   ],
+   "object_refs": [
+    "incident--694bab5e-a732-5c00-b014-0f34dcd6adb0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d0c4547a-a17c-5614-8770-15dd58d6ca73",
+   "spec_version": "2.1",
+   "created": "2026-12-04T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CHU de Bordeaux (asserts)",
+   "content": "Caducée.net reports the hospital's notice of December 4, 2026 giving a provisional estimate of nearly four million people affected, with civil status data, contact details, social security numbers and health data, and that the intrusion used a flaw in third-party software.",
+   "authors": [
+    "CHU de Bordeaux"
+   ],
+   "object_refs": [
+    "incident--694bab5e-a732-5c00-b014-0f34dcd6adb0"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -25815,6 +26432,90 @@
   },
   {
    "type": "incident",
+   "id": "incident--d69b5663-72e4-5809-9d68-38615a2f1880",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Canadian phone provider TOPS restores service after an attack through a vendor's software",
+   "description": "TOPS Telecommunications, a phone provider in British Columbia, says AI agents entered through a vendor's phone software on the last weekend of November 2026 and again days later. It took systems offline and restored core services by December 3. It says the attacker used an unknown flaw and that no sensitive data appears to be stolen.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261128-tops-telecommunications",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261128-tops-telecommunications"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "outage",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f4089865-5443-5ce4-8e12-e0a9973fbbd7",
+   "spec_version": "2.1",
+   "created": "2026-12-03T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Brad Fair, vice-president of TOPS Telecommunications (asserts)",
+   "content": "iNFOnews reports vice-president Brad Fair's account that AI agents moved through the company's systems at a non-human pace, entering through a vendor's phone software, that the attack returned when staff worked on the repair, and that core services were restored by December 3, 2026.",
+   "authors": [
+    "Brad Fair, vice-president of TOPS Telecommunications"
+   ],
+   "object_refs": [
+    "incident--d69b5663-72e4-5809-9d68-38615a2f1880"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2594ea0e-84db-5651-85b5-42ade7d8ef50",
+   "spec_version": "2.1",
+   "created": "2026-12-03T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Brad Fair, vice-president of TOPS Telecommunications (asserts)",
+   "content": "Fair says the company was the victim of a zero-day exploit, reported the flaw to the vendor and found no evidence that sensitive internal data was stolen. The vendor is not named.",
+   "authors": [
+    "Brad Fair, vice-president of TOPS Telecommunications"
+   ],
+   "object_refs": [
+    "incident--d69b5663-72e4-5809-9d68-38615a2f1880"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1f0a6f47-6a6d-5a56-a557-a48814cd8a42",
+   "spec_version": "2.1",
+   "created": "2026-12-03T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Brad Fair, vice-president of TOPS Telecommunications (asserts)",
+   "content": "Castanet reports the company's account, given to Castanet, that the attack on November 29 and 30, 2026 exploited a previously undisclosed flaw in a vendor's phone system software, that affected systems were taken offline and rebuilt systems were targeted again on December 1, and that vice-president Brad Fair says the attack was AI-driven, with thousands of automated attempts.",
+   "authors": [
+    "Brad Fair, vice-president of TOPS Telecommunications"
+   ],
+   "object_refs": [
+    "incident--d69b5663-72e4-5809-9d68-38615a2f1880"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--1a93ba80-7fa9-5db2-aa99-67e58009e378",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -25962,6 +26663,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--5ed45015-a3fb-5462-b067-a68b3b75119f",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "French cloud PC service Shadow goes down for four days after an attack",
+   "description": "Shadow, a French service that rents cloud PCs, was offline from November 29 to December 3, 2026. Its technical director says AI agents carried out a coordinated attack that tried to use its graphics processors to mine cryptocurrency, and that no customer data was accessed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261129-shadow",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261129-shadow"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--45f21d84-2e77-5a73-98c3-6ea81b0d029c",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Yohann Prigent, technical director of Shadow (asserts)",
+   "content": "Next reports technical director Yohann Prigent's account that a coordinated attack by AI agents began on Sunday, November 29, 2026, that the attackers tried to use graphics processors to mine cryptocurrency, that no customer data was accessed and that 5,000 servers had to be checked one by one.",
+   "authors": [
+    "Yohann Prigent, technical director of Shadow"
+   ],
+   "object_refs": [
+    "incident--5ed45015-a3fb-5462-b067-a68b3b75119f"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e852da9b-4409-528a-9de7-110c2d858f69",
+   "spec_version": "2.1",
+   "created": "2026-12-03T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Shadow (asserts)",
+   "content": "Next reports from Shadow's status page that the incident ended on December 3, 2026, with all six data centers restarted.",
+   "authors": [
+    "Shadow"
+   ],
+   "object_refs": [
+    "incident--5ed45015-a3fb-5462-b067-a68b3b75119f"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--23b83bb9-6748-5ac3-94e6-8d43f8b1cb1d",
+   "spec_version": "2.1",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Yohann Prigent, technical director of Shadow (asserts)",
+   "content": "IT-Connect reports technical director Yohann Prigent's account that a coordinated attack carried out by AI agents led Shadow to shut down all services on the evening of November 29, 2026 across six data centers in Europe and North America, that the attackers mainly sought graphics processors to mine cryptocurrency and that no customer data was accessed.",
+   "authors": [
+    "Yohann Prigent, technical director of Shadow"
+   ],
+   "object_refs": [
+    "incident--5ed45015-a3fb-5462-b067-a68b3b75119f"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--84736cf1-b2bd-55f0-92cf-b79cff83f2a1",
    "spec_version": "2.1",
    "created": "2026-12-25T00:00:00.000Z",
@@ -26063,6 +26847,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--a7f9ad79-78ec-5e80-90f5-ca414827809c",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Chunghwa Telecom reports possible access to 46,000 prize draw records",
+   "description": "Chunghwa Telecom told the Taiwan stock exchange on November 30, 2026 that attackers used AI against one of its non-critical systems. About 46,000 records from past prize draws may have been accessed, including names, national ID numbers and phone numbers.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261130-chunghwa-telecom",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261130-chunghwa-telecom"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--414e46ac-4fa2-5c85-aaf7-de90aecc4097",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Chunghwa Telecom (asserts)",
+   "content": "iThome reports Chunghwa Telecom's stock exchange notice of November 30, 2026 that outside attackers used AI against a system that is not critical infrastructure, and that about 46,000 records from past prize draws, with names, national ID numbers and phone numbers, may have been accessed without authorization.",
+   "authors": [
+    "Chunghwa Telecom"
+   ],
+   "object_refs": [
+    "incident--a7f9ad79-78ec-5e80-90f5-ca414827809c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--eff65bad-80f1-5f49-8bd8-1b09006bcb26",
+   "spec_version": "2.1",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Chunghwa Telecom (asserts)",
+   "content": "Central News Agency reports Chunghwa Telecom's announcement of November 30, 2026 that its monitoring found outside attackers using AI automation tools against systems that are not telecom critical infrastructure, and that a forensic firm found about 46,000 prize draw records with names, national ID numbers and phone numbers may have been accessed without authorization.",
+   "authors": [
+    "Chunghwa Telecom"
+   ],
+   "object_refs": [
+    "incident--a7f9ad79-78ec-5e80-90f5-ca414827809c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--bc8617ef-9d57-5b6c-9480-d6001c0adaef",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -26140,6 +26988,89 @@
    ],
    "object_refs": [
     "incident--bc8617ef-9d57-5b6c-9480-d6001c0adaef"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--b11927e2-02f3-5e96-87e4-468b8d37d2ee",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Finnish Customs reports a breach of two image banks",
+   "description": "Finnish Customs says an attacker downloaded mostly public image files and some user data, chiefly of its own staff, from two image banks run by an outside provider in November 2026. Customer data was not at risk, it says. It filed a criminal report and both image banks have reopened.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261130-finnish-customs",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261130-finnish-customs"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d6a54722-0980-5f96-93b8-0556b2931ac4",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Finnish Customs (asserts)",
+   "content": "Yle reports Finnish Customs' account that a breach in November 2026 reached two image banks run by an outside provider, that mostly public images and some user data, chiefly of staff, were downloaded, that customer data was not at risk and that a criminal report was filed.",
+   "authors": [
+    "Finnish Customs"
+   ],
+   "object_refs": [
+    "incident--b11927e2-02f3-5e96-87e4-468b8d37d2ee"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--29b9b553-8809-528f-9514-c06a18d9059b",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Yle (asserts)",
+   "content": "Yle describes the attack as AI-assisted.",
+   "authors": [
+    "Yle"
+   ],
+   "object_refs": [
+    "incident--b11927e2-02f3-5e96-87e4-468b8d37d2ee"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cc624479-dd19-5d73-b83b-bedd4923d588",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Finnish Customs (asserts)",
+   "content": "STT, in a report carried by Kaleva, says Finnish Customs announced on December 14, 2026 that an intruder entered its internal image bank and an image bank for the media in November 2026 and mainly downloaded public images and user data, that most of the data concerned its own staff, that customer data was not at risk, and that it filed a criminal report.",
+   "authors": [
+    "Finnish Customs"
+   ],
+   "object_refs": [
+    "incident--b11927e2-02f3-5e96-87e4-468b8d37d2ee"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -35733,7 +36664,7 @@
    "id": "incident--8413bbb5-6150-5ce7-8e21-3d7680f01969",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -35759,7 +36690,7 @@
    "id": "note--4f3d41c3-104c-561c-92a6-6a978cce60d0",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "News On AIR (asserts)",
    "content": "News On AIR reports that cybercriminals allegedly siphoned more than Rs 92.5 crore from corporate accounts at Bank of Maharashtra by tampering with its cyber security systems and OTP mechanism, nearly Rs 88 crore of it from an account linked to the Chief Minister Gram Sadak Yojana, that police count over 1,000 transactions across 57 banks, and that an FIR has been registered.",
@@ -35778,7 +36709,7 @@
    "id": "note--aa30a55f-0cc8-5eb9-9e0a-fc27329c964a",
    "spec_version": "2.1",
    "created": "2026-12-19T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Pune Police (asserts)",
    "content": "Pune police commissioner Amitesh Kumar said attackers infiltrated the banking network and compromised the OTP system between December 14 and 17, 2026, that two major accounts were defrauded of about Rs 92.5 crore, and that a case was registered at the cyber police station on a complaint by bank officials, as reported by Moneylife citing The Indian Express.",
@@ -35797,7 +36728,7 @@
    "id": "note--bae29bf3-305b-5a99-8f22-556a76e1fe08",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Bank of Maharashtra (asserts)",
    "content": "Bank of Maharashtra disclosed a cyber security incident to the BSE and NSE under Regulation 30 of SEBI's listing rules without giving details and said it was expected to have no material impact on its operations or business continuity, as reported by Moneylife.",
@@ -35816,10 +36747,48 @@
    "id": "note--dfd26e47-afc2-5f71-9c0c-7fd6c8abe316",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Board of Control for Cricket in India (asserts)",
    "content": "The Board of Control for Cricket in India said the bank reversed the entire Rs 3.92 crore debited from its account, so it suffered no loss, as reported by Moneylife.",
+   "authors": [
+    "Board of Control for Cricket in India"
+   ],
+   "object_refs": [
+    "incident--8413bbb5-6150-5ce7-8e21-3d7680f01969"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c676b2c4-9be3-5543-bd0d-059d8034b748",
+   "spec_version": "2.1",
+   "created": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Pune Police (asserts)",
+   "content": "Pune police said on Saturday, December 19, 2026, as Moneylife reports citing The Indian Express, that about Rs 92.5 crore was siphoned from multiple accounts, including about Rs 88 crore from one account and about Rs 3.5 crore from the BCCI's account.",
+   "authors": [
+    "Pune Police"
+   ],
+   "object_refs": [
+    "incident--8413bbb5-6150-5ce7-8e21-3d7680f01969"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ee6908bb-3853-5ae4-bc8c-2c1397bada4d",
+   "spec_version": "2.1",
+   "created": "2026-12-19T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Board of Control for Cricket in India (asserts)",
+   "content": "The Board of Control for Cricket in India said in a media advisory on Saturday, December 19, 2026 that the bank had reversed the entire Rs 3.92 crore debited from its account and that it suffered no financial loss, as reported by Moneylife.",
    "authors": [
     "Board of Control for Cricket in India"
    ],
@@ -41045,6 +42014,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--b07289c4-7449-5252-b134-9f68ff70e8d5",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Austrian energy firm Kelag says up to 240,000 customer records were hit by an attack",
+   "description": "Kelag, an Austrian electricity, gas and heating supplier, says attackers reached its customer database on December 20, 2026, affecting up to 240,000 customer records, including bank details of 121 customers. It took customer portals offline for a time and says energy supply was not affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261220-kelag",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261220-kelag"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c122c462-bc17-55cb-bc77-42cef62c03de",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Kelag (asserts)",
+   "content": "Der Standard reports Kelag's statement of December 23, 2026 that an attack on its customer database on the preceding Sunday may, on current assessment, cover up to 240,000 customer records, and that bank details of 121 customers were also taken.",
+   "authors": [
+    "Kelag"
+   ],
+   "object_refs": [
+    "incident--b07289c4-7449-5252-b134-9f68ff70e8d5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1a48f379-73c4-516c-b45d-d86b6ace6842",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Kelag (asserts)",
+   "content": "Anadolu Agency reports Kelag's statement that unidentified attackers gained access on December 20, 2026, that up to 240,000 customer records including bank details of 121 customers may be compromised, that customer portals were taken offline for a time, that it reported the incident under the network security act on December 22, and that operations and energy supply were not affected.",
+   "authors": [
+    "Kelag"
+   ],
+   "object_refs": [
+    "incident--b07289c4-7449-5252-b134-9f68ff70e8d5"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--1657d2fe-be70-5f52-808a-ffb1d8b207ae",
    "spec_version": "2.1",
    "created": "2026-12-24T00:00:00.000Z",
@@ -42554,6 +43587,71 @@
    ],
    "object_refs": [
     "incident--9bfced1e-f9fd-5a25-9d37-beee39929ed8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--f24c1679-e09e-5021-b026-d1cc2a274dd1",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "TotalEnergies Power & Gas Belgium shuts customer site and app after unauthorised access",
+   "description": "TotalEnergies Power & Gas Belgium says it found unauthorised access to its customer area on December 23, 2026 and closed the customer website and app, which were still closed on December 25. Names, email addresses and customer references may have been taken; the company has not given a count.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261223-totalenergies-power-gas-belgium",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261223-totalenergies-power-gas-belgium"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b44d4660-bb0d-51bf-ba1b-ab47333f658a",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "TotalEnergies Power & Gas Belgium (asserts)",
+   "content": "Belga, as carried by RTBF, reports the company's email to customers that it found unauthorised access to the customer area of TotalEnergies Power & Gas Belgium on December 23, 2026 and immediately closed it, that customers cannot log in to the website or app until the problem is resolved, and that names, email addresses and customer references may have been taken.",
+   "authors": [
+    "TotalEnergies Power & Gas Belgium"
+   ],
+   "object_refs": [
+    "incident--f24c1679-e09e-5021-b026-d1cc2a274dd1"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d89ee53a-7a53-5b09-9ffe-1939944fdbdc",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "TotalEnergies Power & Gas Belgium (asserts)",
+   "content": "Le Monde Informatique reports that the company suspended its web portal and mobile app immediately after finding unauthorised access from December 23, 2026, alerted only Belgian customers, and did not say how many people were concerned or whether data was taken.",
+   "authors": [
+    "TotalEnergies Power & Gas Belgium"
+   ],
+   "object_refs": [
+    "incident--f24c1679-e09e-5021-b026-d1cc2a274dd1"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -44695,6 +45793,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--660c9b20-76ef-5ccb-997f-63aee920d9c1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ca6fcdaa-72d3-59cd-9626-dd77efd32592",
+   "target_ref": "identity--c8ec1cd2-8ac0-52d3-a798-5f9886cf6ebe",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--a2598689-c690-569b-83a7-d4ffcd1fb59f",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -45647,6 +46759,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--9fe46ff0-178f-5be7-a9a6-afdf3230712c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d170a261-3cd9-534c-886e-7ebffe70bbdd",
+   "target_ref": "identity--bb472de1-6bd5-5c97-9b71-ecdb83f49ed5",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--d4a375f3-1afd-518a-ab5a-4d846bca9e30",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -45851,6 +46977,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--318ef407-4187-549d-b1d0-0cc8f821d7e2",
    "target_ref": "identity--278ec067-d311-5173-8fad-471f22311022",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--4968ad89-c878-556f-a3f2-ad5c2f16d817",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--590f8061-62dd-5ea5-b9f5-827d402cf073",
+   "target_ref": "identity--5ab7d240-d00d-5607-b711-64ee39258a80",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -46627,6 +47767,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--5ac46d42-a525-5dcd-8462-7ce3122f881b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--84431774-1d82-5216-b398-fa40b177df63",
+   "target_ref": "identity--d2df453e-968b-5877-990e-349572c6fe4d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--23d0a509-25f4-56b6-919b-bcc155bb0f4a",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -46719,6 +47873,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--a84a0fc8-d9f9-578b-9d46-6160f174ea1e",
    "target_ref": "identity--dc34b8f7-7751-5be4-a3ce-201f03ac9944",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--f5ff6ec2-2a7a-5ff3-a1df-95badfb632d5",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--95a5bc84-0b2a-5856-821f-8e15dbed9e1c",
+   "target_ref": "identity--2a9d0c11-21d1-5db6-8352-e767e8cfc044",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -46971,6 +48139,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--e38641ca-a735-54bc-b578-fcfb827e0529",
    "target_ref": "identity--0ff44d03-4af2-5b4a-9eb0-ff9965247199",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--4814dd9a-d672-5165-b1d0-6b506d9265e5",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--694bab5e-a732-5c00-b014-0f34dcd6adb0",
+   "target_ref": "identity--78aedfd1-f523-5eae-bcb8-08c73e2194e3",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -47327,6 +48509,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--0021d8e8-3784-5788-a173-dd364ddb3ebf",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d69b5663-72e4-5809-9d68-38615a2f1880",
+   "target_ref": "identity--06bd75e2-5bbd-5869-bd24-256d8f4702e3",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--e06e0dae-e702-58e8-8da1-f8e3173cc583",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -47355,6 +48551,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--20170db6-3b54-5153-8c46-6601ed91f5e2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--5ed45015-a3fb-5462-b067-a68b3b75119f",
+   "target_ref": "identity--16ae78a1-3cb1-5e4b-9199-32e0c2e9ddfa",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--215e24ee-8a4b-5205-8872-ba9ee3218b84",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -47369,6 +48579,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--5b4fe0bb-57e9-52a5-aa0f-9674fa87526f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a7f9ad79-78ec-5e80-90f5-ca414827809c",
+   "target_ref": "identity--48213a33-0699-57e7-8761-4d6e1ca4aafd",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--aa85af9a-54e2-5d74-8f91-e3cbc032a8ec",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -47377,6 +48601,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--bc8617ef-9d57-5b6c-9480-d6001c0adaef",
    "target_ref": "identity--0cca8595-c6d6-5ace-9c1d-f581bc445381",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--292f4bf9-f439-5c38-8187-779e46fa4c10",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b11927e2-02f3-5e96-87e4-468b8d37d2ee",
+   "target_ref": "identity--ac19b45f-923c-5f0b-a11a-4d237560c277",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -50309,6 +51547,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--f615b7ce-bf34-5424-b5bf-2cf3b29ab7de",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b07289c4-7449-5252-b134-9f68ff70e8d5",
+   "target_ref": "identity--6d74617b-c62b-564c-80f6-2dc9666ffb82",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--fd27aba4-83e8-528a-bd77-ea51fd0b72f1",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -50639,6 +51891,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--9bfced1e-f9fd-5a25-9d37-beee39929ed8",
    "target_ref": "identity--41413cd5-93b3-5440-909b-ca5947773470",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--b2c2a357-220a-5b67-8fc5-f56db6c23856",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--f24c1679-e09e-5021-b026-d1cc2a274dd1",
+   "target_ref": "identity--7ceb8b27-b3ac-5d89-9d6e-312c36e7aa84",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

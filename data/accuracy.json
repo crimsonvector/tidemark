@@ -6,17 +6,171 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T07:21:34Z",
+  "generated": "2026-12-28T11:52:36Z",
   "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 449,
+   "events": 461,
    "campaigns": 16,
-   "entities": 482,
+   "entities": 494,
    "tools": 10,
    "vulnerabilities": 9,
    "observed": 4,
-   "sources": 904
+   "sources": 926
   }
  },
- "accuracy": []
+ "accuracy": [
+  {
+   "id": "ACC-2026-12-28",
+   "date": "2026-12-28",
+   "sample_size": 24,
+   "results": [
+    {
+     "claim": "EV-20260522-acadia-healthcare#C1",
+     "source": "SRC-7003f7c703",
+     "outcome": "backed",
+     "note": "The portal row (read by the collector's portal reader) gives Acadia Healthcare Company, Inc, TN, business associate, 601,807 individuals, hacking or IT incident, email, submitted 2026-05-22."
+    },
+    {
+     "claim": "EV-20261129-banks-in-ghana#C2",
+     "source": "SRC-28b88021bf",
+     "outcome": "unreachable",
+     "note": "Bloomberg refuses automated reading (robots)."
+    },
+    {
+     "claim": "EV-20261116-onedegree#C4",
+     "source": "SRC-96bcb19ff3",
+     "outcome": "backed",
+     "note": null
+    },
+    {
+     "claim": "EV-20261130-sun-life-hong-kong#C1",
+     "source": "SRC-70768d7db3",
+     "outcome": "backed",
+     "note": "RTHK's report, dated Wednesday, December 2, 2026, says the incident was found this Monday, which is November 30."
+    },
+    {
+     "claim": "EV-20261210-czech-interior-ministry#C2",
+     "source": "SRC-bfe8e9b0ff",
+     "outcome": "backed",
+     "note": "BleepingComputer credits the statements to Interior Minister Lubomír Metnár at a press conference."
+    },
+    {
+     "claim": "EV-20261109-lyceum-technology#C1",
+     "source": "SRC-5146d5c556",
+     "outcome": "backed",
+     "note": "Lyceum's post says all registered users are affected and treats the data as compromised, firmer than the claim."
+    },
+    {
+     "claim": "EV-20261214-bank-of-maharashtra#C4",
+     "source": "SRC-de7d6d2651",
+     "outcome": "not_backed",
+     "note": "The claim is dated 2026-12-20, the article's dateline; Moneylife says the BCCI advisory was issued on Saturday, December 19, 2026. Corrected the same day by claim C6."
+    },
+    {
+     "claim": "EV-20261202-hon-hai-precision-industry#C3",
+     "source": "SRC-478f9d8298",
+     "outcome": "backed",
+     "note": null
+    },
+    {
+     "claim": "EV-20260830-tectonic#C1",
+     "source": "SRC-3bb453cf7a",
+     "outcome": "backed",
+     "note": null
+    },
+    {
+     "claim": "EV-20260721-unlimited-technology-systems#C1",
+     "source": "SRC-7003f7c703",
+     "outcome": "backed",
+     "note": "The portal row (read by the collector's portal reader) gives Unlimited Technology Systems, LLC, OH, business associate, 3,803,750 individuals, hacking or IT incident, network server, submitted 2026-07-21."
+    },
+    {
+     "claim": "EV-20261213-mississippi-department-of-transportation#C1",
+     "source": "SRC-2d93a78bc8",
+     "outcome": "backed",
+     "note": null
+    },
+    {
+     "claim": "EV-20261205-missouri-department-of-labor#C4",
+     "source": "SRC-9196649957",
+     "outcome": "backed",
+     "note": "AFP's report does not mention Missouri, consistent with the last sentence; the statement's subject, the attacks on unemployment systems, is given in the surrounding text."
+    },
+    {
+     "claim": "EV-20260924-bitget#C4",
+     "source": "SRC-d4af6bc98e",
+     "outcome": "backed",
+     "note": null
+    },
+    {
+     "claim": "EV-20261002-daiwa-securities#C1",
+     "source": "SRC-d61582cba0",
+     "outcome": "backed",
+     "note": null
+    },
+    {
+     "claim": "EV-20260609-humanity-protocol#C2",
+     "source": "SRC-0444c0dec3",
+     "outcome": "backed",
+     "note": "Read at the address The Block now uses for the same article (406854)."
+    },
+    {
+     "claim": "EV-20261219-digital-agency-japan-mynaportal#C3",
+     "source": "SRC-1620210cc1",
+     "outcome": "backed",
+     "note": "Compared with the English version of the same release, which the agency labels as machine-translated."
+    },
+    {
+     "claim": "EV-20261214-bank-of-maharashtra#C2",
+     "source": "SRC-de7d6d2651",
+     "outcome": "not_backed",
+     "note": "Moneylife gives about Rs 92.5 crore siphoned from multiple accounts, with about Rs 88 crore and Rs 3.5 crore from the two largest; the claim puts the whole Rs 92.5 crore on two accounts. Corrected the same day by claim C5."
+    },
+    {
+     "claim": "EV-20261207-queensland-health#C1",
+     "source": "SRC-16d806793f",
+     "outcome": "backed",
+     "note": null
+    },
+    {
+     "claim": "EV-20260324-correctional-services-department-hong-kong#C1",
+     "source": "SRC-afde9e1b67",
+     "outcome": "backed",
+     "note": null
+    },
+    {
+     "claim": "EV-20261213-korea-ministry-of-justice-k-eta#C1",
+     "source": "SRC-4063d6bb9a",
+     "outcome": "unreachable",
+     "note": "The ministry's site gives no readable robots file, so the fetch tool does not open it; a search returned the same notice on the ministry's main board, which also could not be opened."
+    },
+    {
+     "claim": "EV-20261215-trend-micro#C7",
+     "source": "SRC-e9f6f05f07",
+     "outcome": "backed",
+     "note": "BleepingComputer names the models as OpenAI's Daybreak models."
+    },
+    {
+     "claim": "EV-20260306-saint-anthony-hospital#C1",
+     "source": "SRC-7003f7c703",
+     "outcome": "unreachable",
+     "note": "The report is in the portal's archive tab, which the collector cannot open; it needs a browser session."
+    },
+    {
+     "claim": "EV-20261203-water-supplies-department-hong-kong#C2",
+     "source": "SRC-b344e9c516",
+     "outcome": "backed",
+     "note": "The fifth service reads permits for activities in waterworks areas or buildings."
+    },
+    {
+     "claim": "EV-20261125-international-bancshares#C1",
+     "source": "SRC-e183bb1859",
+     "outcome": "backed",
+     "note": "The filing gives December 2, 2026 as the date of the earliest event and is signed December 8, 2026."
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28"
+  }
+ ]
 }

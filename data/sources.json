@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T07:21:34Z",
+  "generated": "2026-12-28T11:52:36Z",
   "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 449,
+   "events": 461,
    "campaigns": 16,
-   "entities": 482,
+   "entities": 494,
    "tools": 10,
    "vulnerabilities": 9,
    "observed": 4,
-   "sources": 904
+   "sources": 926
   }
  },
  "sources": [
@@ -540,6 +540,19 @@
    "via": null
   },
   {
+   "id": "SRC-0b662771e6",
+   "url": "https://www.lequotidiendumedecin.fr/hopital/le-chu-de-bordeaux-victime-dune-cyberattaque-des-donnees-medicales-exfiltrees",
+   "title": "Le CHU de Bordeaux victime d'une cyberattaque, des données médicales exfiltrées",
+   "publisher": "Le Quotidien du Médecin",
+   "author": "Arnaud Janin",
+   "published": "2026-11-30",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-0b91bc85f8",
    "url": "https://www.halborn.com/blog/post/explained-the-bonkdao-hack-july-2026",
    "title": "Explained: The BonkDAO Hack (July 2026)",
@@ -591,6 +604,19 @@
    "machine_written": false,
    "via": null,
    "origin": "Sing Tao Daily"
+  },
+  {
+   "id": "SRC-0c662ba832",
+   "url": "https://bleepingcomputer.com/news/security/opencode-hack-exposes-api-keys-amid-ai-distillation-attacks",
+   "title": "OpenCode hack exposes API keys amid AI distillation attacks",
+   "publisher": "BleepingComputer",
+   "author": "Bill Toulas",
+   "published": "2026-10-19",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
   },
   {
    "id": "SRC-0ce6deb6e0",
@@ -654,6 +680,19 @@
    "tier": "C",
    "language": "fr",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0df4069512",
+   "url": "https://www.cna.com.tw/news/afe/202611300250.aspx",
+   "title": "中華電信遇駭客AI攻擊 4.6萬筆抽獎個資疑遭存取",
+   "publisher": "Central News Agency",
+   "author": "江明晏",
+   "published": "2026-11-30",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
@@ -849,6 +888,19 @@
    "published": "2026-10-29",
    "tier": "A",
    "language": "zh",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-11bcd6deb5",
+   "url": "https://yle.fi/a/74-20262221",
+   "title": "Tullin kuvapankkeihin tehtiin tietomurto tekoälyn avulla",
+   "publisher": "Yle",
+   "author": "Simo Kymäläinen",
+   "published": "2026-12-14",
+   "tier": "C",
+   "language": "fi",
    "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
@@ -1292,6 +1344,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-1b383477c1",
+   "url": "https://betakit.com/telecom-giant-bell-says-agentic-threat-actor-accessed-customer-information/",
+   "title": "Telecom giant Bell says \"agentic threat actor\" accessed customer information",
+   "publisher": "BetaKit",
+   "author": "Alex Riehl",
+   "published": "2026-11-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
@@ -1996,6 +2061,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2a05cc4c8c",
+   "url": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/",
+   "title": "Retour à la normale pour Shadow après plusieurs jours de panne",
+   "publisher": "Next (France)",
+   "author": null,
+   "published": "2026-12-03",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -2755,6 +2833,19 @@
    "via": null
   },
   {
+   "id": "SRC-36c1c33eb2",
+   "url": "https://aa.com.tr/en/asia-pacific/cyberattack-on-austrian-energy-firm-kelag-may-affect-240-000-customer-records/4169131",
+   "title": "Cyberattack on Austrian energy firm Kelag may affect 240,000 customer records",
+   "publisher": "Anadolu Agency",
+   "author": "Mucahithan Avcioglu",
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-36d4704b87",
    "url": "https://innovatopia.jp/cyber-security/cyber-security-news/123760/",
    "title": "e-honの会員約300万人、パスワードも漏えいの可能性 REALITYはID最大約700万件、りそなは4,077組合",
@@ -2829,6 +2920,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-38a2e440c2",
+   "url": "https://www.castanet.net/news/BC/639827/Kelowna-based-telecommunications-company-hit-by-AI-driven-cyberattack",
+   "title": "Kelowna based telecommunications company hit by AI-driven cyberattack",
+   "publisher": "Castanet",
+   "author": "Rob Gibson",
+   "published": "2026-12-03",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
@@ -3245,6 +3349,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-41e92a9313",
+   "url": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
+   "title": "Shadow à l'arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
+   "publisher": "IT-Connect",
+   "author": "Florian Burnel",
+   "published": "2026-12-02",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
@@ -3704,6 +3821,19 @@
    "via": null
   },
   {
+   "id": "SRC-4bdccd60bf",
+   "url": "https://wiz.io/blog/black-october-for-ai-developer-platforms",
+   "title": "\"Black October\" for AI Developer Platforms",
+   "publisher": "Wiz",
+   "author": "Benjamin Read, Rami McCarthy",
+   "published": "2026-10-30",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4c23b59929",
    "url": "https://www.thestandard.com.hk/news/article/351439/Ying-Wa-Primary-switches-to-paper-operations-after-cyberattack-halts-eClass-platform",
    "title": "Ying Wa Primary switches to paper operations after cyberattack halts eClass platform",
@@ -3765,6 +3895,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4d90b887ac",
+   "url": "https://www.derstandard.at/story/3000000355811/cyberangriff-auf-kelag-daten-von-bis-zu-240000-kunden-betroffen",
+   "title": "Cyberangriff auf Kelag: Daten von bis zu 240.000 Kunden betroffen",
+   "publisher": "Der Standard",
+   "author": null,
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "de",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
@@ -4237,6 +4380,19 @@
    "via": null
   },
   {
+   "id": "SRC-56aecd74a7",
+   "url": "https://fireworks.ai/security/bulletins/october-2026-security-incident",
+   "title": "Fireworks October 2026 security incident",
+   "publisher": "Fireworks AI",
+   "author": null,
+   "published": "2026-10-09",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-5708428973",
    "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
    "title": "Trend Micro Hacked via NemesIIS Vulnerability",
@@ -4391,6 +4547,20 @@
    "accessed": "2026-12-20",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-5b4fe84699",
+   "url": "https://www.kaleva.fi/tullin-kuvapankkeihin-murtauduttiin-tekoalyn-avull/13806550",
+   "title": "Tullin kuvapankkeihin murtauduttiin tekoälyn avulla",
+   "publisher": "Kaleva",
+   "author": "STT",
+   "published": "2026-12-14",
+   "tier": "C",
+   "language": "fi",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null,
+   "origin": "STT"
   },
   {
    "id": "SRC-5b78590591",
@@ -5186,6 +5356,19 @@
    "via": null
   },
   {
+   "id": "SRC-6cf813f129",
+   "url": "https://www.caducee.net/actualite-medicale/17022/cyberattaque-du-chu-de-bordeaux-pres-de-quatre-millions-de-personnes-touchees-par-la-fuite-de-donnees.html",
+   "title": "Cyberattaque du CHU de Bordeaux : près de quatre millions de personnes touchées par la fuite de données",
+   "publisher": "Caducée.net",
+   "author": null,
+   "published": "2026-12-10",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-6d3c83faee",
    "url": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
    "title": "Interview with Handelsblatt",
@@ -5260,6 +5443,19 @@
    "tier": "C",
    "language": "pl",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-6ebd975c2e",
+   "url": "https://infonews.ca/news/8000436/kelowna-based-telecom-restoring-phone-service-after-ai-attack/",
+   "title": "Kelowna-based telecom restoring phone service after AI attack",
+   "publisher": "iNFOnews",
+   "author": "Levi Landry",
+   "published": "2026-12-03",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -8576,6 +8772,19 @@
    "via": null
   },
   {
+   "id": "SRC-b6dff67ff7",
+   "url": "https://bleepingcomputer.com/news/security/warp-discloses-breach-exposing-ai-agent-logs-user-telemetry-data",
+   "title": "Warp discloses breach exposing AI agent logs, user telemetry data",
+   "publisher": "BleepingComputer",
+   "author": "Bill Toulas",
+   "published": "2026-10-27",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-b6f87dc39c",
    "url": "https://cointelegraph.com/news/thorchain-confirms-10m-exploit-rolls-out-recovery-portal-for-affected-users",
    "title": "THORChain confirms $10M exploit, rolls out recovery portal for affected users",
@@ -9822,6 +10031,19 @@
    "via": null
   },
   {
+   "id": "SRC-d4ab6c418a",
+   "url": "https://bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "publisher": "BleepingComputer",
+   "author": "Bill Toulas",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-d4af6bc98e",
    "url": "https://bleepingcomputer.com/news/security/bitget-hacked-via-zero-day-in-third-party-security-products",
    "title": "Bitget hacked via zero-day in third-party security products",
@@ -9909,6 +10131,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-d654e2a125",
+   "url": "https://fireworks.ai/security/bulletins/october-2026-security-incident-update",
+   "title": "Update on October 2026 security incidents",
+   "publisher": "Fireworks AI",
+   "author": null,
+   "published": "2026-11-17",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
@@ -10134,6 +10369,20 @@
    "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-dad1ba6672",
+   "url": "https://www.rtbf.be/article/totalenergies-aussi-touche-par-un-incident-informatique-11834677",
+   "title": "TotalEnergies aussi touché par un incident informatique",
+   "publisher": "RTBF",
+   "author": "Belga",
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null,
+   "origin": "Belga"
   },
   {
    "id": "SRC-db168fda77",
@@ -11036,6 +11285,32 @@
    "via": null
   },
   {
+   "id": "SRC-ed218ddac5",
+   "url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
+   "title": "Bell Canada says 'agentic' hacker stole enterprise customer data",
+   "publisher": "BleepingComputer",
+   "author": null,
+   "published": "2026-11-20",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-ed8b750a8f",
+   "url": "https://www.malwarebytes.com/blog/news/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+   "title": "Yazio breach exposes deeply personal data of millions of users",
+   "publisher": "Malwarebytes",
+   "author": "Pieter Arntz",
+   "published": "2026-12-22",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-eda8035b46",
    "url": "https://ia.acs.org.au/article/2026/latest-breaches--nsw-police--legal-aid--tafe--origin-energy.html",
    "title": "Latest breaches: NSW Police, Legal Aid, TAFE, Origin Energy",
@@ -11175,6 +11450,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f0c455b0aa",
+   "url": "https://www.ithome.com.tw/news/180911",
+   "title": "中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
+   "publisher": "iThome",
+   "author": null,
+   "published": "2026-11-30",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },

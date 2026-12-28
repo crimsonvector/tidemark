@@ -2,6 +2,22 @@
 
 ## 2026-12-28
 
+- Added: EV-20260803-fireworks-ai, Fireworks says stolen credentials and a flaw gave access to some customers' secrets
+- Added: EV-20261017-opencode, OpenCode says stored API keys of 1.4% of console users were exposed in a breach
+- Added: EV-20261023-warp, Warp says about 1% of users may be affected by a breach through a vendor
+- Added: EV-20261115-yazio, Diet app maker Yazio says data of 26.5 million users was exposed from an analytics system
+- Added: EV-20261117-bell-canada, Bell Canada says enterprise customers' contact details were taken from a test system
+- Added: EV-20261123-chu-de-bordeaux, Bordeaux university hospital says nearly four million people are affected by a data theft
+- Added: EV-20261128-tops-telecommunications, Canadian phone provider TOPS restores service after an attack through a vendor's software
+- Added: EV-20261129-shadow, French cloud PC service Shadow goes down for four days after an attack
+- Added: EV-20261130-chunghwa-telecom, Chunghwa Telecom reports possible access to 46,000 prize draw records
+- Added: EV-20261130-finnish-customs, Finnish Customs reports a breach of two image banks
+- Added: EV-20261220-kelag, Austrian energy firm Kelag says up to 240,000 customer records were hit by an attack
+- Added: EV-20261223-totalenergies-power-gas-belgium, TotalEnergies Power & Gas Belgium shuts customer site and app after unauthorised access
+- Updated: EV-20261214-bank-of-maharashtra, Bank of Maharashtra loses about Rs 92.5 crore in cyber fraud through its OTP system
+
+## 2026-12-28
+
 - Added: EV-20261226-ecuador-civil-registry, Ecuador's civil registry halts identity cards and passports after a cyberattack
 
 ## 2026-12-28
