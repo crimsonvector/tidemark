@@ -2,6 +2,14 @@
 
 ## 2026-12-28
 
+- Added: EV-20261001-unnamed-russian-company-bizone, Unnamed Russian company loses confidential data to intruders, BI.ZONE says
+- Added: EV-20261221-dias-interbanking-systems, Greek interbank operator DIAS says names, tax IDs and IBANs leaked in an attack
+- Added: EV-20261225-jt-banka, J&T Banka shuts online and mobile banking for its 120,000 clients under attack
+- Added: EV-20261227-axis-bank, Axis Bank reports a cyber security incident to the stock exchanges
+- Added: EV-20261227-bank-of-cyprus, Bank of Cyprus suspends web banking and other services after suspicious activity
+
+## 2026-12-28
+
 - Added: EV-20260803-fireworks-ai, Fireworks says stolen credentials and a flaw gave access to some customers' secrets
 - Added: EV-20261017-opencode, OpenCode says stored API keys of 1.4% of console users were exposed in a breach
 - Added: EV-20261023-warp, Warp says about 1% of users may be affected by a breach through a vendor

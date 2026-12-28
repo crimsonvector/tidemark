@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T11:52:36Z",
+  "generated": "2026-12-28T12:11:49Z",
   "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 461,
-   "campaigns": 16,
-   "entities": 494,
+   "events": 466,
+   "campaigns": 17,
+   "entities": 499,
    "tools": 10,
    "vulnerabilities": 9,
    "observed": 4,
-   "sources": 926
+   "sources": 938
   }
  },
  "campaigns": [
@@ -551,6 +551,101 @@
    ]
   },
   {
+   "id": "CMP-artex-us-government-exposed-servers",
+   "name": "ARTEX agent campaigns against US government bodies and defense suppliers",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-12-23",
+    "precision": "day",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [],
+   "tools": [
+    "TOOL-artex"
+   ],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-artex"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "SOCRadar publishes its analysis of agent transcripts, scripts and stolen data left on five exposed attacker servers and names ARTEX.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "ARTEX"
+    ]
+   },
+   "scale": {
+    "value": 51,
+    "claims": [
+     "#C1"
+    ]
+   },
+   "summary": "SOCRadar says ARTEX agents attacked or probed 51 US government organizations in three campaigns: one was compromised, two saw unauthorized access and two had exposures confirmed. It says agents also ran code at three defense suppliers. It names no victim and, as CyberScoop reports, found no evidence of state direction.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "SOCRadar",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "SOCRadar reports, from five exposed attacker servers, that ARTEX agents attacked or probed 51 US government organizations in three campaigns, with one compromised, two with unauthorized access and two with exposures confirmed, and that 167 more appeared only on target lists.",
+     "sources": [
+      "SRC-f6197ea0d8"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "SOCRadar",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "SOCRadar reports that, outside government, five organizations were compromised and 21 saw unauthorized access, that agents ran code at three defense suppliers, and that 12 GB was taken from a US firearms manufacturer.",
+     "sources": [
+      "SRC-f6197ea0d8"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C3",
+     "speaker": "SOCRadar",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "SOCRadar reports that agents created an administrator account at a federal health department and took 14 password hashes, and registered under false identities on a Defense Department software platform, where their accounts stayed low in privilege.",
+     "sources": [
+      "SRC-f6197ea0d8"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C4",
+     "speaker": "SOCRadar",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "SOCRadar's Faruk Şener told CyberScoop that the firm found no evidence of state direction, and SOCRadar said it began notifying affected organizations before publishing.",
+     "sources": [
+      "SRC-2dd039b1eb"
+     ],
+     "date": "2026-12-24"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "members": []
+  },
+  {
    "id": "CMP-aurora-cursor-2026",
    "name": "Aurora ransomware intrusions run with the Cursor coding agent",
    "kind": "operator",
@@ -1078,10 +1173,21 @@
       "SRC-ab60c85c03"
      ],
      "date": "2026-12-16"
+    },
+    {
+     "id": "C17",
+     "speaker": "BI.ZONE",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "BI.ZONE says its monitoring center recorded ARTEX in December 2026 in attempts to exploit the flaw at Russian organizations, in sectors that include transport, education, retail, IT, industry and health care, as CNews reports.",
+     "sources": [
+      "SRC-66b4b40500"
+     ],
+     "date": "2026-12-25"
     }
    ],
    "first_seen": "2026-12-11",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-28",
    "members": [
     "EV-20261209-luxembourg-igss",
     "EV-20261213-us-doj-alert-system",
@@ -1166,10 +1272,21 @@
       "SRC-2f818c314c"
      ],
      "date": "2026-12-14"
+    },
+    {
+     "id": "C3",
+     "speaker": "SOCRadar",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "SOCRadar reports that the operator behind the NemesIIS campaign it documented pointed ARTEX agents at 20 US federal portals, and that on a staging server of a federal foreign-affairs department the agents planted web shells and took 1,221 files, 120 of them marked Sensitive But Unclassified.",
+     "sources": [
+      "SRC-f6197ea0d8"
+     ],
+     "date": "2026-12-23"
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-18",
+   "last_updated": "2026-12-28",
    "members": []
   },
   {

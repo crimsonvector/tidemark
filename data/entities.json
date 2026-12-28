@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T11:52:36Z",
+  "generated": "2026-12-28T12:11:49Z",
   "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 461,
-   "campaigns": 16,
-   "entities": 494,
+   "events": 466,
+   "campaigns": 17,
+   "entities": 499,
    "tools": 10,
    "vulnerabilities": 9,
    "observed": 4,
-   "sources": 926
+   "sources": 938
   }
  },
  "entities": [
@@ -669,6 +669,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-axis-bank",
+   "name": "Axis Bank",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "IN",
+   "public_company": true,
+   "ticker": null
+  },
+  {
    "id": "ORG-bangladesh-agricultural-research-council",
    "name": "Bangladesh Agricultural Research Council",
    "aliases": [
@@ -707,6 +719,18 @@
    "naics": null,
    "country": "BD",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-bank-of-cyprus",
+   "name": "Bank of Cyprus",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "CY",
+   "public_company": true,
    "ticker": null
   },
   {
@@ -1698,6 +1722,21 @@
    "country": "DE",
    "public_company": true,
    "ticker": "DEZ"
+  },
+  {
+   "id": "ORG-dias-interbanking-systems",
+   "name": "DIAS Interbanking Systems",
+   "aliases": [
+    "ΔΙΑΣ",
+    "DIAS"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "GR",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-dicker-data",
@@ -2969,6 +3008,18 @@
    "sector_group": "retail_consumer",
    "naics": null,
    "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-jt-banka",
+   "name": "J&T Banka",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "CZ",
    "public_company": null,
    "ticker": null
   },
@@ -6356,6 +6407,18 @@
    "sector_group": "government",
    "naics": null,
    "country": "PT",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-unnamed-russian-company-bizone",
+   "name": "Unnamed Russian company (BI.ZONE case)",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "RU",
    "public_company": null,
    "ticker": null
   },

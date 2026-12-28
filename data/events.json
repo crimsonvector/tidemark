@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T11:52:42Z",
+  "generated": "2026-12-28T12:11:49Z",
   "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 461,
-   "campaigns": 16,
-   "entities": 494,
+   "events": 466,
+   "campaigns": 17,
+   "entities": 499,
    "tools": 10,
    "vulnerabilities": 9,
    "observed": 4,
-   "sources": 926
+   "sources": 938
   }
  },
  "events": [
@@ -16086,6 +16086,123 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261001-shinhan-bank"
   },
   {
+   "id": "EV-20261001-unnamed-russian-company-bizone",
+   "title": "Unnamed Russian company loses confidential data to intruders, BI.ZONE says",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-unnamed-russian-company-bizone",
+     "role": "victim",
+     "identification": "unnamed_source",
+     "name": "Unnamed Russian company (BI.ZONE case)",
+     "kind": "company",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "RU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-01",
+     "precision": "month",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-25",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "researcher_report",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "confidential company data"
+    ]
+   },
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [
+     "TOOL-cairn"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "BI.ZONE names Cairn for the intrusion. The company is unnamed, and no technical evidence was read, so the L4 test is not met.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "Cairn"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "BI.ZONE says attackers used Cairn in October 2026 to widen their access to a Russian company's internal systems and steal confidential data, and tried to redirect payments to their own crypto wallets. The company is not named.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "BI.ZONE",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "BI.ZONE's Oleg Skulkin says attackers used Cairn in October 2026 to widen their access to a Russian company's internal systems and steal confidential data, and that one aim was to redirect payments by changing payout details to their own crypto wallets, as CNews and Lenta.ru report.",
+     "sources": [
+      "SRC-66b4b40500",
+      "SRC-c1df4ee83e"
+     ],
+     "date": "2026-12-25"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "other"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261001-unnamed-russian-company-bizone"
+  },
+  {
    "id": "EV-20261001-wellington-it",
    "title": "Breach at supplier Wellington IT exposes payee data at more than 40 Irish credit unions",
    "status": "published",
@@ -20000,8 +20117,9 @@
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "Wiz reports that Warp, the victim, reported indications of an agent swarm attack in its chief executive's post. No tool, model or method is named, so the L3 test is not met.",
+    "rationale": "Warp's chief executive, for the victim, says the attack appears to have come from an agent swarm. No tool, model or method is named, so the L3 test is not met.",
     "claims": [
+     "#C3",
      "#C2"
     ],
     "level_name": "Asserted",
@@ -20058,6 +20176,17 @@
       "SRC-4bdccd60bf"
      ],
      "date": "2026-10-30"
+    },
+    {
+     "id": "C3",
+     "speaker": "Zach Lloyd, chief executive of Warp",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Zach Lloyd says in his post of October 26, 2026 that the attack appears to have come from an \"agent swarm\" and likely began with a flaw in a vendor dependency, as BreachNews reports.",
+     "sources": [
+      "SRC-03d0d535ed"
+     ],
+     "date": "2026-10-26"
     }
    ],
    "first_seen": "2026-12-28",
@@ -59359,6 +59488,137 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-yageo"
   },
   {
+   "id": "EV-20261221-dias-interbanking-systems",
+   "title": "Greek interbank operator DIAS says names, tax IDs and IBANs leaked in an attack",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-dias-interbanking-systems",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "DIAS Interbanking Systems",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "GR"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-24",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "names",
+     "mobile numbers",
+     "tax identification numbers",
+     "IBANs"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "DIAS, the victim, says the attack used AI tools. It names no tool, model or method, so the L3 test is not met.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "DIAS, which processes payments between Greek banks, says it detected an attack using AI tools on the morning of December 21, 2026 and that a small amount of personal data leaked: names, mobile numbers, tax IDs and IBANs. It says payments ran normally and no money was lost. It gives no number of people.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "DIAS Interbanking Systems",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "DIAS says it detected a cyberattack using AI tools on the morning of Monday, December 21, 2026, dealt with it immediately, and that a small-scale leak of names, mobile phone numbers, tax identification numbers and IBANs occurred, as Ta Nea and LiFO report from its statement.",
+     "sources": [
+      "SRC-b98dc5f321",
+      "SRC-e2e67462f8"
+     ],
+     "date": "2026-12-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "DIAS Interbanking Systems",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "DIAS says payment services were not affected, that no money was lost and no customer account or balance changed, and that it processes interbank payments and holds no bank accounts, as LiFO reports from its statement.",
+     "sources": [
+      "SRC-e2e67462f8"
+     ],
+     "date": "2026-12-24"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-dias-interbanking-systems"
+  },
+  {
    "id": "EV-20261221-diputacion-de-badajoz",
    "title": "Badajoz provincial council suspends IT services to municipalities after cyberattack",
    "status": "published",
@@ -62764,6 +63024,136 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261225-coinbase"
   },
   {
+   "id": "EV-20261225-jt-banka",
+   "title": "J&T Banka shuts online and mobile banking for its 120,000 clients under attack",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown",
+    "data_breach"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-jt-banka",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "J&T Banka",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "CZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-25",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Internet banking",
+     "Mobile banking",
+     "Transaction processing"
+    ],
+    "data_types": [
+     "client personal data"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "J&T Banka says it has faced cyberattacks since December 25, 2026 and limited internet banking, mobile banking and transaction processing for all of its 120,000 clients as a precaution. It later said some clients' personal data was accessed. It says clients lost no money and cards kept working.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "J&T Banka",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "J&T Banka told the news agency ČTK on December 27, 2026 that it faces cyberattacks and has limited internet banking, mobile banking and transaction processing for all of its 120,000 clients as a precaution, that clients lost no money and that cards still work, as ČT24 reports.",
+     "sources": [
+      "SRC-3dea7037d0"
+     ],
+     "date": "2026-12-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "J&T Banka",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "J&T Banka says the attacks began on December 25, 2026 and, in an update late on December 27, that some clients' personal data was accessed without authorization, as Měšec.cz reports.",
+     "sources": [
+      "SRC-9260e50a19"
+     ],
+     "date": "2026-12-28"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261225-jt-banka"
+  },
+  {
    "id": "EV-20261226-ecuador-civil-registry",
    "title": "Ecuador's civil registry halts identity cards and passports after a cyberattack",
    "status": "published",
@@ -62892,6 +63282,233 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261226-ecuador-civil-registry"
+  },
+  {
+   "id": "EV-20261227-axis-bank",
+   "title": "Axis Bank reports a cyber security incident to the stock exchanges",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-axis-bank",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Axis Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "IN"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read states AI use in this incident; Security Affairs discusses AI only in general.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Axis Bank told India's stock exchanges on December 27, 2026 that it had detected a cyber security incident and begun precautionary measures. It says a first assessment found no effect on operations. The filing does not describe the intrusion or say whether customer data was accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Axis Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Axis Bank says in a filing of December 27, 2026 to the National Stock Exchange of India and BSE that it detected a cyber security incident, began precautionary and remedial measures, and found no effect on operations or business continuity in a first assessment, as Security Affairs and Outlook Money report.",
+     "sources": [
+      "SRC-df8718254b",
+      "SRC-1e46ae6e79"
+     ],
+     "date": "2026-12-27"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261227-axis-bank"
+  },
+  {
+   "id": "EV-20261227-bank-of-cyprus",
+   "title": "Bank of Cyprus suspends web banking and other services after suspicious activity",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "cyber_suspected",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-bank-of-cyprus",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Bank of Cyprus",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "CY"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Web Banking",
+     "Joey app",
+     "insurance apps and portal"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read states AI use in this incident; Security Affairs discusses AI only in general.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Bank of Cyprus suspended web banking, the Joey app and three insurance services on December 27, 2026 after detecting suspicious activity that it says may be linked to a cyberattack. It says the incident is contained and that no sign of a data leak or unauthorized transactions has been found. Mobile banking and cards kept working.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Bank of Cyprus",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bank of Cyprus says it suspended web banking, the Joey app and some insurance services on December 27, 2026 after detecting suspicious activity that may be connected to a cyberattack, that it contained the incident, and that it has found no indication of a personal data leak or unauthorized transactions, as Cyprus Mail reports.",
+     "sources": [
+      "SRC-fc9862f490",
+      "SRC-df8718254b"
+     ],
+     "date": "2026-12-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "Bank of Cyprus",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bank of Cyprus says services will return once security checks are complete and that this could take time, as Security Affairs reports on December 28, 2026.",
+     "sources": [
+      "SRC-df8718254b"
+     ],
+     "date": "2026-12-28"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "last_verified": "2026-12-28",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261227-bank-of-cyprus"
   }
  ]
 }

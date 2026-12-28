@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T11:52:36Z",
+  "generated": "2026-12-28T12:11:49Z",
   "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 461,
-   "campaigns": 16,
-   "entities": 494,
+   "events": 466,
+   "campaigns": 17,
+   "entities": 499,
    "tools": 10,
    "vulnerabilities": 9,
    "observed": 4,
-   "sources": 926
+   "sources": 938
   }
  },
  "sources": [
@@ -146,6 +146,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-03d0d535ed",
+   "url": "https://breachnews.com/breaches/warp-confirms-vendor-breach-exposed-ai-agent-trace-and-telemetry-data/",
+   "title": "Warp Confirms Vendor Breach Exposed AI Agent Trace and Telemetry Data",
+   "publisher": "BreachNews",
+   "author": null,
+   "published": "2026-10-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
@@ -1465,6 +1478,19 @@
    "via": null
   },
   {
+   "id": "SRC-1e46ae6e79",
+   "url": "https://www.outlookmoney.com/banking/axis-bank-reports-cybersecurity-incident-says-banking-services-unaffected-joins-list-of-affected-lenders",
+   "title": "Axis Bank Reports Cybersecurity Incident; Banking Services Unaffected",
+   "publisher": "Outlook Money",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-1e645d122a",
    "url": "https://abc11.com/story/was-college-board-hacked-nonprofit-administers-sat-ap-exams-investigating-possible-ai-cyberattack-exposed-user-data/20101353/",
    "title": "College Board investigating possible AI cyberattack that exposed user data",
@@ -2351,6 +2377,19 @@
    "via": null
   },
   {
+   "id": "SRC-2dd039b1eb",
+   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+   "title": "Exposed servers reveal how AI agents are going after the US government",
+   "publisher": "CyberScoop",
+   "author": "Greg Otto",
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-2de8f7597b",
    "url": "https://blog.railway.com/p/incident-report-october-security-incident",
    "title": "Incident Report: October 21st Security Attack",
@@ -3169,6 +3208,20 @@
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-3dea7037d0",
+   "url": "https://ct24.ceskatelevize.cz/clanek/domaci/jt-banka-celi-kyberutokum-omezila-internetove-i-mobilni-bankovnictvi-380780",
+   "title": "J&T Banka čelí kyberútokům, omezila internetové i mobilní bankovnictví",
+   "publisher": "ČT24",
+   "author": null,
+   "published": "2026-12-27",
+   "tier": "C",
+   "language": "cs",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null,
+   "origin": "ČTK"
   },
   {
    "id": "SRC-3e1dceda88",
@@ -5053,6 +5106,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-66b4b40500",
+   "url": "https://safe.cnews.ru/news/line/2026-12-25_eksperty_raskryli_osobennosti",
+   "title": "Эксперты раскрыли особенности кибератак с применением ИИ на российские компании",
+   "publisher": "CNews",
+   "author": null,
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "ru",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
@@ -7183,6 +7249,19 @@
    "via": null
   },
   {
+   "id": "SRC-9260e50a19",
+   "url": "https://www.mesec.cz/clanky/banky-kvuli-kyberutokum-vypinaji-aplikace-pripravte-se-na-vypadky/",
+   "title": "Banky kvůli kyberútokům vypínají aplikace. Připravte se na výpadky",
+   "publisher": "Měšec.cz",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "cs",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-92b1e3d3eb",
    "url": "https://www.electronicpaymentsinternational.com/news/south-koreas-nhn-payco-confirms-major-cybersecurity-breach/",
    "title": "South Korea's NHN Payco confirms major cybersecurity breach",
@@ -8876,6 +8955,19 @@
    "via": null
   },
   {
+   "id": "SRC-b98dc5f321",
+   "url": "https://www.tanea.gr/2026/12/24/greece/kyvernoepithesi-sti-dias-me-texniti-noimosyni-dierreysan-afm-iban-kai-prosopika-dedomena/",
+   "title": "Κυβερνοεπίθεση στη ΔΙΑΣ με τεχνητή νοημοσύνη – Διέρρευσαν ΑΦΜ, IBAN και προσωπικά δεδομένα",
+   "publisher": "Ta Nea",
+   "author": null,
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "el",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-b98ef5d548",
    "url": "https://www.yahoo.com/news/us/articles/duke-warned-holiday-cyber-risks-185437850.html",
    "title": "Duke warned of holiday cyber risks. Now some sites are offline in security incident",
@@ -9191,6 +9283,19 @@
    "machine_written": false,
    "via": null,
    "origin": "South China Morning Post"
+  },
+  {
+   "id": "SRC-c1df4ee83e",
+   "url": "https://lenta.ru/news/2026/12/25/rossiyan-predupredili-o-vzyavshih-na-vooruzhenie-avtonomnyy-ii-hakerah/",
+   "title": "Россиян предупредили о взявших на вооружение автономный ИИ хакерах",
+   "publisher": "Lenta.ru",
+   "author": null,
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "ru",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
   },
   {
    "id": "SRC-c21f2f095f",
@@ -10581,6 +10686,19 @@
    "via": null
   },
   {
+   "id": "SRC-df8718254b",
+   "url": "https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html",
+   "title": "Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions",
+   "publisher": "Security Affairs",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-df90bfea31",
    "url": "https://stadt-bremerhaven.de/webgo-und-kontist-cyberangriff-beim-webhoster-fintech-nimmt-plattform-vom-netz/",
    "title": "webgo und Kontist: Cyberangriff beim Webhoster, Fintech nimmt Plattform vom Netz",
@@ -10720,6 +10838,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e2e67462f8",
+   "url": "https://www.lifo.gr/now/greece/kybernoepithesi-me-ai-sto-systima-dias-ypirxe-mikri-diarroi-se-afm-kai-iban",
+   "title": "Κυβερνοεπίθεση με AI στο σύστημα ΔΙΑΣ: «Υπήρξε μικρή διαρροή σε ΑΦΜ και IBAN»",
+   "publisher": "LiFO",
+   "author": null,
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "el",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
@@ -11663,6 +11794,19 @@
    "via": null
   },
   {
+   "id": "SRC-f6197ea0d8",
+   "url": "https://socradar.io/research/artex-agents-us-government-networks/",
+   "title": "ARTEX Agents Against U.S. Government Networks",
+   "publisher": "SOCRadar",
+   "author": null,
+   "published": "2026-12-23",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-f638b062f7",
    "url": "https://www.nsw.gov.au/ministerial-releases/corrective-services-nsw-cyber-security-update",
    "title": "Corrective Services NSW cyber security update",
@@ -11985,6 +12129,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-fc9862f490",
+   "url": "https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack",
+   "title": "Bank of Cyprus suspends services after suspected cyberattack",
+   "publisher": "Cyprus Mail",
+   "author": null,
+   "published": "2026-12-27",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
