@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T06:53:26Z",
+  "generated": "2026-12-28T07:13:29Z",
   "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 447,
-   "campaigns": 15,
-   "entities": 480,
-   "tools": 7,
-   "vulnerabilities": 8,
+   "events": 448,
+   "campaigns": 16,
+   "entities": 481,
+   "tools": 10,
+   "vulnerabilities": 9,
    "observed": 4,
-   "sources": 897
+   "sources": 902
   }
  },
  "sources": [
@@ -2273,6 +2273,19 @@
    "via": null
   },
   {
+   "id": "SRC-2de8f7597b",
+   "url": "https://blog.railway.com/p/incident-report-october-security-incident",
+   "title": "Incident Report: October 21st Security Attack",
+   "publisher": "Railway",
+   "author": "Jacob Cooper, Angelo Saraceno, Sarah Bedell, Luca Casonato",
+   "published": "2026-11-10",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-2e582bbe49",
    "url": "https://www.mbl.is/frettir/innlent/2026/11/26/hvetja_islensk_fyrirtaeki_til_ad_bregdast_vid_an_ta/",
    "title": "Hvetja íslensk fyrirtæki til að bregðast við án tafar",
@@ -3778,6 +3791,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-4e2cdff813",
+   "url": "https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company",
+   "title": "Autonomous AI Agents are breaking into hundreds of Online Retailers for $25 a target in an ongoing campaign",
+   "publisher": "Gambit Security",
+   "author": "Eyal Sela",
+   "published": "2026-09-22",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
@@ -6215,6 +6241,19 @@
    "via": null
   },
   {
+   "id": "SRC-84a45d7520",
+   "url": "https://gambit.security/blog-posts/a-single-operator-two-ai-platforms-nine-government-agencies-the-full-technical-report",
+   "title": "A Single Operator, Two AI Platforms, Nine Government Agencies: The Full Technical Report",
+   "publisher": "Gambit Security",
+   "author": "Eyal Sela",
+   "published": "2026-04-10",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-84c7b876cd",
    "url": "https://es.ara.cat/economia/tecnologia/robo-masivo-datos-contribuyentes-agencia-tributaria_1_5946986.html",
    "title": "Robo masivo de datos de contribuyentes en la Agencia Tributaria",
@@ -8377,6 +8416,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-b1b20ef14b",
+   "url": "https://thehackernews.com/2026/08/aurora-ransomware-operators-use-cursor.html",
+   "title": "Aurora Ransomware Operators Use Cursor AI in Attacks Against 10 Targets",
+   "publisher": "The Hacker News",
+   "author": "Ravie Lakshmanan",
+   "published": "2026-08-31",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
@@ -11139,6 +11191,19 @@
    "machine_written": false,
    "via": null,
    "origin": "The Canadian Press"
+  },
+  {
+   "id": "SRC-f1dd3e30e9",
+   "url": "https://gambit.security/blog-posts/aurora-ransomware-targets-esxi-abuses-cursor-agent-for-exploitation",
+   "title": "Aurora ransomware targets ESXi, abuses Cursor Agent for exploitation",
+   "publisher": "Gambit Security",
+   "author": "Eyal Sela",
+   "published": "2026-08-27",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
   },
   {
    "id": "SRC-f2188b3658",

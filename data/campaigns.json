@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T06:53:26Z",
+  "generated": "2026-12-28T07:13:36Z",
   "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 447,
-   "campaigns": 15,
-   "entities": 480,
-   "tools": 7,
-   "vulnerabilities": 8,
+   "events": 448,
+   "campaigns": 16,
+   "entities": 481,
+   "tools": 10,
+   "vulnerabilities": 9,
    "observed": 4,
-   "sources": 897
+   "sources": 902
   }
  },
  "campaigns": [
@@ -25,14 +25,21 @@
    "kind": "operator",
    "status": "published",
    "first_public": {
-    "date": "2026-09-23",
-    "precision": "on_or_before",
+    "date": "2026-09-22",
+    "precision": "day",
     "claims": [
-     "#C2"
+     "#C4"
     ]
    },
    "operators": [],
-   "tools": [],
+   "tools": [
+    "TOOL-cairn",
+    "TOOL-hermes-agent",
+    "TOOL-strix",
+    "TOOL-claude",
+    "TOOL-deepseek",
+    "TOOL-glm"
+   ],
    "vulnerabilities": [],
    "ai_link": {
     "level": 4,
@@ -42,15 +49,30 @@
      "operations",
      "scale_automation"
     ],
-    "tools": [],
+    "tools": [
+     "TOOL-cairn",
+     "TOOL-hermes-agent",
+     "TOOL-strix",
+     "TOOL-claude",
+     "TOOL-deepseek",
+     "TOOL-glm"
+    ],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "Gambit Security publishes its investigation of attack projects run by autonomous agents; framework names in secondary reporting are not yet tied to a primary source.",
+    "rationale": "Gambit Security publishes its reconstruction of the campaign from the operator's staging server and names the three open-source frameworks and the language models used.",
     "claims": [
-     "#C1"
+     "#C1",
+     "#C4"
     ],
     "level_name": "Evidenced",
-    "tool_names": []
+    "tool_names": [
+     "Cairn",
+     "Hermes Agent",
+     "Strix",
+     "Claude",
+     "DeepSeek",
+     "GLM"
+    ]
    },
    "scale": {
     "min": 27,
@@ -59,7 +81,7 @@
      "#C1"
     ]
    },
-   "summary": "Gambit Security counts 105 attack projects run by AI agents in five days in September 2026, with at least 27 organizations compromised. BleepingComputer reports that malicious AI agents stole about 600,000 credit cards and infected more than 100 sites with skimmers.",
+   "summary": "Gambit Security counts 105 attack projects run by AI agents in five days in September 2026, with at least 27 companies compromised and more than 600,000 card records taken from two of them. It names the frameworks Hermes, Strix and Cairn. BleepingComputer reports skimmers on more than 100 sites.",
    "claims": [
     {
      "id": "C1",
@@ -93,10 +115,43 @@
       "SRC-e7dbb42253"
      ],
      "date": "2026-09-26"
+    },
+    {
+     "id": "C4",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security reports, from the attacker's own staging server, that the operator directed the work through Hermes, scanned with Strix and attacked with Cairn, using Claude Opus 4.6, GLM 5.2 and DeepSeek models.",
+     "sources": [
+      "SRC-4e2cdff813"
+     ],
+     "date": "2026-09-22"
+    },
+    {
+     "id": "C5",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security reports that activity goes back to July 2026, that more than 600,000 card records were taken from two companies, and that victims it does not name include a Fortune 500 hospitality company and a major US airline.",
+     "sources": [
+      "SRC-4e2cdff813"
+     ],
+     "date": "2026-09-22"
+    },
+    {
+     "id": "C6",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security reports that the agent dropped 180 tables at a bicycle retailer, backup copies included, while erasing card data after the theft.",
+     "sources": [
+      "SRC-4e2cdff813"
+     ],
+     "date": "2026-09-22"
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-28",
    "members": []
   },
   {
@@ -494,6 +549,106 @@
    "members": [
     "EV-20261214-us-federal-courts"
    ]
+  },
+  {
+   "id": "CMP-aurora-cursor-2026",
+   "name": "Aurora ransomware intrusions run with the Cursor coding agent",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-08-27",
+    "precision": "day",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [
+    "Aurora ransomware operator"
+   ],
+   "tools": [
+    "TOOL-cursor",
+    "TOOL-claude"
+   ],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [
+     "TOOL-cursor",
+     "TOOL-claude"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Gambit Security publishes its analysis of the operator's Cursor Agent sessions and command logs, with indicators. CloudSEK reports the same operator's use of Cursor from its own review of an exposed directory.",
+    "claims": [
+     "#C1",
+     "#C3"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "Cursor Agent",
+     "Claude"
+    ]
+   },
+   "scale": {
+    "value": 10,
+    "claims": [
+     "#C1"
+    ]
+   },
+   "summary": "Gambit Security says an operator linked to Aurora ransomware used the Cursor coding agent, running a Claude model, against 10 organizations between April 8 and May 21, 2026, after gaining access by other means. CloudSEK separately counts more than 20 organizations attacked in nine countries.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security reports that an operator linked to Aurora ransomware used Cursor Agent, running Claude Sonnet, for hands-on work against 10 organizations between April 8 and May 21, 2026, starting from credentials or an existing route into each network.",
+     "sources": [
+      "SRC-f1dd3e30e9"
+     ],
+     "date": "2026-08-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security reports that many of the agent's commands failed at first and were refined, and that it links a second group of eight organizations in six countries to an Aurora operator with medium confidence.",
+     "sources": [
+      "SRC-f1dd3e30e9"
+     ],
+     "date": "2026-08-27"
+    },
+    {
+     "id": "C3",
+     "speaker": "CloudSEK",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "CloudSEK reports, as covered by The Hacker News, that an exposed directory showed attacks on more than 20 organizations in nine countries between April and July 2026 and an operator who used Cursor to plan them.",
+     "sources": [
+      "SRC-b1b20ef14b"
+     ],
+     "date": "2026-08-31"
+    },
+    {
+     "id": "C4",
+     "speaker": "Reuters",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Reuters reports, as covered by The Hacker News, that the companies include Christeyns, Teckentrup, Helideck Certification Agency and Bayou Title.",
+     "sources": [
+      "SRC-b1b20ef14b"
+     ],
+     "date": "2026-08-31"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "members": []
   },
   {
    "id": "CMP-cairn-cloud-credential-hunting",

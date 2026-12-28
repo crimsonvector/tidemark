@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T06:53:26Z",
+  "generated": "2026-12-28T07:13:29Z",
   "data_cutoff": "2026-12-28",
   "counts": {
-   "events": 447,
-   "campaigns": 15,
-   "entities": 480,
-   "tools": 7,
-   "vulnerabilities": 8,
+   "events": 448,
+   "campaigns": 16,
+   "entities": 481,
+   "tools": 10,
+   "vulnerabilities": 9,
    "observed": 4,
-   "sources": 897
+   "sources": 902
   }
  },
  "tools": [
@@ -42,6 +42,34 @@
    ]
   },
   {
+   "id": "TOOL-claude",
+   "name": "Claude",
+   "aliases": [
+    "Claude Code",
+    "Claude Opus",
+    "Claude Sonnet"
+   ],
+   "category": "ai_model",
+   "description": "Gambit Security names Anthropic's Claude models, run through Claude Code, the Cursor agent or an open-source harness, in intrusions it investigated in 2026.",
+   "sources": [
+    "SRC-4e2cdff813",
+    "SRC-84a45d7520",
+    "SRC-f1dd3e30e9"
+   ]
+  },
+  {
+   "id": "TOOL-cursor",
+   "name": "Cursor Agent",
+   "aliases": [
+    "Cursor"
+   ],
+   "category": "ai_enabled_tool",
+   "description": "Gambit Security says an operator linked to Aurora ransomware used the coding agent in the Cursor editor for hands-on intrusion work in April and May 2026.",
+   "sources": [
+    "SRC-f1dd3e30e9"
+   ]
+  },
+  {
    "id": "TOOL-cyberstrikeai",
    "name": "CyberStrikeAI",
    "aliases": [],
@@ -59,6 +87,18 @@
    "description": "Secutec says an attacker used the DeepSeek language model, with altered instructions, to drive an AI agent against organizations in Belgium, France and Switzerland in November 2026.",
    "sources": [
     "SRC-f053a0836b"
+   ]
+  },
+  {
+   "id": "TOOL-glm",
+   "name": "GLM",
+   "aliases": [
+    "GLM 5.2"
+   ],
+   "category": "ai_model",
+   "description": "Gambit Security says an attacker's Strix scanner ran on the GLM 5.2 language model in a campaign against online retailers in 2026.",
+   "sources": [
+    "SRC-4e2cdff813"
    ]
   },
   {

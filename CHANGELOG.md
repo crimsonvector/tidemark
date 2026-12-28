@@ -2,6 +2,10 @@
 
 ## 2026-12-28
 
+- Added: EV-20261020-railway, Railway says an intruder decrypted stored secrets of up to 1.85% of workspaces
+
+## 2026-12-28
+
 - Added: EV-20261116-quironsalud, Quirónsalud says email addresses were taken from its patient portal
 
 ## 2026-12-27

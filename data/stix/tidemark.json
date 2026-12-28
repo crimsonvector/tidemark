@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--9fa5ebed-2f45-52ab-9323-e7b58b8bbbb5",
+ "id": "bundle--c6322267-7af6-55f4-ac5f-2a944f571853",
  "objects": [
   {
    "type": "identity",
@@ -5502,6 +5502,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--bef52c5a-f725-5315-8076-a57eec2f129a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Railway",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--08154b57-19dc-5ece-95df-0ef22e61a2c3",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -7724,6 +7740,40 @@
   },
   {
    "type": "tool",
+   "id": "tool--d5e3c8a3-d3b6-597d-b42a-ef80612863e0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Claude",
+   "description": "Gambit Security names Anthropic's Claude models, run through Claude Code, the Cursor agent or an open-source harness, in intrusions it investigated in 2026.",
+   "aliases": [
+    "Claude Code",
+    "Claude Opus",
+    "Claude Sonnet"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "tool",
+   "id": "tool--cd6d7c91-907f-5165-9e30-921b95c21daa",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Cursor Agent",
+   "description": "Gambit Security says an operator linked to Aurora ransomware used the coding agent in the Cursor editor for hands-on intrusion work in April and May 2026.",
+   "aliases": [
+    "Cursor"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "tool",
    "id": "tool--32c82d96-2f61-553e-9072-619ef2e93b7d",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -7746,6 +7796,22 @@
    "name": "DeepSeek",
    "description": "Secutec says an attacker used the DeepSeek language model, with altered instructions, to drive an AI agent against organizations in Belgium, France and Switzerland in November 2026.",
    "aliases": [],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "tool",
+   "id": "tool--de9cc50e-a368-5bf5-8b89-16e5fdf9fe50",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "GLM",
+   "description": "Gambit Security says an attacker's Strix scanner ran on the GLM 5.2 language model in a campaign against online retailers in 2026.",
+   "aliases": [
+    "GLM 5.2"
+   ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -7913,17 +7979,30 @@
    "description": "Nu HTML Checker project Nu HTML Checker (fixed in 26.12.22). AI-assisted discovery: unknown."
   },
   {
+   "type": "vulnerability",
+   "id": "vulnerability--a65b9d2c-291b-5c21-a2c7-610a23d3d006",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "VULN-railway-build-isolation-2026-10",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Railway Build system. AI-assisted discovery: unknown (by unknown)."
+  },
+  {
    "type": "campaign",
    "id": "campaign--31e49811-227c-5506-9f84-30115f65832e",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
    "name": "AI agent card-skimming attacks on online retailers",
-   "description": "Gambit Security counts 105 attack projects run by AI agents in five days in September 2026, with at least 27 organizations compromised. BleepingComputer reports that malicious AI agents stole about 600,000 credit cards and infected more than 100 sites with skimmers.",
+   "description": "Gambit Security counts 105 attack projects run by AI agents in five days in September 2026, with at least 27 companies compromised and more than 600,000 card records taken from two of them. It names the frameworks Hermes, Strix and Cairn. BleepingComputer reports skimmers on more than 100 sites.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -8049,6 +8128,30 @@
      "source_name": "tidemark",
      "external_id": "CMP-artex-nemesiis-us-government",
      "url": "https://crimsonvector.com/tidemark/#CMP-artex-nemesiis-us-government"
+    }
+   ],
+   "labels": [
+    "ai-link-l4",
+    "kind-operator"
+   ]
+  },
+  {
+   "type": "campaign",
+   "id": "campaign--267f1882-e073-5cac-92f0-3ecf2ab7d07e",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Aurora ransomware intrusions run with the Cursor coding agent",
+   "description": "Gambit Security says an operator linked to Aurora ransomware used the Cursor coding agent, running a Claude model, against 10 organizations between April 8 and May 21, 2026, after gaining access by other means. CloudSEK separately counts more than 20 organizations attacked in nine countries.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "CMP-aurora-cursor-2026",
+     "url": "https://crimsonvector.com/tidemark/#CMP-aurora-cursor-2026"
     }
    ],
    "labels": [
@@ -17802,6 +17905,108 @@
    ],
    "object_refs": [
     "incident--6f81b3de-b9b6-5186-9c7f-83aa49f974ef"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--892e3999-26c4-52de-87a1-d32fba9b0e3c",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Railway says an intruder decrypted stored secrets of up to 1.85% of workspaces",
+   "description": "Railway says an intruder used an unknown flaw in its build system on October 20, 2026 and decrypted stored secrets of up to 1.85% of customer workspaces before eviction the next day. It puts spending on stolen AI keys at about US$740,000. Gambit Security ties the intruder to a rebranded ARTEX.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261020-railway",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261020-railway"
+    }
+   ],
+   "labels": [
+    "ai-link-l3",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--370d27b6-16fd-592a-8d6c-3ba84e0bd723",
+   "spec_version": "2.1",
+   "created": "2026-11-10T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Railway (asserts)",
+   "content": "Railway says an intruder exploited a previously unknown flaw in its build system from 07:28 UTC on October 20, 2026, that an alert reached engineers at 13:58, that the intruder was removed at 09:24 on October 21, and that builds, halted from October 20, returned for all customers on October 22.",
+   "authors": [
+    "Railway"
+   ],
+   "object_refs": [
+    "incident--892e3999-26c4-52de-87a1-d32fba9b0e3c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--612bbdcf-6778-55a2-8000-5c337c95650f",
+   "spec_version": "2.1",
+   "created": "2026-11-10T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Railway (asserts)",
+   "content": "Railway says environment variables were decrypted for at most 1.85% of workspaces, about 100,000, that the histories of 353 builds were read, and that it estimates unauthorized spending on stolen keys at about US$740,000.",
+   "authors": [
+    "Railway"
+   ],
+   "object_refs": [
+    "incident--892e3999-26c4-52de-87a1-d32fba9b0e3c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e7af17a6-501b-56ba-8711-13d8dab5a9e9",
+   "spec_version": "2.1",
+   "created": "2026-11-10T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Railway (asserts)",
+   "content": "Railway says its evidence points to AI models with safeguards removed and to a harness similar to ARTEX, a comparison it credits to Wiz, and that AI provider keys were the main target.",
+   "authors": [
+    "Railway"
+   ],
+   "object_refs": [
+    "incident--892e3999-26c4-52de-87a1-d32fba9b0e3c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--248307e0-1653-55c0-a4be-df8564915e29",
+   "spec_version": "2.1",
+   "created": "2026-12-06T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Gambit Security (asserts)",
+   "content": "Gambit Security's Eyal Sela says he investigated infrastructure associated with the Railway breach, that it ran Ling, a rebranded ARTEX, and that the same actor attacked an AI platform provider and a startup that runs AI agents.",
+   "authors": [
+    "Gambit Security"
+   ],
+   "object_refs": [
+    "incident--892e3999-26c4-52de-87a1-d32fba9b0e3c"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -42688,6 +42893,90 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--26c72fd0-57ac-54b8-92b0-8e955fdffede",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--31e49811-227c-5506-9f84-30115f65832e",
+   "target_ref": "tool--be261e91-e626-50a7-847d-5c2393959473",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--e27db79d-258a-5f01-b8f5-bcc8498a5421",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--31e49811-227c-5506-9f84-30115f65832e",
+   "target_ref": "tool--a82a0e28-d670-568c-aaec-8dbee356f872",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--65c77675-c93e-5207-9e2e-2d22700df838",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--31e49811-227c-5506-9f84-30115f65832e",
+   "target_ref": "tool--bac9073a-0a25-5f6f-9d2d-3856de96b83d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--ccee2cee-fe09-5428-a7f0-efd8b1451d19",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--31e49811-227c-5506-9f84-30115f65832e",
+   "target_ref": "tool--d5e3c8a3-d3b6-597d-b42a-ef80612863e0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--6051456f-e1fb-5942-86ea-bca2181a2ee6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--31e49811-227c-5506-9f84-30115f65832e",
+   "target_ref": "tool--e19c85a4-179b-51e6-a05a-5463b1f279c4",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--396d151c-4b24-50ed-8a41-30373606d593",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--31e49811-227c-5506-9f84-30115f65832e",
+   "target_ref": "tool--de9cc50e-a368-5bf5-8b89-16e5fdf9fe50",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--95d1acb8-cbab-5d18-baae-7fd2efab1a7e",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -42794,6 +43083,34 @@
    "relationship_type": "targets",
    "source_ref": "campaign--3cb95922-ec42-5175-aa2c-387a4bf29b52",
    "target_ref": "vulnerability--7387f065-0151-5702-83c2-dac1c5e679cf",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--af777997-85b4-5e80-9ca3-54a55370486e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--267f1882-e073-5cac-92f0-3ecf2ab7d07e",
+   "target_ref": "tool--cd6d7c91-907f-5165-9e30-921b95c21daa",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--006f043f-5707-5a65-b038-68b33f98af4a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--267f1882-e073-5cac-92f0-3ecf2ab7d07e",
+   "target_ref": "tool--d5e3c8a3-d3b6-597d-b42a-ef80612863e0",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -45286,6 +45603,48 @@
    "relationship_type": "related-to",
    "source_ref": "incident--6f81b3de-b9b6-5186-9c7f-83aa49f974ef",
    "target_ref": "identity--3cf2f2d5-0814-5825-9bc7-20847913e962",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--a3594894-9cb1-5b3e-976f-d2fda0e357e0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--892e3999-26c4-52de-87a1-d32fba9b0e3c",
+   "target_ref": "identity--bef52c5a-f725-5315-8076-a57eec2f129a",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--f1fab77d-1e9d-5e72-b097-5160d9f78482",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--892e3999-26c4-52de-87a1-d32fba9b0e3c",
+   "target_ref": "tool--e53a1762-696e-5fe1-9767-1d63052e2d17",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--13c8b440-a47a-5ba8-83b1-b7ee68d58955",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--892e3999-26c4-52de-87a1-d32fba9b0e3c",
+   "target_ref": "vulnerability--a65b9d2c-291b-5c21-a2c7-610a23d3d006",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
