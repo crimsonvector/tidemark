@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T12:11:49Z",
-  "data_cutoff": "2026-12-28",
+  "generated": "2026-12-29T07:16:59Z",
+  "data_cutoff": "2026-12-29",
   "counts": {
-   "events": 466,
+   "events": 469,
    "campaigns": 17,
-   "entities": 499,
+   "entities": 504,
    "tools": 10,
-   "vulnerabilities": 9,
+   "vulnerabilities": 10,
    "observed": 4,
-   "sources": 938
+   "sources": 951
   }
  },
  "events": [
@@ -59240,11 +59240,12 @@
   },
   {
    "id": "EV-20261220-state-of-wyoming",
-   "title": "State of Wyoming takes web servers offline after unauthorized activity",
+   "title": "Wyoming declares an emergency after attacks on state web servers; personal data taken",
    "status": "published",
-   "lane": "B",
+   "lane": "A",
    "event_types": [
     "intrusion",
+    "data_breach",
     "outage",
     "precautionary_takedown"
    ],
@@ -59288,18 +59289,24 @@
      "Governor's website",
      "Secretary of State online services"
     ],
-    "data_types": []
+    "data_types": [
+     "personal information"
+    ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 2,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No source read ties AI to this event; the governor's office names no attacker.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "The director of Wyoming's technology agency, speaking for the victim, says AI assisted the attack of December 25. He names no tool, model or method in the accounts read, so the L3 test is not met.",
+    "claims": [
+     "#C5"
+    ],
+    "level_name": "Asserted",
     "tool_names": []
    },
    "campaigns": [],
@@ -59319,9 +59326,9 @@
      ]
     },
     "data": {
-     "score": 0,
+     "score": 1,
      "claims": [
-      "#C1"
+      "#C4"
      ]
     },
     "consequence": {
@@ -59331,8 +59338,8 @@
      ]
     }
    },
-   "confidence": "Moderate",
-   "summary": "The office of Wyoming Governor Mark Gordon said on December 20, 2026 that the state detected unauthorized activity on a group of state web servers and took them offline as a precaution, leaving the governor's website and several Secretary of State online services unavailable. It said there was no indication that personal information was taken.",
+   "confidence": "High",
+   "summary": "Wyoming took state web servers offline on December 20, 2026 after an intrusion and was attacked again on December 25. Governor Mark Gordon declared an emergency on December 28 and said some personal information was taken. The state's technology director says AI assisted the second attack. No tool or attacker is named.",
    "claims": [
     {
      "id": "C1",
@@ -59366,11 +59373,57 @@
       "SRC-4c553de9b7"
      ],
      "date": "2026-12-21"
+    },
+    {
+     "id": "C4",
+     "speaker": "Governor Mark Gordon",
+     "speaker_type": "victim",
+     "stance": "disputes",
+     "statement": "Governor Mark Gordon says on December 28, 2026 that some personal information was taken, as the Associated Press and Cowboy State Daily report. The state has not said whose data or how much.",
+     "sources": [
+      "SRC-8d9825cd70",
+      "SRC-0468366052"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C5",
+     "speaker": "Jeff Clines, Wyoming's chief information officer",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Jeff Clines, director of Enterprise Technology Services, says artificial intelligence assisted the attack of December 25, 2026, and that like the one of December 20 it targeted the state's web servers and tried to steal machine keys, as the Associated Press reports.",
+     "sources": [
+      "SRC-8d9825cd70"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C6",
+     "speaker": "Governor Mark Gordon",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Governor Mark Gordon's order of December 28, 2026 declares a state of emergency and lists CGI's shutdown of December 8, a mass exploitation event of December 9 and attacks on web servers on December 20 and 25, as Wyoming Public Media and Cowboy State Daily report.",
+     "sources": [
+      "SRC-c584d02b56",
+      "SRC-0468366052"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C7",
+     "speaker": "Greg Porter",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Adjutant General Greg Porter says five National Guard members began cyber duty on December 28, 2026 and that it is too early to attribute the attacks, as Cowboy State Daily reports.",
+     "sources": [
+      "SRC-0468366052"
+     ],
+     "date": "2026-12-28"
     }
    ],
    "first_seen": "2026-12-22",
-   "last_updated": "2026-12-23",
-   "last_verified": "2026-12-23",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
    "clients": [],
    "sector_groups": [
     "government"
@@ -61882,6 +61935,180 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261222-paribu"
   },
   {
+   "id": "EV-20261222-unifyr",
+   "title": "Unifyr keeps its partner-portal platform offline after a security incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-unifyr",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Unifyr",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Partner portals",
+     "Single sign-on and API",
+     "Lead and deal management"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C4"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C2",
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Unifyr, which runs partner portals for other companies, says it took its platform offline on December 23, 2026 after a security incident and will reopen it in stages. Its clients Enreach and Hornetsecurity suspended their portals. Enreach's notice describes unauthorized access to Unifyr's platform and databases. No theft of data is confirmed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Unifyr",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Unifyr says it took its platform offline for security reasons on December 23, 2026 after a security incident, in both its US and EU data centers, that it will reopen in stages with no date set, and that partners should change passwords they reuse elsewhere.",
+     "sources": [
+      "SRC-b68e4ea388"
+     ],
+     "date": "2026-12-26"
+    },
+    {
+     "id": "C2",
+     "speaker": "Enreach",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Enreach's notice, as Borncity relays it, says that Unifyr reported unauthorized access to its platform and databases on December 22 and 23, 2026, that the INTOUCH partner portal is offline as a result, and that it is not yet known whether partner data is affected.",
+     "sources": [
+      "SRC-31ab1cc79e"
+     ],
+     "date": "2026-12-24"
+    },
+    {
+     "id": "C3",
+     "speaker": "Hornetsecurity",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Hornetsecurity tells its partners, in an email that FrenchBreaches obtained, that it suspended its partner portal after the incident at Unifyr and recommends changing passwords.",
+     "sources": [
+      "SRC-416c28013c"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C4",
+     "speaker": "FrenchBreaches",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "FrenchBreaches reports that the platform was still offline on December 28, 2026, and that no theft of data or passwords has been confirmed.",
+     "sources": [
+      "SRC-0e9017ce36"
+     ],
+     "date": "2026-12-28"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [
+    {
+     "entity": "ORG-enreach",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Enreach",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-hornetsecurity",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Hornetsecurity",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261222-unifyr"
+  },
+  {
    "id": "EV-20261222-united-states-postal-service",
    "title": "US Postal Service says it contained a cyberattack after finding suspicious activity",
    "status": "published",
@@ -62544,6 +62771,161 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261224-bank-of-india"
   },
   {
+   "id": "EV-20261224-citrix",
+   "title": "Citrix says an intruder copied customer data from its hosted device-management service",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-citrix",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Citrix",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-28",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Citrix Endpoint Management (cloud)"
+    ],
+    "data_types": [
+     "user names, emails and mobile numbers",
+     "device details including location history",
+     "directory and gateway settings",
+     "credentials, tokens, certificates and keys"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [
+     "CVE-2026-90436"
+    ],
+    "defender_use": false,
+    "rationale": "Citrix names the flaw used and says the attack has not been attributed. No source read mentions AI in this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Citrix says an attacker entered its hosted Endpoint Management service on December 24, 2026 through a flaw in the outdated Apache Axis 1.4 component and copied some customers' data. It treats every credential and key those customers stored there as exposed. It gives no number of customers and says no other product was reached.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Citrix",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Citrix says an attacker took over one server of its cloud Endpoint Management service on December 24, 2026 through CVE-2026-90436, a flaw in Apache Axis 1.4, reached service credentials, customer databases and backups, and copied customer data that may include device location history, directory settings, credentials and keys.",
+     "sources": [
+      "SRC-ab6ca2529a"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C2",
+     "speaker": "Citrix",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Citrix says the incident affects some cloud customers, whom it notified directly, that it treats all their stored credentials and keys as exposed, encrypted ones included, and that it has no evidence that any other product was accessed.",
+     "sources": [
+      "SRC-ab6ca2529a"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C3",
+     "speaker": "The Hacker News",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Hacker News reports that Citrix disclosed the theft on Monday, December 28, 2026, 36 days after CISA listed the flaw as exploited, and that Citrix has not given a number of affected organizations.",
+     "sources": [
+      "SRC-94b0dd7a8d"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C4",
+     "speaker": "CISA",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "CISA lists CVE-2026-90436 in Apache Axis as exploited since November 18, 2026, in its Known Exploited Vulnerabilities catalog, with a federal deadline of November 21.",
+     "sources": [
+      "SRC-07497e64f7"
+     ],
+     "date": "2026-11-18"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261224-citrix"
+  },
+  {
    "id": "EV-20261224-csb-bank",
    "title": "CSB Bank reports unauthorised transactions in customer accounts after a cyber incident",
    "status": "published",
@@ -62890,6 +63272,149 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261224-praemium"
+  },
+  {
+   "id": "EV-20261224-university-of-arizona",
+   "title": "University of Arizona shuts off email, Wi-Fi and course systems after an incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-university-of-arizona",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "University of Arizona",
+     "kind": "education",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-26",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Campus Wi-Fi",
+     "Email and Microsoft 365",
+     "Course systems",
+     "Student and staff portals"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The university does not mention AI. The Record's article pairs the event with remarks about AI by Carnegie Mellon and the College Board; those concern other attacks and other schools.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "The University of Arizona says a cybersecurity incident on December 24, 2026 led it to cut access to every system that needs a campus login, including email, Wi-Fi and course platforms. Winter classes were delayed until December 29. It says it cannot confirm whether personal financial information was stolen.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "University of Arizona",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The University of Arizona says a cybersecurity incident occurred on Thursday, December 24, 2026, and that as a precaution it removed access to systems that need a campus login, among them Microsoft 365, UAccess, Brightspace and Box, in a campus message of December 26.",
+     "sources": [
+      "SRC-fbba19c683"
+     ],
+     "date": "2026-12-26"
+    },
+    {
+     "id": "C2",
+     "speaker": "University of Arizona",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The University of Arizona says on December 27, 2026 that campus Wi-Fi, email, Zoom and other systems remain unavailable, that winter session classes are briefly delayed, and that its investigation is in its early stages.",
+     "sources": [
+      "SRC-fbba19c683",
+      "SRC-8fc898b2f5"
+     ],
+     "date": "2026-12-27"
+    },
+    {
+     "id": "C3",
+     "speaker": "University of Arizona",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The University of Arizona says on December 28, 2026 that it cannot confirm whether any personal financial information was stolen, as The Cyber Express reports, and that classes resume on Tuesday through a temporary solution, as KOLD reports.",
+     "sources": [
+      "SRC-7e7380fd59",
+      "SRC-08edbc3a9c"
+     ],
+     "date": "2026-12-28"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261224-university-of-arizona"
   },
   {
    "id": "EV-20261225-coinbase",

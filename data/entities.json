@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T12:11:49Z",
-  "data_cutoff": "2026-12-28",
+  "generated": "2026-12-29T07:16:53Z",
+  "data_cutoff": "2026-12-29",
   "counts": {
-   "events": 466,
+   "events": 469,
    "campaigns": 17,
-   "entities": 499,
+   "entities": 504,
    "tools": 10,
-   "vulnerabilities": 9,
+   "vulnerabilities": 10,
    "observed": 4,
-   "sources": 938
+   "sources": 951
   }
  },
  "entities": [
@@ -1320,6 +1320,21 @@
    "ticker": null
   },
   {
+   "id": "ORG-citrix",
+   "name": "Citrix",
+   "aliases": [
+    "Cloud Software Group",
+    "Citrix Systems"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": false,
+   "ticker": null
+  },
+  {
    "id": "ORG-city-of-omaha",
    "name": "City of Omaha",
    "aliases": [
@@ -1950,6 +1965,20 @@
    "naics": null,
    "country": "AU",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-enreach",
+   "name": "Enreach",
+   "aliases": [
+    "Swyx"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "NL",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -2641,6 +2670,18 @@
    "sector_group": "finance_insurance",
    "naics": null,
    "country": "HK",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-hornetsecurity",
+   "name": "Hornetsecurity",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "DE",
    "public_company": null,
    "ticker": null
   },
@@ -6304,6 +6345,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-unifyr",
+   "name": "Unifyr",
+   "aliases": [
+    "Zift Solutions"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-united-states-postal-service",
    "name": "United States Postal Service",
    "aliases": [
@@ -6344,6 +6399,18 @@
    "naics": null,
    "country": "CH",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-university-of-arizona",
+   "name": "University of Arizona",
+   "aliases": [],
+   "kind": "education",
+   "government_level": null,
+   "sector_group": "education_research",
+   "naics": "61",
+   "country": "US",
+   "public_company": false,
    "ticker": null
   },
   {

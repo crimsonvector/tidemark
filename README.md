@@ -8,16 +8,16 @@ Site: https://crimsonvector.com/tidemark/
 
 | File | Contents |
 |---|---|
-| `data/events.json`, `data/events.csv` | Events (466) |
+| `data/events.json`, `data/events.csv` | Events (469) |
 | `data/campaigns.json` | Campaigns and exploitation waves (17) |
 | `data/entities.json`, `data/tools.json`, `data/vulnerabilities.json` | Referenced organizations, tools and vulnerabilities |
 | `data/claims.csv` | Every claim: speaker, stance, statement, date, sources |
-| `data/sources.json`, `data/sources.csv` | Sources (938) with tier and language |
+| `data/sources.json`, `data/sources.csv` | Sources (951) with tier and language |
 | `data/stix/tidemark.json` | STIX 2.1 bundle |
 | `METHODOLOGY.md` | Inclusion, evidence scale, publication and editorial rules |
 | `CHANGELOG.md` | Dated additions, updates and withdrawals |
 
-Data cut-off: 2026-12-28.
+Data cut-off: 2026-12-29.
 
 ## License and attribution
 

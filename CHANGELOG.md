@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-29
+
+- Added: EV-20261222-unifyr, Unifyr keeps its partner-portal platform offline after a security incident
+- Added: EV-20261224-citrix, Citrix says an intruder copied customer data from its hosted device-management service
+- Added: EV-20261224-university-of-arizona, University of Arizona shuts off email, Wi-Fi and course systems after an incident
+- Updated: EV-20261220-state-of-wyoming, Wyoming declares an emergency after attacks on state web servers; personal data taken
+
 ## 2026-12-28
 
 - Added: EV-20261001-unnamed-russian-company-bizone, Unnamed Russian company loses confidential data to intruders, BI.ZONE says

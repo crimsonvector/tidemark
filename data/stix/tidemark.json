@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--08ae209c-39dc-5a54-8297-b0885f2982d4",
+ "id": "bundle--ecbe120b-8d56-5b4b-8edd-1478ff39bbd7",
  "objects": [
   {
    "type": "identity",
@@ -1502,6 +1502,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--1dfb538c-91bd-5e69-b38b-4668bd5cc663",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Citrix",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--54e6b1a2-0be3-5e4a-89d2-878b7833ee83",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2215,6 +2231,22 @@
    "identity_class": "organization",
    "sectors": [
     "energy_utilities_transport"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--42e26461-58d4-58e8-b4fd-c8cb8b344636",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Enreach",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -3015,6 +3047,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--9ccd3658-0bf6-508f-969a-36f77cdd9ad7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Hornetsecurity",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7214,6 +7262,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--879eaf61-40e5-5ac4-b9b3-36cd633a7d3f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Unifyr",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--3c1bd688-21fa-5fc3-bdd6-88afd66584ea",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -7252,6 +7316,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Università della Svizzera italiana",
+   "identity_class": "organization",
+   "sectors": [
+    "education_research"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--5a811a62-9fdd-581d-97a6-3271000cb288",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "University of Arizona",
    "identity_class": "organization",
    "sectors": [
     "education_research"
@@ -8185,6 +8265,25 @@
     {
      "source_name": "cve",
      "external_id": "CVE-2026-41940"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--eff99605-9bad-5791-920f-10196e0319b5",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "CVE-2026-90436",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "description": "Apache Axis 1.x (end of life). AI-assisted discovery: unknown (by unknown).",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-90436"
     }
    ]
   },
@@ -42313,13 +42412,13 @@
    "id": "incident--9836e846-3e68-5629-a499-603c179cad5a",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
-   "name": "State of Wyoming takes web servers offline after unauthorized activity",
-   "description": "The office of Wyoming Governor Mark Gordon said on December 20, 2026 that the state detected unauthorized activity on a group of state web servers and took them offline as a precaution, leaving the governor's website and several Secretary of State online services unavailable. It said there was no indication that personal information was taken.",
+   "name": "Wyoming declares an emergency after attacks on state web servers; personal data taken",
+   "description": "Wyoming took state web servers offline on December 20, 2026 after an intrusion and was attacked again on December 25. Governor Mark Gordon declared an emergency on December 28 and said some personal information was taken. The state's technology director says AI assisted the second attack. No tool or attacker is named.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -42328,9 +42427,10 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
-    "lane-B",
+    "ai-link-l2",
+    "lane-A",
     "intrusion",
+    "data_breach",
     "outage",
     "precautionary_takedown"
    ]
@@ -42340,7 +42440,7 @@
    "id": "note--65312536-83de-5ce0-a882-31062dc39a5e",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Office of Governor Mark Gordon (asserts)",
    "content": "The office of Wyoming Governor Mark Gordon said on December 20, 2026 that the state detected unauthorized activity on a group of state web servers early that morning, that cybersecurity teams took the servers offline as a precaution, making the governor's website and several Secretary of State online services temporarily unavailable, and that there was no indication personal information was taken, as reported by Cowboy State Daily.",
@@ -42359,7 +42459,7 @@
    "id": "note--1abfae13-d1a8-5881-a0d4-a5b042513fe1",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Kristi Racines (asserts)",
    "content": "Wyoming State Auditor Kristi Racines said the shutdown of CGI's payroll and payment system, used by Wyoming and other states, on December 8, 2026 was a separate event, and that the system was again dispensing payments, as reported by Cowboy State Daily.",
@@ -42378,12 +42478,88 @@
    "id": "note--3014ca6d-dd1e-5db6-8de2-d87e1ec520fe",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Office of Governor Mark Gordon (asserts)",
    "content": "The office of Wyoming Governor Mark Gordon said that the state detected unauthorized activity on a group of government web servers on December 20, 2026 and took them offline as a precaution, disrupting the governor's website and several Secretary of State online services, that there was no indication personal information was taken and that the investigation was ongoing, as Intelligent CIO reports.",
    "authors": [
     "Office of Governor Mark Gordon"
+   ],
+   "object_refs": [
+    "incident--9836e846-3e68-5629-a499-603c179cad5a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0e99ce88-27b5-5bce-bee9-b19e0f2b677c",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Governor Mark Gordon (disputes)",
+   "content": "Governor Mark Gordon says on December 28, 2026 that some personal information was taken, as the Associated Press and Cowboy State Daily report. The state has not said whose data or how much.",
+   "authors": [
+    "Governor Mark Gordon"
+   ],
+   "object_refs": [
+    "incident--9836e846-3e68-5629-a499-603c179cad5a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c6f52b83-4833-5764-b3ba-24b8c7ae026e",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Jeff Clines, Wyoming's chief information officer (asserts)",
+   "content": "Jeff Clines, director of Enterprise Technology Services, says artificial intelligence assisted the attack of December 25, 2026, and that like the one of December 20 it targeted the state's web servers and tried to steal machine keys, as the Associated Press reports.",
+   "authors": [
+    "Jeff Clines, Wyoming's chief information officer"
+   ],
+   "object_refs": [
+    "incident--9836e846-3e68-5629-a499-603c179cad5a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a6f0e416-e91b-5079-8611-d5018a79f228",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Governor Mark Gordon (asserts)",
+   "content": "Governor Mark Gordon's order of December 28, 2026 declares a state of emergency and lists CGI's shutdown of December 8, a mass exploitation event of December 9 and attacks on web servers on December 20 and 25, as Wyoming Public Media and Cowboy State Daily report.",
+   "authors": [
+    "Governor Mark Gordon"
+   ],
+   "object_refs": [
+    "incident--9836e846-3e68-5629-a499-603c179cad5a"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--60290afc-aa9e-5d8f-8254-440628e5b145",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Greg Porter (asserts)",
+   "content": "Adjutant General Greg Porter says five National Guard members began cyber duty on December 28, 2026 and that it is too early to attribute the attacks, as Cowboy State Daily reports.",
+   "authors": [
+    "Greg Porter"
    ],
    "object_refs": [
     "incident--9836e846-3e68-5629-a499-603c179cad5a"
@@ -43642,6 +43818,110 @@
   },
   {
    "type": "incident",
+   "id": "incident--767c4172-0c94-53f4-997d-a84d48e642f6",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Unifyr keeps its partner-portal platform offline after a security incident",
+   "description": "Unifyr, which runs partner portals for other companies, says it took its platform offline on December 23, 2026 after a security incident and will reopen it in stages. Its clients Enreach and Hornetsecurity suspended their portals. Enreach's notice describes unauthorized access to Unifyr's platform and databases. No theft of data is confirmed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261222-unifyr",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261222-unifyr"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--756a8fb9-f421-5783-8855-353bd05b871f",
+   "spec_version": "2.1",
+   "created": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Unifyr (asserts)",
+   "content": "Unifyr says it took its platform offline for security reasons on December 23, 2026 after a security incident, in both its US and EU data centers, that it will reopen in stages with no date set, and that partners should change passwords they reuse elsewhere.",
+   "authors": [
+    "Unifyr"
+   ],
+   "object_refs": [
+    "incident--767c4172-0c94-53f4-997d-a84d48e642f6"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--32e3e7be-02da-5140-b0c0-48390e96a20f",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Enreach (asserts)",
+   "content": "Enreach's notice, as Borncity relays it, says that Unifyr reported unauthorized access to its platform and databases on December 22 and 23, 2026, that the INTOUCH partner portal is offline as a result, and that it is not yet known whether partner data is affected.",
+   "authors": [
+    "Enreach"
+   ],
+   "object_refs": [
+    "incident--767c4172-0c94-53f4-997d-a84d48e642f6"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--28e3e08c-7403-52d8-8111-609bb0b54ac5",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hornetsecurity (asserts)",
+   "content": "Hornetsecurity tells its partners, in an email that FrenchBreaches obtained, that it suspended its partner portal after the incident at Unifyr and recommends changing passwords.",
+   "authors": [
+    "Hornetsecurity"
+   ],
+   "object_refs": [
+    "incident--767c4172-0c94-53f4-997d-a84d48e642f6"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0f19a0f5-abc8-5821-9e45-6133c6e34523",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "FrenchBreaches (asserts)",
+   "content": "FrenchBreaches reports that the platform was still offline on December 28, 2026, and that no theft of data or passwords has been confirmed.",
+   "authors": [
+    "FrenchBreaches"
+   ],
+   "object_refs": [
+    "incident--767c4172-0c94-53f4-997d-a84d48e642f6"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--c1561312-ca1d-5fbe-a942-87e48c84adb9",
    "spec_version": "2.1",
    "created": "2026-12-23T00:00:00.000Z",
@@ -44020,6 +44300,109 @@
   },
   {
    "type": "incident",
+   "id": "incident--584c10c0-ec0e-5278-a34c-c588aeaf64c0",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Citrix says an intruder copied customer data from its hosted device-management service",
+   "description": "Citrix says an attacker entered its hosted Endpoint Management service on December 24, 2026 through a flaw in the outdated Apache Axis 1.4 component and copied some customers' data. It treats every credential and key those customers stored there as exposed. It gives no number of customers and says no other product was reached.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261224-citrix",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261224-citrix"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4c138ee2-f5f1-54c8-8cce-dce054812b15",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Citrix (asserts)",
+   "content": "Citrix says an attacker took over one server of its cloud Endpoint Management service on December 24, 2026 through CVE-2026-90436, a flaw in Apache Axis 1.4, reached service credentials, customer databases and backups, and copied customer data that may include device location history, directory settings, credentials and keys.",
+   "authors": [
+    "Citrix"
+   ],
+   "object_refs": [
+    "incident--584c10c0-ec0e-5278-a34c-c588aeaf64c0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f8b0522d-dc60-580f-90f6-0f8d42b34957",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Citrix (asserts)",
+   "content": "Citrix says the incident affects some cloud customers, whom it notified directly, that it treats all their stored credentials and keys as exposed, encrypted ones included, and that it has no evidence that any other product was accessed.",
+   "authors": [
+    "Citrix"
+   ],
+   "object_refs": [
+    "incident--584c10c0-ec0e-5278-a34c-c588aeaf64c0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5d85b42c-ed32-57e5-ac56-72577e086fe9",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Hacker News (asserts)",
+   "content": "The Hacker News reports that Citrix disclosed the theft on Monday, December 28, 2026, 36 days after CISA listed the flaw as exploited, and that Citrix has not given a number of affected organizations.",
+   "authors": [
+    "The Hacker News"
+   ],
+   "object_refs": [
+    "incident--584c10c0-ec0e-5278-a34c-c588aeaf64c0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--6e5971ab-be7b-52e9-bffe-ad54b94140df",
+   "spec_version": "2.1",
+   "created": "2026-11-18T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CISA (asserts)",
+   "content": "CISA lists CVE-2026-90436 in Apache Axis as exploited since November 18, 2026, in its Known Exploited Vulnerabilities catalog, with a federal deadline of November 21.",
+   "authors": [
+    "CISA"
+   ],
+   "object_refs": [
+    "incident--584c10c0-ec0e-5278-a34c-c588aeaf64c0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--3bf86e78-89e9-55b1-b017-be7ffc205767",
    "spec_version": "2.1",
    "created": "2026-12-27T00:00:00.000Z",
@@ -44168,6 +44551,90 @@
    ],
    "object_refs": [
     "incident--13d24ec5-1a14-5a24-8d0b-d08264f23f4b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "University of Arizona shuts off email, Wi-Fi and course systems after an incident",
+   "description": "The University of Arizona says a cybersecurity incident on December 24, 2026 led it to cut access to every system that needs a campus login, including email, Wi-Fi and course platforms. Winter classes were delayed until December 29. It says it cannot confirm whether personal financial information was stolen.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261224-university-of-arizona",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261224-university-of-arizona"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f13c1c35-c908-5279-b90c-804ed25f71e7",
+   "spec_version": "2.1",
+   "created": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "University of Arizona (asserts)",
+   "content": "The University of Arizona says a cybersecurity incident occurred on Thursday, December 24, 2026, and that as a precaution it removed access to systems that need a campus login, among them Microsoft 365, UAccess, Brightspace and Box, in a campus message of December 26.",
+   "authors": [
+    "University of Arizona"
+   ],
+   "object_refs": [
+    "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e3da2d6a-7af8-5564-96ef-42fffc900f47",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "University of Arizona (asserts)",
+   "content": "The University of Arizona says on December 27, 2026 that campus Wi-Fi, email, Zoom and other systems remain unavailable, that winter session classes are briefly delayed, and that its investigation is in its early stages.",
+   "authors": [
+    "University of Arizona"
+   ],
+   "object_refs": [
+    "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0bfc44ee-3274-5ee7-944b-424b1cd316f2",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "University of Arizona (asserts)",
+   "content": "The University of Arizona says on December 28, 2026 that it cannot confirm whether any personal financial information was stolen, as The Cyber Express reports, and that classes resume on Tuesday through a temporary solution, as KOLD reports.",
+   "authors": [
+    "University of Arizona"
+   ],
+   "object_refs": [
+    "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -52330,6 +52797,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--a784433d-a28c-58c2-94f3-40ed6b4a1eb9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--767c4172-0c94-53f4-997d-a84d48e642f6",
+   "target_ref": "identity--879eaf61-40e5-5ac4-b9b3-36cd633a7d3f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--c2d16c5d-4e79-57b8-9012-7429543b85b9",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -52400,6 +52881,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--3ea022b7-3804-53b7-8d93-bd4b2fdbbf87",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--584c10c0-ec0e-5278-a34c-c588aeaf64c0",
+   "target_ref": "identity--1dfb538c-91bd-5e69-b38b-4668bd5cc663",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--fd4d5a3c-e6af-5933-a714-338af615473c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--584c10c0-ec0e-5278-a34c-c588aeaf64c0",
+   "target_ref": "vulnerability--eff99605-9bad-5791-920f-10196e0319b5",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--5c0e4659-600d-5e6d-bd77-9d944cbed3c3",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -52436,6 +52945,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--13d24ec5-1a14-5a24-8d0b-d08264f23f4b",
    "target_ref": "identity--6953337e-3650-5ede-aa70-251d8a22e736",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--8e24454c-cf7b-5120-885e-4e1a6a847307",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369",
+   "target_ref": "identity--5a811a62-9fdd-581d-97a6-3271000cb288",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

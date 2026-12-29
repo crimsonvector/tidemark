@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-28T12:11:49Z",
-  "data_cutoff": "2026-12-28",
+  "generated": "2026-12-29T07:16:53Z",
+  "data_cutoff": "2026-12-29",
   "counts": {
-   "events": 466,
+   "events": 469,
    "campaigns": 17,
-   "entities": 499,
+   "entities": 504,
    "tools": 10,
-   "vulnerabilities": 9,
+   "vulnerabilities": 10,
    "observed": 4,
-   "sources": 938
+   "sources": 951
   }
  },
  "sources": [
@@ -198,6 +198,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0468366052",
+   "url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/",
+   "title": "Personal Information Stolen In Wyoming Cyberattacks, State Braces For More",
+   "publisher": "Cowboy State Daily",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -445,6 +458,19 @@
    "tier": "C",
    "language": "nl",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-08edbc3a9c",
+   "url": "https://www.kold.com/2026/12/29/university-arizona-winter-classes-resume-after-cybersecurity-incident/",
+   "title": "University of Arizona winter classes to resume after cybersecurity incident",
+   "publisher": "KOLD",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -745,6 +771,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0e9017ce36",
+   "url": "https://frenchbreaches.com/en/blog/unifyr-cyberattack-outage-passwords-businesses",
+   "title": "IT provider down for five days, businesses urged to change passwords",
+   "publisher": "FrenchBreaches",
+   "author": "Sébastien F.",
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -2599,6 +2638,19 @@
    "via": null
   },
   {
+   "id": "SRC-31ab1cc79e",
+   "url": "https://borncity.com/blog/2026/12/24/sicherheits-news-sammelbeitrag-zum-24-12-2026/",
+   "title": "Sicherheits-News: Sammelbeitrag zum 24.12.2026",
+   "publisher": "Borncity",
+   "author": "Günter Born",
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "de",
+   "accessed": "2026-12-29",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-327e15915e",
    "url": "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/",
    "title": "Officials: CT unemployment system to be back online next week",
@@ -3389,6 +3441,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-416c28013c",
+   "url": "https://frenchbreaches.com/en/blog/hornetsecurity-proofpoint-unifyr-cyberattack-passwords",
+   "title": "Email security giant suspends its partner portal and recommends changing passwords",
+   "publisher": "FrenchBreaches",
+   "author": "Sébastien F.",
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -6255,6 +6320,19 @@
    "via": null
   },
   {
+   "id": "SRC-7e7380fd59",
+   "url": "https://thecyberexpress.com/university-of-arizona-cyberattack/",
+   "title": "University Of Arizona Cyberattack Shuts Down Campus Systems",
+   "publisher": "The Cyber Express",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-29",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-7ef8b6638e",
    "url": "https://bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system",
    "title": "Hackers reportedly breached CIA intelligence analysis system (FinCEN disclosure the same day)",
@@ -7026,6 +7104,19 @@
    "via": null
   },
   {
+   "id": "SRC-8d9825cd70",
+   "url": "https://www.usnews.com/news/best-states/wyoming/articles/2026-12-28/personal-data-compromised-in-recent-cyberattacks-on-wyomings-state-servers",
+   "title": "Personal Data Compromised in Recent Cyberattacks on Wyoming's State Servers",
+   "publisher": "Associated Press",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-29",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-8db29006bd",
    "url": "https://energetyka24.com/energetyka/elektroenergetyka/19-rekomendacji-dla-spolek-skarbu-panstwa-map-odpowiada-na-cyberzagrozenia",
    "title": "19 rekomendacji dla spółek Skarbu Państwa. MAP odpowiada na cyberzagrożenia",
@@ -7153,6 +7244,19 @@
    "tier": "C",
    "language": "pt",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-8fc898b2f5",
+   "url": "https://therecord.media/arizona-cyberattack-university-ai",
+   "title": "University of Arizona delays classes after cyberattack",
+   "publisher": "The Record",
+   "author": "Jonathan Greig",
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -7336,6 +7440,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-94b0dd7a8d",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "title": "Citrix Says Hacker Stole Customer Data",
+   "publisher": "The Hacker News",
+   "author": null,
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -8409,6 +8526,19 @@
    "via": null
   },
   {
+   "id": "SRC-ab6ca2529a",
+   "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/",
+   "title": "Notice of Security Incident: Citrix Endpoint Management Cloud Service",
+   "publisher": "Citrix",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-29",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-abbc6ec722",
    "url": "https://www.mbl.is/frettir/innlent/2026/11/25/1984_telja_liklegt_ad_netarasin_se_af_halfu_thjodri/",
    "title": "1984 telja líklegt að netárásin sé af hálfu þjóðríkis",
@@ -8808,6 +8938,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-b68e4ea388",
+   "url": "https://status.unifyr.com/incidents/vvyl9b0fczth",
+   "title": "Unifyr Status: incident vvyl9b0fczth",
+   "publisher": "Unifyr",
+   "author": null,
+   "published": "2026-12-26",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -9476,6 +9619,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-18",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-c584d02b56",
+   "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks",
+   "title": "Wyoming governor declares state of emergency over cyberattacks",
+   "publisher": "Wyoming Public Media",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -12063,6 +12219,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-fbba19c683",
+   "url": "https://it.arizona.edu/incident",
+   "title": "Cybersecurity Incident Updates",
+   "publisher": "University of Arizona",
+   "author": null,
+   "published": "2026-12-27",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
