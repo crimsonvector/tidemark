@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-29T11:41:56Z",
+  "generated": "2026-12-29T11:51:55Z",
   "data_cutoff": "2026-12-29",
   "counts": {
-   "events": 475,
+   "events": 479,
    "campaigns": 18,
-   "entities": 510,
-   "tools": 11,
+   "entities": 514,
+   "tools": 12,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 965
+   "sources": 973
   }
  },
  "sources": [
@@ -849,6 +849,19 @@
    "tier": "B",
    "language": "is",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0f72c64720",
+   "url": "https://www.techno-edge.net/article/2026/12/23/6117.html",
+   "title": "AIエージェントが国内のサーバー1万台を標的に、侵入からデータ持ち出しまで約4時間 JPCERT/CCが攻撃側の記録を公開",
+   "publisher": "TechnoEdge",
+   "author": null,
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -3666,6 +3679,19 @@
    "via": null
   },
   {
+   "id": "SRC-43ebeb2f3c",
+   "url": "https://gambit.security/ababil-of-minab",
+   "title": "Ababil of Minab: An Iran-Linked Destruction and Exfiltration Campaign Targeting the U.S. and the Middle East",
+   "publisher": "Gambit Security",
+   "author": "Eyal Sela, Nir Varon",
+   "published": "2026-05-26",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-29",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-441fdd9364",
    "url": "https://www.theblock.co/post/394582/resolvs-usr-stablecoin-depegs-after-attacker-mints-80-million-unbacked-tokens-extracts-roughly-25-million",
    "title": "Resolv's USR stablecoin depegs after attacker mints 80 million unbacked tokens, extracts roughly $25 million",
@@ -3831,6 +3857,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-47e71ba8fe",
+   "url": "https://www.bleepingcomputer.com/news/security/zeabur-shutting-down-after-second-security-breach-in-two-months/",
+   "title": "Zeabur shutting down after second security breach in two months",
+   "publisher": "BleepingComputer",
+   "author": "Bill Toulas",
+   "published": "2026-10-20",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -4559,6 +4598,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-55b7ceedcd",
+   "url": "https://zeabur.com/blogs/october-2026-security-incident",
+   "title": "October 2026 security incident (preliminary report)",
+   "publisher": "Zeabur",
+   "author": null,
+   "published": "2026-10-19",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -5808,6 +5860,19 @@
    "tier": "A",
    "language": "fr",
    "accessed": "2026-12-24",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-7094c9e601",
+   "url": "https://www.sec.gov/Archives/edgar/data/708781/000070878126000040/cass-20261221.htm",
+   "title": "Cass Information Systems, Inc., Form 8-K, Item 8.01 (event of Dec 21, filed Dec 28)",
+   "publisher": "Cass Information Systems, Inc. (SEC EDGAR)",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -10396,6 +10461,19 @@
    "origin": "PA Media"
   },
   {
+   "id": "SRC-d32bd973b9",
+   "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html",
+   "title": "Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748)",
+   "publisher": "JPCERT/CC",
+   "author": "Shusei Tomonaga",
+   "published": "2026-12-22",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-29",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-d35d6aaa5c",
    "url": "https://www.kcur.org/2026-12-21/gov-kelly-declares-state-of-emergency-in-response-to-kansas-unemployment-system-cyberattack",
    "title": "Kansas Gov. Kelly declares state of emergency in response to unemployment system cyberattack",
@@ -10575,6 +10653,19 @@
    "tier": "C",
    "language": "fr",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-d698eb48ab",
+   "url": "https://www.dataminr.com/resources/ababil-of-minab-breach-of-vyncs-gps-platform/",
+   "title": "Cyber Intel Brief: Ababil of Minab Claims Breach of Vyncs GPS Platform",
+   "publisher": "Dataminr",
+   "author": null,
+   "published": "2026-04-16",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -11308,6 +11399,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-e5ad795125",
+   "url": "https://breachnews.com/cyber-attacks/iranian-hacktivist-group-claims-cyberattack-on-vyncs-gps-platform/",
+   "title": "Iranian Hacktivist Group Claims Cyberattack on Vyncs GPS Platform",
+   "publisher": "Breach News",
+   "author": "m00s3c",
+   "published": "2026-04-13",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },

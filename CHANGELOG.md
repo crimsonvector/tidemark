@@ -2,6 +2,13 @@
 
 ## 2026-12-29
 
+- Added: EV-20260409-vyncs, Vyncs vehicle tracking goes down in an attack that researchers say wiped databases
+- Added: EV-20261014-zeabur, Zeabur says an intruder read data on 321,810 accounts; the platform is closing
+- Added: EV-20261210-unnamed-japanese-organization-jpcert-strix, Unnamed Japanese organization has data taken through an IIS server flaw, JPCERT/CC says
+- Added: EV-20261221-cass-information-systems, Cass Information Systems reports data theft and fraud at its church software unit
+
+## 2026-12-29
+
 - Added: EV-20261206-pushwoosh, Pushwoosh says an attacker copied account and billing contact records from a database
 - Added: EV-20261220-cathay-united-bank, Cathay United Bank suspends web banking after an attack from overseas addresses
 - Added: EV-20261220-coupler-io, Coupler.io says an attacker took stored customer connection credentials

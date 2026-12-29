@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-29T11:41:56Z",
+  "generated": "2026-12-29T11:51:55Z",
   "data_cutoff": "2026-12-29",
   "counts": {
-   "events": 475,
+   "events": 479,
    "campaigns": 18,
-   "entities": 510,
-   "tools": 11,
+   "entities": 514,
+   "tools": 12,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 965
+   "sources": 973
   }
  },
  "campaigns": [
@@ -1336,6 +1336,7 @@
    "last_updated": "2026-12-28",
    "members": [
     "EV-20261209-luxembourg-igss",
+    "EV-20261210-unnamed-japanese-organization-jpcert-strix",
     "EV-20261213-us-doj-alert-system",
     "EV-20261214-kentucky-state-government",
     "EV-20261214-san-diego-superior-court",

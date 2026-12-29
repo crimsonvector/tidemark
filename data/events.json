@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-29T11:42:05Z",
+  "generated": "2026-12-29T11:52:02Z",
   "data_cutoff": "2026-12-29",
   "counts": {
-   "events": 475,
+   "events": 479,
    "campaigns": 18,
-   "entities": 510,
-   "tools": 11,
+   "entities": 514,
+   "tools": 12,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 965
+   "sources": 973
   }
  },
  "events": [
@@ -3347,6 +3347,174 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260408-avant"
+  },
+  {
+   "id": "EV-20260409-vyncs",
+   "title": "Vyncs vehicle tracking goes down in an attack that researchers say wiped databases",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-vyncs",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Vyncs",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-04-09",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-04-09",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Vehicle tracking",
+     "Website"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [
+     "TOOL-chatgpt"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Gambit Security names ChatGPT for this event from a browser session visible in the attacker's own video, and says the deletion log matches the suggested code. It words the finding as an appearance, so the level is held at L3. The assistant helped refine a script; it did not run the attack.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "ChatGPT"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Vyncs confirmed in April 2026 that an attack forced it to take its vehicle-tracking service offline; Breach News puts the outage at nearly a week. Gambit Security says the attacker deleted 58 databases and the backups, and appears to have used ChatGPT to refine the deletion script. It links the group to an Iran-tied operation.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security reports that the attacker of Vyncs appears to have used ChatGPT to refine a script that dropped 58 SQL Server databases, as a browser session briefly visible in the attacker's own video shows, and that the captured execution log matches the suggested check.",
+     "sources": [
+      "SRC-43ebeb2f3c"
+     ],
+     "date": "2026-05-26"
+    },
+    {
+     "id": "C2",
+     "speaker": "Breach News",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Breach News reports that Vyncs acknowledged the attack on April 9, 2026, said it was working with national law enforcement and restoring services in phases, and was offline for nearly a week.",
+     "sources": [
+      "SRC-e5ad795125"
+     ],
+     "date": "2026-04-13"
+    },
+    {
+     "id": "C3",
+     "speaker": "Vyncs",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Vyncs confirmed a disruption caused by network-level threats, took systems offline as a precaution and reported 99% of its servers restored, as Dataminr relays.",
+     "sources": [
+      "SRC-d698eb48ab"
+     ],
+     "date": "2026-04-16"
+    },
+    {
+     "id": "C4",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security reports that the attacker also deleted 16 daily backup files and system folders on the server, and that forensic evidence ties the group, which calls itself Ababil of Minab, to Black Shadow, an operation that Israel's cyber directorate attributes to Iran's intelligence ministry.",
+     "sources": [
+      "SRC-43ebeb2f3c"
+     ],
+     "date": "2026-05-26"
+    },
+    {
+     "id": "C5",
+     "speaker": "Dataminr",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Dataminr states that the group's claims of 4 terabytes taken and 250 terabytes wiped are not independently verified.",
+     "sources": [
+      "SRC-d698eb48ab"
+     ],
+     "date": "2026-04-16"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260409-vyncs"
   },
   {
    "id": "EV-20260409-zephyr-energy",
@@ -18239,6 +18407,163 @@
     "technology_telecom"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261014-iwaicosmo-securities"
+  },
+  {
+   "id": "EV-20261014-zeabur",
+   "title": "Zeabur says an intruder read data on 321,810 accounts; the platform is closing",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-zeabur",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Zeabur",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-10-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-10-15",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-10-19",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Developer hosting platform"
+    ],
+    "data_types": [
+     "email addresses, usernames and phone numbers",
+     "environment variables, including API keys and passwords",
+     "access tokens"
+    ],
+    "people_affected": {
+     "value": 321810,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Zeabur's report does not describe AI use by the attacker, who it says was looking for AI service keys.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C2",
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Zeabur, a hosting platform for developers, says an intruder used its leaked internal credentials on October 14 and 15, 2026 to read 321,810 account records and 3,218,965 environment variables, which can hold passwords and API keys. The intruder also ran commands in 865 customer database services. Zeabur is ending service by December 31.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Zeabur",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Zeabur states that on October 14 and 15, 2026 an attacker used its cloud keys and administrator tokens, stored in plain text, to enter its shared cluster and dedicated servers and then read 321,810 accounts (email, username, phone number) and 3,218,965 environment variable records from its platform database.",
+     "sources": [
+      "SRC-55b7ceedcd"
+     ],
+     "date": "2026-10-19"
+    },
+    {
+     "id": "C2",
+     "speaker": "Zeabur",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Zeabur states that the attacker ran commands in 865 customer database services and signed in as root on 101 dedicated servers, mainly sought usable API keys for AI services, and was found on October 15 through a user's report after more than 16 hours without an alert.",
+     "sources": [
+      "SRC-55b7ceedcd"
+     ],
+     "date": "2026-10-19"
+    },
+    {
+     "id": "C3",
+     "speaker": "BleepingComputer",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "BleepingComputer reports that Zeabur will end all services by December 31, 2026 and ties the decision to this breach and an earlier one in August 2026.",
+     "sources": [
+      "SRC-47e71ba8fe"
+     ],
+     "date": "2026-10-20"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261014-zeabur"
   },
   {
    "id": "EV-20261016-central-ohio-primary-care-physicians",
@@ -45419,6 +45744,184 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261210-unnamed-financial-company-group-ib"
   },
   {
+   "id": "EV-20261210-unnamed-japanese-organization-jpcert-strix",
+   "title": "Unnamed Japanese organization has data taken through an IIS server flaw, JPCERT/CC says",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-unnamed-japanese-organization-jpcert-strix",
+     "role": "victim",
+     "identification": "unnamed_source",
+     "name": "Unnamed Japanese organization (JPCERT/CC Strix case)",
+     "kind": "other",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-10",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "researcher_report",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "database backup files",
+     "Windows credentials"
+    ]
+   },
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-strix",
+     "TOOL-deepseek"
+    ],
+    "vulnerabilities": [
+     "CVE-2026-142748"
+    ],
+    "defender_use": false,
+    "rationale": "JPCERT/CC, in its own post, names Strix and DeepSeek V4 Pro on the server behind this attack and publishes the prompt, a file timeline and two addresses. That is technical evidence tying a named tool to this event, so the level is L4. The victim is not named.",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "Strix",
+     "DeepSeek"
+    ]
+   },
+   "campaigns": [
+    {
+     "campaign": "CMP-nemesiis-2026",
+     "claims": [
+      "#C3"
+     ],
+     "name": "NemesIIS (CVE-2026-142748) exploitation wave",
+     "kind": "wave"
+    }
+   ],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "JPCERT/CC reports that an attacker running the Strix AI tool with a DeepSeek model exploited CVE-2026-142748 on an IIS server at an unnamed Japanese organization on December 10, 2026, cracked Windows credentials, and took PostgreSQL backups and database tables, all in under five hours.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "JPCERT/CC",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "JPCERT/CC reports, as TechnoEdge relays, that records on an attacker's server show the Strix AI penetration-testing agent, running the DeepSeek V4 Pro model, exploiting the .NET flaw CVE-2026-142748 on an IIS server at a Japanese organization on December 10, 2026, collecting and cracking Windows credentials, finding database backup files on a NAS, taking them and deleting traces within about five hours.",
+     "sources": [
+      "SRC-0f72c64720"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "JPCERT/CC",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "JPCERT/CC reports, as TechnoEdge relays, that one attacker server held a prompt listing about 10,000 Japanese target addresses found through FOFA and ZoomEye, with traces of three successful attacks, that a second server listed 145 targets with traces of two, and that organizations in Japan were harmed; no organization is named.",
+     "sources": [
+      "SRC-0f72c64720"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C3",
+     "speaker": "JPCERT/CC",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "JPCERT/CC reports, in a post published in Japanese on December 14 and in English on December 22, 2026, that the Strix AI penetration-testing tool ran on the server behind an attack of December 10 with DeepSeek V4 Pro as its model, and that the intrusion went from reconnaissance at 15:14 UTC to the removal of traces at 19:56 UTC, with PostgreSQL backups and database tables taken.",
+     "sources": [
+      "SRC-d32bd973b9",
+      "SRC-0f72c64720"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C4",
+     "speaker": "JPCERT/CC",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "JPCERT/CC reports two attacker servers aimed at Japan: one held a prompt to find IIS servers through FOFA and a list of 10,000 addresses, with evidence of three successful attacks; the other used ZoomEye and held 145 identified targets, with evidence of two.",
+     "sources": [
+      "SRC-d32bd973b9"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C5",
+     "speaker": "JPCERT/CC",
+     "speaker_type": "researcher",
+     "stance": "asserts",
+     "statement": "JPCERT/CC states that it rebuilt the timeline from file timestamps on the attacker's server and that it is unclear whether every file listed was used in the attack.",
+     "sources": [
+      "SRC-d32bd973b9"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "other"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261210-unnamed-japanese-organization-jpcert-strix"
+  },
+  {
    "id": "EV-20261210-vimo-state-health-marketplaces",
    "title": "Nine state health marketplaces offline after Vimo incident; Illinois reports data exposure",
    "status": "published",
@@ -59961,6 +60464,141 @@
     "manufacturing_industrial"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-yageo"
+  },
+  {
+   "id": "EV-20261221-cass-information-systems",
+   "title": "Cass Information Systems reports data theft and fraud at its church software unit",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "fraud"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-cass-information-systems",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Cass Information Systems",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-21",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-28",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "TouchPoint church management software"
+    ],
+    "data_types": [
+     "information of congregants and donors"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The filing does not mention AI.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Cass Information Systems, a payment processor that owns a bank, says it identified unauthorized access on December 21, 2026 to its TouchPoint church management software. It believes data on some congregants and donors was taken. A limited number of unauthorized payments were started and then voided. It has found no access to its corporate or banking systems.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Cass Information Systems",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Cass Information Systems states in an SEC filing that it identified on December 21, 2026 unauthorized access to a platform used by customers of its TouchPoint church management software division, that the platform is separate from its corporate systems and from Cass Commercial Bank, and that it has found no evidence of access to those systems and no ransomware.",
+     "sources": [
+      "SRC-7094c9e601"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C2",
+     "speaker": "Cass Information Systems",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Cass Information Systems states that it believes the intruder obtained data including information of some congregants and donors of its church customers and started a limited number of unauthorized payment transactions, not material in total and all voided, and that it has notified its banking regulators.",
+     "sources": [
+      "SRC-7094c9e601"
+     ],
+     "date": "2026-12-28"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-cass-information-systems"
   },
   {
    "id": "EV-20261221-dias-interbanking-systems",

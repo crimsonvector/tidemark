@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-29T11:41:56Z",
+  "generated": "2026-12-29T11:51:55Z",
   "data_cutoff": "2026-12-29",
   "counts": {
-   "events": 475,
+   "events": 479,
    "campaigns": 18,
-   "entities": 510,
-   "tools": 11,
+   "entities": 514,
+   "tools": 12,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 965
+   "sources": 973
   }
  },
  "tools": [
@@ -39,6 +39,16 @@
    "description": "The Register describes Cairn as an agentic offensive framework similar to ARTEX; researchers it cites assess with medium confidence that Cairn was used to break into payment providers.",
    "sources": [
     "SRC-d11013726b"
+   ]
+  },
+  {
+   "id": "TOOL-chatgpt",
+   "name": "ChatGPT",
+   "aliases": [],
+   "category": "ai_model",
+   "description": "OpenAI's chat assistant. Gambit Security says an attacker appears to have used it to refine a script that deleted databases at Vyncs in 2026.",
+   "sources": [
+    "SRC-43ebeb2f3c"
    ]
   },
   {

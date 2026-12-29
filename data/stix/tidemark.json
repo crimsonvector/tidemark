@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--c27f86d2-cdd1-5e5b-99c9-51245304eb89",
+ "id": "bundle--42af1190-9e85-547a-872d-7a848ef7f5c2",
  "objects": [
   {
    "type": "identity",
@@ -1319,6 +1319,22 @@
    "identity_class": "organization",
    "sectors": [
     "education_research"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--c9325796-9c7e-5607-9727-0eaf4d461097",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Cass Information Systems",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7502,6 +7518,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--a7ef893a-3497-5949-a753-757ca0e08a8c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Unnamed Japanese organization (JPCERT/CC Strix case)",
+   "identity_class": "organization",
+   "sectors": [
+    "other"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--c7e6d5b7-7ee2-594f-88f7-c783d1f036a4",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -7799,6 +7831,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--12347daa-b5e8-5cff-969f-3b86d9b56036",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Vyncs",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8126,6 +8174,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--404b5066-c1ca-5b08-af20-df2f02fe944a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Zeabur",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--0141640f-4680-513b-8ea9-18c6b2c2aab2",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -8197,6 +8261,20 @@
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Cairn",
    "description": "The Register describes Cairn as an agentic offensive framework similar to ARTEX; researchers it cites assess with medium confidence that Cairn was used to break into payment providers.",
+   "aliases": [],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "tool",
+   "id": "tool--14c8d36d-f075-5fb9-b93b-4ed4f220a12a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "ChatGPT",
+   "description": "OpenAI's chat assistant. Gambit Security says an attacker appears to have used it to refine a script that deleted databases at Vyncs in 2026.",
    "aliases": [],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -10500,6 +10578,128 @@
    ],
    "object_refs": [
     "incident--bf318a67-4a53-50d4-a581-03f383bdf1ae"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--85a07a85-db8a-5eec-a0c4-39bac9425e50",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Vyncs vehicle tracking goes down in an attack that researchers say wiped databases",
+   "description": "Vyncs confirmed in April 2026 that an attack forced it to take its vehicle-tracking service offline; Breach News puts the outage at nearly a week. Gambit Security says the attacker deleted 58 databases and the backups, and appears to have used ChatGPT to refine the deletion script. It links the group to an Iran-tied operation.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260409-vyncs",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260409-vyncs"
+    }
+   ],
+   "labels": [
+    "ai-link-l3",
+    "lane-A",
+    "intrusion",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--37ac0c13-a310-51fd-b294-b4ff846318c8",
+   "spec_version": "2.1",
+   "created": "2026-05-26T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Gambit Security (asserts)",
+   "content": "Gambit Security reports that the attacker of Vyncs appears to have used ChatGPT to refine a script that dropped 58 SQL Server databases, as a browser session briefly visible in the attacker's own video shows, and that the captured execution log matches the suggested check.",
+   "authors": [
+    "Gambit Security"
+   ],
+   "object_refs": [
+    "incident--85a07a85-db8a-5eec-a0c4-39bac9425e50"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3ff2b4c8-4802-52e1-85cf-01068554343f",
+   "spec_version": "2.1",
+   "created": "2026-04-13T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Breach News (asserts)",
+   "content": "Breach News reports that Vyncs acknowledged the attack on April 9, 2026, said it was working with national law enforcement and restoring services in phases, and was offline for nearly a week.",
+   "authors": [
+    "Breach News"
+   ],
+   "object_refs": [
+    "incident--85a07a85-db8a-5eec-a0c4-39bac9425e50"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1e4fa7f9-cd8f-5d64-945c-16c4cbdbd704",
+   "spec_version": "2.1",
+   "created": "2026-04-16T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Vyncs (asserts)",
+   "content": "Vyncs confirmed a disruption caused by network-level threats, took systems offline as a precaution and reported 99% of its servers restored, as Dataminr relays.",
+   "authors": [
+    "Vyncs"
+   ],
+   "object_refs": [
+    "incident--85a07a85-db8a-5eec-a0c4-39bac9425e50"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fec1a563-a54e-5a04-b1fc-57d44eb1bbee",
+   "spec_version": "2.1",
+   "created": "2026-05-26T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Gambit Security (asserts)",
+   "content": "Gambit Security reports that the attacker also deleted 16 daily backup files and system folders on the server, and that forensic evidence ties the group, which calls itself Ababil of Minab, to Black Shadow, an operation that Israel's cyber directorate attributes to Iran's intelligence ministry.",
+   "authors": [
+    "Gambit Security"
+   ],
+   "object_refs": [
+    "incident--85a07a85-db8a-5eec-a0c4-39bac9425e50"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--015491aa-eed3-57f0-ab37-d0b879648c05",
+   "spec_version": "2.1",
+   "created": "2026-04-16T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Dataminr (asserts)",
+   "content": "Dataminr states that the group's claims of 4 terabytes taken and 250 terabytes wiped are not independently verified.",
+   "authors": [
+    "Dataminr"
+   ],
+   "object_refs": [
+    "incident--85a07a85-db8a-5eec-a0c4-39bac9425e50"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -18256,6 +18456,90 @@
    ],
    "object_refs": [
     "incident--01b36b8e-0486-5359-ae00-df261fa25837"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--df177bac-82df-5939-af51-29b0039d28df",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Zeabur says an intruder read data on 321,810 accounts; the platform is closing",
+   "description": "Zeabur, a hosting platform for developers, says an intruder used its leaked internal credentials on October 14 and 15, 2026 to read 321,810 account records and 3,218,965 environment variables, which can hold passwords and API keys. The intruder also ran commands in 865 customer database services. Zeabur is ending service by December 31.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261014-zeabur",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261014-zeabur"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--72527832-55f9-577f-9a63-06d95fbedcb2",
+   "spec_version": "2.1",
+   "created": "2026-10-19T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Zeabur (asserts)",
+   "content": "Zeabur states that on October 14 and 15, 2026 an attacker used its cloud keys and administrator tokens, stored in plain text, to enter its shared cluster and dedicated servers and then read 321,810 accounts (email, username, phone number) and 3,218,965 environment variable records from its platform database.",
+   "authors": [
+    "Zeabur"
+   ],
+   "object_refs": [
+    "incident--df177bac-82df-5939-af51-29b0039d28df"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d844ac98-2cc6-5f82-9040-37b6c70e7d5f",
+   "spec_version": "2.1",
+   "created": "2026-10-19T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Zeabur (asserts)",
+   "content": "Zeabur states that the attacker ran commands in 865 customer database services and signed in as root on 101 dedicated servers, mainly sought usable API keys for AI services, and was found on October 15 through a user's report after more than 16 hours without an alert.",
+   "authors": [
+    "Zeabur"
+   ],
+   "object_refs": [
+    "incident--df177bac-82df-5939-af51-29b0039d28df"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c834bfbb-dd77-5a85-a111-955faff2d83a",
+   "spec_version": "2.1",
+   "created": "2026-10-20T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BleepingComputer (asserts)",
+   "content": "BleepingComputer reports that Zeabur will end all services by December 31, 2026 and ties the decision to this breach and an earlier one in August 2026.",
+   "authors": [
+    "BleepingComputer"
+   ],
+   "object_refs": [
+    "incident--df177bac-82df-5939-af51-29b0039d28df"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -33968,6 +34252,127 @@
   },
   {
    "type": "incident",
+   "id": "incident--c477941e-0753-51f3-ade0-30ff0dcc5666",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Unnamed Japanese organization has data taken through an IIS server flaw, JPCERT/CC says",
+   "description": "JPCERT/CC reports that an attacker running the Strix AI tool with a DeepSeek model exploited CVE-2026-142748 on an IIS server at an unnamed Japanese organization on December 10, 2026, cracked Windows credentials, and took PostgreSQL backups and database tables, all in under five hours.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261210-unnamed-japanese-organization-jpcert-strix",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261210-unnamed-japanese-organization-jpcert-strix"
+    }
+   ],
+   "labels": [
+    "ai-link-l4",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--02e17a33-61cc-5ac5-9693-46aa24162db9",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "JPCERT/CC (asserts)",
+   "content": "JPCERT/CC reports, as TechnoEdge relays, that records on an attacker's server show the Strix AI penetration-testing agent, running the DeepSeek V4 Pro model, exploiting the .NET flaw CVE-2026-142748 on an IIS server at a Japanese organization on December 10, 2026, collecting and cracking Windows credentials, finding database backup files on a NAS, taking them and deleting traces within about five hours.",
+   "authors": [
+    "JPCERT/CC"
+   ],
+   "object_refs": [
+    "incident--c477941e-0753-51f3-ade0-30ff0dcc5666"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d309256c-cdb9-5a80-83b0-88508d8a3c1b",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "JPCERT/CC (asserts)",
+   "content": "JPCERT/CC reports, as TechnoEdge relays, that one attacker server held a prompt listing about 10,000 Japanese target addresses found through FOFA and ZoomEye, with traces of three successful attacks, that a second server listed 145 targets with traces of two, and that organizations in Japan were harmed; no organization is named.",
+   "authors": [
+    "JPCERT/CC"
+   ],
+   "object_refs": [
+    "incident--c477941e-0753-51f3-ade0-30ff0dcc5666"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d0422a8f-1b8c-5ae0-9a90-af2102c761ce",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "JPCERT/CC (asserts)",
+   "content": "JPCERT/CC reports, in a post published in Japanese on December 14 and in English on December 22, 2026, that the Strix AI penetration-testing tool ran on the server behind an attack of December 10 with DeepSeek V4 Pro as its model, and that the intrusion went from reconnaissance at 15:14 UTC to the removal of traces at 19:56 UTC, with PostgreSQL backups and database tables taken.",
+   "authors": [
+    "JPCERT/CC"
+   ],
+   "object_refs": [
+    "incident--c477941e-0753-51f3-ade0-30ff0dcc5666"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d71a5303-c072-59c9-b496-bc6e5181fa93",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "JPCERT/CC (asserts)",
+   "content": "JPCERT/CC reports two attacker servers aimed at Japan: one held a prompt to find IIS servers through FOFA and a list of 10,000 addresses, with evidence of three successful attacks; the other used ZoomEye and held 145 identified targets, with evidence of two.",
+   "authors": [
+    "JPCERT/CC"
+   ],
+   "object_refs": [
+    "incident--c477941e-0753-51f3-ade0-30ff0dcc5666"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f861d588-7c34-591a-8426-f6eea0b251af",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "JPCERT/CC (asserts)",
+   "content": "JPCERT/CC states that it rebuilt the timeline from file timestamps on the attacker's server and that it is unclear whether every file listed was used in the attack.",
+   "authors": [
+    "JPCERT/CC"
+   ],
+   "object_refs": [
+    "incident--c477941e-0753-51f3-ade0-30ff0dcc5666"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--b408cc66-0637-5674-a3e3-7a4653127a39",
    "spec_version": "2.1",
    "created": "2026-12-18T00:00:00.000Z",
@@ -42959,6 +43364,71 @@
   },
   {
    "type": "incident",
+   "id": "incident--8f034351-8c2d-5046-81d3-ba5c13ffdbe9",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Cass Information Systems reports data theft and fraud at its church software unit",
+   "description": "Cass Information Systems, a payment processor that owns a bank, says it identified unauthorized access on December 21, 2026 to its TouchPoint church management software. It believes data on some congregants and donors was taken. A limited number of unauthorized payments were started and then voided. It has found no access to its corporate or banking systems.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261221-cass-information-systems",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261221-cass-information-systems"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--897c6277-a9a5-5547-8207-ef028c31875f",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Cass Information Systems (asserts)",
+   "content": "Cass Information Systems states in an SEC filing that it identified on December 21, 2026 unauthorized access to a platform used by customers of its TouchPoint church management software division, that the platform is separate from its corporate systems and from Cass Commercial Bank, and that it has found no evidence of access to those systems and no ransomware.",
+   "authors": [
+    "Cass Information Systems"
+   ],
+   "object_refs": [
+    "incident--8f034351-8c2d-5046-81d3-ba5c13ffdbe9"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2b8d632d-d02b-5acc-9216-a48f9eba0fb1",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Cass Information Systems (asserts)",
+   "content": "Cass Information Systems states that it believes the intruder obtained data including information of some congregants and donors of its church customers and started a limited number of unauthorized payment transactions, not material in total and all voided, and that it has notified its banking regulators.",
+   "authors": [
+    "Cass Information Systems"
+   ],
+   "object_refs": [
+    "incident--8f034351-8c2d-5046-81d3-ba5c13ffdbe9"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--987170f2-281b-5e20-8285-7a36dc157fd3",
    "spec_version": "2.1",
    "created": "2026-12-28T00:00:00.000Z",
@@ -46334,6 +46804,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--ba71ddb4-d458-553d-a1ef-63777857bd4f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--85a07a85-db8a-5eec-a0c4-39bac9425e50",
+   "target_ref": "identity--12347daa-b5e8-5cff-969f-3b86d9b56036",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--a3cea00b-a2c5-571b-b210-b7cb84a2d7d9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--85a07a85-db8a-5eec-a0c4-39bac9425e50",
+   "target_ref": "tool--14c8d36d-f075-5fb9-b93b-4ed4f220a12a",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--e43718d8-7da5-5f01-b6c4-48adf2d7c646",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -48204,6 +48702,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--01b36b8e-0486-5359-ae00-df261fa25837",
    "target_ref": "identity--c0ff4683-ad0c-5d60-9c1f-f2fed0fb772c",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--6fdc9f1e-3d18-58f2-910a-94308c262b17",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--df177bac-82df-5939-af51-29b0039d28df",
+   "target_ref": "identity--404b5066-c1ca-5b08-af20-df2f02fe944a",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -51374,6 +51886,76 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--f65c3048-5a25-56e7-9e4b-44e18d76fb4d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--c477941e-0753-51f3-ade0-30ff0dcc5666",
+   "target_ref": "identity--a7ef893a-3497-5949-a753-757ca0e08a8c",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--b16a7219-1a5f-5eee-9534-ef4022695a89",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--c477941e-0753-51f3-ade0-30ff0dcc5666",
+   "target_ref": "tool--bac9073a-0a25-5f6f-9d2d-3856de96b83d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--79428948-117c-51ba-8030-313f7ecd851f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--c477941e-0753-51f3-ade0-30ff0dcc5666",
+   "target_ref": "tool--e19c85a4-179b-51e6-a05a-5463b1f279c4",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--69966cf5-14d0-5479-9959-09103976c8b6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--c477941e-0753-51f3-ade0-30ff0dcc5666",
+   "target_ref": "vulnerability--7387f065-0151-5702-83c2-dac1c5e679cf",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--75b85ba5-b323-5529-a571-549789ecc4fa",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--c477941e-0753-51f3-ade0-30ff0dcc5666",
+   "target_ref": "campaign--2becb1ea-6076-52aa-a34f-18e6e57a0e8e",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--a92e1f00-bffc-5526-bfa5-bb7527f8a85d",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -53118,6 +53700,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--a1bb46b3-8e4f-5c41-a01c-66dbb3c12d7a",
    "target_ref": "identity--24a4edc9-b8e4-561e-a5c7-9e6f97ac9629",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--5807b065-92b2-5436-894d-ad5c47d21f9a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--8f034351-8c2d-5046-81d3-ba5c13ffdbe9",
+   "target_ref": "identity--c9325796-9c7e-5607-9727-0eaf4d461097",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
