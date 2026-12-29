@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-29T07:21:03Z",
+  "generated": "2026-12-29T11:42:05Z",
   "data_cutoff": "2026-12-29",
   "counts": {
-   "events": 469,
+   "events": 475,
    "campaigns": 18,
-   "entities": 504,
+   "entities": 510,
    "tools": 11,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 955
+   "sources": 965
   }
  },
  "events": [
@@ -41113,6 +41113,144 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261206-nhn-payco"
   },
   {
+   "id": "EV-20261206-pushwoosh",
+   "title": "Pushwoosh says an attacker copied account and billing contact records from a database",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-pushwoosh",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Pushwoosh",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-06",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-06",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-11",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Control Panel"
+    ],
+    "data_types": [
+     "account and billing contact records",
+     "server API tokens",
+     "integration credentials"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "initial_access"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Pushwoosh says AI was involved from the attacker's first request and believes the attacker worked with a jailbroken large language model. It names no tool or model, so the level is L2.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Pushwoosh says an attacker exploited an access-check flaw in an internal service on December 6, 2026, reached one internal database and copied account and billing contact records, exposing server API tokens and integration credentials before being locked out. It says AI was involved from the first request and that end-user data and payment details were not affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Pushwoosh",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Pushwoosh states that on December 6, 2026 an attacker used a flaw in how an internal service checked access to reach one internal database for a short window, copied account and billing contact records, exposed server API tokens and stored integration credentials, and was locked out about 90 minutes after the first alert. It says AI was involved from the first request and that it believes the attacker worked with a jailbroken large language model.",
+     "sources": [
+      "SRC-22adc03767"
+     ],
+     "date": "2026-12-11"
+    },
+    {
+     "id": "C2",
+     "speaker": "Pushwoosh",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Pushwoosh states that end-user data, payment cards, bank details and messaging were not affected, that it deleted all customer server API tokens and disabled third-party integrations, and that it has seen no sign the copied records have been used.",
+     "sources": [
+      "SRC-22adc03767"
+     ],
+     "date": "2026-12-11"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261206-pushwoosh"
+  },
+  {
    "id": "EV-20261206-transnet",
    "title": "Transnet container terminals disrupted after malicious software prompts system isolation",
    "status": "published",
@@ -54966,11 +55104,22 @@
       "SRC-a802b7da36"
      ],
      "date": "2026-12-21"
+    },
+    {
+     "id": "C4",
+     "speaker": "Securities and Futures Commission",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Securities and Futures Commission confirmed to Hong Kong media on December 21, 2026 that 13 brokers had found unauthorized trades since December 17, as the Central News Agency reports; the report names only Hong Shing Securities among them.",
+     "sources": [
+      "SRC-ea64b5b3d2"
+     ],
+     "date": "2026-12-21"
     }
    ],
    "first_seen": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "last_verified": "2026-12-23",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
    "clients": [],
    "sector_groups": [
     "finance_insurance"
@@ -58685,6 +58834,279 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-caixa-geral-de-depositos"
   },
   {
+   "id": "EV-20261220-cathay-united-bank",
+   "title": "Cathay United Bank suspends web banking after an attack from overseas addresses",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-cathay-united-bank",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Cathay United Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "web banking",
+     "customer service system",
+     "smart assistant personalized service"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read states AI use by the attacker. The smart assistant named in the reports is the bank's own service, whose identity verification function was targeted; that is an access path, not an AI link.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Cathay United Bank suspended web banking and its smart assistant service after an attack from overseas addresses that began on December 20, 2026, its parent said in a material information announcement on December 21. The bank and the Financial Supervisory Commission say the attack was blocked with no customer losses or data leak.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Cathay United Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Cathay United Bank states, in a material information announcement its parent Cathay Financial Holding issued on December 21, 2026, that its online services were suspected to have been attacked, that it blocked the attack and suspended web banking and the personalized service of its smart assistant, and that there was no customer financial loss or personal data leak, as the Central News Agency reports.",
+     "sources": [
+      "SRC-b757effa8e"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Financial Supervisory Commission",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Taiwan's Financial Supervisory Commission says the bank's web banking and customer service systems were attacked from overseas IP addresses from the morning of December 20, 2026, that the attack was blocked without damage, and that it asked the bank for a full review of affected customers and a report by December 30, as the Liberty Times reports.",
+     "sources": [
+      "SRC-ae0a8e39c6"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261220-cathay-united-bank"
+  },
+  {
+   "id": "EV-20261220-coupler-io",
+   "title": "Coupler.io says an attacker took stored customer connection credentials",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-coupler-io",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Coupler.io",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "restored": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "data transformation pipeline"
+    ],
+    "data_types": [
+     "stored connection credentials",
+     "account information such as email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "initial_access"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Coupler.io says it believes the attack was carried out using autonomous AI agents. It names no tool, model or framework, so the level is L2.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Coupler.io says an attacker exploited how its data transformation pipeline handled user input from December 20, 2026, took stored customer connection credentials and some customer data, and was blocked on December 21. It believes autonomous AI agents carried out the attack and estimates that about 1.5% of registered organizations had credentials or data accessed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Coupler.io",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Coupler.io states that an attacker exploited weaknesses in how its data transformation pipeline handled user input, took stored connection credentials from December 20, 2026, first used them on December 21, and was detected and blocked on December 21. It says it believes the attack was carried out using autonomous AI agents.",
+     "sources": [
+      "SRC-061add4470"
+     ],
+     "date": "2026-12-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "Coupler.io",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Coupler.io states that it disabled the pipeline as a precaution on December 22 after a new attempt was rejected and restored the service on December 23, and estimates that about 15% of registered organizations were affected, mostly account information such as email addresses, and that about 1.5% may have had stored connection credentials or data accessed.",
+     "sources": [
+      "SRC-061add4470"
+     ],
+     "date": "2026-12-25"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261220-coupler-io"
+  },
+  {
    "id": "EV-20261220-interbank-peru",
    "title": "Peru's Interbank shuts its channels after detecting an attack on its systems",
    "status": "published",
@@ -61935,6 +62357,245 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261222-paribu"
   },
   {
+   "id": "EV-20261222-penta-bank",
+   "title": "Penta Bank shuts internet and mobile banking for six days amid attacks on banks",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "cyber_suspected",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-penta-bank",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Penta Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "CZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "internet banking",
+     "mobile banking"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read states AI use in this incident; CNN Prima links bank incidents to AI-assisted attacks only in its own unattributed words.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Penta Bank's internet and mobile banking were unavailable from December 22, 2026 and still down on December 27, CNN Prima and Novinky report. A spokesperson says the bank shut them for preventive reasons amid increased cyberattacks on the banking sector and that client money and personal data are safe.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Penta Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Penta Bank says on its website that internet and mobile banking are currently unavailable and that it is working intensively to restore them, citing an increased intensity of cyberattacks, as CNN Prima reports on December 27, 2026, the sixth day since clients lost access on December 22.",
+     "sources": [
+      "SRC-1c4677301f"
+     ],
+     "date": "2026-12-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "Penta Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Penta Bank spokesperson Kateřina Petko says the bank shut the services for preventive reasons, that increased cyberattacks on the banking sector have not spared the bank, and that client money and personal data are safe, as Novinky.cz reports, citing Peníze.cz.",
+     "sources": [
+      "SRC-8df980bfc3"
+     ],
+     "date": "2026-12-27"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261222-penta-bank"
+  },
+  {
+   "id": "EV-20261222-punjab-and-sind-bank",
+   "title": "Punjab & Sind Bank reports an attempted cyber security incident to stock exchanges",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-punjab-and-sind-bank",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Punjab & Sind Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "IN"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The filing, as reported, does not mention AI; the Inc42 report mentions AI only in describing an earlier CERT-In advisory on another actor.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Punjab & Sind Bank told the BSE and NSE on December 22, 2026 that it had detected an attempted cyber security incident, without describing it. It says a preliminary assessment found no financial loss to the bank or its customers and that it expects no material impact on operations.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Punjab & Sind Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Punjab & Sind Bank states in a filing to the BSE and NSE on December 22, 2026 under Regulation 30 of the listing regulations that it detected an attempted cyber security incident, that a detailed assessment is under way, and that its preliminary assessment found no financial loss to the bank or its customers, as Outlook Money reports.",
+     "sources": [
+      "SRC-cbf36f52f8"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Punjab & Sind Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Punjab & Sind Bank says in an exchange filing that it detected an attempted cybersecurity attack on its systems, does not expect a material impact on operations or business continuity, and is implementing remedial measures, as Inc42 reports.",
+     "sources": [
+      "SRC-09871fc987"
+     ],
+     "date": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261222-punjab-and-sind-bank"
+  },
+  {
    "id": "EV-20261222-unifyr",
    "title": "Unifyr keeps its partner-portal platform offline after a security incident",
    "status": "published",
@@ -62386,6 +63047,151 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261223-asic"
+  },
+  {
+   "id": "EV-20261223-frappe-cloud",
+   "title": "Frappe Cloud says an attacker exploited its software and collected stored credentials",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-frappe-cloud",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Frappe Cloud",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-27",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Frappe Cloud infrastructure",
+     "customer sites",
+     "f4-virginia server"
+    ],
+    "data_types": [
+     "stored credentials",
+     "API keys and tokens",
+     "site encryption keys",
+     "third-party integration credentials"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Frappe Cloud says its findings indicate the attack was largely driven by AI agents using a tool similar to ARTEX. It does not say ARTEX itself was used, so no tool is recorded and the level is L2.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Frappe Cloud says an attacker exploited vulnerabilities in its software from December 23, 2026 to reach internal systems, its hosting infrastructure and customer sites, and collected stored credentials, API keys and integration secrets. It says its findings indicate the attack was largely driven by AI agents using a tool similar to the ARTEX framework.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Frappe Cloud",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Frappe Cloud states that an attacker exploited vulnerabilities in its software on December 23, 2026 to reach internal systems, Frappe Cloud infrastructure and customer sites in several regions, and collected sensitive information including stored credentials, API keys, site encryption keys and third-party integration credentials. It says its findings indicate the attack was largely driven by AI agents using a tool similar to ARTEX, a publicly known AI attack framework.",
+     "sources": [
+      "SRC-f66d201620"
+     ],
+     "date": "2026-12-25"
+    },
+    {
+     "id": "C2",
+     "speaker": "Frappe Cloud",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Frappe Cloud states that password-guessing against about 50 customer sites on December 24, 2026 led to one confirmed compromise, and that it turned off its f4-virginia server on December 26 at 23:16 UTC and brought it back online on December 27.",
+     "sources": [
+      "SRC-f66d201620"
+     ],
+     "date": "2026-12-27"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261223-frappe-cloud"
   },
   {
    "id": "EV-20261223-totalenergies-power-gas-belgium",

@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--f1ce2a00-e229-52ea-b181-c31cc9ad9b09",
+ "id": "bundle--c27f86d2-cdd1-5e5b-99c9-51245304eb89",
  "objects": [
   {
    "type": "identity",
@@ -1342,6 +1342,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--d5f0439d-adf9-5466-85ec-998975545d44",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Cathay United Bank",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--cfa844a7-38e7-50cd-ad4c-1b6063bee918",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1719,6 +1735,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--debdc0d3-4368-5b2e-a0ee-09def4e904a3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Coupler.io",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2615,6 +2647,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--750afac8-c1de-5c78-b484-49c1aec2e873",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Frappe Cloud",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5294,6 +5342,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--7d7a90b0-24dc-50f0-beb0-c70447ec826d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Penta Bank",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--9aeb71aa-960d-58ba-927d-d9297444d617",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -5527,6 +5591,38 @@
    "identity_class": "organization",
    "sectors": [
     "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--1ecb6f38-9ce5-5ca4-805c-c5b14077d90f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Punjab & Sind Bank",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--a39bbc56-5396-5cca-b791-0f0853566327",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Pushwoosh",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -31376,6 +31472,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--f5630305-44cb-593c-bca2-978ee503cb03",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Pushwoosh says an attacker copied account and billing contact records from a database",
+   "description": "Pushwoosh says an attacker exploited an access-check flaw in an internal service on December 6, 2026, reached one internal database and copied account and billing contact records, exposing server API tokens and integration credentials before being locked out. It says AI was involved from the first request and that end-user data and payment details were not affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261206-pushwoosh",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261206-pushwoosh"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d0689461-7585-53a9-aa0e-cb73c1d9ea7b",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Pushwoosh (asserts)",
+   "content": "Pushwoosh states that on December 6, 2026 an attacker used a flaw in how an internal service checked access to reach one internal database for a short window, copied account and billing contact records, exposed server API tokens and stored integration credentials, and was locked out about 90 minutes after the first alert. It says AI was involved from the first request and that it believes the attacker worked with a jailbroken large language model.",
+   "authors": [
+    "Pushwoosh"
+   ],
+   "object_refs": [
+    "incident--f5630305-44cb-593c-bca2-978ee503cb03"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--28da7b67-d550-5686-b6f9-8ccea99812f5",
+   "spec_version": "2.1",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Pushwoosh (asserts)",
+   "content": "Pushwoosh states that end-user data, payment cards, bank details and messaging were not affected, that it deleted all customer server API tokens and disabled third-party integrations, and that it has seen no sign the copied records have been used.",
+   "authors": [
+    "Pushwoosh"
+   ],
+   "object_refs": [
+    "incident--f5630305-44cb-593c-bca2-978ee503cb03"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--7ba38a50-5d34-55d5-8f88-9984efa1b822",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -39750,7 +39910,7 @@
    "id": "incident--cea5be5b-939b-5bb2-9494-64440a8d0868",
    "spec_version": "2.1",
    "created": "2026-12-23T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -39777,7 +39937,7 @@
    "id": "note--ee3fcee1-44d4-5eda-b020-f3e8d6939119",
    "spec_version": "2.1",
    "created": "2026-12-18T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Hong Shing Securities (asserts)",
    "content": "Hong Shing Securities said that an unauthorized third party breached its trading system on December 17, 2026, that it suspended its online trading platform and mobile app so that clients could place orders only by phone, and that it reported the incident to regulators and law enforcement; Hong Kong Exchanges and Clearing confirmed that the firm suspended its exchange business from December 18, as unwire.hk reports.",
@@ -39796,7 +39956,7 @@
    "id": "note--dbd5bbe1-2d4b-522d-8bbe-d2709bf3db1f",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Hong Shing Securities (asserts)",
    "content": "A Hong Shing Securities spokesperson told Sing Tao Headline that an unauthorized third party bypassed the authorization verification code to place trades in a short period in thinly traded GEM stocks the firm did not name, that the firm asked regulators to freeze the accounts involved, and that more than half of Hong Kong brokers use the same third-party trading system vendor, which was not named.",
@@ -39815,12 +39975,31 @@
    "id": "note--117ca31a-8f6e-5073-bcd9-a4052ec07e6d",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Hong Shing Securities (asserts)",
    "content": "Hong Shing Securities' general manager said that unauthorized trades on some accounts would not be booked to clients, who would bear no losses, and that the online platform and app stayed suspended while phone trading continued, as the Central News Agency reports on December 21, 2026, citing RTHK.",
    "authors": [
     "Hong Shing Securities"
+   ],
+   "object_refs": [
+    "incident--cea5be5b-939b-5bb2-9494-64440a8d0868"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0574dc75-c512-5d2b-9365-40bbe4adb1b4",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Securities and Futures Commission (asserts)",
+   "content": "The Securities and Futures Commission confirmed to Hong Kong media on December 21, 2026 that 13 brokers had found unauthorized trades since December 17, as the Central News Agency reports; the report names only Hong Shing Securities among them.",
+   "authors": [
+    "Securities and Futures Commission"
    ],
    "object_refs": [
     "incident--cea5be5b-939b-5bb2-9494-64440a8d0868"
@@ -42170,6 +42349,134 @@
   },
   {
    "type": "incident",
+   "id": "incident--2fc94cf8-0511-56fb-83c0-6a8796e7b45e",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Cathay United Bank suspends web banking after an attack from overseas addresses",
+   "description": "Cathay United Bank suspended web banking and its smart assistant service after an attack from overseas addresses that began on December 20, 2026, its parent said in a material information announcement on December 21. The bank and the Financial Supervisory Commission say the attack was blocked with no customer losses or data leak.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261220-cathay-united-bank",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261220-cathay-united-bank"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a6d5f904-c07a-5c70-ac99-e7414be9b539",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Cathay United Bank (asserts)",
+   "content": "Cathay United Bank states, in a material information announcement its parent Cathay Financial Holding issued on December 21, 2026, that its online services were suspected to have been attacked, that it blocked the attack and suspended web banking and the personalized service of its smart assistant, and that there was no customer financial loss or personal data leak, as the Central News Agency reports.",
+   "authors": [
+    "Cathay United Bank"
+   ],
+   "object_refs": [
+    "incident--2fc94cf8-0511-56fb-83c0-6a8796e7b45e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5ae466e2-76f3-507a-be75-876f0bd1e24f",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Financial Supervisory Commission (asserts)",
+   "content": "Taiwan's Financial Supervisory Commission says the bank's web banking and customer service systems were attacked from overseas IP addresses from the morning of December 20, 2026, that the attack was blocked without damage, and that it asked the bank for a full review of affected customers and a report by December 30, as the Liberty Times reports.",
+   "authors": [
+    "Financial Supervisory Commission"
+   ],
+   "object_refs": [
+    "incident--2fc94cf8-0511-56fb-83c0-6a8796e7b45e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--d09461cc-0008-5442-ba0e-5b832c530754",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Coupler.io says an attacker took stored customer connection credentials",
+   "description": "Coupler.io says an attacker exploited how its data transformation pipeline handled user input from December 20, 2026, took stored customer connection credentials and some customer data, and was blocked on December 21. It believes autonomous AI agents carried out the attack and estimates that about 1.5% of registered organizations had credentials or data accessed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261220-coupler-io",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261220-coupler-io"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c0887a94-c805-5747-953e-270ae011bcc0",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Coupler.io (asserts)",
+   "content": "Coupler.io states that an attacker exploited weaknesses in how its data transformation pipeline handled user input, took stored connection credentials from December 20, 2026, first used them on December 21, and was detected and blocked on December 21. It says it believes the attack was carried out using autonomous AI agents.",
+   "authors": [
+    "Coupler.io"
+   ],
+   "object_refs": [
+    "incident--d09461cc-0008-5442-ba0e-5b832c530754"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b1ef8024-1efb-53b6-8531-79fb39814543",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Coupler.io (asserts)",
+   "content": "Coupler.io states that it disabled the pipeline as a precaution on December 22 after a new attempt was rejected and restored the service on December 23, and estimates that about 15% of registered organizations were affected, mostly account information such as email addresses, and that about 1.5% may have had stored connection credentials or data accessed.",
+   "authors": [
+    "Coupler.io"
+   ],
+   "object_refs": [
+    "incident--d09461cc-0008-5442-ba0e-5b832c530754"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--35f95af9-d783-5323-acda-67a058771c4e",
    "spec_version": "2.1",
    "created": "2026-12-27T00:00:00.000Z",
@@ -43856,6 +44163,133 @@
   },
   {
    "type": "incident",
+   "id": "incident--2f9ec188-1931-51f1-867c-da8821da62f7",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Penta Bank shuts internet and mobile banking for six days amid attacks on banks",
+   "description": "Penta Bank's internet and mobile banking were unavailable from December 22, 2026 and still down on December 27, CNN Prima and Novinky report. A spokesperson says the bank shut them for preventive reasons amid increased cyberattacks on the banking sector and that client money and personal data are safe.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261222-penta-bank",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261222-penta-bank"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--20fa6024-3e52-5205-a0e8-3b9f112219f3",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Penta Bank (asserts)",
+   "content": "Penta Bank says on its website that internet and mobile banking are currently unavailable and that it is working intensively to restore them, citing an increased intensity of cyberattacks, as CNN Prima reports on December 27, 2026, the sixth day since clients lost access on December 22.",
+   "authors": [
+    "Penta Bank"
+   ],
+   "object_refs": [
+    "incident--2f9ec188-1931-51f1-867c-da8821da62f7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b741a2ac-a266-563e-bd6a-c5f0d88674e9",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Penta Bank (asserts)",
+   "content": "Penta Bank spokesperson Kateřina Petko says the bank shut the services for preventive reasons, that increased cyberattacks on the banking sector have not spared the bank, and that client money and personal data are safe, as Novinky.cz reports, citing Peníze.cz.",
+   "authors": [
+    "Penta Bank"
+   ],
+   "object_refs": [
+    "incident--2f9ec188-1931-51f1-867c-da8821da62f7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--54025ec4-df87-5f52-9b6e-8ab3fa7a6531",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Punjab & Sind Bank reports an attempted cyber security incident to stock exchanges",
+   "description": "Punjab & Sind Bank told the BSE and NSE on December 22, 2026 that it had detected an attempted cyber security incident, without describing it. It says a preliminary assessment found no financial loss to the bank or its customers and that it expects no material impact on operations.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261222-punjab-and-sind-bank",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261222-punjab-and-sind-bank"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ed1d8a70-c3a6-54a9-a4f9-c7373d41a17f",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Punjab & Sind Bank (asserts)",
+   "content": "Punjab & Sind Bank states in a filing to the BSE and NSE on December 22, 2026 under Regulation 30 of the listing regulations that it detected an attempted cyber security incident, that a detailed assessment is under way, and that its preliminary assessment found no financial loss to the bank or its customers, as Outlook Money reports.",
+   "authors": [
+    "Punjab & Sind Bank"
+   ],
+   "object_refs": [
+    "incident--54025ec4-df87-5f52-9b6e-8ab3fa7a6531"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--da8c6a01-6291-5dfe-b57e-1cad46a6064d",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Punjab & Sind Bank (asserts)",
+   "content": "Punjab & Sind Bank says in an exchange filing that it detected an attempted cybersecurity attack on its systems, does not expect a material impact on operations or business continuity, and is implementing remedial measures, as Inc42 reports.",
+   "authors": [
+    "Punjab & Sind Bank"
+   ],
+   "object_refs": [
+    "incident--54025ec4-df87-5f52-9b6e-8ab3fa7a6531"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--767c4172-0c94-53f4-997d-a84d48e642f6",
    "spec_version": "2.1",
    "created": "2026-12-29T00:00:00.000Z",
@@ -44137,6 +44571,71 @@
    ],
    "object_refs": [
     "incident--9bfced1e-f9fd-5a25-9d37-beee39929ed8"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--3fcb9e61-b367-5111-937a-051b0d2dd93d",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Frappe Cloud says an attacker exploited its software and collected stored credentials",
+   "description": "Frappe Cloud says an attacker exploited vulnerabilities in its software from December 23, 2026 to reach internal systems, its hosting infrastructure and customer sites, and collected stored credentials, API keys and integration secrets. It says its findings indicate the attack was largely driven by AI agents using a tool similar to the ARTEX framework.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261223-frappe-cloud",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261223-frappe-cloud"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4714b53d-1cf9-568d-9503-2116985fed5e",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Frappe Cloud (asserts)",
+   "content": "Frappe Cloud states that an attacker exploited vulnerabilities in its software on December 23, 2026 to reach internal systems, Frappe Cloud infrastructure and customer sites in several regions, and collected sensitive information including stored credentials, API keys, site encryption keys and third-party integration credentials. It says its findings indicate the attack was largely driven by AI agents using a tool similar to ARTEX, a publicly known AI attack framework.",
+   "authors": [
+    "Frappe Cloud"
+   ],
+   "object_refs": [
+    "incident--3fcb9e61-b367-5111-937a-051b0d2dd93d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--60740a14-5e6d-53b9-9ffb-296a9718ae59",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Frappe Cloud (asserts)",
+   "content": "Frappe Cloud states that password-guessing against about 50 customer sites on December 24, 2026 led to one confirmed compromise, and that it turned off its f4-virginia server on December 26 at 23:16 UTC and brought it back online on December 27.",
+   "authors": [
+    "Frappe Cloud"
+   ],
+   "object_refs": [
+    "incident--3fcb9e61-b367-5111-937a-051b0d2dd93d"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -50371,6 +50870,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--d4cfc969-63a6-54ce-ad50-4ceab4d0e1eb",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--f5630305-44cb-593c-bca2-978ee503cb03",
+   "target_ref": "identity--a39bbc56-5396-5cca-b791-0f0853566327",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--c5bb59d3-7d20-575c-9cb9-a60f3fdb75d0",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -52499,6 +53012,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--1b2946d6-17f5-58e1-a652-5536b1ff1d94",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--2fc94cf8-0511-56fb-83c0-6a8796e7b45e",
+   "target_ref": "identity--d5f0439d-adf9-5466-85ec-998975545d44",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--a1721157-fcc3-5c82-9f73-2b9f1ade5153",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d09461cc-0008-5442-ba0e-5b832c530754",
+   "target_ref": "identity--debdc0d3-4368-5b2e-a0ee-09def4e904a3",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--5e3944a6-8dcd-5420-9661-d1a156320d06",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -52863,6 +53404,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--c4f8fca3-c5ee-5d37-aa4a-00c4b3097a69",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--2f9ec188-1931-51f1-867c-da8821da62f7",
+   "target_ref": "identity--7d7a90b0-24dc-50f0-beb0-c70447ec826d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--8481cab5-c27a-564b-92bb-fd95db6b4992",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--54025ec4-df87-5f52-9b6e-8ab3fa7a6531",
+   "target_ref": "identity--1ecb6f38-9ce5-5ca4-805c-c5b14077d90f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--a784433d-a28c-58c2-94f3-40ed6b4a1eb9",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -52899,6 +53468,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--9bfced1e-f9fd-5a25-9d37-beee39929ed8",
    "target_ref": "identity--41413cd5-93b3-5440-909b-ca5947773470",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--f4b90e55-fbf4-508c-8aa3-d9cc6a762589",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--3fcb9e61-b367-5111-937a-051b0d2dd93d",
+   "target_ref": "identity--750afac8-c1de-5c78-b484-49c1aec2e873",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

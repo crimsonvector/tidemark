@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-29T07:21:03Z",
+  "generated": "2026-12-29T11:41:56Z",
   "data_cutoff": "2026-12-29",
   "counts": {
-   "events": 469,
+   "events": 475,
    "campaigns": 18,
-   "entities": 504,
+   "entities": 510,
    "tools": 11,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 955
+   "sources": 965
   }
  },
  "entities": [
@@ -1182,6 +1182,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-cathay-united-bank",
+   "name": "Cathay United Bank",
+   "aliases": [
+    "國泰世華銀行"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "TW",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-centers-lab-nj",
    "name": "Centers Lab NJ",
    "aliases": [
@@ -1508,6 +1522,18 @@
    "sector_group": "government",
    "naics": null,
    "country": "AU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-coupler-io",
+   "name": "Coupler.io",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "ZZ",
    "public_company": null,
    "ticker": null
   },
@@ -2295,6 +2321,18 @@
    "sector_group": "government",
    "naics": null,
    "country": "FR",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-frappe-cloud",
+   "name": "Frappe Cloud",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "ZZ",
    "public_company": null,
    "ticker": null
   },
@@ -4643,6 +4681,20 @@
    "ticker": "PEN"
   },
   {
+   "id": "ORG-penta-bank",
+   "name": "Penta Bank",
+   "aliases": [
+    "Penta banka"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "CZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-plaid-japan",
    "name": "PLAID, Inc. (Japan)",
    "aliases": [
@@ -4849,6 +4901,30 @@
    "sector_group": "retail_consumer",
    "naics": null,
    "country": "DE",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-punjab-and-sind-bank",
+   "name": "Punjab & Sind Bank",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "IN",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-pushwoosh",
+   "name": "Pushwoosh",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "ZZ",
    "public_company": null,
    "ticker": null
   },

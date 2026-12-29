@@ -2,6 +2,16 @@
 
 ## 2026-12-29
 
+- Added: EV-20261206-pushwoosh, Pushwoosh says an attacker copied account and billing contact records from a database
+- Added: EV-20261220-cathay-united-bank, Cathay United Bank suspends web banking after an attack from overseas addresses
+- Added: EV-20261220-coupler-io, Coupler.io says an attacker took stored customer connection credentials
+- Added: EV-20261222-penta-bank, Penta Bank shuts internet and mobile banking for six days amid attacks on banks
+- Added: EV-20261222-punjab-and-sind-bank, Punjab & Sind Bank reports an attempted cyber security incident to stock exchanges
+- Added: EV-20261223-frappe-cloud, Frappe Cloud says an attacker exploited its software and collected stored credentials
+- Updated: EV-20261217-hong-shing-securities, Hong Shing Securities suspends online trading after unauthorized trades on accounts
+
+## 2026-12-29
+
 - Added: EV-20261222-unifyr, Unifyr keeps its partner-portal platform offline after a security incident
 - Added: EV-20261224-citrix, Citrix says an intruder copied customer data from its hosted device-management service
 - Added: EV-20261224-university-of-arizona, University of Arizona shuts off email, Wi-Fi and course systems after an incident
