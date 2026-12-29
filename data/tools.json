@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-29T07:16:53Z",
+  "generated": "2026-12-29T07:21:03Z",
   "data_cutoff": "2026-12-29",
   "counts": {
    "events": 469,
-   "campaigns": 17,
+   "campaigns": 18,
    "entities": 504,
-   "tools": 10,
+   "tools": 11,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 951
+   "sources": 955
   }
  },
  "tools": [
@@ -99,6 +99,16 @@
    "description": "Gambit Security says an attacker's Strix scanner ran on the GLM 5.2 language model in a campaign against online retailers in 2026.",
    "sources": [
     "SRC-4e2cdff813"
+   ]
+  },
+  {
+   "id": "TOOL-gpt-4-1",
+   "name": "GPT-4.1",
+   "aliases": [],
+   "category": "ai_model",
+   "description": "Gambit Security says an attacker used OpenAI's GPT-4.1 to analyze data taken from Mexican government servers between December 2025 and February 2026.",
+   "sources": [
+    "SRC-84a45d7520"
    ]
   },
   {

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-29T07:16:53Z",
+  "generated": "2026-12-29T07:21:03Z",
   "data_cutoff": "2026-12-29",
   "counts": {
    "events": 469,
-   "campaigns": 17,
+   "campaigns": 18,
    "entities": 504,
-   "tools": 10,
+   "tools": 11,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 951
+   "sources": 955
   }
  },
  "sources": [
@@ -1791,6 +1791,19 @@
    "via": null
   },
   {
+   "id": "SRC-23fe554766",
+   "url": "https://gambit.security/ai-assisted-breach-of-mexicos-government-infrastructure",
+   "title": "AI-Assisted Breach of Mexico's Government Infrastructure",
+   "publisher": "Gambit Security",
+   "author": "Eyal Sela",
+   "published": null,
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-247428494b",
    "url": "https://www.hipaajournal.com/revspring-data-breach/",
    "title": "RevSpring data breach",
@@ -1839,6 +1852,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-2530e16246",
+   "url": "https://dplnews.com/sat-niega-ciberataque-con-inteligencia-artificial/",
+   "title": "SAT niega haber sido blanco de un ciberataque con Inteligencia Artificial",
+   "publisher": "DPL News",
+   "author": "Alejandro Gonzalez",
+   "published": "2026-02-26",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-19",
    "machine_written": false,
    "via": null
   },
@@ -8422,6 +8448,20 @@
    "via": null
   },
   {
+   "id": "SRC-a999d46fbc",
+   "url": "https://www.elfinanciero.com.mx/bloomberg/2026/02/25/como-fue-el-robo-de-informacion-a-dependencias-del-gobierno-con-ayuda-de-claude-plataforma-con-ia/",
+   "title": "¿Cómo fue el robo de información a dependencias del gobierno con ayuda de Claude, plataforma con IA?",
+   "publisher": "El Financiero",
+   "author": null,
+   "published": "2026-02-25",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null,
+   "origin": "Bloomberg"
+  },
+  {
    "id": "SRC-a9a68aa179",
    "url": "https://data.fca.org.uk/artefacts/NSM/RNS/841c31c2-3fc1-4e71-bfec-e4d327d9b1b9.html",
    "title": "Notice of Cyber Security Incident",
@@ -12141,6 +12181,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f9afac7b73",
+   "url": "https://expansion.mx/tecnologia/2026/12/22/un-ano-ciberataque-sat-claude-sin-evidencia-mejor-proteccion",
+   "title": "Un ciberataque con Claude expuso 195 millones de registros del SAT y un año después el gobierno aún no muestra mejoras",
+   "publisher": "Expansión",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "es",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },

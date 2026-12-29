@@ -135,10 +135,12 @@ SRC-22c162ba89,https://www.bleepingcomputer.com/news/security/emperador-ransomwa
 SRC-2310e41a1b,https://www.itmedia.co.jp/news/article/2612/21/2000004225/,SBI系銀行アプリへの不正アクセス、全13行がアプリを停止 開発基盤「Volt MX」に脆弱性,ITmedia NEWS,2026-12-21,C,ja
 SRC-235e97e447,https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/,Crypto Theft Tops $10 Billion Amid Rising Nation-State and AI Threats,Chainalysis,2026-12-17,B,en
 SRC-23c0500223,https://www.escudodigital.com/ciberseguridad/redsys-brecha-datos-robo-tarjetas.html,Redsys confirma un ciberataque durante el Black Friday que expone hasta 3 millones de tarjetas,El Confidencial (via Escudo Digital),2026-12-15,C,es
+SRC-23fe554766,https://gambit.security/ai-assisted-breach-of-mexicos-government-infrastructure,AI-Assisted Breach of Mexico's Government Infrastructure,Gambit Security,,B,en
 SRC-247428494b,https://www.hipaajournal.com/revspring-data-breach/,RevSpring data breach,The HIPAA Journal,2026-12-14,C,en
 SRC-249e92c458,https://ia.acs.org.au/article/2026/nab-defends-offshoring-it-roles-after-major-outage.html,NAB defends offshoring IT roles after major outage,Information Age (ACS),,C,en
 SRC-24b14edd1b,https://www.issoh.co.jp/md/tech/20356,三井ショッピングパークの不正アクセス：約311万9千人の会員情報漏えいと、会員アプリのAPIで確かめる手順【2026年11月】,株式会社一創,2026-11-27,C,ja
 SRC-24c51dd9f7,https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/,VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign,CrowdStrike,2026-10-29,B,en
+SRC-2530e16246,https://dplnews.com/sat-niega-ciberataque-con-inteligencia-artificial/,SAT niega haber sido blanco de un ciberataque con Inteligencia Artificial,DPL News,2026-02-26,C,es
 SRC-256ae86ef3,https://securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat,Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat,SecurityWeek,2026-12-02,C,en
 SRC-257df63f3b,https://www.koreajoongangdaily.com/business/from-banks-to-lenders-suspected-ai-hacks-expose-cracks-in-koreas-financial-defenses/12904281,"From banks to lenders, suspected AI hacks expose cracks in Korea's financial defenses (detection times)",Korea JoongAng Daily,2026-10-04,C,en
 SRC-2588b14c28,https://www.nextgov.com/cybersecurity/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417350/,USDA grapples with security breach as IT staff take multiple systems offline (read through search excerpts and the Government Executive copy),Nextgov/FCW,2026-11-19,C,en
@@ -644,6 +646,7 @@ SRC-a8bf784c90,https://bleepingcomputer.com/news/security/chinese-hackers-use-ar
 SRC-a8f73be1aa,https://www.thestandard.com.hk/news/article/349863/Suspected-SmartPLAY-data-breach-may-affect-90000-users,Suspected SmartPLAY data breach may affect 90000 users,The Standard (Hong Kong),,C,en
 SRC-a914696891,https://beinsure.com/news/new-allstate-outages-disrupt-insurance-sales/,New Allstate outages disrupt insurance sales,Beinsure,2026-12-11,C,en
 SRC-a922fa8447,https://www.insurancejournal.com/news/international/2026/11/02/891007.htm,Cathay Pacific joins airlines hit by Amadeus data breach (Bloomberg),Bloomberg (via Insurance Journal),2026-11-02,C,en
+SRC-a999d46fbc,https://www.elfinanciero.com.mx/bloomberg/2026/02/25/como-fue-el-robo-de-informacion-a-dependencias-del-gobierno-con-ayuda-de-claude-plataforma-con-ia/,"¿Cómo fue el robo de información a dependencias del gobierno con ayuda de Claude, plataforma con IA?",El Financiero,2026-02-25,C,es
 SRC-a9a68aa179,https://data.fca.org.uk/artefacts/NSM/RNS/841c31c2-3fc1-4e71-bfec-e4d327d9b1b9.html,Notice of Cyber Security Incident,Craneware plc (RNS announcement),2026-07-20,A,en
 SRC-a9d8e0f101,https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/,Security incident of 19-20 December 2026,W3C,2026-12-21,A,en
 SRC-aa3ff8711e,https://www.forskningsradet.no/en/news/2026/update-data-breach/,Updates on the data breach,Research Council of Norway,,A,en
@@ -929,6 +932,7 @@ SRC-f8f7dcf0b1,https://www.norad.no/en/news/news/2026/norad-beklager-sikkerhetsb
 SRC-f928112c12,https://www.infosecurity-magazine.com/news/rakuten-securities-breach-15/,Rakuten Securities Breach Could Impact 15 Million Customers,Infosecurity Magazine,,C,en
 SRC-f935337c55,https://www.aa.com.tr/en/europe/belgian-municipalities-hit-by-data-breach-affecting-12m-people/4137063,Belgian municipalities hit by data breach affecting 1.2M people,Anadolu Agency,2026-11-25,C,en
 SRC-f955a9372a,https://www.theblock.co/post/396010/crypto-hack-exploit-losses-52-million,"Crypto hack, exploit losses reach $52 million in March: PeckShield",The Block,2026-04-01,C,en
+SRC-f9afac7b73,https://expansion.mx/tecnologia/2026/12/22/un-ano-ciberataque-sat-claude-sin-evidencia-mejor-proteccion,Un ciberataque con Claude expuso 195 millones de registros del SAT y un año después el gobierno aún no muestra mejoras,Expansión,2026-12-22,C,es
 SRC-f9b57f5984,https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/,Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks,SecurityWeek,2026-11-16,C,en
 SRC-f9dc96f7fa,https://modat.io/blog/when-the-attacker-is-an-ai-agent/,How an AI Agent Broke Into Portugal's Public Sector With Old Tricks,Modat and CERT.PT,2026-12-14,A,en
 SRC-fa5541a118,https://governor.iowa.gov/press-release/2026-12-11/state-iowa-payment-processing-restored-payroll-processed-time,State of Iowa payment processing restored; payroll processed on time,Office of the Governor of Iowa,2026-12-11,A,en

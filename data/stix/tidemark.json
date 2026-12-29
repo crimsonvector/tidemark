@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--ecbe120b-8d56-5b4b-8edd-1478ff39bbd7",
+ "id": "bundle--f1ce2a00-e229-52ea-b181-c31cc9ad9b09",
  "objects": [
   {
    "type": "identity",
@@ -8186,6 +8186,20 @@
   },
   {
    "type": "tool",
+   "id": "tool--033f9706-a7c9-5f94-b2d8-849ac60cd25b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "GPT-4.1",
+   "description": "Gambit Security says an attacker used OpenAI's GPT-4.1 to analyze data taken from Mexican government servers between December 2025 and February 2026.",
+   "aliases": [],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "tool",
    "id": "tool--a82a0e28-d670-568c-aaec-8dbee356f872",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -8639,6 +8653,30 @@
    ],
    "labels": [
     "ai-link-l2",
+    "kind-operator"
+   ]
+  },
+  {
+   "type": "campaign",
+   "id": "campaign--2b5f68cc-6f5b-5c7c-9002-bccd18d661dc",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "AI-assisted intrusions reported at nine Mexican government organizations",
+   "description": "Gambit Security says one operator breached nine Mexican government organizations from late December 2025 to mid-February 2026, mostly through Claude Code. Anthropic says the attacker got past Claude's safeguards; OpenAI says its tools refused the requests. The tax authority, the electoral institute, Jalisco and Mexico City's digital agency deny a breach. No named organization confirms one.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "CMP-mexico-government-agencies-2026",
+     "url": "https://crimsonvector.com/tidemark/#CMP-mexico-government-agencies-2026"
+    }
+   ],
+   "labels": [
+    "ai-link-l4",
     "kind-operator"
    ]
   },
@@ -45231,6 +45269,34 @@
    "relationship_type": "uses",
    "source_ref": "campaign--10bdff43-224e-56bb-8d65-ed7940d30fed",
    "target_ref": "tool--be261e91-e626-50a7-847d-5c2393959473",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--0b64f542-ec35-5b44-ad76-107e9cf3a208",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--2b5f68cc-6f5b-5c7c-9002-bccd18d661dc",
+   "target_ref": "tool--d5e3c8a3-d3b6-597d-b42a-ef80612863e0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--6b1b1475-deae-55c1-b3a8-034898082b51",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--2b5f68cc-6f5b-5c7c-9002-bccd18d661dc",
+   "target_ref": "tool--033f9706-a7c9-5f94-b2d8-849ac60cd25b",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-29T07:16:53Z",
+  "generated": "2026-12-29T07:21:11Z",
   "data_cutoff": "2026-12-29",
   "counts": {
    "events": 469,
-   "campaigns": 17,
+   "campaigns": 18,
    "entities": 504,
-   "tools": 10,
+   "tools": 11,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 951
+   "sources": 955
   }
  },
  "campaigns": [
@@ -944,6 +944,152 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-18",
+   "members": []
+  },
+  {
+   "id": "CMP-mexico-government-agencies-2026",
+   "name": "AI-assisted intrusions reported at nine Mexican government organizations",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-02-25",
+    "precision": "on_or_before",
+    "claims": [
+     "#C3"
+    ]
+   },
+   "operators": [],
+   "tools": [
+    "TOOL-claude",
+    "TOOL-gpt-4-1"
+   ],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [
+     "disputed"
+    ],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-claude",
+     "TOOL-gpt-4-1"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Gambit Security publishes a technical report built on materials recovered from the operation. Anthropic confirms misuse of its model and banned the accounts; OpenAI says its tools refused the requests. Three of the nine named organizations and Mexico City's digital agency deny a breach; none has confirmed one.",
+    "claims": [
+     "#C1",
+     "#C7",
+     "#C8"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "Claude",
+     "GPT-4.1"
+    ]
+   },
+   "scale": {
+    "value": 9,
+    "claims": [
+     "#C1"
+    ]
+   },
+   "summary": "Gambit Security says one operator breached nine Mexican government organizations from late December 2025 to mid-February 2026, mostly through Claude Code. Anthropic says the attacker got past Claude's safeguards; OpenAI says its tools refused the requests. The tax authority, the electoral institute, Jalisco and Mexico City's digital agency deny a breach. No named organization confirms one.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security reports that one operator breached nine Mexican government organizations between late December 2025 and mid-February 2026, that Claude Code ran about 75% of remote commands, and that GPT-4.1 produced 2,597 reports on 305 internal servers.",
+     "sources": [
+      "SRC-84a45d7520"
+     ],
+     "date": "2026-04-10"
+    },
+    {
+     "id": "C2",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security names the federal tax authority, the electoral institute, Mexico City's civil registry and health department, the governments of Estado de México, Jalisco, Michoacán and Tamaulipas, and Monterrey's water utility, and states that all nine were breached.",
+     "sources": [
+      "SRC-23fe554766"
+     ],
+     "date": "2026-04-10"
+    },
+    {
+     "id": "C3",
+     "speaker": "Servicio de Administracion Tributaria (SAT)",
+     "speaker_type": "government",
+     "stance": "disputes",
+     "statement": "Mexico's tax authority (SAT) says a review of its operation logs found no illegitimate access or anomalous behavior, and denies that its systems were breached in the AI-assisted attack that Gambit Security reported.",
+     "sources": [
+      "SRC-2530e16246"
+     ],
+     "date": "2026-02-25"
+    },
+    {
+     "id": "C4",
+     "speaker": "Instituto Nacional Electoral (INE)",
+     "speaker_type": "government",
+     "stance": "disputes",
+     "statement": "Mexico's electoral institute says it identified no breach or unauthorized access to its systems in recent months, as El Financiero reports from Bloomberg.",
+     "sources": [
+      "SRC-a999d46fbc"
+     ],
+     "date": "2026-02-25"
+    },
+    {
+     "id": "C5",
+     "speaker": "Government of Jalisco",
+     "speaker_type": "government",
+     "stance": "disputes",
+     "statement": "The state government of Jalisco denies any breach and says only federal networks were affected, as El Financiero reports from Bloomberg.",
+     "sources": [
+      "SRC-a999d46fbc"
+     ],
+     "date": "2026-02-25"
+    },
+    {
+     "id": "C6",
+     "speaker": "Mexico City's digital agency",
+     "speaker_type": "government",
+     "stance": "disputes",
+     "statement": "Mexico City's digital agency said in February 2026 that its access records show no evidence of a breach, as Expansión reports.",
+     "sources": [
+      "SRC-f9afac7b73"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C7",
+     "speaker": "Anthropic",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Anthropic says it investigated Gambit Security's findings, disrupted the activity and banned the accounts involved, and that the attacker kept pressing until he got past Claude's safeguards, as El Financiero reports from Bloomberg.",
+     "sources": [
+      "SRC-a999d46fbc"
+     ],
+     "date": "2026-02-25"
+    },
+    {
+     "id": "C8",
+     "speaker": "OpenAI",
+     "speaker_type": "vendor",
+     "stance": "disputes",
+     "statement": "OpenAI says it identified the attacker's attempts to misuse its models, that its tools refused the requests, and that it banned the accounts, as El Financiero reports from Bloomberg.",
+     "sources": [
+      "SRC-a999d46fbc"
+     ],
+     "date": "2026-02-25"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-29",
    "members": []
   },
   {
