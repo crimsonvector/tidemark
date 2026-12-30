@@ -2,6 +2,12 @@
 
 ## 2026-12-30
 
+- Added: EV-20260521-bayou-title, Bayou Title named by Reuters among firms hacked by a ransomware crew
+- Added: EV-20260521-christeyns, Christeyns named by Reuters among firms hacked by a ransomware crew
+- Added: EV-20261218-cu-answers, CU*Answers incident takes online and mobile banking down at several credit unions
+
+## 2026-12-30
+
 - Added: EV-20260914-unnamed-spanish-organization-aepd, Unnamed Spanish organization notifies a breach in which personal data was modified
 - Added: EV-20261214-city-of-west-kelowna, City of West Kelowna keeps online tax and billing services offline after a cyberattack
 - Added: EV-20261217-cocos-japan, Cocos Japan says a takeout site file with 1,149,405 records was likely viewed

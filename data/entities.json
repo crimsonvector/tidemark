@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-30T11:48:10Z",
+  "generated": "2026-12-30T18:49:25Z",
   "data_cutoff": "2026-12-30",
   "counts": {
-   "events": 487,
-   "campaigns": 18,
-   "entities": 522,
-   "tools": 12,
+   "events": 490,
+   "campaigns": 19,
+   "entities": 529,
+   "tools": 14,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 986
+   "sources": 996
   }
  },
  "entities": [
@@ -855,6 +855,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-bayou-title",
+   "name": "Bayou Title",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-beget",
    "name": "Beget",
    "aliases": [
@@ -1352,6 +1364,20 @@
    "ticker": "116"
   },
   {
+   "id": "ORG-christeyns",
+   "name": "Christeyns",
+   "aliases": [
+    "Christeyns NV"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "manufacturing_industrial",
+   "naics": null,
+   "country": "BE",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-chu-de-bordeaux",
    "name": "CHU de Bordeaux",
    "aliases": [
@@ -1710,6 +1736,20 @@
    "sector_group": "other",
    "naics": null,
    "country": "TW",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-cu-answers",
+   "name": "CU*Answers",
+   "aliases": [
+    "CUAnswers"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
    "public_company": null,
    "ticker": null
   },
@@ -3870,6 +3910,18 @@
    "ticker": "MP1"
   },
   {
+   "id": "ORG-members1st-community-credit-union",
+   "name": "MEMBERS1st Community Credit Union",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-mercado-bitcoin",
    "name": "Mercado Bitcoin",
    "aliases": [
@@ -4359,6 +4411,18 @@
    "kind": "other",
    "government_level": null,
    "sector_group": "health",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-notre-dame-federal-credit-union",
+   "name": "Notre Dame Federal Credit Union",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
    "naics": null,
    "country": "US",
    "public_company": null,
@@ -5148,6 +5212,18 @@
    "country": "US",
    "public_company": true,
    "ticker": "NYSE: DGX"
+  },
+  {
+   "id": "ORG-quest-federal-credit-union",
+   "name": "Quest Federal Credit Union",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-quironsalud",
@@ -6429,6 +6505,18 @@
    "sector_group": "technology_telecom",
    "naics": null,
    "country": "ZZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-trunorth-federal-credit-union",
+   "name": "TruNorth Federal Credit Union",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "US",
    "public_company": null,
    "ticker": null
   },

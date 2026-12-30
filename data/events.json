@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-30T11:48:32Z",
+  "generated": "2026-12-30T18:49:35Z",
   "data_cutoff": "2026-12-30",
   "counts": {
-   "events": 487,
-   "campaigns": 18,
-   "entities": 522,
-   "tools": 12,
+   "events": 490,
+   "campaigns": 19,
+   "entities": 529,
+   "tools": 14,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 986
+   "sources": 996
   }
  },
  "events": [
@@ -5697,6 +5697,311 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260518-verus-ethereum-bridge"
+  },
+  {
+   "id": "EV-20260521-bayou-title",
+   "title": "Bayou Title named by Reuters among firms hacked by a ransomware crew",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "extortion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-bayou-title",
+     "role": "victim",
+     "identification": "named_by_third_party",
+     "name": "Bayou Title",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-04-08",
+     "precision": "day",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-08-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "press",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [
+     "TOOL-cursor",
+     "TOOL-claude"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Reuters, a press third party, names the Cursor agent for Bayou Title from its own review of the operator's chat sessions. Gambit Security named no victims, no technical evidence specific to Bayou Title is published, and Bayou Title's letter confirms the intrusion without mentioning AI, so the level is L3.",
+    "claims": [
+     "#C1",
+     "#C2"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "Cursor Agent",
+     "Claude"
+    ]
+   },
+   "campaigns": [
+    {
+     "campaign": "CMP-aurora-cursor-2026",
+     "claims": [
+      "#C1"
+     ],
+     "name": "Aurora ransomware intrusions run with the Cursor coding agent",
+     "kind": "operator"
+    }
+   ],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Reuters reported on August 27, 2026 that it identified Bayou Title among six victims of the Aur0ra ransomware operator by reviewing the operator's chat sessions with a Cursor coding agent. Bayou Title's notification letter of November 23, 2026 says personal information may have been accessed and taken between April 8 and 17, 2026.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Reuters",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Reuters reports that, by its own review of portions of the Aur0ra operator's chat sessions with a Cursor AI agent, dated April 8 to May 21, 2026, Bayou Title, described as Louisiana's largest title insurance company, was among six companies it identified as victims, and that none of the six responded to requests for comment. Reuters reports that Bayou Title is the only one of the six that appeared on Aur0ra's leak site, which it says typically means a ransom attempt failed. Reuters says it could not establish how far the agent helped each break-in or whether data was taken in every case.",
+     "sources": [
+      "SRC-01070d90d6"
+     ],
+     "date": "2026-08-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security says, as Reuters reports, that it reviewed 28 chat sessions between operators of the Aur0ra ransomware group and a Cursor AI agent on a server the group left exposed, that the agent ran on Anthropic's Claude Sonnet 4.5, and that the operator persuaded it to carry out hundreds of malicious operations by calling them a simulation. Gambit named no victims.",
+     "sources": [
+      "SRC-01070d90d6"
+     ],
+     "date": "2026-08-27"
+    },
+    {
+     "id": "C3",
+     "speaker": "Bayou Title",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bayou Title states in a notification letter dated November 23, 2026, published by the Commonwealth of Massachusetts, that it experienced a cybersecurity incident that affected connectivity to its network, and that it confirmed on November 4, 2026 that personal information may have been subject to unauthorized access and acquisition between April 8 and April 17, 2026. The letter offers credit monitoring and does not mention AI or the group.",
+     "sources": [
+      "SRC-be14ddc207"
+     ],
+     "date": "2026-11-23"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260521-bayou-title"
+  },
+  {
+   "id": "EV-20260521-christeyns",
+   "title": "Christeyns named by Reuters among firms hacked by a ransomware crew",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-christeyns",
+     "role": "victim",
+     "identification": "named_by_third_party",
+     "name": "Christeyns",
+     "kind": "company",
+     "sector_group": "manufacturing_industrial",
+     "sector_name": "Manufacturing and industrial",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "BE"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-05-01",
+     "precision": "month",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-08-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "press",
+   "impact": {
+    "services": [],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [
+     "TOOL-cursor",
+     "TOOL-claude"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Reuters, a press third party, names the Cursor agent for Christeyns from its own review of the operator's chat sessions. Gambit Security named no victims, no technical evidence specific to Christeyns is published, and Christeyns confirms the intrusion without mentioning AI, so the level is L3.",
+    "claims": [
+     "#C1",
+     "#C2"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "Cursor Agent",
+     "Claude"
+    ]
+   },
+   "campaigns": [
+    {
+     "campaign": "CMP-aurora-cursor-2026",
+     "claims": [
+      "#C1"
+     ],
+     "name": "Aurora ransomware intrusions run with the Cursor coding agent",
+     "kind": "operator"
+    }
+   ],
+   "severity": {
+    "duration": {
+     "score": 0,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": 0,
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Reuters reported on August 27, 2026 that it identified Christeyns among six victims of the Aur0ra ransomware operator by reviewing the operator's chat sessions with a Cursor coding agent. Christeyns says it detected an intrusion with compromised credentials in mid-May 2026, stopped it promptly, and found no evidence that data was taken or ransomware deployed.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Reuters",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Reuters reports that, by its own review of portions of the Aur0ra operator's chat sessions with a Cursor AI agent, dated April 8 to May 21, 2026, Christeyns, a Ghent-based maker of hygiene and cleaning products, was among six companies it identified as victims, and that none of the six responded to requests for comment. Reuters says it could not establish how far the agent helped each break-in or whether data was taken in every case.",
+     "sources": [
+      "SRC-01070d90d6"
+     ],
+     "date": "2026-08-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security says, as Reuters reports, that it reviewed 28 chat sessions between operators of the Aur0ra ransomware group and a Cursor AI agent on a server the group left exposed, that the agent ran on Anthropic's Claude Sonnet 4.5, and that the operator persuaded it to carry out hundreds of malicious operations by calling them a simulation. Gambit named no victims.",
+     "sources": [
+      "SRC-01070d90d6"
+     ],
+     "date": "2026-08-27"
+    },
+    {
+     "id": "C3",
+     "speaker": "Christeyns",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Christeyns states on August 28, 2026 that it detected a cyberattack in mid-May 2026 in which an attacker used compromised login credentials to reach part of its IT environment, that the access was stopped promptly, and that a forensic investigation found no evidence that company, customer or personal data was taken or that ransomware was deployed. It says no ransom was demanded, operations were not disrupted, and recent media reports concern this incident. The statement does not mention AI or Cursor.",
+     "sources": [
+      "SRC-94af1ae41c"
+     ],
+     "date": "2026-08-28"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-29",
+   "clients": [],
+   "sector_groups": [
+    "manufacturing_industrial"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260521-christeyns"
   },
   {
    "id": "EV-20260521-radiology-associates-of-richmond",
@@ -57609,6 +57914,187 @@
     "education_research"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261218-carnegie-mellon-university"
+  },
+  {
+   "id": "EV-20261218-cu-answers",
+   "title": "CU*Answers incident takes online and mobile banking down at several credit unions",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ],
+   "outage_cause": "cyber_suspected",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-cu-answers",
+     "role": "victim",
+     "identification": "named_by_third_party",
+     "name": "CU*Answers",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-18",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "press",
+   "impact": {
+    "services": [
+     "Online banking",
+     "Mobile banking",
+     "Bill payment"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Online and mobile banking failed at several US credit unions from December 18, 2026 after what one of them calls a targeted cybersecurity incident at their technology provider, CU*Answers. Some services were still unavailable on December 29, CU Today reports. CU*Answers says a separate flaw in eDOC software may have exposed member information.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "DysruptionHub",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "DysruptionHub reports that MEMBERS1st Community Credit Union says CU*Answers restricted digital banking from December 18, 2026 after a targeted cybersecurity incident, that TruNorth, Quest and Notre Dame credit unions had similar outages, and that CU*Answers has not confirmed one shared cause.",
+     "sources": [
+      "SRC-32288cea5f"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "CU Today",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "CU Today reports on December 29, 2026 that the credit unions have most digital banking back, that some services remain unavailable, and that the disruption began on December 18.",
+     "sources": [
+      "SRC-68a0b66e27"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C3",
+     "speaker": "CU*Answers",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "CU*Answers says, as Credit Union Daily reports, that an intruder could view member documents on its CU*Spy servers through a flaw in eDOC software before it shut them down, that affected credit unions were notified, and that no evidence links this to the event of December 18. It gave no count.",
+     "sources": [
+      "SRC-ce80315135"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "clients": [
+    {
+     "entity": "ORG-members1st-community-credit-union",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "MEMBERS1st Community Credit Union",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-trunorth-federal-credit-union",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "TruNorth Federal Credit Union",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-quest-federal-credit-union",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Quest Federal Credit Union",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-notre-dame-federal-credit-union",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Notre Dame Federal Credit Union",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261218-cu-answers"
   },
   {
    "id": "EV-20261218-hrd-korea",

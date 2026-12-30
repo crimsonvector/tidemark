@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-30T11:48:10Z",
+  "generated": "2026-12-30T18:49:35Z",
   "data_cutoff": "2026-12-30",
   "counts": {
-   "events": 487,
-   "campaigns": 18,
-   "entities": 522,
-   "tools": 12,
+   "events": 490,
+   "campaigns": 19,
+   "entities": 529,
+   "tools": 14,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 986
+   "sources": 996
   }
  },
  "campaigns": [
@@ -743,6 +743,102 @@
    ],
    "first_seen": "2026-12-28",
    "last_updated": "2026-12-28",
+   "members": [
+    "EV-20260521-bayou-title",
+    "EV-20260521-christeyns"
+   ]
+  },
+  {
+   "id": "CMP-bossai-taiwan-operator-2026",
+   "name": "BOSSAI intrusions at Taiwanese emergency services providers and Thai universities, documented by Acronis",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-11-04",
+    "precision": "day",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [
+    "Taiwan-based lone operator reported by Acronis"
+   ],
+   "tools": [
+    "TOOL-hermes-agent",
+    "TOOL-cursor",
+    "TOOL-deepseek",
+    "TOOL-hexstrike",
+    "TOOL-bossai"
+   ],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-hermes-agent",
+     "TOOL-cursor",
+     "TOOL-deepseek",
+     "TOOL-hexstrike",
+     "TOOL-bossai"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Acronis's Threat Research Unit publishes findings from the operator's exposed environment (orchestration logs, agent conversations and command histories) and names the Hermes and Cursor agents and DeepSeek-based models. Published technical evidence ties named tools to the activity, so the level is L4.",
+    "claims": [
+     "#C1",
+     "#C2"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "Hermes Agent",
+     "Cursor Agent",
+     "DeepSeek",
+     "HexStrike AI",
+     "BOSSAI"
+    ]
+   },
+   "summary": "Acronis reports that an operator in Taiwan ran 12 AI agents, called BOSSAI, with the Hermes agent and DeepSeek-derived models doing most offensive work, and confirms breaches at universities and emergency services providers. Taiwan's Investigation Bureau says a system of that name was used against fire agencies' dispatch systems and that two suspects were detained.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Acronis",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Acronis says a lone operator based in Taiwan used a mesh of AI agents against hundreds of organizations in 11 countries, and that \"Confirmed breaches occurred at universities and emergency services providers\", with medical information and personal data stolen, as found in more than 90,000 files from a misconfigured environment.",
+     "sources": [
+      "SRC-4d1bbed257"
+     ],
+     "date": "2026-11-04"
+    },
+    {
+     "id": "C2",
+     "speaker": "Acronis",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Acronis's Threat Research Unit reports that the mesh held 12 agents, nine active, that the Hermes agent ran about 95 sessions as the main attacker on stripped-down DeepSeek, GLM and Qwen models, that Cursor was told to exploit a scan report on a Taiwanese emergency services target, and that Hermes found SQL injection at a Thai university and tried to dump student records.",
+     "sources": [
+      "SRC-b3e5f92f86"
+     ],
+     "date": "2026-11-04"
+    },
+    {
+     "id": "C3",
+     "speaker": "Taiwan Ministry of Justice Investigation Bureau",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Taiwan's Investigation Bureau states on November 16, 2026 that attackers used an AI agent system named BOSSAI from April 2026 against the dispatch systems of central and local fire agencies, that it identified three suspects and that two were detained.",
+     "sources": [
+      "SRC-ddf10457ad"
+     ],
+     "date": "2026-11-16"
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "last_updated": "2026-12-30",
    "members": []
   },
   {

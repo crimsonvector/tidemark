@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--ff05fdf2-8b49-5e0d-ac99-1bcff627c0fc",
+ "id": "bundle--13380960-fe37-5efe-9494-9573a27b88ea",
  "objects": [
   {
    "type": "identity",
@@ -958,6 +958,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--11448f1c-11e8-5c8f-a272-cabea669b260",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Bayou Title",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--a16bae3f-8b46-51ea-abae-401447733edb",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1534,6 +1550,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--3aede526-5fdf-55a9-8783-986efa4e7d6f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Christeyns",
+   "identity_class": "organization",
+   "sectors": [
+    "manufacturing_industrial"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--78aedfd1-f523-5eae-bcb8-08c73e2194e3",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1959,6 +1991,22 @@
    "identity_class": "organization",
    "sectors": [
     "other"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--5bec7a55-a097-505d-ba52-214a73a42964",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "CU*Answers",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -4414,6 +4462,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--860c3d00-e6c1-525d-b033-34e1f9a05101",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "MEMBERS1st Community Credit Union",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--b1304bd2-3d73-56fc-b444-5f7bdaa98ab1",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4967,6 +5031,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--079efdd1-e4bd-5c96-920a-6d2b26d0dfaa",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Notre Dame Federal Credit Union",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5879,6 +5959,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--914f784e-1abb-5c99-91a0-b8c4c1fc286c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Quest Federal Credit Union",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7374,6 +7470,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--91920baf-b052-5474-9998-770ba5850f6d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "TruNorth Federal Credit Union",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--4493c2ee-62b0-54ee-9a8f-a82a62f49738",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -8382,6 +8494,22 @@
   },
   {
    "type": "tool",
+   "id": "tool--489991eb-2908-5080-baaf-46b4cd3f2e82",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "BOSSAI",
+   "description": "A mesh of 12 AI agents built by its operator. Taiwan's Investigation Bureau names it as the system used against fire agencies' dispatch systems in 2026, and Acronis documents its files.",
+   "aliases": [
+    "BossAI"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "tool",
    "id": "tool--be261e91-e626-50a7-847d-5c2393959473",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -8511,6 +8639,22 @@
    "description": "Hunt.io identifies the open-source Hermes agent from Nous Research, run without approval prompts, in an operator's files from activity against Thailand's Ministry of Finance in mid-2026.",
    "aliases": [
     "Hermes"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "tool",
+   "id": "tool--161afa41-8431-5026-9cbf-ef4dcd981cc2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "HexStrike AI",
+   "description": "Lupovis identifies the HexStrike AI framework, run through a local MCP server, in an operator's working files from an intrusion at a food and drink multinational that began in October 2026.",
+   "aliases": [
+    "HexStrike"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8879,6 +9023,30 @@
      "source_name": "tidemark",
      "external_id": "CMP-aurora-cursor-2026",
      "url": "https://crimsonvector.com/tidemark/#CMP-aurora-cursor-2026"
+    }
+   ],
+   "labels": [
+    "ai-link-l4",
+    "kind-operator"
+   ]
+  },
+  {
+   "type": "campaign",
+   "id": "campaign--9fad76f3-ac80-5aee-b67e-af8dd17124b1",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "BOSSAI intrusions at Taiwanese emergency services providers and Thai universities, documented by Acronis",
+   "description": "Acronis reports that an operator in Taiwan ran 12 AI agents, called BOSSAI, with the Hermes agent and DeepSeek-derived models doing most offensive work, and confirms breaches at universities and emergency services providers. Taiwan's Investigation Bureau says a system of that name was used against fire agencies' dispatch systems and that two suspects were detained.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "CMP-bossai-taiwan-operator-2026",
+     "url": "https://crimsonvector.com/tidemark/#CMP-bossai-taiwan-operator-2026"
     }
    ],
    "labels": [
@@ -11962,6 +12130,171 @@
    ],
    "object_refs": [
     "incident--979a8a86-a846-58ea-a70e-b65db95561f0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--89adfb77-8436-5682-9263-eeab443c1281",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Bayou Title named by Reuters among firms hacked by a ransomware crew",
+   "description": "Reuters reported on August 27, 2026 that it identified Bayou Title among six victims of the Aur0ra ransomware operator by reviewing the operator's chat sessions with a Cursor coding agent. Bayou Title's notification letter of November 23, 2026 says personal information may have been accessed and taken between April 8 and 17, 2026.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260521-bayou-title",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260521-bayou-title"
+    }
+   ],
+   "labels": [
+    "ai-link-l3",
+    "lane-A",
+    "intrusion",
+    "extortion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f6c7d0e8-374b-5aac-a9a2-cd9d7e57ef95",
+   "spec_version": "2.1",
+   "created": "2026-08-27T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Reuters (asserts)",
+   "content": "Reuters reports that, by its own review of portions of the Aur0ra operator's chat sessions with a Cursor AI agent, dated April 8 to May 21, 2026, Bayou Title, described as Louisiana's largest title insurance company, was among six companies it identified as victims, and that none of the six responded to requests for comment. Reuters reports that Bayou Title is the only one of the six that appeared on Aur0ra's leak site, which it says typically means a ransom attempt failed. Reuters says it could not establish how far the agent helped each break-in or whether data was taken in every case.",
+   "authors": [
+    "Reuters"
+   ],
+   "object_refs": [
+    "incident--89adfb77-8436-5682-9263-eeab443c1281"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2949a939-357d-5eff-9209-0b70b8873420",
+   "spec_version": "2.1",
+   "created": "2026-08-27T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Gambit Security (asserts)",
+   "content": "Gambit Security says, as Reuters reports, that it reviewed 28 chat sessions between operators of the Aur0ra ransomware group and a Cursor AI agent on a server the group left exposed, that the agent ran on Anthropic's Claude Sonnet 4.5, and that the operator persuaded it to carry out hundreds of malicious operations by calling them a simulation. Gambit named no victims.",
+   "authors": [
+    "Gambit Security"
+   ],
+   "object_refs": [
+    "incident--89adfb77-8436-5682-9263-eeab443c1281"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--06be6b64-e1a0-52a4-9d11-4f5d03b1d605",
+   "spec_version": "2.1",
+   "created": "2026-11-23T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bayou Title (asserts)",
+   "content": "Bayou Title states in a notification letter dated November 23, 2026, published by the Commonwealth of Massachusetts, that it experienced a cybersecurity incident that affected connectivity to its network, and that it confirmed on November 4, 2026 that personal information may have been subject to unauthorized access and acquisition between April 8 and April 17, 2026. The letter offers credit monitoring and does not mention AI or the group.",
+   "authors": [
+    "Bayou Title"
+   ],
+   "object_refs": [
+    "incident--89adfb77-8436-5682-9263-eeab443c1281"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--d4decec3-3e3b-59cb-a89b-8be352d433ac",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Christeyns named by Reuters among firms hacked by a ransomware crew",
+   "description": "Reuters reported on August 27, 2026 that it identified Christeyns among six victims of the Aur0ra ransomware operator by reviewing the operator's chat sessions with a Cursor coding agent. Christeyns says it detected an intrusion with compromised credentials in mid-May 2026, stopped it promptly, and found no evidence that data was taken or ransomware deployed.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260521-christeyns",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260521-christeyns"
+    }
+   ],
+   "labels": [
+    "ai-link-l3",
+    "lane-A",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--317637c8-1175-5570-9093-8bf89f371439",
+   "spec_version": "2.1",
+   "created": "2026-08-27T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Reuters (asserts)",
+   "content": "Reuters reports that, by its own review of portions of the Aur0ra operator's chat sessions with a Cursor AI agent, dated April 8 to May 21, 2026, Christeyns, a Ghent-based maker of hygiene and cleaning products, was among six companies it identified as victims, and that none of the six responded to requests for comment. Reuters says it could not establish how far the agent helped each break-in or whether data was taken in every case.",
+   "authors": [
+    "Reuters"
+   ],
+   "object_refs": [
+    "incident--d4decec3-3e3b-59cb-a89b-8be352d433ac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1b985ba0-ec05-5340-a230-f29935e0f0d2",
+   "spec_version": "2.1",
+   "created": "2026-08-27T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Gambit Security (asserts)",
+   "content": "Gambit Security says, as Reuters reports, that it reviewed 28 chat sessions between operators of the Aur0ra ransomware group and a Cursor AI agent on a server the group left exposed, that the agent ran on Anthropic's Claude Sonnet 4.5, and that the operator persuaded it to carry out hundreds of malicious operations by calling them a simulation. Gambit named no victims.",
+   "authors": [
+    "Gambit Security"
+   ],
+   "object_refs": [
+    "incident--d4decec3-3e3b-59cb-a89b-8be352d433ac"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a3b864b2-a7ab-56c9-bf88-eb880ccea660",
+   "spec_version": "2.1",
+   "created": "2026-08-28T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Christeyns (asserts)",
+   "content": "Christeyns states on August 28, 2026 that it detected a cyberattack in mid-May 2026 in which an attacker used compromised login credentials to reach part of its IT environment, that the access was stopped promptly, and that a forensic investigation found no evidence that company, customer or personal data was taken or that ransomware was deployed. It says no ransom was demanded, operations were not disrupted, and recent media reports concern this incident. The statement does not mention AI or Cursor.",
+   "authors": [
+    "Christeyns"
+   ],
+   "object_refs": [
+    "incident--d4decec3-3e3b-59cb-a89b-8be352d433ac"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -41816,6 +42149,90 @@
   },
   {
    "type": "incident",
+   "id": "incident--cfa8d745-56a5-56f3-9667-94c24f27d604",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "CU*Answers incident takes online and mobile banking down at several credit unions",
+   "description": "Online and mobile banking failed at several US credit unions from December 18, 2026 after what one of them calls a targeted cybersecurity incident at their technology provider, CU*Answers. Some services were still unavailable on December 29, CU Today reports. CU*Answers says a separate flaw in eDOC software may have exposed member information.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261218-cu-answers",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261218-cu-answers"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--220c7433-d437-5700-afd1-6c6816d76805",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "DysruptionHub (asserts)",
+   "content": "DysruptionHub reports that MEMBERS1st Community Credit Union says CU*Answers restricted digital banking from December 18, 2026 after a targeted cybersecurity incident, that TruNorth, Quest and Notre Dame credit unions had similar outages, and that CU*Answers has not confirmed one shared cause.",
+   "authors": [
+    "DysruptionHub"
+   ],
+   "object_refs": [
+    "incident--cfa8d745-56a5-56f3-9667-94c24f27d604"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--51af19b1-79c0-595d-9a5e-41b91098bab5",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CU Today (asserts)",
+   "content": "CU Today reports on December 29, 2026 that the credit unions have most digital banking back, that some services remain unavailable, and that the disruption began on December 18.",
+   "authors": [
+    "CU Today"
+   ],
+   "object_refs": [
+    "incident--cfa8d745-56a5-56f3-9667-94c24f27d604"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--289ded97-b8b2-5aa1-9c55-3f3e299adb7e",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CU*Answers (asserts)",
+   "content": "CU*Answers says, as Credit Union Daily reports, that an intruder could view member documents on its CU*Spy servers through a flaw in eDOC software before it shut them down, that affected credit unions were notified, and that no evidence links this to the event of December 18. It gave no count.",
+   "authors": [
+    "CU*Answers"
+   ],
+   "object_refs": [
+    "incident--cfa8d745-56a5-56f3-9667-94c24f27d604"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--c90b92d2-59f3-5a33-bcfb-4b6eafbbbf08",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -46830,6 +47247,76 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--613c0cfe-9b5c-5a9d-a83b-c2e626141e10",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--9fad76f3-ac80-5aee-b67e-af8dd17124b1",
+   "target_ref": "tool--a82a0e28-d670-568c-aaec-8dbee356f872",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--8d7e9b92-f852-5d21-bda2-9595e387bed6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--9fad76f3-ac80-5aee-b67e-af8dd17124b1",
+   "target_ref": "tool--cd6d7c91-907f-5165-9e30-921b95c21daa",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--640e255e-b037-50d6-bc73-de98fba35aa3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--9fad76f3-ac80-5aee-b67e-af8dd17124b1",
+   "target_ref": "tool--e19c85a4-179b-51e6-a05a-5463b1f279c4",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d4b261f5-b43c-5c61-8fa6-7a7f88f00294",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--9fad76f3-ac80-5aee-b67e-af8dd17124b1",
+   "target_ref": "tool--161afa41-8431-5026-9cbf-ef4dcd981cc2",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--f443d6ba-299d-5d7d-b8c0-7dfa6c552398",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--9fad76f3-ac80-5aee-b67e-af8dd17124b1",
+   "target_ref": "tool--489991eb-2908-5080-baaf-46b4cd3f2e82",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--d4bb4b03-64e9-5803-9d07-b95c365764df",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -47734,6 +48221,118 @@
    "relationship_type": "related-to",
    "source_ref": "incident--979a8a86-a846-58ea-a70e-b65db95561f0",
    "target_ref": "identity--e3fb20a5-38fe-51d1-8813-0afd96f87e2b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--9c73ae70-ca54-558e-b41b-93d4a97399ad",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--89adfb77-8436-5682-9263-eeab443c1281",
+   "target_ref": "identity--11448f1c-11e8-5c8f-a272-cabea669b260",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--6c33675c-0909-5249-8702-976088551e47",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--89adfb77-8436-5682-9263-eeab443c1281",
+   "target_ref": "tool--cd6d7c91-907f-5165-9e30-921b95c21daa",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--c4035265-b9ca-5e6b-8731-de89c7e15cf0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--89adfb77-8436-5682-9263-eeab443c1281",
+   "target_ref": "tool--d5e3c8a3-d3b6-597d-b42a-ef80612863e0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--15a12f68-c72c-50df-a9ac-4352e8aa61fd",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--89adfb77-8436-5682-9263-eeab443c1281",
+   "target_ref": "campaign--267f1882-e073-5cac-92f0-3ecf2ab7d07e",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--8da4c85c-4f3c-5427-a026-1cf8d0863565",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d4decec3-3e3b-59cb-a89b-8be352d433ac",
+   "target_ref": "identity--3aede526-5fdf-55a9-8783-986efa4e7d6f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--694d8c70-fafe-5421-88d3-da5d33d98f48",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d4decec3-3e3b-59cb-a89b-8be352d433ac",
+   "target_ref": "tool--cd6d7c91-907f-5165-9e30-921b95c21daa",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--cd31ed7f-f78b-5459-b883-12b9b228347a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d4decec3-3e3b-59cb-a89b-8be352d433ac",
+   "target_ref": "tool--d5e3c8a3-d3b6-597d-b42a-ef80612863e0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--392739ba-0a07-5662-82a5-5a5f82650cd4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d4decec3-3e3b-59cb-a89b-8be352d433ac",
+   "target_ref": "campaign--267f1882-e073-5cac-92f0-3ecf2ab7d07e",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -54062,6 +54661,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--2b543cec-5a6b-53e0-af8a-73c1f4a913cc",
    "target_ref": "identity--c4195176-5974-54f9-9023-f4fe82fde50b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--bd439de6-5fc3-55fe-a261-cbf8a091cbce",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--cfa8d745-56a5-56f3-9667-94c24f27d604",
+   "target_ref": "identity--5bec7a55-a097-505d-ba52-214a73a42964",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

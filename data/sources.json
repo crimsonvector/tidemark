@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-30T11:48:10Z",
+  "generated": "2026-12-30T18:49:25Z",
   "data_cutoff": "2026-12-30",
   "counts": {
-   "events": 487,
-   "campaigns": 18,
-   "entities": 522,
-   "tools": 12,
+   "events": 490,
+   "campaigns": 19,
+   "entities": 529,
+   "tools": 14,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 986
+   "sources": 996
   }
  },
  "sources": [
@@ -83,6 +83,20 @@
    "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-01070d90d6",
+   "url": "https://www.insurancejournal.com/news/international/2026/08/27/883097.htm",
+   "title": "Russian-Speaking Cybercriminals Used SpaceX's Cursor AI Tool to Hack Seven Firms",
+   "publisher": "Insurance Journal",
+   "author": "Raphael Satter",
+   "published": "2026-08-27",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null,
+   "origin": "Reuters"
   },
   {
    "id": "SRC-018d142a9d",
@@ -2781,6 +2795,19 @@
    "via": null
   },
   {
+   "id": "SRC-32288cea5f",
+   "url": "https://dysruptionhub.com/cu-answers-credit-union-cyberattack/",
+   "title": "CU*Answers cybersecurity incident disrupts credit union banking",
+   "publisher": "DysruptionHub",
+   "author": "Joseph Topping",
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-327e15915e",
    "url": "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/",
    "title": "Officials: CT unemployment system to be back online next week",
@@ -4173,6 +4200,19 @@
    "via": null
   },
   {
+   "id": "SRC-4d1bbed257",
+   "url": "https://www.acronis.com/en/blog/posts/acronis-researchers-uncover-ai-attack-mesh-targeting-emergency-services/",
+   "title": "AI attack mesh targeted Taiwan emergency services",
+   "publisher": "Acronis",
+   "author": "Acronis Editorial Team",
+   "published": "2026-11-04",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4d383a7504",
    "url": "https://scmp.com/news/hong-kong/law-and-crime/article/3376954/hong-kong-accountant-institute-hacked-data-110000-current-ex-members-leaked",
    "title": "Hong Kong accountant institute hacked, data of 110,000 current, ex-members leaked",
@@ -5470,6 +5510,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-68a0b66e27",
+   "url": "https://www.cutoday.info/Fresh-Today/Credit-Unions-Continue-Working-To-Restore-Services-Following-CU-Answers-Cyber-Incident",
+   "title": "Credit Unions Continue Working To Restore Services Following CU*Answers Cyber Incident",
+   "publisher": "CU Today",
+   "author": null,
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-30",
    "machine_written": false,
    "via": null
   },
@@ -7246,6 +7299,19 @@
    "via": null
   },
   {
+   "id": "SRC-8af8f26426",
+   "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown",
+   "title": "How forty AI agents took a food multinational apart",
+   "publisher": "Lupovis",
+   "author": "Xavier Bellekens",
+   "published": "2026-12-19",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-8b7c26140d",
    "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
    "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
@@ -7674,6 +7740,19 @@
    "tier": "C",
    "language": "zh",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-94af1ae41c",
+   "url": "https://www.christeyns.com/?p=171651",
+   "title": "Statement regarding recent reporting on May 2026 cyber incident",
+   "publisher": "Christeyns",
+   "author": null,
+   "published": "2026-08-28",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -9190,6 +9269,19 @@
    "via": null
   },
   {
+   "id": "SRC-b3e5f92f86",
+   "url": "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/",
+   "title": "BOSSAI: Inside the AI attack mesh that targeted Taiwan's emergency services",
+   "publisher": "Acronis",
+   "author": "Eliad Kimhy, Santiago Pontiroli, Subhajeet Singha",
+   "published": "2026-11-04",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-b3fcfdb416",
    "url": "https://www.cp24.com/news/canada/2026/12/07/interac-confirms-ai-assisted-data-security-incident/",
    "title": "Interac confirms data security incident that used 'AI-assisted methods' (Canadian Press)",
@@ -9590,6 +9682,19 @@
    "tier": "B",
    "language": "fr",
    "accessed": "2026-12-19",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-be14ddc207",
+   "url": "https://www.mass.gov/doc/2026-2072-bayou-title-inc/download",
+   "title": "Bayou Title, Inc., notification letter (Massachusetts data breach notification 2026-2072)",
+   "publisher": "Bayou Title (Commonwealth of Massachusetts)",
+   "author": null,
+   "published": "2026-11-23",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -10355,6 +10460,19 @@
    "via": null
   },
   {
+   "id": "SRC-ce80315135",
+   "url": "https://thecudaily.com/cuanswers-confirms-member-information-may-have-been-exposed-in-cyber-breach-involving-edoc-innovations/",
+   "title": "CU*Answers Confirms Member Information May Have Been Exposed in Cyber Breach Involving eDOC Innovations",
+   "publisher": "Credit Union Daily",
+   "author": null,
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ce91958bc6",
    "url": "https://tr.euronews.com/2026/12/25/eksi-sozluke-siber-saldiri-kullanici-bilgileri-calindi",
    "title": "Ekşi Sözlük'e siber saldırı: Kullanıcı bilgileri çalındı",
@@ -11072,6 +11190,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-ddf10457ad",
+   "url": "https://www.mjib.gov.tw/news/Details/1/1227",
+   "title": "調查局破獲駭侵消防救護系統案 揪出涉嫌跨國攻擊之駭客",
+   "publisher": "Taiwan Ministry of Justice Investigation Bureau",
+   "author": null,
+   "published": "2026-11-16",
+   "tier": "A",
+   "language": "zh",
+   "accessed": "2026-12-30",
    "machine_written": false,
    "via": null
   },
