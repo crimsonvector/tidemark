@@ -2,6 +2,10 @@
 
 ## 2026-12-30
 
+- Added: EV-20260401-taiwan-national-fire-agency, Taiwan's fire agencies lose live ambulance dispatch data to attackers running AI agents
+
+## 2026-12-30
+
 - Added: EV-20260521-bayou-title, Bayou Title named by Reuters among firms hacked by a ransomware crew
 - Added: EV-20260521-christeyns, Christeyns named by Reuters among firms hacked by a ransomware crew
 - Added: EV-20261218-cu-answers, CU*Answers incident takes online and mobile banking down at several credit unions

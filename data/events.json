@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-30T18:49:35Z",
+  "generated": "2026-12-30T19:18:04Z",
   "data_cutoff": "2026-12-30",
   "counts": {
-   "events": 490,
+   "events": 491,
    "campaigns": 19,
-   "entities": 529,
+   "entities": 531,
    "tools": 14,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 996
+   "sources": 998
   }
  },
  "events": [
@@ -3082,6 +3082,186 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260401-drift-protocol"
+  },
+  {
+   "id": "EV-20260401-taiwan-national-fire-agency",
+   "title": "Taiwan's fire agencies lose live ambulance dispatch data to attackers running AI agents",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-taiwan-national-fire-agency",
+     "role": "victim",
+     "identification": "named_by_third_party",
+     "name": "National Fire Agency (Taiwan)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    },
+    {
+     "entity": "ORG-taoyuan-city-fire-department",
+     "role": "victim",
+     "identification": "named_by_third_party",
+     "name": "Taoyuan City Fire Department",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "local"
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-04-01",
+     "precision": "month",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-11-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "Ambulance and rescue dispatch systems"
+    ],
+    "data_types": [
+     "time, place and type of emergency calls",
+     "cardiac arrest cases"
+    ]
+   },
+   "ai_link": {
+    "level": 5,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-bossai"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Taiwan's Investigation Bureau, a government body, names BOSSAI in its own statement as the AI system used against the dispatch systems. Acronis separately published the files of a system of that name aimed at Taiwan's emergency services. A government confirms a named tool, so the level is L5.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Confirmed",
+    "tool_names": [
+     "BOSSAI"
+    ]
+   },
+   "campaigns": [
+    {
+     "campaign": "CMP-bossai-taiwan-operator-2026",
+     "claims": [
+      "#C1"
+     ],
+     "name": "BOSSAI intrusions at Taiwanese emergency services providers and Thai universities, documented by Acronis",
+     "kind": "operator"
+    }
+   ],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Taiwan's Investigation Bureau says attackers used an AI agent system called BOSSAI from April 2026 to break into the ambulance and rescue dispatch systems of central and local fire agencies, then sold emergency call data to funeral businesses. It says three suspects were identified and two detained. No conviction is reported and no count of records is given.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Taiwan Ministry of Justice Investigation Bureau",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Taiwan's Investigation Bureau states on November 16, 2026 that from April 2026 attackers used multiple AI agents in an automated attack system named BOSSAI, run through servers abroad, against the dispatch systems of central and local fire agencies, and illegally obtained dispatch data, including cardiac arrest cases, which they sold to funeral businesses.",
+     "sources": [
+      "SRC-ddf10457ad"
+     ],
+     "date": "2026-11-16"
+    },
+    {
+     "id": "C2",
+     "speaker": "Central News Agency",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Central News Agency reports, as iThome relays, that the systems breached belonged to the National Fire Agency and the Taoyuan City Fire Department.",
+     "sources": [
+      "SRC-0813a1355d"
+     ],
+     "date": "2026-11-16"
+    },
+    {
+     "id": "C3",
+     "speaker": "Taiwan Ministry of Justice Investigation Bureau",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "Taiwan's Investigation Bureau states that it searched eight locations on November 12 and 13, 2026, that three suspects were identified and that a court ordered two of them detained; Youth Daily News carries the same statement and names the National Fire Agency.",
+     "sources": [
+      "SRC-ddf10457ad",
+      "SRC-14324fa354"
+     ],
+     "date": "2026-11-16"
+    },
+    {
+     "id": "C4",
+     "speaker": "Acronis",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Acronis's Threat Research Unit published on November 4, 2026 its analysis of the exposed files of a 12-agent system called BOSSAI that targeted Taiwanese emergency services. It attributes the system to one operator; the Investigation Bureau speaks of three suspects.",
+     "sources": [
+      "SRC-b3e5f92f86"
+     ],
+     "date": "2026-11-04"
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "clients": [],
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260401-taiwan-national-fire-agency"
   },
   {
    "id": "EV-20260402-southern-illinois-dermatology",

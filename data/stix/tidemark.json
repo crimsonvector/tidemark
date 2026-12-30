@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--13380960-fe37-5efe-9494-9573a27b88ea",
+ "id": "bundle--ab188722-fce7-5b86-a4c1-61f46f1634a8",
  "objects": [
   {
    "type": "identity",
@@ -7054,6 +7054,38 @@
   },
   {
    "type": "identity",
+   "id": "identity--95b29421-edb2-5bea-a86d-21744651b803",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "National Fire Agency (Taiwan)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--a0091851-7d4d-5114-8af1-e227a9161ddc",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Taoyuan City Fire Department",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--779c49d1-3fa9-588a-a0e2-22de56f8e68c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -10727,6 +10759,108 @@
    ],
    "object_refs": [
     "incident--35d53ce3-2ae5-5e91-88cc-4a132f498b6f"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--48e254eb-faf9-5356-8d0a-570fb00b7a13",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Taiwan's fire agencies lose live ambulance dispatch data to attackers running AI agents",
+   "description": "Taiwan's Investigation Bureau says attackers used an AI agent system called BOSSAI from April 2026 to break into the ambulance and rescue dispatch systems of central and local fire agencies, then sold emergency call data to funeral businesses. It says three suspects were identified and two detained. No conviction is reported and no count of records is given.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260401-taiwan-national-fire-agency",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260401-taiwan-national-fire-agency"
+    }
+   ],
+   "labels": [
+    "ai-link-l5",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e752cd7e-1977-5717-bbaa-6689518156cc",
+   "spec_version": "2.1",
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Taiwan Ministry of Justice Investigation Bureau (asserts)",
+   "content": "Taiwan's Investigation Bureau states on November 16, 2026 that from April 2026 attackers used multiple AI agents in an automated attack system named BOSSAI, run through servers abroad, against the dispatch systems of central and local fire agencies, and illegally obtained dispatch data, including cardiac arrest cases, which they sold to funeral businesses.",
+   "authors": [
+    "Taiwan Ministry of Justice Investigation Bureau"
+   ],
+   "object_refs": [
+    "incident--48e254eb-faf9-5356-8d0a-570fb00b7a13"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--153bd15d-f8bd-5002-bd6c-2eecb6f0ea74",
+   "spec_version": "2.1",
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Central News Agency (asserts)",
+   "content": "Central News Agency reports, as iThome relays, that the systems breached belonged to the National Fire Agency and the Taoyuan City Fire Department.",
+   "authors": [
+    "Central News Agency"
+   ],
+   "object_refs": [
+    "incident--48e254eb-faf9-5356-8d0a-570fb00b7a13"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9b44a434-ec96-58c5-a252-727b6de3919d",
+   "spec_version": "2.1",
+   "created": "2026-11-16T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Taiwan Ministry of Justice Investigation Bureau (asserts)",
+   "content": "Taiwan's Investigation Bureau states that it searched eight locations on November 12 and 13, 2026, that three suspects were identified and that a court ordered two of them detained; Youth Daily News carries the same statement and names the National Fire Agency.",
+   "authors": [
+    "Taiwan Ministry of Justice Investigation Bureau"
+   ],
+   "object_refs": [
+    "incident--48e254eb-faf9-5356-8d0a-570fb00b7a13"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--351f9182-1197-5771-b45a-7faabde65b54",
+   "spec_version": "2.1",
+   "created": "2026-11-04T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Acronis (asserts)",
+   "content": "Acronis's Threat Research Unit published on November 4, 2026 its analysis of the exposed files of a 12-agent system called BOSSAI that targeted Taiwanese emergency services. It attributes the system to one operator; the Investigation Bureau speaks of three suspects.",
+   "authors": [
+    "Acronis"
+   ],
+   "object_refs": [
+    "incident--48e254eb-faf9-5356-8d0a-570fb00b7a13"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -47899,6 +48033,62 @@
    "relationship_type": "related-to",
    "source_ref": "incident--35d53ce3-2ae5-5e91-88cc-4a132f498b6f",
    "target_ref": "identity--16365d14-5765-5975-8922-31572dddb71c",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--6350f772-db3f-557c-b9f7-ccdd8d525491",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--48e254eb-faf9-5356-8d0a-570fb00b7a13",
+   "target_ref": "identity--95b29421-edb2-5bea-a86d-21744651b803",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--345930dd-7513-53e1-b3a1-d6b9647d51f6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--48e254eb-faf9-5356-8d0a-570fb00b7a13",
+   "target_ref": "identity--a0091851-7d4d-5114-8af1-e227a9161ddc",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--0e287015-ea9e-5057-a2c3-db3b5bba29f3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--48e254eb-faf9-5356-8d0a-570fb00b7a13",
+   "target_ref": "tool--489991eb-2908-5080-baaf-46b4cd3f2e82",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--ab01b3dc-c8cf-5d44-80d9-ee49343c2a1b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--48e254eb-faf9-5356-8d0a-570fb00b7a13",
+   "target_ref": "campaign--9fad76f3-ac80-5aee-b67e-af8dd17124b1",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
