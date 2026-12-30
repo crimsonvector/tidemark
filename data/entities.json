@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-29T11:51:55Z",
-  "data_cutoff": "2026-12-29",
+  "generated": "2026-12-30T11:48:10Z",
+  "data_cutoff": "2026-12-30",
   "counts": {
-   "events": 479,
+   "events": 487,
    "campaigns": 18,
-   "entities": 514,
+   "entities": 522,
    "tools": 12,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 973
+   "sources": 986
   }
  },
  "entities": [
@@ -314,6 +314,22 @@
    "ticker": "ALL"
   },
   {
+   "id": "ORG-alphabet",
+   "name": "Alphabet",
+   "aliases": [
+    "Alphabet Inc.",
+    "Google",
+    "Google LLC"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": true,
+   "ticker": "GOOGL"
+  },
+  {
    "id": "ORG-als-limited",
    "name": "ALS Limited",
    "aliases": [
@@ -492,6 +508,20 @@
    "sector_group": "technology_telecom",
    "naics": null,
    "country": "JP",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-argenta",
+   "name": "Argenta",
+   "aliases": [
+    "Argenta Spaarbank"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "BE",
    "public_company": null,
    "ticker": null
   },
@@ -905,6 +935,18 @@
    "country": "US",
    "public_company": true,
    "ticker": "BBNX"
+  },
+  {
+   "id": "ORG-bgl-bnp-paribas",
+   "name": "BGL BNP Paribas",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "LU",
+   "public_company": null,
+   "ticker": null
   },
   {
    "id": "ORG-binance",
@@ -1377,6 +1419,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-city-of-west-kelowna",
+   "name": "City of West Kelowna",
+   "aliases": [],
+   "kind": "government",
+   "government_level": "local",
+   "sector_group": "government",
+   "naics": null,
+   "country": "CA",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-clover-health",
    "name": "Clover Health",
    "aliases": [],
@@ -1399,6 +1453,20 @@
    "sector_group": "health",
    "naics": null,
    "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-cocos-japan",
+   "name": "Cocos Japan",
+   "aliases": [
+    "ココスジャパン"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "JP",
    "public_company": null,
    "ticker": null
   },
@@ -5361,6 +5429,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-rs-group",
+   "name": "RS Group",
+   "aliases": [
+    "RS Group plc"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "manufacturing_industrial",
+   "naics": null,
+   "country": "GB",
+   "public_company": true,
+   "ticker": "RS1"
+  },
+  {
    "id": "ORG-ryanair",
    "name": "Ryanair",
    "aliases": [
@@ -5668,6 +5750,18 @@
    "sector_group": "health",
    "naics": null,
    "country": "ES",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-springer-nature",
+   "name": "Springer Nature",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "education_research",
+   "naics": null,
+   "country": "ZZ",
    "public_company": null,
    "ticker": null
   },
@@ -6588,6 +6682,18 @@
    "sector_group": "other",
    "naics": null,
    "country": "RU",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-unnamed-spanish-organization-aepd",
+   "name": "Unnamed Spanish organization (AEPD AI agent breach notification)",
+   "aliases": [],
+   "kind": "other",
+   "government_level": null,
+   "sector_group": "other",
+   "naics": null,
+   "country": "ES",
    "public_company": null,
    "ticker": null
   },

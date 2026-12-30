@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--42af1190-9e85-547a-872d-7a848ef7f5c2",
+ "id": "bundle--ff05fdf2-8b49-5e0d-ac99-1bcff627c0fc",
  "objects": [
   {
    "type": "identity",
@@ -350,6 +350,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--aaeadb55-e546-5203-8d83-9ec7191d9b46",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Alphabet",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--af3c8f41-a094-55ba-b695-6bf2af77d8cd",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -551,6 +567,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--881b8cdc-6bd0-5346-bb0a-b0e223b476f6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Argenta",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1015,6 +1047,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--c667f933-5b0f-5875-a68e-686f0e6dbc2c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "BGL BNP Paribas",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1566,6 +1614,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--300d0760-6f8c-57d5-b7af-b166a504f863",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "City of West Kelowna",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--9ee36ee8-e8e6-56ac-ba0f-2e33db61f632",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -1591,6 +1655,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--56f41a9f-d2f1-5eab-b41d-bf9cc447419b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Cocos Japan",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -6126,6 +6206,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--6346106f-c250-5e65-9c14-676ad1bb6ed3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "RS Group",
+   "identity_class": "organization",
+   "sectors": [
+    "manufacturing_industrial"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--b9a81c79-1014-56b6-b82b-939c517cf6a2",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -6471,6 +6567,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--5467258c-bcdc-59aa-88b3-7cadd45f5270",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Springer Nature",
+   "identity_class": "organization",
+   "sectors": [
+    "education_research"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7566,6 +7678,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--ab2027ac-64b1-573b-bdc9-2a7f24112dd6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Unnamed Spanish organization (AEPD AI agent breach notification)",
+   "identity_class": "organization",
+   "sectors": [
+    "other"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--e47b78ea-6235-5136-a50c-c89cd035500d",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -8547,7 +8675,7 @@
    "created": "2026-12-17T00:00:00.000Z",
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
-   "name": "GHSA-h42g-x9f9-rgvr",
+   "name": "GHSA-h42g-x9f9-rgvr (CVE-2026-161211)",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
@@ -15943,6 +16071,70 @@
    ],
    "object_refs": [
     "incident--8b209a9e-f35f-5416-b997-04f393a60967"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--38cab4f0-1bcb-5614-8744-a1b7c72ff716",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Unnamed Spanish organization notifies a breach in which personal data was modified",
+   "description": "Spain's data protection agency said on September 14, 2026 that it had received the first breach notification in which an AI agent, built on a language model it does not name, reportedly found credentials, logged in and exploited an application flaw that let the attacker modify personal data and access invoices.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260914-unnamed-spanish-organization-aepd",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260914-unnamed-spanish-organization-aepd"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d2f71373-2e21-51ae-af1a-8128b62738f5",
+   "spec_version": "2.1",
+   "created": "2026-09-14T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Agencia Española de Protección de Datos (asserts)",
+   "content": "The Spanish data protection agency (AEPD) states on September 14, 2026 that it has received the first notification of a personal data breach in which \"el incidente habría sido ejecutado mediante un agente de inteligencia artificial\", built on a well-known language model it does not name, and that the information comes from the affected organization's notification and remains to be analysed.",
+   "authors": [
+    "Agencia Española de Protección de Datos"
+   ],
+   "object_refs": [
+    "incident--38cab4f0-1bcb-5614-8744-a1b7c72ff716"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7bb17b6d-dc8d-5cb0-b32e-39ca68876524",
+   "spec_version": "2.1",
+   "created": "2026-09-14T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Agencia Española de Protección de Datos (asserts)",
+   "content": "The AEPD describes the notified steps: the agent searched generic files for vulnerabilities, obtained credentials and logged in, then searched the application autonomously for a flaw that let the attacker modify personal data and access invoices. It names neither the organization nor the number of people affected.",
+   "authors": [
+    "Agencia Española de Protección de Datos"
+   ],
+   "object_refs": [
+    "incident--38cab4f0-1bcb-5614-8744-a1b7c72ff716"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -37671,6 +37863,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--8dd91120-9380-5bfe-b259-4e1d08184b95",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "City of West Kelowna keeps online tax and billing services offline after a cyberattack",
+   "description": "The City of West Kelowna says a breach carried out using AI tools took online access to property tax and utility billing accounts, its mapping tool and development tracking offline from mid-December 2026, and that the services will stay offline until January. It says investigation still indicates no data or personal information was compromised.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261214-city-of-west-kelowna",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261214-city-of-west-kelowna"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--27c5ca6e-eaf3-5683-a328-159a88dfba03",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "City of West Kelowna (asserts)",
+   "content": "The City of West Kelowna says some systems remain offline after a cybersecurity breach in mid-December 2026, including online property tax and utility billing accounts, the mapping tool and development application tracking, that they will stay offline until January, that critical services are unaffected, and that investigation continues to indicate no data or personal information was compromised, as Castanet reports on December 24.",
+   "authors": [
+    "City of West Kelowna"
+   ],
+   "object_refs": [
+    "incident--8dd91120-9380-5bfe-b259-4e1d08184b95"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--80832a44-df9d-5b16-902b-93ebd4394850",
+   "spec_version": "2.1",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "City of West Kelowna (asserts)",
+   "content": "The City of West Kelowna stated on December 14, 2026 that it \"experienced a cybersecurity breach using AI tools\", that its mapping tool, development application system and online access to property tax and utility billing accounts were unavailable to the public, that it shut down the affected servers, and that it had no indication data or personal information was compromised.",
+   "authors": [
+    "City of West Kelowna"
+   ],
+   "object_refs": [
+    "incident--8dd91120-9380-5bfe-b259-4e1d08184b95"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--08639b64-9024-579f-a219-e93312d084d2",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -40191,6 +40447,71 @@
   },
   {
    "type": "incident",
+   "id": "incident--1950555b-ce94-5db9-bb72-0681e0a1905f",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Cocos Japan says a takeout site file with 1,149,405 records was likely viewed",
+   "description": "Cocos Japan said on December 22, 2026 that a temporary storage file of its takeout website was accessed by a third party, that 1,149,405 records were likely viewed, including 65,869 with partial card numbers, and that it blocked the access 39 minutes after detection on December 17 and restored the site the next day.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261217-cocos-japan",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261217-cocos-japan"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f99b78ad-2e01-5136-8616-5eb121f1bf90",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Cocos Japan (asserts)",
+   "content": "Cocos Japan said on December 22, 2026, as ビジネス+IT reports, that a temporary file used by its takeout website was accessed by a third party, that 1,149,405 records were very likely viewed (864,127 hashed, 285,278 with kana name and phone, of which 65,869 also had email and partial card numbers), that it detected the access at 10:51 on December 17 and blocked it at 11:30, and that the site was restored at 18:10 on December 18.",
+   "authors": [
+    "Cocos Japan"
+   ],
+   "object_refs": [
+    "incident--1950555b-ce94-5db9-bb72-0681e0a1905f"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--599f585a-0936-5057-93bb-eef2a77fab57",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Cocos Japan (asserts)",
+   "content": "Cocos Japan states in its notice of December 22, 2026 that a temporary file for passing takeout customer data to other systems was accessed on the morning of December 17, that 1,149,405 records were very likely viewed, that the 65,869 records with partial card numbers show only the first six and last two digits, and that it will contact affected customers by SMS or email.",
+   "authors": [
+    "Cocos Japan"
+   ],
+   "object_refs": [
+    "incident--1950555b-ce94-5db9-bb72-0681e0a1905f"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--fe9c9d8b-b34a-5555-a5a6-073e81e2ed4b",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
@@ -41135,6 +41456,71 @@
    ],
    "object_refs": [
     "incident--2bb01904-ed5e-580c-9bc6-8478042a2dcd"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--d82ef64a-5e94-514a-b23e-b8e4c7647c36",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Argenta takes its Belgian public website offline after attackers reach contact form data",
+   "description": "Argenta says a cyberattack detected on December 18, 2026 gave attackers access to about 3,000 contact form submissions on its Belgian public website, which it took offline until December 21. It says online banking, the app and internal systems were not affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261218-argenta",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261218-argenta"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4655d9a6-9e62-568b-913c-a68f49c18003",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Argenta (asserts)",
+   "content": "Argenta says, as Belga reports through La Libre Belgique, that a cyberattack detected on Friday, December 18, 2026 gave attackers access to about 3,000 contact form submissions on its public website, which it took offline, that no data from internal systems, online banking or the app was consulted or taken, and that the site was accessible again on Monday, December 21.",
+   "authors": [
+    "Argenta"
+   ],
+   "object_refs": [
+    "incident--d82ef64a-5e94-514a-b23e-b8e4c7647c36"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--84bf7a55-c358-5b67-9232-0fe11582694c",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Argenta (asserts)",
+   "content": "A spokesperson for Argenta tells Dutch IT Channel that the Belgian public website, which carries product information, was taken offline after the attack, that online banking and the app remain available, and that data from about 3,000 contact forms was accessed.",
+   "authors": [
+    "Argenta"
+   ],
+   "object_refs": [
+    "incident--d82ef64a-5e94-514a-b23e-b8e4c7647c36"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -42213,7 +42599,7 @@
    "id": "incident--a9d02e99-d878-54d9-8e58-164ca24420f4",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -42240,7 +42626,7 @@
    "id": "note--d103f127-c6c8-5b22-a3e9-d23fc6209bb2",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "W3C (asserts)",
    "content": "W3C said in a post of December 21, 2026 by Vivien Lacourba, its director of systems, that an attacker used a vulnerability in the Nu HTML Checker (GitHub advisory GHSA-h42g-x9f9-rgvr), which powers its HTML validator, to run commands on the servers hosting that service on December 19, then moved through internal systems for about 32 hours using SSH keys and passwords found along the way; W3C found the intrusion on December 20 through an alert about an access token and saw the last attacker activity at 16:40 UTC that day.",
@@ -42259,7 +42645,7 @@
    "id": "note--19313ae5-63d3-5cd4-ae3d-203b90a8a43a",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "W3C (asserts)",
    "content": "W3C said it shut down the affected services, including the HTML validator, which stays offline until the vulnerability is fixed and the service runs in a more isolated environment, and suspended the CSS Validator, Internationalization Checker, Feed validator, RDF Validator and Link Checker as a precaution. It said it reset all account passwords and that its specifications were not changed.",
@@ -42278,7 +42664,7 @@
    "id": "note--ecb0c7b4-84c8-5a96-91aa-81b664035b13",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "W3C (asserts)",
    "content": "W3C said the attacker had access to account password hashes, member and participant records, staff and board email, some of which was copied, internal and Member-only documents, source code, configuration and credentials. It gave no count of accounts or people.",
@@ -42297,7 +42683,7 @@
    "id": "note--52688c61-7838-5014-80f5-18e1877f4752",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
-   "modified": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "The Hacker News (asserts)",
    "content": "The Hacker News reports that the Nu HTML Checker maintainers released a fix in version 26.12.22 on December 22, 2026, after the intrusion, that the flaw is rated critical with a CVSS score of 9.8 and has no CVE identifier, and that it let a request name a schema able to run system commands without a login. It reports no attack on other organisations that run the checker.",
@@ -44274,6 +44660,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--567963d5-0617-5384-8aa9-112b5fd923ce",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "BGL BNP Paribas suspends its website and apps after detecting unusual connections",
+   "description": "BGL BNP Paribas suspended access to its website on the evening of December 22, 2026 as a precaution after detecting unusual connections, Paperjam reports, and customers could not reach accounts through its apps. Le Monde Informatique reports that computer access returned on December 23 while the app stayed down. The bank has not confirmed an attack.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261222-bgl-bnp-paribas",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261222-bgl-bnp-paribas"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--646aa36c-f688-501b-a0df-4398268a1436",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BGL BNP Paribas (asserts)",
+   "content": "BGL BNP Paribas says it suspended access to its website on the evening of December 22, 2026 as a precautionary measure after detecting unusual connections, as Paperjam reports; Paperjam reports that customers could not reach their accounts through the website or the mobile apps and that the bank has not confirmed a cyberattack or an attempted intrusion.",
+   "authors": [
+    "BGL BNP Paribas"
+   ],
+   "object_refs": [
+    "incident--567963d5-0617-5384-8aa9-112b5fd923ce"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--24ad656b-a655-56fd-8f30-0405f1422d55",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Le Monde Informatique (asserts)",
+   "content": "Le Monde Informatique reports on December 24, 2026 that BGL BNP Paribas suspended online banking on December 22 over unusual connections and restored computer access on December 23, while its mobile app was still unavailable according to RTL Today.",
+   "authors": [
+    "Le Monde Informatique"
+   ],
+   "object_refs": [
+    "incident--567963d5-0617-5384-8aa9-112b5fd923ce"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--b4895626-bbcd-5dbe-bd6f-160982986327",
    "spec_version": "2.1",
    "created": "2026-12-27T00:00:00.000Z",
@@ -45178,6 +45628,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--c069931d-a8fb-5884-98ad-dcc2ee861e30",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Alphabet says an intruder copied code of two Gemini models from a Google test environment",
+   "description": "Alphabet says in an SEC filing that on December 24 and 25, 2026 an attacker exploited a vulnerability involving an employee credential to enter a standalone Google cloud testing environment and copy code from versions of two Gemini models. It reports no tampering and no access to customer, user or training data.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261224-alphabet",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261224-alphabet"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--13f68939-3c36-5580-9e6d-fc41e0e6e619",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Alphabet (asserts)",
+   "content": "Alphabet discloses in a Form 8-K under Item 1.05, signed on December 29, 2026, that on December 24 and 25 Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models, where the attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon before Google blocked the access.",
+   "authors": [
+    "Alphabet"
+   ],
+   "object_refs": [
+    "incident--c069931d-a8fb-5884-98ad-dcc2ee861e30"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--af6d85c9-3f26-5634-9336-d278e180d951",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Alphabet (asserts)",
+   "content": "Alphabet states in the same filing that there are no signs of model tampering, insider involvement or unauthorized access to customer, user or training data, that it has seen no indication the attacker reached its other models, including unreleased ones, that operations continue normally, and that Google is working with law enforcement to identify the attacker.",
+   "authors": [
+    "Alphabet"
+   ],
+   "object_refs": [
+    "incident--c069931d-a8fb-5884-98ad-dcc2ee861e30"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--14fca7f2-af64-54a1-a206-5beae24067d7",
    "spec_version": "2.1",
    "created": "2026-12-27T00:00:00.000Z",
@@ -45565,6 +46079,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--922f378a-117d-5651-ad7d-8e6c176268d7",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Springer Nature takes Nature and other publishing sites offline after a cyber incident",
+   "description": "Springer Nature says it found evidence of a cybersecurity incident on December 24, 2026 and shut down several systems and platforms, including Nature, Springer Nature Link and BioMed Central, which were still offline on December 28. It says customer data and research records were not affected and that access will return in phases.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261224-springer-nature",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261224-springer-nature"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--09bf4b46-6649-578e-b57e-c3c2e7863c53",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Springer Nature (asserts)",
+   "content": "Springer Nature says it uncovered evidence of a cybersecurity incident on December 24, 2026 and \"took immediate action to protect data by proactively shutting down multiple systems and platforms\", among them Nature, Springer Nature Link, BioMed Central and its article processing platform, and that customer data and research records were not affected, as BleepingComputer reports on December 28.",
+   "authors": [
+    "Springer Nature"
+   ],
+   "object_refs": [
+    "incident--922f378a-117d-5651-ad7d-8e6c176268d7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--87d03c15-425c-5a18-9e23-4bbbde8d0cd9",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Springer Nature (asserts)",
+   "content": "Springer Nature said in an email on December 28, 2026, as Gizmodo reports, that it took precautionary action to protect data and that access would be reinstated in phases starting that week; Gizmodo reports that nature.com was still down that afternoon and that no timeline was given for the full platform.",
+   "authors": [
+    "Springer Nature"
+   ],
+   "object_refs": [
+    "incident--922f378a-117d-5651-ad7d-8e6c176268d7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369",
    "spec_version": "2.1",
    "created": "2026-12-29T00:00:00.000Z",
@@ -45943,6 +46521,70 @@
    ],
    "object_refs": [
     "incident--a4ff1b43-d9aa-5891-9962-1682ef833802"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--4fc43a3e-f174-54e5-96ac-223dd1d1b167",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "RS Group says a cyber incident hit its EMEA and Asia Pacific operations",
+   "description": "RS Group said on December 30, 2026 that a cyber security incident affected its EMEA and Asia Pacific operations, that digital commerce websites taken offline as a precaution have been restored, that other services will return over the coming weeks, and that the one-off revenue impact is unlikely to exceed £100 million.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261230-rs-group",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261230-rs-group"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9a3f4083-290e-5550-9247-aa345756d56d",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "RS Group (asserts)",
+   "content": "RS Group states in a regulatory announcement of December 30, 2026 that it identified and contained a cyber security incident affecting its EMEA and Asia Pacific operations, that digital commerce websites in those regions taken offline as a precaution have been restored, that other Services & Solutions propositions will return in phases over the coming weeks, and that all distribution centres remain operational.",
+   "authors": [
+    "RS Group"
+   ],
+   "object_refs": [
+    "incident--4fc43a3e-f174-54e5-96ac-223dd1d1b167"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ec240013-7ca4-5605-9739-64ead0cbd39e",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "RS Group (asserts)",
+   "content": "RS Group states that it expects ongoing disruption to certain customers in the fourth quarter, that the one-off revenue impact is unlikely to be greater than £100 million, and that its board now expects adjusted profit before tax for the 2027 financial year towards the lower end of analysts' forecasts, before any insurance recoveries.",
+   "authors": [
+    "RS Group"
+   ],
+   "object_refs": [
+    "incident--4fc43a3e-f174-54e5-96ac-223dd1d1b167"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -48044,6 +48686,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--8b209a9e-f35f-5416-b997-04f393a60967",
    "target_ref": "identity--3d28edb5-ba5a-5f43-afa4-28310594d676",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--8a105f2c-cdbd-5776-b2ce-21f7a2deb93e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--38cab4f0-1bcb-5614-8744-a1b7c72ff716",
+   "target_ref": "identity--ab2027ac-64b1-573b-bdc9-2a7f24112dd6",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -52600,6 +53256,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--9808947a-b666-598a-a025-9ff64b00489c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--8dd91120-9380-5bfe-b259-4e1d08184b95",
+   "target_ref": "identity--300d0760-6f8c-57d5-b7af-b166a504f863",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--d4b96a1c-a27e-55e3-9dfd-e0fbd349869e",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -53202,6 +53872,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--32a06340-cadc-5090-bc55-871a29acbc28",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--1950555b-ce94-5db9-bb72-0681e0a1905f",
+   "target_ref": "identity--56f41a9f-d2f1-5eab-b41d-bf9cc447419b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--eab2ac44-a225-58ec-8c3e-5d8e9b4b41fa",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -53322,6 +54006,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--2bb01904-ed5e-580c-9bc6-8478042a2dcd",
    "target_ref": "identity--7487e0a1-3913-5923-9712-a3632b5185cf",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--406a1167-48cb-5b81-9433-a31a88744660",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d82ef64a-5e94-514a-b23e-b8e4c7647c36",
+   "target_ref": "identity--881b8cdc-6bd0-5346-bb0a-b0e223b476f6",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -53916,6 +54614,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--eb9e3d96-c9b2-531c-b400-7f919410f620",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--567963d5-0617-5384-8aa9-112b5fd923ce",
+   "target_ref": "identity--c667f933-5b0f-5875-a68e-686f0e6dbc2c",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--5d87ce7e-f178-511b-a685-78e7b47fb1dd",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -54098,6 +54810,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--d013de02-0470-5d44-9532-83fc48a724e7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--c069931d-a8fb-5884-98ad-dcc2ee861e30",
+   "target_ref": "identity--aaeadb55-e546-5203-8d83-9ec7191d9b46",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--2a25934e-68e9-5a64-ba61-f71d89981175",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -54196,6 +54922,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--2027dbc2-096e-5e3a-825b-5aa65a2c072d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--922f378a-117d-5651-ad7d-8e6c176268d7",
+   "target_ref": "identity--5467258c-bcdc-59aa-88b3-7cadd45f5270",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--8e24454c-cf7b-5120-885e-4e1a6a847307",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -54274,6 +55014,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--a4ff1b43-d9aa-5891-9962-1682ef833802",
    "target_ref": "identity--abcad2df-69f5-5952-b717-07a1ba83e7a9",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--058237f2-8117-58f2-a504-bf375395bf31",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--4fc43a3e-f174-54e5-96ac-223dd1d1b167",
+   "target_ref": "identity--6346106f-c250-5e65-9c14-676ad1bb6ed3",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

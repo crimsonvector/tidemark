@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-30
+
+- Added: EV-20260914-unnamed-spanish-organization-aepd, Unnamed Spanish organization notifies a breach in which personal data was modified
+- Added: EV-20261214-city-of-west-kelowna, City of West Kelowna keeps online tax and billing services offline after a cyberattack
+- Added: EV-20261217-cocos-japan, Cocos Japan says a takeout site file with 1,149,405 records was likely viewed
+- Added: EV-20261218-argenta, Argenta takes its Belgian public website offline after attackers reach contact form data
+- Added: EV-20261222-bgl-bnp-paribas, BGL BNP Paribas suspends its website and apps after detecting unusual connections
+- Added: EV-20261224-alphabet, Alphabet says an intruder copied code of two Gemini models from a Google test environment
+- Added: EV-20261224-springer-nature, Springer Nature takes Nature and other publishing sites offline after a cyber incident
+- Added: EV-20261230-rs-group, RS Group says a cyber incident hit its EMEA and Asia Pacific operations
+- Updated: EV-20261219-w3c, W3C says attacker used a flaw in its HTML validator to reach internal systems
+
 ## 2026-12-29
 
 - Added: EV-20260409-vyncs, Vyncs vehicle tracking goes down in an attack that researchers say wiped databases

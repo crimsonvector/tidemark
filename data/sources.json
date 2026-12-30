@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-29T11:51:55Z",
-  "data_cutoff": "2026-12-29",
+  "generated": "2026-12-30T11:48:10Z",
+  "data_cutoff": "2026-12-30",
   "counts": {
-   "events": 479,
+   "events": 487,
    "campaigns": 18,
-   "entities": 514,
+   "entities": 522,
    "tools": 12,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 973
+   "sources": 986
   }
  },
  "sources": [
@@ -919,6 +919,19 @@
    "via": null
   },
   {
+   "id": "SRC-1002355f39",
+   "url": "https://www.westkelownacity.ca/news/posts/west-kelowna-s-online-services-impacted-due-to-cybersecurity-breach/",
+   "title": "West Kelowna's online services impacted due to cybersecurity breach",
+   "publisher": "City of West Kelowna",
+   "author": null,
+   "published": "2026-12-14",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-10332d1eb9",
    "url": "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html",
    "title": "Comunicado de prensa de Aena del 16-12-2026",
@@ -1426,6 +1439,19 @@
    "via": null
   },
   {
+   "id": "SRC-1a978a8fa5",
+   "url": "https://www.dutchitchannel.nl/news/768001/argenta-haalt-belgische-website-offline-na-cyberaanval",
+   "title": "Argenta haalt Belgische website offline na cyberaanval",
+   "publisher": "Dutch IT Channel",
+   "author": "Wouter Hoeffnagel",
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "nl",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-1ad7353ff5",
    "url": "https://americanbanker.com/news/texas-bank-breached-months-after-it-consent-orders-lifted",
    "title": "Texas bank breached months after IT consent orders lifted",
@@ -1865,6 +1891,19 @@
    "tier": "B",
    "language": "en",
    "accessed": "2026-12-28",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-246633ee02",
+   "url": "https://www.castanet.net/edition/news-story-642182-101-.htm",
+   "title": "Some West Kelowna systems remain offline due to cyberattack",
+   "publisher": "Castanet",
+   "author": null,
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-29",
    "machine_written": false,
    "via": null
   },
@@ -2803,6 +2842,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-339a9d2979",
+   "url": "https://data.fca.org.uk/artefacts/NSM/RNS/700a7c1d-36f8-4612-ae79-d2e99efd19d5.html",
+   "title": "Statement regarding cyber security incident",
+   "publisher": "RS Group plc (RNS announcement)",
+   "author": null,
+   "published": "2026-12-30",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-30",
    "machine_written": false,
    "via": null
   },
@@ -4485,6 +4537,19 @@
    "via": null
   },
   {
+   "id": "SRC-54468cc51f",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+   "title": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+   "publisher": "Le Monde Informatique",
+   "author": "Mohamed Ali Souissi",
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-54550cf5f9",
    "url": "https://www.houstonchronicle.com/news/houston-texas/trending/article/texas-workforce-commission-portal-down-22574127.php",
    "title": "Texas Workforce Commission portal down as officials respond to 'cyber incident,' agency confirms",
@@ -5448,6 +5513,19 @@
    "via": null
   },
   {
+   "id": "SRC-69cc879742",
+   "url": "https://bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "publisher": "BleepingComputer",
+   "author": "Sergiu Gatlan",
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-69dfb936ac",
    "url": "https://dfs.ny.gov/industry_guidance/industry_letters/il20261210-Critical-Vulnerability-MS-Framework",
    "title": "Industry letter: critical vulnerability in Microsoft's .NET Framework, including IIS servers (CVE-2026-142748)",
@@ -5977,6 +6055,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-734aefe420",
+   "url": "https://www.cocos-jpn.co.jp/news/2026/notice/1222-126271.html",
+   "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+   "publisher": "Cocos Japan",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "A",
+   "language": "ja",
+   "accessed": "2026-12-30",
    "machine_written": false,
    "via": null
   },
@@ -8761,6 +8852,19 @@
    "via": null
   },
   {
+   "id": "SRC-acd3246798",
+   "url": "https://gizmodo.com/springer-nature-reels-from-cyberattack-with-services-still-down-days-later-2000857301",
+   "title": "Springer Nature reels from cyberattack with services still down days later",
+   "publisher": "Gizmodo",
+   "author": "Ece Yildirim",
+   "published": "2026-12-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-ace9b07793",
    "url": "https://tecnoblog.net/noticias/alerta-vazamento-na-caixa-expoe-dados-de-76-milhoes-de-clientes/",
    "title": "Alerta: vazamento na Caixa expoe dados de 7,6 milhoes de clientes",
@@ -9069,6 +9173,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-b378cd0aaf",
+   "url": "https://www.sbbit.jp/article/cont1/189550",
+   "title": "ココスのテイクアウトで114万件超の個人情報閲覧か 6万件超はカード番号の一部も",
+   "publisher": "ビジネス+IT",
+   "author": null,
+   "published": "2026-12-22",
+   "tier": "C",
+   "language": "ja",
+   "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
   },
@@ -11129,6 +11246,19 @@
    "via": null
   },
   {
+   "id": "SRC-e0b49edf38",
+   "url": "https://www.aepd.es/prensa-y-comunicacion/blog/primera-notiviacion-brecha-datos-personales-causada-por-ataque-ejecutado-mediante-agente-ia",
+   "title": "Primera notificación de una brecha de datos personales causada por un ataque ejecutado mediante un agente de IA",
+   "publisher": "Agencia Española de Protección de Datos",
+   "author": "Francisco Pérez Bes",
+   "published": "2026-09-14",
+   "tier": "A",
+   "language": "es",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-e0cd9ff0ec",
    "url": "https://www.triplewhale.com/blog/security-incident-update",
    "title": "An update on the Triple Whale security incident",
@@ -11676,6 +11806,19 @@
    "via": null
   },
   {
+   "id": "SRC-eac5e7911d",
+   "url": "https://en.paperjam.lu/article/a-tense-christmas-at-bgl-bnp-paribas",
+   "title": "A tense Christmas at BGL BNP Paribas",
+   "publisher": "Paperjam",
+   "author": null,
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-eaf60ceb7c",
    "url": "https://helpnetsecurity.com/2026/09/21/helpfeel-gyazo-data-breach",
    "title": "Hackers exploit Gyazo server flaw to steal 23.6 million user records",
@@ -12041,6 +12184,20 @@
    "via": null
   },
   {
+   "id": "SRC-f194cdc6e1",
+   "url": "https://lalibre.be/economie/entreprises-startup/2026/12/20/la-banque-argenta-met-son-site-internet-hors-ligne-apres-une-cyberattaque-GODSAIZFXBHMZM5LSWJROGIA7E",
+   "title": "Le site internet d'Argenta à nouveau accessible après une cyberattaque",
+   "publisher": "La Libre Belgique",
+   "author": "Belga",
+   "published": "2026-12-20",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null,
+   "origin": "Belga"
+  },
+  {
    "id": "SRC-f1a69a8b87",
    "url": "https://www.cp24.com/news/canada/2026/12/19/alberta-data-breach-may-affect-personal-info-for-350000-people/",
    "title": "Alberta data breach may affect personal info for 350,000 people",
@@ -12324,6 +12481,19 @@
    "tier": "C",
    "language": "ru",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-f80bb5a7f7",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+   "title": "Alphabet Inc., Form 8-K, Item 1.05 (event date Dec 24, signed Dec 29)",
+   "publisher": "Alphabet Inc. (SEC EDGAR)",
+   "author": null,
+   "published": "2026-12-29",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-30",
    "machine_written": false,
    "via": null
   },

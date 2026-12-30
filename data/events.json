@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-29T11:52:02Z",
-  "data_cutoff": "2026-12-29",
+  "generated": "2026-12-30T11:48:32Z",
+  "data_cutoff": "2026-12-30",
   "counts": {
-   "events": 479,
+   "events": 487,
    "campaigns": 18,
-   "entities": 514,
+   "entities": 522,
    "tools": 12,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 973
+   "sources": 986
   }
  },
  "events": [
@@ -13630,6 +13630,130 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260914-paradigm-healthcare-services"
+  },
+  {
+   "id": "EV-20260914-unnamed-spanish-organization-aepd",
+   "title": "Unnamed Spanish organization notifies a breach in which personal data was modified",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "entities": [
+    {
+     "entity": "ORG-unnamed-spanish-organization-aepd",
+     "role": "victim",
+     "identification": "unnamed_source",
+     "name": "Unnamed Spanish organization (AEPD AI agent breach notification)",
+     "kind": "other",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-09-14",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-09-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "personal data records (modified)",
+     "invoices"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The AEPD says the affected organization's notification states the incident was carried out by an AI agent built on a well-known language model, which it does not name. An official statement of AI involvement with no tool named gives L2.",
+    "claims": [
+     "#C1",
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Spain's data protection agency said on September 14, 2026 that it had received the first breach notification in which an AI agent, built on a language model it does not name, reportedly found credentials, logged in and exploited an application flaw that let the attacker modify personal data and access invoices.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Agencia Española de Protección de Datos",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Spanish data protection agency (AEPD) states on September 14, 2026 that it has received the first notification of a personal data breach in which \"el incidente habría sido ejecutado mediante un agente de inteligencia artificial\", built on a well-known language model it does not name, and that the information comes from the affected organization's notification and remains to be analysed.",
+     "sources": [
+      "SRC-e0b49edf38"
+     ],
+     "date": "2026-09-14"
+    },
+    {
+     "id": "C2",
+     "speaker": "Agencia Española de Protección de Datos",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The AEPD describes the notified steps: the agent searched generic files for vulnerabilities, obtained credentials and logged in, then searched the application autonomously for a flaw that let the attacker modify personal data and access invoices. It names neither the organization nor the number of people affected.",
+     "sources": [
+      "SRC-e0b49edf38"
+     ],
+     "date": "2026-09-14"
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "clients": [],
+   "sector_groups": [
+    "other"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260914-unnamed-spanish-organization-aepd"
   },
   {
    "id": "EV-20260915-tarter-krinsky-drogin",
@@ -51225,6 +51349,140 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261214-bank-of-maharashtra"
   },
   {
+   "id": "EV-20261214-city-of-west-kelowna",
+   "title": "City of West Kelowna keeps online tax and billing services offline after a cyberattack",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-city-of-west-kelowna",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "City of West Kelowna",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "local"
+    }
+   ],
+   "countries": [
+    "CA"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-14",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-14",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "interactive mapping tool",
+     "development application tracking",
+     "online property tax and utility billing accounts",
+     "bulk water station automation"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "initial_access"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The City of West Kelowna says in its own notice that the breach was carried out using AI tools and that such breaches exploit known flaws before a patch is applied. It names no tool, model or method, so the level is L2.",
+    "claims": [
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "The City of West Kelowna says a breach carried out using AI tools took online access to property tax and utility billing accounts, its mapping tool and development tracking offline from mid-December 2026, and that the services will stay offline until January. It says investigation still indicates no data or personal information was compromised.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "City of West Kelowna",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The City of West Kelowna says some systems remain offline after a cybersecurity breach in mid-December 2026, including online property tax and utility billing accounts, the mapping tool and development application tracking, that they will stay offline until January, that critical services are unaffected, and that investigation continues to indicate no data or personal information was compromised, as Castanet reports on December 24.",
+     "sources": [
+      "SRC-246633ee02"
+     ],
+     "date": "2026-12-24"
+    },
+    {
+     "id": "C2",
+     "speaker": "City of West Kelowna",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The City of West Kelowna stated on December 14, 2026 that it \"experienced a cybersecurity breach using AI tools\", that its mapping tool, development application system and online access to property tax and utility billing accounts were unavailable to the public, that it shut down the affected servers, and that it had no indication data or personal information was compromised.",
+     "sources": [
+      "SRC-1002355f39"
+     ],
+     "date": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "clients": [],
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261214-city-of-west-kelowna"
+  },
+  {
    "id": "EV-20261214-eclass",
    "title": "eClass school platform suspended after cyberattack; about 50 schools' data accessed",
    "status": "published",
@@ -55305,6 +55563,154 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261217-advancedmd"
   },
   {
+   "id": "EV-20261217-cocos-japan",
+   "title": "Cocos Japan says a takeout site file with 1,149,405 records was likely viewed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-cocos-japan",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Cocos Japan",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "JP"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "restored": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "people_affected": {
+     "max": 1149405,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "services": [
+     "Cocos takeout website"
+    ],
+    "data_types": [
+     "hashed email addresses and phone numbers",
+     "names in kana",
+     "phone numbers",
+     "email addresses",
+     "partial card numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported in the sources read.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Cocos Japan said on December 22, 2026 that a temporary storage file of its takeout website was accessed by a third party, that 1,149,405 records were likely viewed, including 65,869 with partial card numbers, and that it blocked the access 39 minutes after detection on December 17 and restored the site the next day.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Cocos Japan",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Cocos Japan said on December 22, 2026, as ビジネス+IT reports, that a temporary file used by its takeout website was accessed by a third party, that 1,149,405 records were very likely viewed (864,127 hashed, 285,278 with kana name and phone, of which 65,869 also had email and partial card numbers), that it detected the access at 10:51 on December 17 and blocked it at 11:30, and that the site was restored at 18:10 on December 18.",
+     "sources": [
+      "SRC-b378cd0aaf"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Cocos Japan",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Cocos Japan states in its notice of December 22, 2026 that a temporary file for passing takeout customer data to other systems was accessed on the morning of December 17, that 1,149,405 records were very likely viewed, that the 65,869 records with partial card numbers show only the first six and last two digits, and that it will contact affected customers by SMS or email.",
+     "sources": [
+      "SRC-734aefe420"
+     ],
+     "date": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "clients": [],
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261217-cocos-japan"
+  },
+  {
    "id": "EV-20261217-csg",
    "title": "Cyberattack on CSG Forte disrupts payments for cable providers and local governments",
    "status": "published",
@@ -56590,6 +56996,145 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261217-us-department-of-state"
+  },
+  {
+   "id": "EV-20261218-argenta",
+   "title": "Argenta takes its Belgian public website offline after attackers reach contact form data",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-argenta",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Argenta",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "BE"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "restored": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-20",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "public website with product information"
+    ],
+    "data_types": [
+     "contact form submissions"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI for this incident.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Argenta says a cyberattack detected on December 18, 2026 gave attackers access to about 3,000 contact form submissions on its Belgian public website, which it took offline until December 21. It says online banking, the app and internal systems were not affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Argenta",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Argenta says, as Belga reports through La Libre Belgique, that a cyberattack detected on Friday, December 18, 2026 gave attackers access to about 3,000 contact form submissions on its public website, which it took offline, that no data from internal systems, online banking or the app was consulted or taken, and that the site was accessible again on Monday, December 21.",
+     "sources": [
+      "SRC-f194cdc6e1"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "Argenta",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "A spokesperson for Argenta tells Dutch IT Channel that the Belgian public website, which carries product information, was taken offline after the attack, that online banking and the app remain available, and that data from about 3,000 contact forms was accessed.",
+     "sources": [
+      "SRC-1a978a8fa5"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261218-argenta"
   },
   {
    "id": "EV-20261218-belgium-fps-finance",
@@ -58788,7 +59333,7 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_updated": "2026-12-22",
+   "last_updated": "2026-12-30",
    "last_verified": "2026-12-22",
    "clients": [],
    "sector_groups": [
@@ -62274,6 +62819,133 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-zurich-life-insurance-japan"
   },
   {
+   "id": "EV-20261222-bgl-bnp-paribas",
+   "title": "BGL BNP Paribas suspends its website and apps after detecting unusual connections",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "cyber_suspected",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-bgl-bnp-paribas",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "BGL BNP Paribas",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "LU"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-23",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "press",
+   "impact": {
+    "services": [
+     "website",
+     "online banking",
+     "mobile apps"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI for this incident.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "BGL BNP Paribas suspended access to its website on the evening of December 22, 2026 as a precaution after detecting unusual connections, Paperjam reports, and customers could not reach accounts through its apps. Le Monde Informatique reports that computer access returned on December 23 while the app stayed down. The bank has not confirmed an attack.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "BGL BNP Paribas",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BGL BNP Paribas says it suspended access to its website on the evening of December 22, 2026 as a precautionary measure after detecting unusual connections, as Paperjam reports; Paperjam reports that customers could not reach their accounts through the website or the mobile apps and that the bank has not confirmed a cyberattack or an attempted intrusion.",
+     "sources": [
+      "SRC-eac5e7911d"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C2",
+     "speaker": "Le Monde Informatique",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Le Monde Informatique reports on December 24, 2026 that BGL BNP Paribas suspended online banking on December 22 over unusual connections and restored computer access on December 23, while its mobile app was still unavailable according to RTL Today.",
+     "sources": [
+      "SRC-54468cc51f"
+     ],
+     "date": "2026-12-24"
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261222-bgl-bnp-paribas"
+  },
+  {
    "id": "EV-20261222-fimlab",
    "title": "Finnish laboratory company Fimlab says data on about 500 order forms was downloaded",
    "status": "published",
@@ -63965,6 +64637,131 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261223-totalenergies-power-gas-belgium"
   },
   {
+   "id": "EV-20261224-alphabet",
+   "title": "Alphabet says an intruder copied code of two Gemini models from a Google test environment",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-alphabet",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Alphabet",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-29",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "standalone cloud testing environment hosting Gemini models"
+    ],
+    "data_types": [
+     "code from versions of two AI models"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The filing describes the theft of AI model code, a target, and says nothing about the attacker using AI, so the level is L0.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Alphabet says in an SEC filing that on December 24 and 25, 2026 an attacker exploited a vulnerability involving an employee credential to enter a standalone Google cloud testing environment and copy code from versions of two Gemini models. It reports no tampering and no access to customer, user or training data.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Alphabet",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Alphabet discloses in a Form 8-K under Item 1.05, signed on December 29, 2026, that on December 24 and 25 Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models, where the attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon before Google blocked the access.",
+     "sources": [
+      "SRC-f80bb5a7f7"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C2",
+     "speaker": "Alphabet",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Alphabet states in the same filing that there are no signs of model tampering, insider involvement or unauthorized access to customer, user or training data, that it has seen no indication the attacker reached its other models, including unreleased ones, that operations continue normally, and that Google is working with law enforcement to identify the attacker.",
+     "sources": [
+      "SRC-f80bb5a7f7"
+     ],
+     "date": "2026-12-29"
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261224-alphabet"
+  },
+  {
    "id": "EV-20261224-antai",
    "title": "French fines agency data on about 2.7 million fines posted online; payments suspended",
    "status": "published",
@@ -64716,6 +65513,137 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261224-praemium"
+  },
+  {
+   "id": "EV-20261224-springer-nature",
+   "title": "Springer Nature takes Nature and other publishing sites offline after a cyber incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-springer-nature",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Springer Nature",
+     "kind": "company",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-25",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Nature website",
+     "Springer Nature Link",
+     "BioMed Central",
+     "Springer Nature Article Processing Platform"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Springer Nature says nothing about AI; Gizmodo mentions AI only about the wider wave of attacks, in its own words.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Springer Nature says it found evidence of a cybersecurity incident on December 24, 2026 and shut down several systems and platforms, including Nature, Springer Nature Link and BioMed Central, which were still offline on December 28. It says customer data and research records were not affected and that access will return in phases.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Springer Nature",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Springer Nature says it uncovered evidence of a cybersecurity incident on December 24, 2026 and \"took immediate action to protect data by proactively shutting down multiple systems and platforms\", among them Nature, Springer Nature Link, BioMed Central and its article processing platform, and that customer data and research records were not affected, as BleepingComputer reports on December 28.",
+     "sources": [
+      "SRC-69cc879742"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C2",
+     "speaker": "Springer Nature",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Springer Nature said in an email on December 28, 2026, as Gizmodo reports, that it took precautionary action to protect data and that access would be reinstated in phases starting that week; Gizmodo reports that nature.com was still down that afternoon and that no timeline was given for the full platform.",
+     "sources": [
+      "SRC-acd3246798"
+     ],
+     "date": "2026-12-28"
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "clients": [],
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261224-springer-nature"
   },
   {
    "id": "EV-20261224-university-of-arizona",
@@ -65478,6 +66406,127 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261227-bank-of-cyprus"
+  },
+  {
+   "id": "EV-20261230-rs-group",
+   "title": "RS Group says a cyber incident hit its EMEA and Asia Pacific operations",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-rs-group",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "RS Group",
+     "kind": "company",
+     "sector_group": "manufacturing_industrial",
+     "sector_name": "Manufacturing and industrial",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-12-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "digital commerce websites in EMEA and Asia Pacific",
+     "Services & Solutions propositions in EMEA and Asia Pacific"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "RS Group says nothing about AI; no source read mentions it.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "RS Group said on December 30, 2026 that a cyber security incident affected its EMEA and Asia Pacific operations, that digital commerce websites taken offline as a precaution have been restored, that other services will return over the coming weeks, and that the one-off revenue impact is unlikely to exceed £100 million.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "RS Group",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "RS Group states in a regulatory announcement of December 30, 2026 that it identified and contained a cyber security incident affecting its EMEA and Asia Pacific operations, that digital commerce websites in those regions taken offline as a precaution have been restored, that other Services & Solutions propositions will return in phases over the coming weeks, and that all distribution centres remain operational.",
+     "sources": [
+      "SRC-339a9d2979"
+     ],
+     "date": "2026-12-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "RS Group",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "RS Group states that it expects ongoing disruption to certain customers in the fourth quarter, that the one-off revenue impact is unlikely to be greater than £100 million, and that its board now expects adjusted profit before tax for the 2027 financial year towards the lower end of analysts' forecasts, before any insurance recoveries.",
+     "sources": [
+      "SRC-339a9d2979"
+     ],
+     "date": "2026-12-30"
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "clients": [],
+   "sector_groups": [
+    "manufacturing_industrial"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261230-rs-group"
   }
  ]
 }
