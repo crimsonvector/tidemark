@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-31T02:42:57Z",
-  "data_cutoff": "2026-12-30",
+  "generated": "2026-12-31T11:42:28Z",
+  "data_cutoff": "2026-12-31",
   "counts": {
-   "events": 493,
+   "events": 499,
    "campaigns": 19,
-   "entities": 533,
-   "tools": 14,
+   "entities": 539,
+   "tools": 15,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1007
+   "sources": 1020
   }
  },
  "sources": [
@@ -1414,6 +1414,20 @@
    "via": null
   },
   {
+   "id": "SRC-184ec46fc1",
+   "url": "https://www.mako.co.il/news-digital/2026_q4/Article-0c22c066017e1a1027.htm",
+   "title": "חשיפה: סוכן AI ניהל משא ומתן לסחיטת חברה ישראלית גדולה",
+   "publisher": "N12",
+   "author": "Adar Gitzis",
+   "published": "2026-11-17",
+   "tier": "C",
+   "language": "he",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": null
+  },
+  {
    "id": "SRC-18b02d2936",
    "url": "https://cointelegraph.com/news/ostium-pauses-trading-as-security-firms-report-multimillion-dollar-oracle-exploit",
    "title": "Ostium pauses trading as security firms report multimillion-dollar oracle exploit",
@@ -2742,6 +2756,20 @@
    "via": null
   },
   {
+   "id": "SRC-30d25b5352",
+   "url": "https://www.admin.ch/de/newnsb/e49tO-t4z6Nk",
+   "title": "KI-Agenten verändern die Cyberbedrohungslage: BACS ruft Unternehmen zu raschem Handeln auf",
+   "publisher": "Swiss Federal Office for Cybersecurity (BACS)",
+   "author": null,
+   "published": "2026-12-16",
+   "tier": "A",
+   "language": "de",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": null
+  },
+  {
    "id": "SRC-30d9aaa997",
    "url": "https://www.onamae.com/news/article/11612",
    "title": "「お名前.com デスクトップクラウド」への不正アクセスに関するお知らせ(第9報)",
@@ -3535,6 +3563,20 @@
    "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-3f89ae4948",
+   "url": "https://www.cna.com.tw/news/afe/202612290251.aspx",
+   "title": "MyData爆資安事件　數發部：45萬戶籍資料恐被不當下載",
+   "publisher": "Central News Agency (CNA)",
+   "author": "趙敏雅",
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": null
   },
   {
    "id": "SRC-3fba102cbb",
@@ -4837,6 +4879,20 @@
    "via": null
   },
   {
+   "id": "SRC-57a589aead",
+   "url": "https://itdaily.com/news/security/nagelmackers-degroof-petercam-offline/",
+   "title": "Nagelmackers and Degroof Petercam offline, Beobank pauses instant payments",
+   "publisher": "ITdaily",
+   "author": "Cédric Van Loon",
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": null
+  },
+  {
    "id": "SRC-57d57e320a",
    "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf",
    "title": "Cyber Security Incident",
@@ -4913,6 +4969,20 @@
    "accessed": "2026-12-17",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-592c25b94f",
+   "url": "https://therecord.media/india-bank-of-baroda-reports-cybersecurity-incident",
+   "title": "India's Bank of Baroda confirms cyber incident after hackers claim data theft",
+   "publisher": "The Record",
+   "author": "Daryna Antoniuk",
+   "published": "2026-07-28",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": null
   },
   {
    "id": "SRC-59f97ea307",
@@ -5211,6 +5281,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-5ff20568b5",
+   "url": "https://gambit.security/blog-posts/ai-powered-cyber-extortion",
+   "title": "The AI-Powered Extortionist: How AI Is Changing the Economics of Ransomware",
+   "publisher": "Gambit Security",
+   "author": "Sa'ar Elias, Nir Varon",
+   "published": "2026-11-18",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-28",
    "machine_written": false,
    "via": null
   },
@@ -5514,6 +5597,20 @@
    "via": null
   },
   {
+   "id": "SRC-67477afb13",
+   "url": "https://moda.gov.tw/press/press-releases/21940",
+   "title": "因應AI新型態資安風險　數發部籲強化API驗證及系統安全管理",
+   "publisher": "Ministry of Digital Affairs (Taiwan)",
+   "author": null,
+   "published": "2026-12-29",
+   "tier": "A",
+   "language": "zh",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": null
+  },
+  {
    "id": "SRC-6781ba4e3c",
    "url": "https://www.cyberdaily.au/security/13964-origin-energy-boss-confirms-almost-a-million-australians-compromised-by-data-breach",
    "title": "Origin Energy boss confirms almost a million Australians compromised by data breach",
@@ -5577,6 +5674,20 @@
    "accessed": "2026-12-30",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-68f0c44724",
+   "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%BE%8E%E5%A5%BD%E8%AD%89%E7%99%BC%E7%94%9F%E8%B3%87%E9%80%9A%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6-094335419.html",
+   "title": "【公告】美好證發生資通安全事件",
+   "publisher": "Yahoo Finance Taiwan",
+   "author": null,
+   "published": "2026-12-21",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": "美好證券 (MOPS filing)"
   },
   {
    "id": "SRC-693992e324",
@@ -6201,6 +6312,20 @@
    "accessed": "2026-12-24",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-7389fd7f63",
+   "url": "https://www.lalibre.be/economie/digital/2026/12/29/cyberattaques-deux-banques-belges-hors-ligne-par-precaution-ZYLLVRBW4BGHJE4VMLJGJNXGRA/",
+   "title": "Cyberattaques: deux banques belges hors ligne par précaution",
+   "publisher": "La Libre Belgique",
+   "author": null,
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": "Belga"
   },
   {
    "id": "SRC-73a24e96f7",
@@ -7783,6 +7908,20 @@
    "via": null
   },
   {
+   "id": "SRC-92b99eda07",
+   "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E8%AA%AA%E6%98%8E%E5%92%8C%E6%B3%B0%E8%BB%8A%E7%B7%9A%E4%B8%8A%E6%B4%BB%E5%8B%95%E5%B9%B3%E5%8F%B0%E5%A7%94%E5%A4%96%E6%9C%8D%E5%8B%99%E5%BB%A0%E5%95%86%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6-100455349.html",
+   "title": "【公告】說明和泰車線上活動平台委外服務廠商資安事件",
+   "publisher": "Yahoo Finance Taiwan",
+   "author": null,
+   "published": "2026-12-17",
+   "tier": "C",
+   "language": "zh",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": "Hotai Motor (MOPS filing)"
+  },
+  {
    "id": "SRC-9306e36c0c",
    "url": "https://www.dawn.com/news/2049731/bank-of-khyber-suspends-digital-banking-services-after-cyber-attack",
    "title": "Bank of Khyber suspends digital banking services after cyber attack",
@@ -8107,6 +8246,20 @@
    "accessed": "2026-12-19",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-9a1c7eb77b",
+   "url": "https://nsearchives.nseindia.com/corporate/BANKBARODA_27072026203752_SEINTIMATION1.pdf",
+   "title": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "publisher": "Bank of Baroda",
+   "author": null,
+   "published": "2026-07-27",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": null
   },
   {
    "id": "SRC-9a383862af",
@@ -8771,6 +8924,20 @@
    "accessed": "2026-12-23",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-a8331014a3",
+   "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan",
+   "title": "CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours",
+   "publisher": "Group-IB",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "B",
+   "language": "en",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": null
   },
   {
    "id": "SRC-a83a7b2249",
@@ -11961,6 +12128,20 @@
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-e8a62f5810",
+   "url": "https://www.mako.co.il/news-n12_magazine/eb54fba84b900a10/Article-ff7584fe1dde1a1026.htm",
+   "title": "מי עמד מאחורי הודעת הסחיטה שדרשה מהחברה הישראלית חצי מיליון דולר",
+   "publisher": "N12",
+   "author": "Adar Gitzis",
+   "published": "2026-11-19",
+   "tier": "C",
+   "language": "he",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": null
   },
   {
    "id": "SRC-e8e47b70e8",

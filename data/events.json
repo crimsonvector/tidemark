@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-31T02:43:05Z",
-  "data_cutoff": "2026-12-30",
+  "generated": "2026-12-31T11:42:36Z",
+  "data_cutoff": "2026-12-31",
   "counts": {
-   "events": 493,
+   "events": 499,
    "campaigns": 19,
-   "entities": 533,
-   "tools": 14,
+   "entities": 539,
+   "tools": 15,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1007
+   "sources": 1020
   }
  },
  "events": [
@@ -10800,6 +10800,131 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260724-triple-a"
+  },
+  {
+   "id": "EV-20260727-bank-of-baroda",
+   "title": "Bank of Baroda reports a cyber incident traced to a compromised employee email account",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-bank-of-baroda",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Bank of Baroda",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "IN"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-07-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "employee email"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI for this incident.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Bank of Baroda told the Indian stock exchanges on July 27, 2026 that, after an anonymous source claimed access to its data, it found a potential business email compromise; it said core business functions continued and no material impact is expected. It told The Record an employee email account was compromised and that core banking systems were not reached.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Bank of Baroda",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Bank of Baroda states in a filing to BSE and NSE under Regulation 30 of the SEBI listing regulations, dated July 27, 2026, that after a communication from an anonymous source claiming access to certain data it activated its incident response, engaged a CERT-In empanelled agency, and identified the incident as potential business email compromise, that core business functions continued normally and that it expects no material impact.",
+     "sources": [
+      "SRC-9a1c7eb77b"
+     ],
+     "date": "2026-07-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "Bank of Baroda",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bank of Baroda said on July 27, 2026, as The Record reports, that an employee email account had been compromised, allowing unauthorized access to certain data, that the incident was detected and contained immediately, and that core banking systems were not accessed or affected.",
+     "sources": [
+      "SRC-592c25b94f"
+     ],
+     "date": "2026-07-27"
+    },
+    {
+     "id": "C3",
+     "speaker": "The Record",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Record reports on July 28, 2026 that dark-web researchers had seen a hacker offer what it described as customer information, corporate banking records, internal emails, loan documents and audit files from the bank, and that the data could not be verified.",
+     "sources": [
+      "SRC-592c25b94f"
+     ],
+     "date": "2026-07-28"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "last_verified": "2026-12-31",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260727-bank-of-baroda"
   },
   {
    "id": "EV-20260729-zhealth",
@@ -23179,6 +23304,148 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261101-osaic-wealth"
   },
   {
+   "id": "EV-20261101-taiwan-mydata",
+   "title": "Taiwan's MyData service lets an attacker download registry data of 458,986 households",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-taiwan-ministry-of-digital-affairs",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Ministry of Digital Affairs (Taiwan)",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-11-01",
+     "precision": "approximate",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-16",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-29",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "MyData identity verification for household registration data"
+    ],
+    "data_types": [
+     "household registration extract",
+     "national identity card numbers"
+    ]
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "initial_access"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The Ministry of Digital Affairs, which runs MyData, says the attacker used AI tools to get past the service's identity verification program. It names no tool, model or method, so the level is L2.",
+    "claims": [
+     "#C1",
+     "#C2"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Taiwan's Ministry of Digital Affairs says an attacker using AI tools bypassed an identity check in its MyData service and, from early November 2026, downloaded household registration data of 458,986 households in small daily batches until the activity was found and blocked on December 16. It referred the case to the Investigation Bureau.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Ministry of Digital Affairs (Taiwan)",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Taiwan's Ministry of Digital Affairs states on December 29, 2026 that an attacker using AI tools and a relay address in San Jose, United States, bypassed an identity verification program of its MyData service and, from early November, pulled household registration and national identity data of 458,986 households through the household database and the MyData interface, that unusual traffic was detected on December 16 and blocked within an hour as a level 3 incident, that the program was disabled, and that the case was referred to the Investigation Bureau.",
+     "sources": [
+      "SRC-67477afb13"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C2",
+     "speaker": "Ministry of Digital Affairs (Taiwan)",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Wang Fu-chung, director-general of the ministry's Department of Data Innovation, says, as CNA reports, that the attacker used AI tools to get past the verification program, that about 4.6% of the country's households are affected, and that no credit card, bank, telephone or email data was involved.",
+     "sources": [
+      "SRC-3f89ae4948"
+     ],
+     "date": "2026-12-29"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "last_verified": "2026-12-31",
+   "clients": [],
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261101-taiwan-mydata"
+  },
+  {
    "id": "EV-20261102-beget",
    "title": "Russian host Beget loses its cloud infrastructure in an overnight cyberattack",
    "status": "published",
@@ -29709,6 +29976,164 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261118-pricerite"
   },
   {
+   "id": "EV-20261118-unnamed-company-gambit-extortion",
+   "title": "Extortionist used 400,000 stolen files to set a US$500,000 demand, Gambit Security says",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-unnamed-company-gambit-extortion",
+     "role": "victim",
+     "identification": "unnamed_source",
+     "name": "Unnamed company (Gambit Security extortion case)",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "IL"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "researcher_report",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "company files (nearly 400,000)",
+     "financial reports",
+     "bank account details",
+     "senior executives' personal data"
+    ]
+   },
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "operations"
+    ],
+    "tools": [
+     "TOOL-pentestcode"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Gambit Security, from its own investigation, names PentestCode for the network intrusion and describes a second, unnamed agent that analyzed the files. Some details are altered to protect the victim, so the L4 test is not met.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "PentestCode"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Gambit Security says a Russian-speaking attacker used the AI tool PentestCode inside a company's network, then had an AI agent read nearly 400,000 stolen files, estimate what the company could pay and prepare a US$500,000 demand. N12 reports that the victim is a large Israeli retail company, which it does not name.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security reports that a Russian-speaking attacker used PentestCode to move through a company's network and an AI agent to review nearly 400,000 stolen files, judge what the victim could pay and build a US$500,000 demand.",
+     "sources": [
+      "SRC-5ff20568b5"
+     ],
+     "date": "2026-11-18"
+    },
+    {
+     "id": "C2",
+     "speaker": "Gambit Security",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Gambit Security states that it changed some figures and details to protect the victim and told authorities before publishing.",
+     "sources": [
+      "SRC-5ff20568b5"
+     ],
+     "date": "2026-11-18"
+    },
+    {
+     "id": "C3",
+     "speaker": "N12",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "N12 reports on November 17, 2026, from its own reporting and interviews with Gambit Security researchers Eyal Sela and Nir Veron, that Russian hackers stole about half a million files, including financial reports, bank account details and senior executives' personal data, from a large Israeli company, and used an AI agent to analyze the files, set a US$500,000 demand and draft the extortion email.",
+     "sources": [
+      "SRC-184ec46fc1"
+     ],
+     "date": "2026-11-17"
+    },
+    {
+     "id": "C4",
+     "speaker": "a source at the company cited by N12",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "A source at the company, as N12 reports, said the company answered the attackers that its manager would not approve a sum of that size, citing experts who put the cost of such an attack at US$60,000 to US$80,000.",
+     "sources": [
+      "SRC-184ec46fc1",
+      "SRC-e8a62f5810"
+     ],
+     "date": "2026-11-17"
+    },
+    {
+     "id": "C5",
+     "speaker": "N12",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "N12 reports on November 19, 2026 that the victim is a large Israeli retail company and that the extortion email, with a message in Russian and a sample file attached, reached its offices a few weeks earlier.",
+     "sources": [
+      "SRC-e8a62f5810"
+     ],
+     "date": "2026-11-19"
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "last_updated": "2026-12-31",
+   "last_verified": "2026-12-31",
+   "clients": [],
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261118-unnamed-company-gambit-extortion"
+  },
+  {
    "id": "EV-20261119-fbi-national-crime-information-center",
    "title": "FBI investigates apparent breach of its National Crime Information Center database",
    "status": "published",
@@ -29915,15 +30340,19 @@
     ]
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported by Nestlé or the Turkish regulator. Symantec says some scripts seen in Emperador incidents show signs of AI-assisted development, but the group's claim on Nestlé is unconfirmed and no source says Symantec examined this intrusion, so the level stays at L0.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "No source ties AI to this event; Symantec's account of AI-assisted scripts covers Emperador incidents it investigated, not this intrusion. The Swiss Federal Office for Cybersecurity ties attacks on organizations in Switzerland in November and the first half of December 2026 to AI agents (claim C8), so the level is L1 by wave statement (spec 4.1).",
+    "claims": [
+     "#C8"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -30035,10 +30464,21 @@
       "SRC-968e133791"
      ],
      "date": "2026-12-20"
+    },
+    {
+     "id": "C8",
+     "speaker": "Swiss Federal Office for Cybersecurity (BACS)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Swiss Federal Office for Cybersecurity (BACS) states on December 16, 2026 that cyberattacks using AI agents are increasingly carried out in Switzerland, that in recent weeks it received its first reports of such attacks on organizations in Switzerland, in sectors including public administration, finance and insurance, energy and telecommunications, and that AI-agent use was confirmed for at least part of the attacks reported by critical infrastructure operators in November and the first half of December 2026.",
+     "sources": [
+      "SRC-30d25b5352"
+     ],
+     "date": "2026-12-16"
     }
    ],
    "first_seen": "2026-12-22",
-   "last_updated": "2026-12-23",
+   "last_updated": "2026-12-31",
    "last_verified": "2026-12-23",
    "clients": [],
    "sector_groups": [
@@ -39642,15 +40082,19 @@
     "data_types": []
    },
    "ai_link": {
-    "level": 0,
+    "level": 1,
     "modifiers": [],
-    "roles": [],
+    "roles": [
+     "unspecified"
+    ],
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "No AI involvement is reported for this event.",
-    "claims": [],
-    "level_name": "None",
+    "rationale": "The Swiss Federal Office for Cybersecurity ties attacks on organizations in Switzerland in November and the first half of December 2026 to AI agents (claim C3). Nothing ties AI to this event, so the level is L1 by wave statement (spec 4.1).",
+    "claims": [
+     "#C3"
+    ],
+    "level_name": "Contextual",
     "tool_names": []
    },
    "campaigns": [],
@@ -39700,10 +40144,21 @@
       "SRC-9095b11a34"
      ],
      "date": "2026-12-08"
+    },
+    {
+     "id": "C3",
+     "speaker": "Swiss Federal Office for Cybersecurity (BACS)",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Swiss Federal Office for Cybersecurity (BACS) states on December 16, 2026 that cyberattacks using AI agents are increasingly carried out in Switzerland, that in recent weeks it received its first reports of such attacks on organizations in Switzerland, in sectors including public administration, finance and insurance, energy and telecommunications, and that AI-agent use was confirmed for at least part of the attacks reported by critical infrastructure operators in November and the first half of December 2026.",
+     "sources": [
+      "SRC-30d25b5352"
+     ],
+     "date": "2026-12-16"
     }
    ],
    "first_seen": "2026-12-17",
-   "last_updated": "2026-12-17",
+   "last_updated": "2026-12-31",
    "clients": [],
    "sector_groups": [
     "finance_insurance"
@@ -56521,6 +56976,140 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261217-hong-shing-securities"
   },
   {
+   "id": "EV-20261217-hotai-motor",
+   "title": "Hotai Motor says a vendor flaw may have exposed data of about 3,117 car owners",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-hotai-motor",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Hotai Motor",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-17",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-17",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "commercial vehicle campaign platform run by a vendor"
+    ],
+    "data_types": [
+     "names",
+     "mobile numbers",
+     "licence plate numbers"
+    ],
+    "people_affected": {
+     "max": 3117,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": null,
+     "claims": []
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Hotai Motor said in an exchange filing on December 17, 2026 that a third party used a flaw at a vendor running one of its campaign platforms to reach a report staging area, and that names, mobile numbers and licence plate numbers of about 3,117 car owners may have been read. Its own systems were not affected, it said.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Hotai Motor",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Hotai Motor (2207) said in a material information filing on December 17, 2026 that a third party used a system flaw at the vendor running its commercial vehicle campaign platform to gain temporary access to a report staging area, that a report with names, mobile numbers and licence plate numbers of about 3,117 car owners may have been read, and that its own systems were not affected, as iThome reports.",
+     "sources": [
+      "SRC-734e8f144d"
+     ],
+     "date": "2026-12-17"
+    },
+    {
+     "id": "C2",
+     "speaker": "Hotai Motor",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "Hotai Motor (2207) states in its material information filing of December 17, 2026, as carried by Yahoo Finance Taiwan, that its vendor 一起資訊有限公司 told it a third party used a system flaw in the vendor's platform for its commercial vehicle Smile Ambassador campaign to gain temporary access to a report staging area, that names, mobile numbers and licence plate numbers in about 3,117 records may have been read, without addresses or payment data, that the vendor patched the flaw, replaced system keys and reported to the competent authority, and that affected people will be notified by text message.",
+     "sources": [
+      "SRC-92b99eda07"
+     ],
+     "date": "2026-12-17"
+    }
+   ],
+   "first_seen": "2026-12-24",
+   "last_updated": "2026-12-31",
+   "last_verified": "2026-12-31",
+   "clients": [],
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261217-hotai-motor"
+  },
+  {
    "id": "EV-20261217-ivanti",
    "title": "Ivanti suspends its cloud ITSM service after attackers reach customer credentials",
    "status": "published",
@@ -62493,6 +63082,128 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-hellofresh"
   },
   {
+   "id": "EV-20261221-meihao-securities",
+   "title": "Taiwanese securities firm 美好證券 reports a suspected attack on some online services",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-meihao-securities",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "美好證券",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "TW"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-21",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "online services"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "美好證券 (6021) said in a material information filing on the evening of December 21, 2026 that some of its online services were suspected of being attacked, that it started forensics and notified the regulator, and that it expects no material impact.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "美好證券",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "美好證券 (6021) said in a material information filing on the evening of December 21, 2026 that some online services were suspected of being attacked, that it detected the anomaly, started a forensic investigation and notified the competent authority, and that its preliminary assessment finds no material impact, as iThome reports.",
+     "sources": [
+      "SRC-f2188b3658"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": "C2",
+     "speaker": "美好證券",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "美好證券 (6021) states in its material information filing of December 21, 2026, as carried by Yahoo Finance Taiwan, that some of its network services were suspected of being attacked by hackers that day, that it activated defenses, began a forensic investigation and notified the competent authority, that its operations are not affected, and that it sees no material financial or business impact so far.",
+     "sources": [
+      "SRC-68f0c44724"
+     ],
+     "date": "2026-12-21"
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-31",
+   "last_verified": "2026-12-31",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-meihao-securities"
+  },
+  {
    "id": "EV-20261221-orlando-health",
    "title": "Orlando Health systems and phone lines disrupted by a cyber incident",
    "status": "published",
@@ -67203,6 +67914,147 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261226-ecuador-civil-registry"
+  },
+  {
+   "id": "EV-20261226-nagelmackers",
+   "title": "Nagelmackers takes its website and app offline after a suspected intrusion on two servers",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_suspected",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-nagelmackers",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Nagelmackers",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "BE"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-26",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-29",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "public website",
+     "mobile app",
+     "online banking"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI for this incident.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Nagelmackers took its website and app offline after a suspected intrusion on two non-critical servers was detected on December 26, 2026, its secretary general says; online banking was still unavailable on December 29. The bank says no personal data was stolen and no suspicious transactions were found.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Nagelmackers",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nagelmackers and Degroof Petercam say, as Belga reports through La Libre Belgique on December 29, 2026, that they temporarily suspended access to their websites and apps because of cyber threats, as a precaution so that their IT teams could run checks.",
+     "sources": [
+      "SRC-7389fd7f63"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C2",
+     "speaker": "Nagelmackers",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Clément Treguer, secretary general of Nagelmackers, says, as ITdaily reports citing RTBF, that a suspected intrusion on two non-critical servers, one holding telephony data and one used for reporting to regulators, was detected on Saturday, that two significant security flaws were found, that online banking is unavailable while card payments and cash withdrawals still work, that no personal data was stolen and no suspicious transactions were found, and that about 100,000 customers are affected.",
+     "sources": [
+      "SRC-57a589aead"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C3",
+     "speaker": "ITdaily",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "ITdaily reports on December 29, 2026 that Nagelmackers had hoped to bring its services back on the evening of Monday, December 28, and did not manage to.",
+     "sources": [
+      "SRC-57a589aead"
+     ],
+     "date": "2026-12-29"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "last_verified": "2026-12-31",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261226-nagelmackers"
   },
   {
    "id": "EV-20261227-axis-bank",

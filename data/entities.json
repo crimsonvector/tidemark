@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-31T02:42:57Z",
-  "data_cutoff": "2026-12-30",
+  "generated": "2026-12-31T11:42:28Z",
+  "data_cutoff": "2026-12-31",
   "counts": {
-   "events": 493,
+   "events": 499,
    "campaigns": 19,
-   "entities": 533,
-   "tools": 14,
+   "entities": 539,
+   "tools": 15,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1007
+   "sources": 1020
   }
  },
  "entities": [
@@ -750,6 +750,18 @@
    "country": "BD",
    "public_company": null,
    "ticker": null
+  },
+  {
+   "id": "ORG-bank-of-baroda",
+   "name": "Bank of Baroda",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "IN",
+   "public_company": true,
+   "ticker": "BANKBARODA"
   },
   {
    "id": "ORG-bank-of-cyprus",
@@ -2874,6 +2886,20 @@
    "ticker": null
   },
   {
+   "id": "ORG-hotai-motor",
+   "name": "Hotai Motor",
+   "aliases": [
+    "和泰汽車"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "TW",
+   "public_company": true,
+   "ticker": "2207"
+  },
+  {
    "id": "ORG-hrd-korea",
    "name": "Human Resources Development Service of Korea",
    "aliases": [
@@ -3924,6 +3950,20 @@
    "ticker": "MP1"
   },
   {
+   "id": "ORG-meihao-securities",
+   "name": "美好證券",
+   "aliases": [
+    "6021"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "TW",
+   "public_company": true,
+   "ticker": "6021"
+  },
+  {
    "id": "ORG-members1st-community-credit-union",
    "name": "MEMBERS1st Community Credit Union",
    "aliases": [],
@@ -4166,6 +4206,20 @@
    "sector_group": "health",
    "naics": null,
    "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-nagelmackers",
+   "name": "Nagelmackers",
+   "aliases": [
+    "Bank Nagelmackers"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "BE",
    "public_company": null,
    "ticker": null
   },
@@ -6176,6 +6230,22 @@
    "ticker": null
   },
   {
+   "id": "ORG-taiwan-ministry-of-digital-affairs",
+   "name": "Ministry of Digital Affairs (Taiwan)",
+   "aliases": [
+    "數位發展部",
+    "moda",
+    "MyData"
+   ],
+   "kind": "government",
+   "government_level": "national",
+   "sector_group": "government",
+   "naics": null,
+   "country": "TW",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-taiwan-national-fire-agency",
    "name": "National Fire Agency (Taiwan)",
    "aliases": [
@@ -6766,6 +6836,18 @@
    "sector_group": "health",
    "naics": null,
    "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-unnamed-company-gambit-extortion",
+   "name": "Unnamed company (Gambit Security extortion case)",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "retail_consumer",
+   "naics": null,
+   "country": "IL",
    "public_company": null,
    "ticker": null
   },

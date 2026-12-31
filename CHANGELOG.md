@@ -2,6 +2,17 @@
 
 ## 2026-12-31
 
+- Added: EV-20260727-bank-of-baroda, Bank of Baroda reports a cyber incident traced to a compromised employee email account
+- Added: EV-20261101-taiwan-mydata, Taiwan's MyData service lets an attacker download registry data of 458,986 households
+- Added: EV-20261118-unnamed-company-gambit-extortion, Extortionist used 400,000 stolen files to set a US$500,000 demand, Gambit Security says
+- Added: EV-20261217-hotai-motor, Hotai Motor says a vendor flaw may have exposed data of about 3,117 car owners
+- Added: EV-20261221-meihao-securities, Taiwanese securities firm 美好證券 reports a suspected attack on some online services
+- Added: EV-20261226-nagelmackers, Nagelmackers takes its website and app offline after a suspected intrusion on two servers
+- Updated: EV-20261119-nestle, Nestlé confirms unauthorised access to company data; Turkish notice counts 122,540 people
+- Updated: EV-20261204-helsana, Helsana takes its customer portal offline after phished logins open about 100 accounts
+
+## 2026-12-31
+
 - Added: EV-20261224-northern-arizona-university, Northern Arizona University closes its student, HR and finance portals after an incident
 - Added: EV-20261226-blackboard, Blackboard takes its learning platform offline worldwide after a break-in
 - Updated: EV-20261224-university-of-arizona, University of Arizona cuts campus logins after an attack; months of recovery expected

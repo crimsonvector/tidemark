@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--e0a62d4d-f4d9-5327-a16e-066f41db0d04",
+ "id": "bundle--89a1c80c-f73f-586c-9e0e-5c29c774b32d",
  "objects": [
   {
    "type": "identity",
@@ -820,6 +820,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Bangladeshi banks and financial institutions",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--f7feadd4-5fc7-5ea0-9ee6-3b6bd931fd3f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Bank of Baroda",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -3294,6 +3310,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--7f4ec731-3aeb-5937-aad3-3e045fc899a7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Hotai Motor",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--d44a2379-8a46-5a77-a40c-ce6ce53b31f2",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4478,6 +4510,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--7be867c7-f5c1-5dce-8753-b5f952649b7b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "美好證券",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--860c3d00-e6c1-525d-b033-34e1f9a05101",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -4759,6 +4807,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--7cf6cbf4-b493-5fc7-9806-458469f8eed3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Nagelmackers",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7086,6 +7150,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--3b38d2b2-79d7-5301-a87c-7510768f984f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Ministry of Digital Affairs (Taiwan)",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--95b29421-edb2-5bea-a86d-21744651b803",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -7767,6 +7847,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--f3cf8969-60c1-5240-9d7a-7686e17b8b9f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Unnamed company (Gambit Security extortion case)",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8672,7 +8768,8 @@
    "name": "GLM",
    "description": "Gambit Security says an attacker's Strix scanner ran on the GLM 5.2 language model in a campaign against online retailers in 2026.",
    "aliases": [
-    "GLM 5.2"
+    "GLM 5.2",
+    "GLM-5.3"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8736,6 +8833,20 @@
    "aliases": [
     "Open Claw"
    ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "tool",
+   "id": "tool--a9821168-3b14-57e8-8b59-391a625b0569",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "PentestCode",
+   "description": "Gambit Security describes PentestCode as an autonomous AI penetration-testing tool and says an extortionist used it inside a company's network in 2026.",
+   "aliases": [],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -14920,6 +15031,89 @@
    ],
    "object_refs": [
     "incident--cf3c2250-b132-50a6-b103-4ccc9fc67152"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--d760aec2-5859-5a98-b513-d46baebcac01",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Bank of Baroda reports a cyber incident traced to a compromised employee email account",
+   "description": "Bank of Baroda told the Indian stock exchanges on July 27, 2026 that, after an anonymous source claimed access to its data, it found a potential business email compromise; it said core business functions continued and no material impact is expected. It told The Record an employee email account was compromised and that core banking systems were not reached.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260727-bank-of-baroda",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260727-bank-of-baroda"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5aa8b98b-8fd6-5428-b881-6d12d4cc46d6",
+   "spec_version": "2.1",
+   "created": "2026-07-27T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bank of Baroda (asserts)",
+   "content": "Bank of Baroda states in a filing to BSE and NSE under Regulation 30 of the SEBI listing regulations, dated July 27, 2026, that after a communication from an anonymous source claiming access to certain data it activated its incident response, engaged a CERT-In empanelled agency, and identified the incident as potential business email compromise, that core business functions continued normally and that it expects no material impact.",
+   "authors": [
+    "Bank of Baroda"
+   ],
+   "object_refs": [
+    "incident--d760aec2-5859-5a98-b513-d46baebcac01"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--052b0645-cf97-5f20-9d3c-e24736aba9f4",
+   "spec_version": "2.1",
+   "created": "2026-07-27T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bank of Baroda (asserts)",
+   "content": "Bank of Baroda said on July 27, 2026, as The Record reports, that an employee email account had been compromised, allowing unauthorized access to certain data, that the incident was detected and contained immediately, and that core banking systems were not accessed or affected.",
+   "authors": [
+    "Bank of Baroda"
+   ],
+   "object_refs": [
+    "incident--d760aec2-5859-5a98-b513-d46baebcac01"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3f034406-7c9e-565e-9d62-99fcf508603b",
+   "spec_version": "2.1",
+   "created": "2026-07-28T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Record (asserts)",
+   "content": "The Record reports on July 28, 2026 that dark-web researchers had seen a hacker offer what it described as customer information, corporate banking records, internal emails, loan documents and audit files from the bank, and that the data could not be verified.",
+   "authors": [
+    "The Record"
+   ],
+   "object_refs": [
+    "incident--d760aec2-5859-5a98-b513-d46baebcac01"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -21375,6 +21569,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--a9a6b870-7046-5a75-ab17-c4e4fa825088",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Taiwan's MyData service lets an attacker download registry data of 458,986 households",
+   "description": "Taiwan's Ministry of Digital Affairs says an attacker using AI tools bypassed an identity check in its MyData service and, from early November 2026, downloaded household registration data of 458,986 households in small daily batches until the activity was found and blocked on December 16. It referred the case to the Investigation Bureau.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261101-taiwan-mydata",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261101-taiwan-mydata"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1e448409-4c07-57ec-9ea4-456841f5141d",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ministry of Digital Affairs (Taiwan) (asserts)",
+   "content": "Taiwan's Ministry of Digital Affairs states on December 29, 2026 that an attacker using AI tools and a relay address in San Jose, United States, bypassed an identity verification program of its MyData service and, from early November, pulled household registration and national identity data of 458,986 households through the household database and the MyData interface, that unusual traffic was detected on December 16 and blocked within an hour as a level 3 incident, that the program was disabled, and that the case was referred to the Investigation Bureau.",
+   "authors": [
+    "Ministry of Digital Affairs (Taiwan)"
+   ],
+   "object_refs": [
+    "incident--a9a6b870-7046-5a75-ab17-c4e4fa825088"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--43a79572-4540-5af7-9c07-6040fc0a181e",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ministry of Digital Affairs (Taiwan) (asserts)",
+   "content": "Wang Fu-chung, director-general of the ministry's Department of Data Innovation, says, as CNA reports, that the attacker used AI tools to get past the verification program, that about 4.6% of the country's households are affected, and that no credit card, bank, telephone or email data was involved.",
+   "authors": [
+    "Ministry of Digital Affairs (Taiwan)"
+   ],
+   "object_refs": [
+    "incident--a9a6b870-7046-5a75-ab17-c4e4fa825088"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--6c6b3cb6-8317-5cbc-bae3-07317e6bc4ed",
    "spec_version": "2.1",
    "created": "2026-12-19T00:00:00.000Z",
@@ -25006,6 +25264,128 @@
   },
   {
    "type": "incident",
+   "id": "incident--40a80a05-03dc-5fcf-b6c9-928bd5aa0c56",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Extortionist used 400,000 stolen files to set a US$500,000 demand, Gambit Security says",
+   "description": "Gambit Security says a Russian-speaking attacker used the AI tool PentestCode inside a company's network, then had an AI agent read nearly 400,000 stolen files, estimate what the company could pay and prepare a US$500,000 demand. N12 reports that the victim is a large Israeli retail company, which it does not name.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261118-unnamed-company-gambit-extortion",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261118-unnamed-company-gambit-extortion"
+    }
+   ],
+   "labels": [
+    "ai-link-l3",
+    "lane-A",
+    "intrusion",
+    "data_breach",
+    "extortion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--82c2f58c-61be-5bbc-8b90-4fc4c8dfada1",
+   "spec_version": "2.1",
+   "created": "2026-11-18T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Gambit Security (asserts)",
+   "content": "Gambit Security reports that a Russian-speaking attacker used PentestCode to move through a company's network and an AI agent to review nearly 400,000 stolen files, judge what the victim could pay and build a US$500,000 demand.",
+   "authors": [
+    "Gambit Security"
+   ],
+   "object_refs": [
+    "incident--40a80a05-03dc-5fcf-b6c9-928bd5aa0c56"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8facdc6e-ea06-5deb-beaf-ced5278dc7f3",
+   "spec_version": "2.1",
+   "created": "2026-11-18T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Gambit Security (asserts)",
+   "content": "Gambit Security states that it changed some figures and details to protect the victim and told authorities before publishing.",
+   "authors": [
+    "Gambit Security"
+   ],
+   "object_refs": [
+    "incident--40a80a05-03dc-5fcf-b6c9-928bd5aa0c56"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b76bc701-5b26-57f8-8655-bcff54556b62",
+   "spec_version": "2.1",
+   "created": "2026-11-17T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "N12 (asserts)",
+   "content": "N12 reports on November 17, 2026, from its own reporting and interviews with Gambit Security researchers Eyal Sela and Nir Veron, that Russian hackers stole about half a million files, including financial reports, bank account details and senior executives' personal data, from a large Israeli company, and used an AI agent to analyze the files, set a US$500,000 demand and draft the extortion email.",
+   "authors": [
+    "N12"
+   ],
+   "object_refs": [
+    "incident--40a80a05-03dc-5fcf-b6c9-928bd5aa0c56"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fa2ce83b-111b-511c-b839-d4740205f6e0",
+   "spec_version": "2.1",
+   "created": "2026-11-17T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "a source at the company cited by N12 (asserts)",
+   "content": "A source at the company, as N12 reports, said the company answered the attackers that its manager would not approve a sum of that size, citing experts who put the cost of such an attack at US$60,000 to US$80,000.",
+   "authors": [
+    "a source at the company cited by N12"
+   ],
+   "object_refs": [
+    "incident--40a80a05-03dc-5fcf-b6c9-928bd5aa0c56"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b82027e0-d56f-5d0b-8219-a7da63dccd96",
+   "spec_version": "2.1",
+   "created": "2026-11-19T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "N12 (asserts)",
+   "content": "N12 reports on November 19, 2026 that the victim is a large Israeli retail company and that the extortion email, with a message in Russian and a sample file attached, reached its offices a few weeks earlier.",
+   "authors": [
+    "N12"
+   ],
+   "object_refs": [
+    "incident--40a80a05-03dc-5fcf-b6c9-928bd5aa0c56"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--fbab946a-2bcc-5063-b53d-ee1b2353f505",
    "spec_version": "2.1",
    "created": "2026-12-24T00:00:00.000Z",
@@ -25110,7 +25490,7 @@
    "id": "incident--604910f6-1e9a-5d6e-9bbc-ebb5776d2943",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -25125,7 +25505,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "data_breach",
@@ -25137,7 +25517,7 @@
    "id": "note--738ba8f9-5f08-5399-bade-65a194758a17",
    "spec_version": "2.1",
    "created": "2026-12-07T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Nestlé (asserts)",
    "content": "Nestlé said on December 7, 2026 that it was investigating indications of a cybersecurity incident, had engaged third-party experts and saw no impact on operations.",
@@ -25156,7 +25536,7 @@
    "id": "note--781b141d-75f2-5591-baaf-4c0ea0a9e355",
    "spec_version": "2.1",
    "created": "2026-12-10T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Nestlé (asserts)",
    "content": "Nestlé said on December 10, 2026 that it had confirmed \"unauthorized third-party access of some company data\", including employee information and some consumer and partner data, that the incident was contained and operations were unaffected, and that it was notifying authorities and, where appropriate, individuals. It gave no count, entry method, dates or attacker.",
@@ -25175,7 +25555,7 @@
    "id": "note--ef34ee74-3318-5a91-9d19-7d25c631316e",
    "spec_version": "2.1",
    "created": "2026-12-16T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Kişisel Verileri Koruma Kurumu (KVKK) (asserts)",
    "content": "Turkey's data protection authority KVKK published a breach notification from Nestlé Türkiye Gıda Sanayi A.Ş. stating that a cyberattack on the systems of the group company Nestle Operational Services Worldwide S.A. gave unauthorised persons access from November 19 to November 28, 2026, that those affected are employees and job applicants, that the data covers identity, contact, personnel, professional experience, health and religion information, and that the estimated number of people is 122,540, with duplicate records still being checked.",
@@ -25194,7 +25574,7 @@
    "id": "note--14e5a27d-23bb-5710-ac73-b477133d0540",
    "spec_version": "2.1",
    "created": "2026-12-22T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Takvim (asserts)",
    "content": "Takvim reports that KVKK notices published under Board decisions of December 16, 2026 cover four companies hit by the same attack, among them Erikli Su, Nespresso Türkiye and Cereal Partners, with about 125,990 people in total, and presents them as the Turkish side of the cyberattack on the Nestlé group.",
@@ -25213,7 +25593,7 @@
    "id": "note--d660a6ac-37d0-5bc8-8696-9fa88193ba46",
    "spec_version": "2.1",
    "created": "2026-12-07T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Emperador; The Cabal (asserts)",
    "content": "PPC Land reports that the group Emperador listed Nestlé on its leak site on December 6, 2026, claimed 51 GB of data including 987,909 employee-file records and demanded US$80 million with a deadline near December 26, and that a second group, The Cabal, posted on December 7 an archive it says holds 987,400 directory user records. Nestlé has confirmed none of these figures.",
@@ -25232,7 +25612,7 @@
    "id": "note--4132b42a-63dc-58d3-b69c-594614666ff7",
    "spec_version": "2.1",
    "created": "2026-12-09T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Symantec Threat Hunter Team (asserts)",
    "content": "BleepingComputer reports research by the Symantec Threat Hunter Team saying some scripts seen in Emperador ransomware incidents show \"patterns consistent with AI-assisted development\"; the report says the group has listed 63 victims since August and recently claimed an attack on Nestlé. It does not say Symantec examined the Nestlé intrusion.",
@@ -25251,12 +25631,31 @@
    "id": "note--c9b106d1-8a15-5cab-ad4e-b8a7ab3e1fb7",
    "spec_version": "2.1",
    "created": "2026-12-20T00:00:00.000Z",
-   "modified": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Have I Been Pwned (asserts)",
    "content": "Have I Been Pwned said on December 20, 2026 that data published by The Cabal contains over 1 million unique email addresses from almost 1 million employee and external guest accounts, with names, job titles, phone numbers, employers and locations, as BleepingComputer reports; BleepingComputer writes that Nestlé has not confirmed a count.",
    "authors": [
     "Have I Been Pwned"
+   ],
+   "object_refs": [
+    "incident--604910f6-1e9a-5d6e-9bbc-ebb5776d2943"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--71060fa2-71f6-51b9-a433-c0e462ac4975",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Swiss Federal Office for Cybersecurity (BACS) (asserts)",
+   "content": "The Swiss Federal Office for Cybersecurity (BACS) states on December 16, 2026 that cyberattacks using AI agents are increasingly carried out in Switzerland, that in recent weeks it received its first reports of such attacks on organizations in Switzerland, in sectors including public administration, finance and insurance, energy and telecommunications, and that AI-agent use was confirmed for at least part of the attacks reported by critical infrastructure operators in November and the first half of December 2026.",
+   "authors": [
+    "Swiss Federal Office for Cybersecurity (BACS)"
    ],
    "object_refs": [
     "incident--604910f6-1e9a-5d6e-9bbc-ebb5776d2943"
@@ -30931,7 +31330,7 @@
    "id": "incident--c4d77f20-e291-5997-9a48-17ea0300b86c",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -30946,7 +31345,7 @@
     }
    ],
    "labels": [
-    "ai-link-l0",
+    "ai-link-l1",
     "lane-B",
     "intrusion",
     "outage"
@@ -30957,7 +31356,7 @@
    "id": "note--b463b47f-52ee-5ea5-bf50-cf80eccded48",
    "spec_version": "2.1",
    "created": "2026-12-07T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "bz Basel (asserts)",
    "content": "bz Basel reports that Helsana confirmed unknown parties used login details phished from customers to enter about 100 accounts, and that the portal and app were taken offline as a precaution.",
@@ -30976,12 +31375,31 @@
    "id": "note--86da9382-650e-559b-8342-c32acbb274fa",
    "spec_version": "2.1",
    "created": "2026-12-08T00:00:00.000Z",
-   "modified": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "inside-it.ch (asserts)",
    "content": "inside-it.ch reports that Helsana disclosed a data outflow from the affected accounts.",
    "authors": [
     "inside-it.ch"
+   ],
+   "object_refs": [
+    "incident--c4d77f20-e291-5997-9a48-17ea0300b86c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b665c07a-e3fc-51c2-b0c9-e2ca827dea23",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Swiss Federal Office for Cybersecurity (BACS) (asserts)",
+   "content": "The Swiss Federal Office for Cybersecurity (BACS) states on December 16, 2026 that cyberattacks using AI agents are increasingly carried out in Switzerland, that in recent weeks it received its first reports of such attacks on organizations in Switzerland, in sectors including public administration, finance and insurance, energy and telecommunications, and that AI-agent use was confirmed for at least part of the attacks reported by critical infrastructure operators in November and the first half of December 2026.",
+   "authors": [
+    "Swiss Federal Office for Cybersecurity (BACS)"
    ],
    "object_refs": [
     "incident--c4d77f20-e291-5997-9a48-17ea0300b86c"
@@ -41235,6 +41653,71 @@
   },
   {
    "type": "incident",
+   "id": "incident--0e834b9f-5e4d-53da-9a4e-5f296e02af91",
+   "spec_version": "2.1",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Hotai Motor says a vendor flaw may have exposed data of about 3,117 car owners",
+   "description": "Hotai Motor said in an exchange filing on December 17, 2026 that a third party used a flaw at a vendor running one of its campaign platforms to reach a report staging area, and that names, mobile numbers and licence plate numbers of about 3,117 car owners may have been read. Its own systems were not affected, it said.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261217-hotai-motor",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261217-hotai-motor"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--693ddeaa-35e9-550a-ae36-3433fe60bf46",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hotai Motor (asserts)",
+   "content": "Hotai Motor (2207) said in a material information filing on December 17, 2026 that a third party used a system flaw at the vendor running its commercial vehicle campaign platform to gain temporary access to a report staging area, that a report with names, mobile numbers and licence plate numbers of about 3,117 car owners may have been read, and that its own systems were not affected, as iThome reports.",
+   "authors": [
+    "Hotai Motor"
+   ],
+   "object_refs": [
+    "incident--0e834b9f-5e4d-53da-9a4e-5f296e02af91"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1438df58-de13-5d2b-a696-307178352e6a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hotai Motor (asserts)",
+   "content": "Hotai Motor (2207) states in its material information filing of December 17, 2026, as carried by Yahoo Finance Taiwan, that its vendor 一起資訊有限公司 told it a third party used a system flaw in the vendor's platform for its commercial vehicle Smile Ambassador campaign to gain temporary access to a report staging area, that names, mobile numbers and licence plate numbers in about 3,117 records may have been read, without addresses or payment data, that the vendor patched the flaw, replaced system keys and reported to the competent authority, and that affected people will be notified by text message.",
+   "authors": [
+    "Hotai Motor"
+   ],
+   "object_refs": [
+    "incident--0e834b9f-5e4d-53da-9a4e-5f296e02af91"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--7465a785-27f8-59e7-9d7a-b4e3a0454164",
    "spec_version": "2.1",
    "created": "2026-12-21T00:00:00.000Z",
@@ -44755,6 +45238,69 @@
   },
   {
    "type": "incident",
+   "id": "incident--ea0eb627-b4e4-54a0-8f80-3eea0b200d75",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Taiwanese securities firm 美好證券 reports a suspected attack on some online services",
+   "description": "美好證券 (6021) said in a material information filing on the evening of December 21, 2026 that some of its online services were suspected of being attacked, that it started forensics and notified the regulator, and that it expects no material impact.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261221-meihao-securities",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261221-meihao-securities"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--aaa74e68-c540-5bac-a727-14962707336a",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "美好證券 (asserts)",
+   "content": "美好證券 (6021) said in a material information filing on the evening of December 21, 2026 that some online services were suspected of being attacked, that it detected the anomaly, started a forensic investigation and notified the competent authority, and that its preliminary assessment finds no material impact, as iThome reports.",
+   "authors": [
+    "美好證券"
+   ],
+   "object_refs": [
+    "incident--ea0eb627-b4e4-54a0-8f80-3eea0b200d75"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f1168379-2340-5180-b0ca-2aceed76a329",
+   "spec_version": "2.1",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "美好證券 (asserts)",
+   "content": "美好證券 (6021) states in its material information filing of December 21, 2026, as carried by Yahoo Finance Taiwan, that some of its network services were suspected of being attacked by hackers that day, that it activated defenses, began a forensic investigation and notified the competent authority, that its operations are not affected, and that it sees no material financial or business impact so far.",
+   "authors": [
+    "美好證券"
+   ],
+   "object_refs": [
+    "incident--ea0eb627-b4e4-54a0-8f80-3eea0b200d75"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--21a3dae6-05dc-5b36-9661-a2f7162acb94",
    "spec_version": "2.1",
    "created": "2026-12-25T00:00:00.000Z",
@@ -47304,6 +47850,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--b4d766bf-df79-5c40-b3a0-c967837b495c",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Nagelmackers takes its website and app offline after a suspected intrusion on two servers",
+   "description": "Nagelmackers took its website and app offline after a suspected intrusion on two non-critical servers was detected on December 26, 2026, its secretary general says; online banking was still unavailable on December 29. The bank says no personal data was stolen and no suspicious transactions were found.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261226-nagelmackers",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261226-nagelmackers"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--584890d1-175e-57ea-8a77-e6f72f957f2a",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nagelmackers (asserts)",
+   "content": "Nagelmackers and Degroof Petercam say, as Belga reports through La Libre Belgique on December 29, 2026, that they temporarily suspended access to their websites and apps because of cyber threats, as a precaution so that their IT teams could run checks.",
+   "authors": [
+    "Nagelmackers"
+   ],
+   "object_refs": [
+    "incident--b4d766bf-df79-5c40-b3a0-c967837b495c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--7c714954-7529-5fcf-8c96-51cff6bd83b2",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Nagelmackers (asserts)",
+   "content": "Clément Treguer, secretary general of Nagelmackers, says, as ITdaily reports citing RTBF, that a suspected intrusion on two non-critical servers, one holding telephony data and one used for reporting to regulators, was detected on Saturday, that two significant security flaws were found, that online banking is unavailable while card payments and cash withdrawals still work, that no personal data was stolen and no suspicious transactions were found, and that about 100,000 customers are affected.",
+   "authors": [
+    "Nagelmackers"
+   ],
+   "object_refs": [
+    "incident--b4d766bf-df79-5c40-b3a0-c967837b495c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--278e6d59-b151-54ba-aca6-e7c7375ff665",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "ITdaily (asserts)",
+   "content": "ITdaily reports on December 29, 2026 that Nagelmackers had hoped to bring its services back on the evening of Monday, December 28, and did not manage to.",
+   "authors": [
+    "ITdaily"
+   ],
+   "object_refs": [
+    "incident--b4d766bf-df79-5c40-b3a0-c967837b495c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--07853adc-9a9a-5e18-9cec-221c2d7733da",
    "spec_version": "2.1",
    "created": "2026-12-28T00:00:00.000Z",
@@ -49436,6 +50065,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--e2a5e186-7665-510d-b11d-03c96c9c36e4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d760aec2-5859-5a98-b513-d46baebcac01",
+   "target_ref": "identity--f7feadd4-5fc7-5ea0-9ee6-3b6bd931fd3f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--26e371c8-69c3-5ebd-bbfa-f877eddbe5a7",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -51018,6 +51661,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--c6b82069-deab-5cc7-8fb8-a67e03c794a6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--a9a6b870-7046-5a75-ab17-c4e4fa825088",
+   "target_ref": "identity--3b38d2b2-79d7-5301-a87c-7510768f984f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--269c15b6-dce2-5adc-9164-5c6975bad9ab",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -51754,6 +52411,34 @@
    "relationship_type": "related-to",
    "source_ref": "incident--844a5ea8-7774-56d6-b3af-941f4710df1a",
    "target_ref": "identity--f5fc8b87-afcd-5c43-896c-17f209be9a8f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--b51adda8-29f0-5291-add1-76c23e00adb6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--40a80a05-03dc-5fcf-b6c9-928bd5aa0c56",
+   "target_ref": "identity--f3cf8969-60c1-5240-9d7a-7686e17b8b9f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--e4941956-c759-59f5-b68d-3a176a9fa9f2",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--40a80a05-03dc-5fcf-b6c9-928bd5aa0c56",
+   "target_ref": "tool--a9821168-3b14-57e8-8b59-391a625b0569",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -55036,6 +55721,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--b69ce7d4-d0ab-5595-a85e-540c8a57525f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--0e834b9f-5e4d-53da-9a4e-5f296e02af91",
+   "target_ref": "identity--7f4ec731-3aeb-5937-aad3-3e045fc899a7",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--29695fdb-dffe-5149-a0d8-bbdddea4d5ea",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -55624,6 +56323,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--d4b5c4e5-5714-51b1-a28a-b11f1ac42f9a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ea0eb627-b4e4-54a0-8f80-3eea0b200d75",
+   "target_ref": "identity--7be867c7-f5c1-5dce-8753-b5f952649b7b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--d92ab54f-f1c1-5ecb-9d7d-806b04ff4f2b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -56150,6 +56863,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--ad3b267b-6a8f-59e1-8aa1-55d55b456338",
    "target_ref": "identity--b4f423bc-b834-5ab5-a77c-1f772f3986a1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--1a5b03e9-e39c-5afe-9f23-edf8e1f32d24",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b4d766bf-df79-5c40-b3a0-c967837b495c",
+   "target_ref": "identity--7cf6cbf4-b493-5fc7-9806-458469f8eed3",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
