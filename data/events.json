@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-30T19:18:04Z",
+  "generated": "2026-12-31T02:43:05Z",
   "data_cutoff": "2026-12-30",
   "counts": {
-   "events": 491,
+   "events": 493,
    "campaigns": 19,
-   "entities": 531,
+   "entities": 533,
    "tools": 14,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 998
+   "sources": 1007
   }
  },
  "events": [
@@ -66071,6 +66071,156 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261224-france-ministry-of-the-interior"
   },
   {
+   "id": "EV-20261224-northern-arizona-university",
+   "title": "Northern Arizona University closes its student, HR and finance portals after an incident",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-northern-arizona-university",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Northern Arizona University",
+     "kind": "education",
+     "sector_group": "education_research",
+     "sector_name": "Education and research",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-26",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Student portal",
+     "HR portal",
+     "Finance portal"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The university's notice does not mention AI or a cause.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Northern Arizona University says it disabled its LOUIE student, HR and finance portals for all users after a cybersecurity incident that began on December 24, 2026, the same day as the University of Arizona's. It called the incident contained on December 28 and gave no date for full recovery. It has not stated a cause.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Northern Arizona University",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Northern Arizona University says in a notice of December 26, 2026 that a cybersecurity incident began on December 24 and that it disabled access to LOUIE, LOUIE HR and LOUIE Financials for all users while it secures its systems.",
+     "sources": [
+      "SRC-df10c7126d"
+     ],
+     "date": "2026-12-26"
+    },
+    {
+     "id": "C2",
+     "speaker": "Northern Arizona University",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Northern Arizona University says on December 28, 2026 that the incident is contained, with no estimate for full recovery, and on December 30 that the forensic investigation continues and that it is building infrastructure for a secure restoration.",
+     "sources": [
+      "SRC-df10c7126d"
+     ],
+     "date": "2026-12-30"
+    },
+    {
+     "id": "C3",
+     "speaker": "DysruptionHub",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "DysruptionHub reports that the three portals were still unavailable on December 29, 2026.",
+     "sources": [
+      "SRC-4d88480faa"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C4",
+     "speaker": "KTAR News",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "KTAR News reports that neither Northern Arizona University nor the University of Arizona has said publicly whether their incidents are related.",
+     "sources": [
+      "SRC-9e59b97aa0"
+     ],
+     "date": "2026-12-30"
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "clients": [],
+   "sector_groups": [
+    "education_research"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261224-northern-arizona-university"
+  },
+  {
    "id": "EV-20261224-praemium",
    "title": "Praemium reports unauthorized access to a secondary data environment for Powerwrap",
    "status": "published",
@@ -66313,7 +66463,7 @@
   },
   {
    "id": "EV-20261224-university-of-arizona",
-   "title": "University of Arizona shuts off email, Wi-Fi and course systems after an incident",
+   "title": "University of Arizona cuts campus logins after an attack; months of recovery expected",
    "status": "published",
    "lane": "B",
    "event_types": [
@@ -66371,7 +66521,7 @@
     "tools": [],
     "vulnerabilities": [],
     "defender_use": false,
-    "rationale": "The university does not mention AI. The Record's article pairs the event with remarks about AI by Carnegie Mellon and the College Board; those concern other attacks and other schools.",
+    "rationale": "No statement by the university read so far mentions AI. Carnegie Mellon calls its own attack of the week before AI-based, but no source ties the two attacks together, so that statement does not carry over.",
     "claims": [],
     "level_name": "None",
     "tool_names": []
@@ -66382,7 +66532,8 @@
      "score": 2,
      "claims": [
       "#C1",
-      "#C2"
+      "#C2",
+      "#C4"
      ]
     },
     "reach": {
@@ -66390,9 +66541,9 @@
      "claims": []
     },
     "criticality": {
-     "score": 1,
+     "score": 2,
      "claims": [
-      "#C1"
+      "#C4"
      ]
     },
     "data": {
@@ -66407,7 +66558,7 @@
     }
    },
    "confidence": "High",
-   "summary": "The University of Arizona says a cybersecurity incident on December 24, 2026 led it to cut access to every system that needs a campus login, including email, Wi-Fi and course platforms. Winter classes were delayed until December 29. It says it cannot confirm whether personal financial information was stolen.",
+   "summary": "The University of Arizona cut access to every system that needs a campus login after an attack on December 24, 2026. A dean says recovery will take at least several months and that other universities were targeted too. The university has not said that the cases are related, and it cannot confirm whether personal financial information was stolen.",
    "claims": [
     {
      "id": "C1",
@@ -66443,11 +66594,68 @@
       "SRC-08edbc3a9c"
      ],
      "date": "2026-12-28"
+    },
+    {
+     "id": "C4",
+     "speaker": "University of Arizona",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "The University of Arizona says in updates of December 28 and 29, 2026 that campus Wi-Fi and applications needing a campus login remain offline, that Campus Health is temporarily closed, that winter classes resumed on December 29 and that the spring semester should start as planned on January 13.",
+     "sources": [
+      "SRC-fbba19c683"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C5",
+     "speaker": "Elliot Cheu, chief information officer of the University of Arizona",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Elliot Cheu, the university's chief information officer, advises employees to stop using university-owned desktops, laptops and iPads and gives no definite date for restoring access, as the Arizona Daily Star reports.",
+     "sources": [
+      "SRC-90e64b5d1f",
+      "SRC-9e59b97aa0"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C6",
+     "speaker": "Alain-Philippe Durand, dean at the University of Arizona",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Alain-Philippe Durand, dean of the College of Humanities, tells his staff in an email that the university and other universities nationwide were the target of a \"very sophisticated cyberattack\", that no one yet knows who is behind it, that the FBI is involved and that the chief information officer expects recovery to take at least several months, as the Arizona Daily Star reports.",
+     "sources": [
+      "SRC-6c1ce2972e"
+     ],
+     "date": "2026-12-30"
+    },
+    {
+     "id": "C7",
+     "speaker": "Suresh Garimella, president of the University of Arizona",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Suresh Garimella, the university's president, says that similar incidents have occurred at major universities and organizations around the country and in Arizona. He names none.",
+     "sources": [
+      "SRC-90e64b5d1f",
+      "SRC-9e59b97aa0"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C8",
+     "speaker": "Emily Gersema, spokesperson of the University of Arizona",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Emily Gersema, a university spokesperson, says she does not know whether the incidents that Northern Arizona, Duke, Carnegie Mellon and UC Riverside confirmed are related to this one, as the Arizona Daily Star reports.",
+     "sources": [
+      "SRC-98a69ba58b"
+     ],
+     "date": "2026-12-29"
     }
    ],
    "first_seen": "2026-12-29",
-   "last_updated": "2026-12-29",
-   "last_verified": "2026-12-29",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
    "clients": [],
    "sector_groups": [
     "education_research"
@@ -66715,6 +66923,156 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261225-jt-banka"
+  },
+  {
+   "id": "EV-20261226-blackboard",
+   "title": "Blackboard takes its learning platform offline worldwide after a break-in",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-blackboard",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Blackboard",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-26",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-26",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Learning management platform"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Blackboard's updates do not mention AI.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C4"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Blackboard says it took its learning platform offline for every customer on December 26, 2026 after an attacker forged single sign-on access to seven customers in Europe and Bahrain. Most were restored by December 28. It says it has no evidence that other customers' data was exposed and that this was not ransomware. DysruptionHub counts nine affected US institutions.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Blackboard",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Blackboard says it took its learning platform offline for all customers on December 26, 2026 as a precaution, after an attacker used a configuration flaw in single sign-on to enter the environments of seven customers in Spain, Bahrain, France, the Netherlands, the United Kingdom and Ireland.",
+     "sources": [
+      "SRC-0d414fd81d"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C2",
+     "speaker": "Blackboard",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Blackboard's status page lists the platform as offline from December 26, 2026, at 04:47 US Eastern time, and restored for all but the directly affected customers on December 28 at 08:35.",
+     "sources": [
+      "SRC-771e6c0b01"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C3",
+     "speaker": "Blackboard",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Blackboard says it has found no evidence that data outside the seven customers was exposed, that the event was not ransomware, and that it will publish a broader report later.",
+     "sources": [
+      "SRC-0d414fd81d"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C4",
+     "speaker": "DysruptionHub",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "DysruptionHub reports disruptions at nine or more US colleges and universities in eight states, and at KU Leuven and the University of Antwerp in Belgium.",
+     "sources": [
+      "SRC-dff583185b"
+     ],
+     "date": "2026-12-28"
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261226-blackboard"
   },
   {
    "id": "EV-20261226-ecuador-civil-registry",

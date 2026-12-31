@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-30T19:17:55Z",
+  "generated": "2026-12-31T02:42:57Z",
   "data_cutoff": "2026-12-30",
   "counts": {
-   "events": 491,
+   "events": 493,
    "campaigns": 19,
-   "entities": 531,
+   "entities": 533,
    "tools": 14,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 998
+   "sources": 1007
   }
  },
  "sources": [
@@ -746,6 +746,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0d414fd81d",
+   "url": "https://www.blackboard.com/outage-updates",
+   "title": "Outage Updates",
+   "publisher": "Blackboard",
+   "author": null,
+   "published": "2026-12-29",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-30",
    "machine_written": false,
    "via": null
   },
@@ -4252,6 +4265,19 @@
    "via": null
   },
   {
+   "id": "SRC-4d88480faa",
+   "url": "https://dysruptionhub.com/northern-arizona-university-cyber-incident/",
+   "title": "Northern Arizona University blocks access to three portals after cybersecurity incident",
+   "publisher": "DysruptionHub",
+   "author": null,
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-4d90b887ac",
    "url": "https://www.derstandard.at/story/3000000355811/cyberangriff-auf-kelag-daten-von-bis-zu-240000-kunden-betroffen",
    "title": "Cyberangriff auf Kelag: Daten von bis zu 240.000 Kunden betroffen",
@@ -5735,6 +5761,19 @@
    "via": null
   },
   {
+   "id": "SRC-6c1ce2972e",
+   "url": "https://tucson.com/news/local/education/college/article_6d4bd58a-008e-4ad1-82d1-7baf1438cdec.html",
+   "title": "U of A hit by 'sophisticated cyberattack,' will take months to fully resolve, dean was told",
+   "publisher": "Arizona Daily Star",
+   "author": "Prerana Sannappanavar",
+   "published": "2026-12-30",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-6c69222959",
    "url": "https://reykjavik.is/en/news/2026/most-reykjavik-city-digital-service-systems-expected-back-online-today-and-over-weekend",
    "title": "Most Reykjavík City digital service systems expected back online today and over the weekend",
@@ -6317,6 +6356,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-771e6c0b01",
+   "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+   "title": "Blackboard LMS Service Interruption - Global",
+   "publisher": "Blackboard",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-30",
    "machine_written": false,
    "via": null
   },
@@ -7626,6 +7678,19 @@
    "via": null
   },
   {
+   "id": "SRC-90e64b5d1f",
+   "url": "https://tucson.com/news/local/education/college/article_d3ac30a6-e4df-4856-a659-6d40df359ff5.html",
+   "title": "Employees advised not to use U of A-owned desktops, laptops due to cyberattack",
+   "publisher": "Arizona Daily Star",
+   "author": "Prerana Sannappanavar",
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-91696dfdef",
    "url": "https://www.cyberdaily.au/security/14553-exclusive-estia-health-regis-healthcare-investigating-data-breaches-as-cyber-extortionist-lists-8-aussie-healthcare-providers",
    "title": "Exclusive: Estia Health, Regis Healthcare investigating data breaches as cyber extortionist lists 8 Aussie healthcare providers",
@@ -7978,6 +8043,19 @@
    "via": null
   },
   {
+   "id": "SRC-98a69ba58b",
+   "url": "https://tucson.com/news/local/education/college/article_f6b7236c-c7d9-4db0-a454-e848e8c9def2.html",
+   "title": "U of A working to meet payroll on time, can't say if personal data stolen in cyberattack",
+   "publisher": "Arizona Daily Star",
+   "author": "Sierra Blaser",
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-98d443bcfb",
    "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bc2b6725-b8dc-4d36-9914-4c4a44bb7382",
    "title": "展碁國際 本公司維運之經銷商訂閱CSP服務之系統平台發生資安事件",
@@ -8222,6 +8300,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-9e59b97aa0",
+   "url": "https://ktar.com/arizona-education/university-of-arizona-computers",
+   "title": "University of Arizona tells employees to stop using work computers, iPads after Christmas Eve cyber incident",
+   "publisher": "KTAR News",
+   "author": null,
+   "published": "2026-12-30",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-30",
    "machine_written": false,
    "via": null
   },
@@ -11325,6 +11416,19 @@
    "origin": "Taiwan AI Cloud (TWSE material information announcement)"
   },
   {
+   "id": "SRC-df10c7126d",
+   "url": "https://in.nau.edu/its/newsroom/december-24-cybersecurity-incident/",
+   "title": "December 24 Cybersecurity Incident",
+   "publisher": "Northern Arizona University",
+   "author": null,
+   "published": "2026-12-30",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-30",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-df319a8e90",
    "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1881283-20261212.htm?spTabChangeable=0",
    "title": "Pricerite and AXA hit in latest data-breach attacks",
@@ -11399,6 +11503,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-dff583185b",
+   "url": "https://dysruptionhub.com/blackboard-cybersecurity-global-outage/",
+   "title": "Blackboard shuts down global learning platform over cybersecurity incident",
+   "publisher": "DysruptionHub",
+   "author": "Joseph Topping",
+   "published": "2026-12-27",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-30",
    "machine_written": false,
    "via": null
   },

@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-30T19:17:55Z",
+  "generated": "2026-12-31T02:42:57Z",
   "data_cutoff": "2026-12-30",
   "counts": {
-   "events": 491,
+   "events": 493,
    "campaigns": 19,
-   "entities": 531,
+   "entities": 533,
    "tools": 14,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 998
+   "sources": 1007
   }
  },
  "entities": [
@@ -984,6 +984,20 @@
    "naics": "52",
    "country": "ZZ",
    "public_company": false,
+   "ticker": null
+  },
+  {
+   "id": "ORG-blackboard",
+   "name": "Blackboard",
+   "aliases": [
+    "Blackboard LMS"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "US",
+   "public_company": null,
    "ticker": null
   },
   {
@@ -4414,6 +4428,20 @@
    "naics": null,
    "country": "US",
    "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-northern-arizona-university",
+   "name": "Northern Arizona University",
+   "aliases": [
+    "NAU"
+   ],
+   "kind": "education",
+   "government_level": null,
+   "sector_group": "education_research",
+   "naics": "61",
+   "country": "US",
+   "public_company": false,
    "ticker": null
   },
   {

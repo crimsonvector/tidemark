@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-31
+
+- Added: EV-20261224-northern-arizona-university, Northern Arizona University closes its student, HR and finance portals after an incident
+- Added: EV-20261226-blackboard, Blackboard takes its learning platform offline worldwide after a break-in
+- Updated: EV-20261224-university-of-arizona, University of Arizona cuts campus logins after an attack; months of recovery expected
+
 ## 2026-12-30
 
 - Added: EV-20260401-taiwan-national-fire-agency, Taiwan's fire agencies lose live ambulance dispatch data to attackers running AI agents

@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--ab188722-fce7-5b86-a4c1-61f46f1634a8",
+ "id": "bundle--e0a62d4d-f4d9-5327-a16e-066f41db0d04",
  "objects": [
   {
    "type": "identity",
@@ -1111,6 +1111,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--a921c1df-670d-5d12-8d7c-32e1270ee4bc",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Blackboard",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5031,6 +5047,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--af0ecbce-9557-524b-8a0e-e46a1bc46c51",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Northern Arizona University",
+   "identity_class": "organization",
+   "sectors": [
+    "education_research"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -46585,6 +46617,108 @@
   },
   {
    "type": "incident",
+   "id": "incident--50e85d0e-e422-5ace-9718-82c4f88d5d28",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Northern Arizona University closes its student, HR and finance portals after an incident",
+   "description": "Northern Arizona University says it disabled its LOUIE student, HR and finance portals for all users after a cybersecurity incident that began on December 24, 2026, the same day as the University of Arizona's. It called the incident contained on December 28 and gave no date for full recovery. It has not stated a cause.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261224-northern-arizona-university",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261224-northern-arizona-university"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0e8bb952-2a32-5bb3-a7e4-9d7c85d065ef",
+   "spec_version": "2.1",
+   "created": "2026-12-26T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Northern Arizona University (asserts)",
+   "content": "Northern Arizona University says in a notice of December 26, 2026 that a cybersecurity incident began on December 24 and that it disabled access to LOUIE, LOUIE HR and LOUIE Financials for all users while it secures its systems.",
+   "authors": [
+    "Northern Arizona University"
+   ],
+   "object_refs": [
+    "incident--50e85d0e-e422-5ace-9718-82c4f88d5d28"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--01584d9f-5854-5acd-a822-25ce85f5b572",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Northern Arizona University (asserts)",
+   "content": "Northern Arizona University says on December 28, 2026 that the incident is contained, with no estimate for full recovery, and on December 30 that the forensic investigation continues and that it is building infrastructure for a secure restoration.",
+   "authors": [
+    "Northern Arizona University"
+   ],
+   "object_refs": [
+    "incident--50e85d0e-e422-5ace-9718-82c4f88d5d28"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b596c3c0-9167-5175-9223-35b51f99e9f5",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "DysruptionHub (asserts)",
+   "content": "DysruptionHub reports that the three portals were still unavailable on December 29, 2026.",
+   "authors": [
+    "DysruptionHub"
+   ],
+   "object_refs": [
+    "incident--50e85d0e-e422-5ace-9718-82c4f88d5d28"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--cbbc089b-85fe-5c97-9df2-e01adbcf5225",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "KTAR News (asserts)",
+   "content": "KTAR News reports that neither Northern Arizona University nor the University of Arizona has said publicly whether their incidents are related.",
+   "authors": [
+    "KTAR News"
+   ],
+   "object_refs": [
+    "incident--50e85d0e-e422-5ace-9718-82c4f88d5d28"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--13d24ec5-1a14-5a24-8d0b-d08264f23f4b",
    "spec_version": "2.1",
    "created": "2026-12-26T00:00:00.000Z",
@@ -46697,13 +46831,13 @@
    "id": "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369",
    "spec_version": "2.1",
    "created": "2026-12-29T00:00:00.000Z",
-   "modified": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
-   "name": "University of Arizona shuts off email, Wi-Fi and course systems after an incident",
-   "description": "The University of Arizona says a cybersecurity incident on December 24, 2026 led it to cut access to every system that needs a campus login, including email, Wi-Fi and course platforms. Winter classes were delayed until December 29. It says it cannot confirm whether personal financial information was stolen.",
+   "name": "University of Arizona cuts campus logins after an attack; months of recovery expected",
+   "description": "The University of Arizona cut access to every system that needs a campus login after an attack on December 24, 2026. A dean says recovery will take at least several months and that other universities were targeted too. The university has not said that the cases are related, and it cannot confirm whether personal financial information was stolen.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -46724,7 +46858,7 @@
    "id": "note--f13c1c35-c908-5279-b90c-804ed25f71e7",
    "spec_version": "2.1",
    "created": "2026-12-26T00:00:00.000Z",
-   "modified": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "University of Arizona (asserts)",
    "content": "The University of Arizona says a cybersecurity incident occurred on Thursday, December 24, 2026, and that as a precaution it removed access to systems that need a campus login, among them Microsoft 365, UAccess, Brightspace and Box, in a campus message of December 26.",
@@ -46743,7 +46877,7 @@
    "id": "note--e3da2d6a-7af8-5564-96ef-42fffc900f47",
    "spec_version": "2.1",
    "created": "2026-12-27T00:00:00.000Z",
-   "modified": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "University of Arizona (asserts)",
    "content": "The University of Arizona says on December 27, 2026 that campus Wi-Fi, email, Zoom and other systems remain unavailable, that winter session classes are briefly delayed, and that its investigation is in its early stages.",
@@ -46762,12 +46896,107 @@
    "id": "note--0bfc44ee-3274-5ee7-944b-424b1cd316f2",
    "spec_version": "2.1",
    "created": "2026-12-28T00:00:00.000Z",
-   "modified": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "University of Arizona (asserts)",
    "content": "The University of Arizona says on December 28, 2026 that it cannot confirm whether any personal financial information was stolen, as The Cyber Express reports, and that classes resume on Tuesday through a temporary solution, as KOLD reports.",
    "authors": [
     "University of Arizona"
+   ],
+   "object_refs": [
+    "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--36f5dfc8-571a-5359-9fca-22ba19cc560d",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "University of Arizona (asserts)",
+   "content": "The University of Arizona says in updates of December 28 and 29, 2026 that campus Wi-Fi and applications needing a campus login remain offline, that Campus Health is temporarily closed, that winter classes resumed on December 29 and that the spring semester should start as planned on January 13.",
+   "authors": [
+    "University of Arizona"
+   ],
+   "object_refs": [
+    "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9700db5f-47a3-5af6-be32-8f2bc02af01b",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Elliot Cheu, chief information officer of the University of Arizona (asserts)",
+   "content": "Elliot Cheu, the university's chief information officer, advises employees to stop using university-owned desktops, laptops and iPads and gives no definite date for restoring access, as the Arizona Daily Star reports.",
+   "authors": [
+    "Elliot Cheu, chief information officer of the University of Arizona"
+   ],
+   "object_refs": [
+    "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f9a66071-b27b-5ae5-a1fc-cdff2bd10e05",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Alain-Philippe Durand, dean at the University of Arizona (asserts)",
+   "content": "Alain-Philippe Durand, dean of the College of Humanities, tells his staff in an email that the university and other universities nationwide were the target of a \"very sophisticated cyberattack\", that no one yet knows who is behind it, that the FBI is involved and that the chief information officer expects recovery to take at least several months, as the Arizona Daily Star reports.",
+   "authors": [
+    "Alain-Philippe Durand, dean at the University of Arizona"
+   ],
+   "object_refs": [
+    "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3a5e37b0-b8ae-5b0e-922f-0749c3c4c669",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Suresh Garimella, president of the University of Arizona (asserts)",
+   "content": "Suresh Garimella, the university's president, says that similar incidents have occurred at major universities and organizations around the country and in Arizona. He names none.",
+   "authors": [
+    "Suresh Garimella, president of the University of Arizona"
+   ],
+   "object_refs": [
+    "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--bd244638-b6db-54ea-b09b-76b11b1863fc",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Emily Gersema, spokesperson of the University of Arizona (asserts)",
+   "content": "Emily Gersema, a university spokesperson, says she does not know whether the incidents that Northern Arizona, Duke, Carnegie Mellon and UC Riverside confirmed are related to this one, as the Arizona Daily Star reports.",
+   "authors": [
+    "Emily Gersema, spokesperson of the University of Arizona"
    ],
    "object_refs": [
     "incident--1d7bef79-4212-5a8a-bd8b-f1859ef60369"
@@ -46900,6 +47129,110 @@
    ],
    "object_refs": [
     "incident--6356cca0-1c12-5306-be48-a17ea16d5341"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--6df87e91-8001-598f-8096-e33e4ace30d3",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Blackboard takes its learning platform offline worldwide after a break-in",
+   "description": "Blackboard says it took its learning platform offline for every customer on December 26, 2026 after an attacker forged single sign-on access to seven customers in Europe and Bahrain. Most were restored by December 28. It says it has no evidence that other customers' data was exposed and that this was not ransomware. DysruptionHub counts nine affected US institutions.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261226-blackboard",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261226-blackboard"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d6e901e9-900d-5b7f-a69f-b2bb30e3d236",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Blackboard (asserts)",
+   "content": "Blackboard says it took its learning platform offline for all customers on December 26, 2026 as a precaution, after an attacker used a configuration flaw in single sign-on to enter the environments of seven customers in Spain, Bahrain, France, the Netherlands, the United Kingdom and Ireland.",
+   "authors": [
+    "Blackboard"
+   ],
+   "object_refs": [
+    "incident--6df87e91-8001-598f-8096-e33e4ace30d3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--509ad63d-604e-5b39-b502-19aaf6fd1471",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Blackboard (asserts)",
+   "content": "Blackboard's status page lists the platform as offline from December 26, 2026, at 04:47 US Eastern time, and restored for all but the directly affected customers on December 28 at 08:35.",
+   "authors": [
+    "Blackboard"
+   ],
+   "object_refs": [
+    "incident--6df87e91-8001-598f-8096-e33e4ace30d3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4d953e67-05e0-5961-bb96-6ae9a41abb17",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Blackboard (asserts)",
+   "content": "Blackboard says it has found no evidence that data outside the seven customers was exposed, that the event was not ransomware, and that it will publish a broader report later.",
+   "authors": [
+    "Blackboard"
+   ],
+   "object_refs": [
+    "incident--6df87e91-8001-598f-8096-e33e4ace30d3"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d524a81a-9596-5907-b8e2-fa639de27794",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "DysruptionHub (asserts)",
+   "content": "DysruptionHub reports disruptions at nine or more US colleges and universities in eight states, and at KU Leuven and the University of Antwerp in Belgium.",
+   "authors": [
+    "DysruptionHub"
+   ],
+   "object_refs": [
+    "incident--6df87e91-8001-598f-8096-e33e4ace30d3"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -55711,6 +56044,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--3ce94556-001f-596d-bf82-b3a42c0b0d31",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--50e85d0e-e422-5ace-9718-82c4f88d5d28",
+   "target_ref": "identity--af0ecbce-9557-524b-8a0e-e46a1bc46c51",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--851b76fa-d593-5d88-80ba-2aabe9536952",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -55775,6 +56122,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--6356cca0-1c12-5306-be48-a17ea16d5341",
    "target_ref": "identity--4a62a7a7-88a1-57b8-b3a1-62d3392c0a9f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--3ae1c651-3d5a-5396-871b-ed0f86b83cb5",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--6df87e91-8001-598f-8096-e33e4ace30d3",
+   "target_ref": "identity--a921c1df-670d-5d12-8d7c-32e1270ee4bc",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
