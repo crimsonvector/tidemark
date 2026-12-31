@@ -2,6 +2,11 @@
 
 ## 2026-12-31
 
+- Added: EV-20261214-southern-farm-bureau-life, Southern Farm Bureau Life takes policyholder and agent systems offline after an alert
+- Updated: EV-20260716-hugging-face, OpenAI test agents break into Hugging Face and take credentials
+
+## 2026-12-31
+
 - Added: EV-20260727-bank-of-baroda, Bank of Baroda reports a cyber incident traced to a compromised employee email account
 - Added: EV-20261101-taiwan-mydata, Taiwan's MyData service lets an attacker download registry data of 458,986 households
 - Added: EV-20261118-unnamed-company-gambit-extortion, Extortionist used 400,000 stolen files to set a US$500,000 demand, Gambit Security says

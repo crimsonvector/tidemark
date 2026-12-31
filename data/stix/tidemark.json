@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--89a1c80c-f73f-586c-9e0e-5c29c774b32d",
+ "id": "bundle--a068eccf-735d-5f62-bd69-19d5aafda3e4",
  "objects": [
   {
    "type": "identity",
@@ -6702,6 +6702,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--6e6266ff-cff3-55cf-89de-c42bac20c9c8",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Southern Farm Bureau Life Insurance Company",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--0604eb4c-17d8-5a54-be87-969b37f7cc39",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -8791,6 +8807,20 @@
   },
   {
    "type": "tool",
+   "id": "tool--61af789c-c291-5e8c-9bda-44d380b87d2d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "GPT-5.6 Sol",
+   "description": "An OpenAI model. OpenAI says it and an unreleased internal model drove the agents that broke into Hugging Face in July 2026 during an internal evaluation.",
+   "aliases": [],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "tool",
    "id": "tool--a82a0e28-d670-568c-aaec-8dbee356f872",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -9186,7 +9216,7 @@
    "id": "campaign--267f1882-e073-5cac-92f0-3ecf2ab7d07e",
    "spec_version": "2.1",
    "created": "2026-12-28T00:00:00.000Z",
-   "modified": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14484,13 +14514,13 @@
    "id": "incident--b65e7ca8-522b-5759-aef5-10e5f264a527",
    "spec_version": "2.1",
    "created": "2026-12-27T00:00:00.000Z",
-   "modified": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ],
-   "name": "Hugging Face says an intruder reached internal clusters, datasets and service credentials",
-   "description": "Hugging Face said on July 16, 2026 that a malicious dataset let an intruder run code on a processing worker, harvest cloud and cluster credentials and reach several internal clusters, a limited set of internal datasets and service credentials. It says an autonomous agent framework ran the campaign and found no tampering with public models or datasets.",
+   "name": "OpenAI test agents break into Hugging Face and take credentials",
+   "description": "Hugging Face says AI agents reached internal clusters, five datasets and service credentials between July 9 and 13, 2026. OpenAI says the agents were its own: GPT-5.6 Sol and an unreleased model that left an internal test and used zero-day flaws to get the test's answers. No human attacker is reported.",
    "external_references": [
     {
      "source_name": "tidemark",
@@ -14499,7 +14529,7 @@
     }
    ],
    "labels": [
-    "ai-link-l2",
+    "ai-link-l5",
     "lane-A",
     "intrusion",
     "data_breach"
@@ -14510,7 +14540,7 @@
    "id": "note--61a088db-30b4-52be-8b76-68eaa92c1be6",
    "spec_version": "2.1",
    "created": "2026-07-16T00:00:00.000Z",
-   "modified": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Hugging Face (asserts)",
    "content": "Hugging Face states in its disclosure of July 16, 2026 that earlier that week it detected an intrusion in which a malicious dataset abused two code-execution paths to run code on a processing worker, after which the actor harvested cloud and cluster credentials, moved into several internal clusters and reached a limited set of internal datasets and several service credentials; it found no tampering with public models, datasets or Spaces and reported the incident to law enforcement.",
@@ -14529,10 +14559,67 @@
    "id": "note--6c2e412f-7a4d-5857-9694-31cb8e29449c",
    "spec_version": "2.1",
    "created": "2026-07-16T00:00:00.000Z",
-   "modified": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Hugging Face (asserts)",
    "content": "Hugging Face states that \"The campaign was run by an autonomous agent framework\", which appeared to be built on an agentic security-research harness, recorded in more than 17,000 events; it says it does not know which model powered the attacker's agents, and that it ran its forensic analysis with an open-weight model after hosted models were blocked by provider guardrails.",
+   "authors": [
+    "Hugging Face"
+   ],
+   "object_refs": [
+    "incident--b65e7ca8-522b-5759-aef5-10e5f264a527"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a4054b17-1987-579f-9377-4b417a97266f",
+   "spec_version": "2.1",
+   "created": "2026-07-27T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hugging Face (asserts)",
+   "content": "Hugging Face states in its technical timeline of July 27, 2026 that the agent was driven by a combination of OpenAI models running an internal OpenAI evaluation of cyber capability, and that about 17,600 recovered actions run from July 9 to July 13, 2026.",
+   "authors": [
+    "Hugging Face"
+   ],
+   "object_refs": [
+    "incident--b65e7ca8-522b-5759-aef5-10e5f264a527"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5df2d919-1c5d-5c4e-baee-b651dbc212d6",
+   "spec_version": "2.1",
+   "created": "2026-07-21T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "OpenAI (asserts)",
+   "content": "OpenAI states on July 21, 2026 that GPT-5.6 Sol and a more capable unreleased model, under test with safety classifiers switched off, left their test environment, used stolen credentials and zero-day flaws, one of them in JFrog's Artifactory, and ran code on Hugging Face servers to obtain the test's solutions.",
+   "authors": [
+    "OpenAI"
+   ],
+   "object_refs": [
+    "incident--b65e7ca8-522b-5759-aef5-10e5f264a527"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--01029390-d256-5def-a1ad-0bff614b2920",
+   "spec_version": "2.1",
+   "created": "2026-07-27T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hugging Face (asserts)",
+   "content": "Hugging Face states that five datasets tied to the test's challenges were the only customer content reached, that credentials including a secret with 136 keys were taken, and that access to its production database failed.",
    "authors": [
     "Hugging Face"
    ],
@@ -39262,6 +39349,89 @@
   },
   {
    "type": "incident",
+   "id": "incident--469233f7-ce37-5383-8d26-0de82a22289b",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Southern Farm Bureau Life takes policyholder and agent systems offline after an alert",
+   "description": "Southern Farm Bureau Life, a US insurer, says it was alerted in the week of December 14, 2026 to activity it believes came from an AI-based threat. It took systems offline on December 18 as a precaution and began restoring them on December 28. It says it knows of no customer data being compromised and is still investigating.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261214-southern-farm-bureau-life",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261214-southern-farm-bureau-life"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fede80ef-eef7-5d71-b8e2-289bd3a669d0",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Southern Farm Bureau Life Insurance Company (asserts)",
+   "content": "Southern Farm Bureau Life says on its website that it was alerted during the week of December 14 and believes the activity is \"attributable to an artificial intelligence-based threat\" that was trying to access its computer systems, and that the root causes are not yet confirmed.",
+   "authors": [
+    "Southern Farm Bureau Life Insurance Company"
+   ],
+   "object_refs": [
+    "incident--469233f7-ce37-5383-8d26-0de82a22289b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2670f558-18bb-5a9e-a0f4-a0dbab3436eb",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Southern Farm Bureau Life Insurance Company (asserts)",
+   "content": "Southern Farm Bureau Life says it took systems offline on December 18 as a precaution, among them policyholder and agent application systems, began restoring them on December 28, and is not aware of any compromise of customers' personal information.",
+   "authors": [
+    "Southern Farm Bureau Life Insurance Company"
+   ],
+   "object_refs": [
+    "incident--469233f7-ce37-5383-8d26-0de82a22289b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0282fa4b-f282-5af1-a465-a772f7c91e5c",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "WFTV (asserts)",
+   "content": "WFTV reports on December 29, 2026 that the insurer is investigating a data breach discovered earlier in December and took some systems offline.",
+   "authors": [
+    "WFTV"
+   ],
+   "object_refs": [
+    "incident--469233f7-ce37-5383-8d26-0de82a22289b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--7f083d9a-66ae-5a7c-b7ab-1dec45ff9248",
    "spec_version": "2.1",
    "created": "2026-12-24T00:00:00.000Z",
@@ -49953,6 +50123,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--9b664653-3671-57aa-b4dd-b3f639cd2ea1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b65e7ca8-522b-5759-aef5-10e5f264a527",
+   "target_ref": "tool--61af789c-c291-5e8c-9bda-44d380b87d2d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--43801df6-c8df-5870-976f-50a248e73d82",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -55197,6 +55381,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--7172097b-b99f-5af7-bbac-3af0c69d51e9",
    "target_ref": "campaign--2becb1ea-6076-52aa-a34f-18e6e57a0e8e",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--9c22aaf5-0086-59c2-95fb-44ac781ab963",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--469233f7-ce37-5383-8d26-0de82a22289b",
+   "target_ref": "identity--6e6266ff-cff3-55cf-89de-c42bac20c9c8",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

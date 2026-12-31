@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-31T11:42:28Z",
+  "generated": "2026-12-31T12:43:28Z",
   "data_cutoff": "2026-12-31",
   "counts": {
-   "events": 499,
+   "events": 500,
    "campaigns": 19,
-   "entities": 539,
-   "tools": 15,
+   "entities": 540,
+   "tools": 16,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1020
+   "sources": 1026
   }
  },
  "campaigns": [
@@ -739,10 +739,21 @@
       "SRC-b1b20ef14b"
      ],
      "date": "2026-08-31"
+    },
+    {
+     "id": "C5",
+     "speaker": "Teckentrup",
+     "speaker_type": "victim",
+     "stance": "denies",
+     "statement": "Teckentrup denies, in a statement of August 28, 2026, that it was hit by a cyberattack, received a ransom demand or lost customer data.",
+     "sources": [
+      "SRC-2dad486dc4"
+     ],
+     "date": "2026-08-28"
     }
    ],
    "first_seen": "2026-12-28",
-   "last_updated": "2026-12-28",
+   "last_updated": "2026-12-31",
    "members": [
     "EV-20260521-bayou-title",
     "EV-20260521-christeyns"

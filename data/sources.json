@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-31T11:42:28Z",
+  "generated": "2026-12-31T12:43:28Z",
   "data_cutoff": "2026-12-31",
   "counts": {
-   "events": 499,
+   "events": 500,
    "campaigns": 19,
-   "entities": 539,
-   "tools": 15,
+   "entities": 540,
+   "tools": 16,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1020
+   "sources": 1026
   }
  },
  "sources": [
@@ -1089,6 +1089,19 @@
    "via": null
   },
   {
+   "id": "SRC-12c2f6a67e",
+   "url": "https://sfblife.com/",
+   "title": "Notice on the website of Southern Farm Bureau Life Insurance Company",
+   "publisher": "Southern Farm Bureau Life Insurance Company",
+   "author": null,
+   "published": null,
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-13067933f5",
    "url": "https://altcoinbuzz.io/chainflip-xmr1-and-fluidkey-hit-in-a-week-of-crypto-exploits",
    "title": "Chainflip, XMR1 and Fluidkey hit in a week of crypto exploits",
@@ -1776,6 +1789,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-17",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-20b0eb2d5c",
+   "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
+   "title": "OpenAI statement on the Hugging Face model evaluation security incident",
+   "publisher": "OpenAI",
+   "author": null,
+   "published": "2026-07-21",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-31",
    "machine_written": false,
    "via": null
   },
@@ -2598,6 +2624,20 @@
    "accessed": "2026-12-19",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-2dad486dc4",
+   "url": "https://presseportal.brandrevier.com/gegendarstellung-it-sicherheit-und-kundendatenschutz-bei-teckentrup-gewaehrleistet/",
+   "title": "Gegendarstellung: IT-Sicherheit und Kundendatenschutz bei Teckentrup gewährleistet",
+   "publisher": "Teckentrup",
+   "author": null,
+   "published": "2026-08-28",
+   "tier": "A",
+   "language": "de",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null,
+   "origin": null
   },
   {
    "id": "SRC-2dc6fd31ae",
@@ -5859,6 +5899,19 @@
    "via": null
   },
   {
+   "id": "SRC-6bb22212ab",
+   "url": "https://www.wftv.com/news/local/southern-farm-bureau-life-insurance-investigates-recent-data-breach/UCXHNF3NHVCULINCENGYNCTEFM/",
+   "title": "Southern Farm Bureau Life Insurance investigates recent data breach",
+   "publisher": "WFTV",
+   "author": null,
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-6bd5dc429b",
    "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
    "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
@@ -7294,6 +7347,19 @@
    "via": null
   },
   {
+   "id": "SRC-86f7c38c2b",
+   "url": "https://fortune.com/2026/07/21/openai-says-ai-models-escaped-control-hacked-hugging-face/",
+   "title": "OpenAI says its AI models escaped from a secure test environment and hacked into AI company Hugging Face in order to cheat on an evaluation",
+   "publisher": "Fortune",
+   "author": null,
+   "published": "2026-07-21",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-873d4c50c0",
    "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
    "title": "チューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象",
@@ -7773,6 +7839,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-29",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-8ff67d7712",
+   "url": "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+   "title": "Technical timeline of the July 2026 agent intrusion",
+   "publisher": "Hugging Face",
+   "author": "Hugo Larcher, Adrien, raphael g, Christophe Rannou",
+   "published": "2026-07-27",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-31",
    "machine_written": false,
    "via": null
   },

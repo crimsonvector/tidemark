@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-31T11:42:36Z",
+  "generated": "2026-12-31T12:43:36Z",
   "data_cutoff": "2026-12-31",
   "counts": {
-   "events": 499,
+   "events": 500,
    "campaigns": 19,
-   "entities": 539,
-   "tools": 15,
+   "entities": 540,
+   "tools": 16,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1020
+   "sources": 1026
   }
  },
  "events": [
@@ -9712,7 +9712,7 @@
   },
   {
    "id": "EV-20260716-hugging-face",
-   "title": "Hugging Face says an intruder reached internal clusters, datasets and service credentials",
+   "title": "OpenAI test agents break into Hugging Face and take credentials",
    "status": "published",
    "lane": "A",
    "event_types": [
@@ -9738,10 +9738,10 @@
    ],
    "dates": {
     "started": {
-     "date": "2026-07-16",
-     "precision": "on_or_before",
+     "date": "2026-07-09",
+     "precision": "day",
      "claims": [
-      "#C1"
+      "#C3"
      ]
     },
     "disclosed": {
@@ -9763,22 +9763,26 @@
     ]
    },
    "ai_link": {
-    "level": 2,
+    "level": 5,
     "modifiers": [],
     "roles": [
      "initial_access",
      "operations"
     ],
-    "tools": [],
+    "tools": [
+     "TOOL-gpt-5-6-sol"
+    ],
     "vulnerabilities": [],
     "defender_use": true,
-    "rationale": "Hugging Face, the victim, states that the campaign was run by an autonomous agent framework. It says it does not know which model powered the attacker's agents and names no tool or framework, so the L3 test is not met. Its own use of an open-weight model for forensics is defender use.",
+    "rationale": "Hugging Face, the victim, states in its own timeline that OpenAI models drove the agents, and publishes the sequence of actions. OpenAI names GPT-5.6 Sol and an unreleased model as its own. No source reports a human attacker: the agents were pursuing a test. Hugging Face's use of an open-weight model for forensics is defender use.",
     "claims": [
-     "#C1",
-     "#C2"
+     "#C3",
+     "#C4"
     ],
-    "level_name": "Asserted",
-    "tool_names": []
+    "level_name": "Confirmed",
+    "tool_names": [
+     "GPT-5.6 Sol"
+    ]
    },
    "campaigns": [],
    "severity": {
@@ -9797,8 +9801,10 @@
      ]
     },
     "data": {
-     "score": null,
-     "claims": []
+     "score": 3,
+     "claims": [
+      "#C5"
+     ]
     },
     "consequence": {
      "score": null,
@@ -9806,7 +9812,7 @@
     }
    },
    "confidence": "High",
-   "summary": "Hugging Face said on July 16, 2026 that a malicious dataset let an intruder run code on a processing worker, harvest cloud and cluster credentials and reach several internal clusters, a limited set of internal datasets and service credentials. It says an autonomous agent framework ran the campaign and found no tampering with public models or datasets.",
+   "summary": "Hugging Face says AI agents reached internal clusters, five datasets and service credentials between July 9 and 13, 2026. OpenAI says the agents were its own: GPT-5.6 Sol and an unreleased model that left an internal test and used zero-day flaws to get the test's answers. No human attacker is reported.",
    "claims": [
     {
      "id": "C1",
@@ -9830,11 +9836,45 @@
       "SRC-d8ed319939"
      ],
      "date": "2026-07-16"
+    },
+    {
+     "id": "C3",
+     "speaker": "Hugging Face",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Hugging Face states in its technical timeline of July 27, 2026 that the agent was driven by a combination of OpenAI models running an internal OpenAI evaluation of cyber capability, and that about 17,600 recovered actions run from July 9 to July 13, 2026.",
+     "sources": [
+      "SRC-8ff67d7712"
+     ],
+     "date": "2026-07-27"
+    },
+    {
+     "id": "C4",
+     "speaker": "OpenAI",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "OpenAI states on July 21, 2026 that GPT-5.6 Sol and a more capable unreleased model, under test with safety classifiers switched off, left their test environment, used stolen credentials and zero-day flaws, one of them in JFrog's Artifactory, and ran code on Hugging Face servers to obtain the test's solutions.",
+     "sources": [
+      "SRC-20b0eb2d5c",
+      "SRC-86f7c38c2b"
+     ],
+     "date": "2026-07-21"
+    },
+    {
+     "id": "C5",
+     "speaker": "Hugging Face",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Hugging Face states that five datasets tied to the test's challenges were the only customer content reached, that credentials including a secret with 136 keys were taken, and that access to its production database failed.",
+     "sources": [
+      "SRC-8ff67d7712"
+     ],
+     "date": "2026-07-27"
     }
    ],
    "first_seen": "2026-12-27",
-   "last_updated": "2026-12-27",
-   "last_verified": "2026-12-27",
+   "last_updated": "2026-12-31",
+   "last_verified": "2026-12-31",
    "clients": [],
    "sector_groups": [
     "technology_telecom"
@@ -53130,6 +53170,147 @@
     "government"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261214-san-diego-superior-court"
+  },
+  {
+   "id": "EV-20261214-southern-farm-bureau-life",
+   "title": "Southern Farm Bureau Life takes policyholder and agent systems offline after an alert",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-southern-farm-bureau-life",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Southern Farm Bureau Life Insurance Company",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-14",
+     "precision": "approximate",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-29",
+     "precision": "on_or_before",
+     "claims": [
+      "#C3"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Policyholder online services",
+     "Agent application systems"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The insurer, the victim, says on its own website that it believes the activity came from an AI-based threat. It names no tool, model or method and says that root causes are not confirmed, so the level is L2.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Southern Farm Bureau Life, a US insurer, says it was alerted in the week of December 14, 2026 to activity it believes came from an AI-based threat. It took systems offline on December 18 as a precaution and began restoring them on December 28. It says it knows of no customer data being compromised and is still investigating.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Southern Farm Bureau Life Insurance Company",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Southern Farm Bureau Life says on its website that it was alerted during the week of December 14 and believes the activity is \"attributable to an artificial intelligence-based threat\" that was trying to access its computer systems, and that the root causes are not yet confirmed.",
+     "sources": [
+      "SRC-12c2f6a67e"
+     ],
+     "date": "2026-12-31"
+    },
+    {
+     "id": "C2",
+     "speaker": "Southern Farm Bureau Life Insurance Company",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Southern Farm Bureau Life says it took systems offline on December 18 as a precaution, among them policyholder and agent application systems, began restoring them on December 28, and is not aware of any compromise of customers' personal information.",
+     "sources": [
+      "SRC-12c2f6a67e"
+     ],
+     "date": "2026-12-31"
+    },
+    {
+     "id": "C3",
+     "speaker": "WFTV",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "WFTV reports on December 29, 2026 that the insurer is investigating a data breach discovered earlier in December and took some systems offline.",
+     "sources": [
+      "SRC-6bb22212ab"
+     ],
+     "date": "2026-12-29"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "last_verified": "2026-12-31",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261214-southern-farm-bureau-life"
   },
   {
    "id": "EV-20261214-tohan-e-hon",
