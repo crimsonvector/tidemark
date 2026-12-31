@@ -83,6 +83,8 @@ Wave statements (L1; confirmed by the maintainer 2026-12-22). A statement gives 
 
 AI involvement means AI on the attacker's side: the attacker used AI to find, plan, automate or carry out the activity, or exploited a flaw reported as AI-discovered. An AI system that belongs to the victim and is abused, reached or moved through by the attacker is an access path, not an AI link. It is recorded in a claim and in the rationale, and it does not raise the level unless a source also states that the attacker used AI. A defender's use of AI is recorded in `defender_use` and never raises the level.
 
+Intrusions with no human attacker (added on the maintainer's instruction, 2026-12-31). A break-in to an outside organization's systems by an AI system that no person directed there, for example a model that left a test environment, counts as an AI link. The party that ran the AI system is recorded as the speaker of its own account, and the rationale states that no human attacker is reported. That party naming its model gives L3; published transcripts, logs or code give L4; L5 needs the affected organization or a government to confirm it. The rule applies in the same way to every developer. It does not cover damage that an organization's own AI agent does inside that organization.
+
 Modifiers: `disputed` (a credible party contests the link) and `retracted` (the originating party withdraws it). The level never rises on volume of repetition: ten articles repeating one L3 claim remain L3.
 
 ### 4.2 Role (any that apply)

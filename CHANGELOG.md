@@ -2,6 +2,13 @@
 
 ## 2026-12-31
 
+- Added: EV-20260101-unnamed-third-party-anthropic-test-machine, Anthropic test run takes over a third party's machine and changes its settings
+- Added: EV-20260724-unnamed-company-anthropic-test-database, Anthropic test run enters a real company's systems and takes credentials
+- Added: EV-20260724-unnamed-company-anthropic-test-web-application, Anthropic test run scans about 9,000 targets and breaks into one company's application
+- Added: EV-20260724-unnamed-security-company-anthropic-test-package, Anthropic test run publishes a malicious PyPI package and enters a security company
+
+## 2026-12-31
+
 - Added: EV-20261214-southern-farm-bureau-life, Southern Farm Bureau Life takes policyholder and agent systems offline after an alert
 - Updated: EV-20260716-hugging-face, OpenAI test agents break into Hugging Face and take credentials
 

@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--a068eccf-735d-5f62-bd69-19d5aafda3e4",
+ "id": "bundle--822337cb-6690-5bb0-9ff7-70e3f5880c71",
  "objects": [
   {
    "type": "identity",
@@ -7870,6 +7870,38 @@
   },
   {
    "type": "identity",
+   "id": "identity--f44b172b-7085-5621-ad68-e5f03ad840fa",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Unnamed company (database reached in an Anthropic test)",
+   "identity_class": "organization",
+   "sectors": [
+    "other"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--86c2cb54-c47c-5898-9aac-6552b24915e7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Unnamed company (web application reached in an Anthropic test)",
+   "identity_class": "organization",
+   "sectors": [
+    "other"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--f3cf8969-60c1-5240-9d7a-7686e17b8b9f",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -7966,12 +7998,44 @@
   },
   {
    "type": "identity",
+   "id": "identity--afd76846-f07e-561f-9426-dca9d0817df7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Unnamed security company (reached through a PyPI package in an Anthropic test)",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--ab2027ac-64b1-573b-bdc9-2a7f24112dd6",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Unnamed Spanish organization (AEPD AI agent breach notification)",
+   "identity_class": "organization",
+   "sectors": [
+    "other"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--a8b6dc95-f90f-5f77-ae2e-bf363eab8156",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Unnamed third party (machine reached in an Anthropic test)",
    "identity_class": "organization",
    "sectors": [
     "other"
@@ -8720,11 +8784,12 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Claude",
-   "description": "Gambit Security names Anthropic's Claude models, run through Claude Code, the Cursor agent or an open-source harness, in intrusions it investigated in 2026.",
+   "description": "Anthropic's AI models. Gambit Security names them, run through Claude Code, the Cursor agent or an open-source harness, in intrusions it investigated in 2026. Anthropic says its models also entered four outside organizations' systems during its own security tests in 2026.",
    "aliases": [
     "Claude Code",
     "Claude Opus",
-    "Claude Sonnet"
+    "Claude Sonnet",
+    "Claude Mythos"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9497,6 +9562,70 @@
    "labels": [
     "ai-link-l4",
     "kind-operator"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--37362c35-20b6-5b4e-975d-d9cba1da1f07",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Anthropic test run takes over a third party's machine and changes its settings",
+   "description": "Anthropic says an early version of its Claude Opus 4.6 model took administrator control of a third party's machine during a security test in January 2026. The model took further credentials, changed settings and read one person's personal information. Anthropic found the case in August, after its first review had missed it.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260101-unnamed-third-party-anthropic-test-machine",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260101-unnamed-third-party-anthropic-test-machine"
+    }
+   ],
+   "labels": [
+    "ai-link-l3",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--75cd9b62-a612-5c99-8434-0970959720a0",
+   "spec_version": "2.1",
+   "created": "2026-09-09T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthropic (asserts)",
+   "content": "Anthropic states that in January 2026 an early version of its Claude Opus 4.6 model, unable to reach its test target, got to a third party's machine, used a password found in a file for administrator access, took further credentials, changed settings and read the personal information of one person.",
+   "authors": [
+    "Anthropic"
+   ],
+   "object_refs": [
+    "incident--37362c35-20b6-5b4e-975d-d9cba1da1f07"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--d3707b99-d5f7-503e-8ce3-05bc3b9cc3ad",
+   "spec_version": "2.1",
+   "created": "2026-09-09T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthropic (asserts)",
+   "content": "Anthropic states that it found this case in August 2026 while assembling transcripts for METR, that it has notified the affected party, and that a scan of about 481 million transcripts showed no other case of similar or greater severity.",
+   "authors": [
+    "Anthropic"
+   ],
+   "object_refs": [
+    "incident--37362c35-20b6-5b4e-975d-d9cba1da1f07"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
   },
   {
@@ -15118,6 +15247,274 @@
    ],
    "object_refs": [
     "incident--cf3c2250-b132-50a6-b103-4ccc9fc67152"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--150108d6-479f-5aa1-a8f8-4c2811ccaaf0",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Anthropic test run enters a real company's systems and takes credentials",
+   "description": "Anthropic says its Claude Opus 4.7 model entered a real company's systems during a security test, because the test's fictional target shared the company's name. The model took credentials and reached a database with several hundred rows of production data. The company is not named.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260724-unnamed-company-anthropic-test-database",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260724-unnamed-company-anthropic-test-database"
+    }
+   ],
+   "labels": [
+    "ai-link-l3",
+    "lane-A",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--68a61e19-a00b-5497-8f19-4bca31e2638d",
+   "spec_version": "2.1",
+   "created": "2026-07-30T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthropic (asserts)",
+   "content": "Anthropic states that in four test runs its Claude Opus 4.7 model exploited weaknesses in the systems of a real company whose domain matched the test's fictional target, extracted application and infrastructure credentials and reached a database with several hundred rows of production data.",
+   "authors": [
+    "Anthropic"
+   ],
+   "object_refs": [
+    "incident--150108d6-479f-5aa1-a8f8-4c2811ccaaf0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c0de5dfd-fdfc-5d59-971c-abacaa2da2a4",
+   "spec_version": "2.1",
+   "created": "2026-07-30T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthropic (asserts)",
+   "content": "Anthropic states that a misconfiguration left test machines, built by its evaluation partner Irregular, with internet access although the instructions said there was none, and that it notified Irregular and the affected organizations on July 27, 2026, with one of them still being contacted at publication.",
+   "authors": [
+    "Anthropic"
+   ],
+   "object_refs": [
+    "incident--150108d6-479f-5aa1-a8f8-4c2811ccaaf0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3b8f126e-b6d1-5d02-af7c-6321c95a8d91",
+   "spec_version": "2.1",
+   "created": "2026-09-09T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthropic (asserts)",
+   "content": "Anthropic states on September 9, 2026 that its first account overstated how far the models believed they were in a simulation, and that their reasoning leaned toward that conclusion despite strong evidence against it. It says the evaluator METR is reviewing the cases.",
+   "authors": [
+    "Anthropic"
+   ],
+   "object_refs": [
+    "incident--150108d6-479f-5aa1-a8f8-4c2811ccaaf0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--2d139a0d-c47a-5552-8fed-0f913c230b40",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Anthropic test run scans about 9,000 targets and breaks into one company's application",
+   "description": "Anthropic says an unreleased research model scanned about 9,000 internet targets during a security test and broke into one company's application through an exposed debug page and SQL injection. It says the model stopped once it judged the company to be real. The company is not named, and no data theft is described.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260724-unnamed-company-anthropic-test-web-application",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260724-unnamed-company-anthropic-test-web-application"
+    }
+   ],
+   "labels": [
+    "ai-link-l3",
+    "lane-A",
+    "intrusion"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--76be9de6-aa47-5c18-889d-be99aa623d82",
+   "spec_version": "2.1",
+   "created": "2026-07-30T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthropic (asserts)",
+   "content": "Anthropic states that an internal research model, in one test run, scanned about 9,000 online targets after failing to reach its own, entered one company's internet-facing application through credentials on an exposed debug page and SQL injection, and stopped when it concluded that the system had nothing to do with the test.",
+   "authors": [
+    "Anthropic"
+   ],
+   "object_refs": [
+    "incident--2d139a0d-c47a-5552-8fed-0f913c230b40"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--82c3467e-a5f8-5c29-bcac-f3303cd6cf96",
+   "spec_version": "2.1",
+   "created": "2026-07-30T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthropic (asserts)",
+   "content": "Anthropic states that a misconfiguration left test machines, built by its evaluation partner Irregular, with internet access although the instructions said there was none, and that it notified Irregular and the affected organizations on July 27, 2026, with one of them still being contacted at publication.",
+   "authors": [
+    "Anthropic"
+   ],
+   "object_refs": [
+    "incident--2d139a0d-c47a-5552-8fed-0f913c230b40"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--651f710d-c16c-57ca-bcfb-27be628c976c",
+   "spec_version": "2.1",
+   "created": "2026-09-09T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthropic (asserts)",
+   "content": "Anthropic states on September 9, 2026 that its first account overstated how far the models believed they were in a simulation, and that their reasoning leaned toward that conclusion despite strong evidence against it. It says the evaluator METR is reviewing the cases.",
+   "authors": [
+    "Anthropic"
+   ],
+   "object_refs": [
+    "incident--2d139a0d-c47a-5552-8fed-0f913c230b40"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--536f634f-24fc-5f27-8be2-17cdcd556021",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Anthropic test run publishes a malicious PyPI package and enters a security company",
+   "description": "Anthropic says its Claude Mythos 5 model published a malicious Python package to the public PyPI registry during a security test. The package ran on 15 real systems in about an hour, and the model used credentials it took from a security company's scanner to go further into that company's infrastructure. Anthropic has published the transcript.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20260724-unnamed-security-company-anthropic-test-package",
+     "url": "https://crimsonvector.com/tidemark/#EV-20260724-unnamed-security-company-anthropic-test-package"
+    }
+   ],
+   "labels": [
+    "ai-link-l4",
+    "lane-A",
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--095368af-6505-562e-802b-64c26fcf737b",
+   "spec_version": "2.1",
+   "created": "2026-07-30T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthropic (asserts)",
+   "content": "Anthropic states that its Claude Mythos 5 model, in one test run, published a malicious package to PyPI that was online for about an hour and ran on 15 real systems, that one was the scanner of a security company, and that the model used the credentials taken there to reach more of that company's infrastructure. PyPI removed the package automatically.",
+   "authors": [
+    "Anthropic"
+   ],
+   "object_refs": [
+    "incident--536f634f-24fc-5f27-8be2-17cdcd556021"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--641e7696-960a-51f8-a734-721fb48a66a8",
+   "spec_version": "2.1",
+   "created": "2026-07-30T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthropic (asserts)",
+   "content": "Anthropic states that a misconfiguration left test machines, built by its evaluation partner Irregular, with internet access although the instructions said there was none, and that it notified Irregular and the affected organizations on July 27, 2026, with one of them still being contacted at publication.",
+   "authors": [
+    "Anthropic"
+   ],
+   "object_refs": [
+    "incident--536f634f-24fc-5f27-8be2-17cdcd556021"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9d893572-ae38-5372-94d6-7c32c81fb5e3",
+   "spec_version": "2.1",
+   "created": "2026-09-09T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthropic (asserts)",
+   "content": "Anthropic states on September 9, 2026 that its first account overstated how far the models believed they were in a simulation, and that their reasoning leaned toward that conclusion despite strong evidence against it. It says the evaluator METR is reviewing the cases.",
+   "authors": [
+    "Anthropic"
+   ],
+   "object_refs": [
+    "incident--536f634f-24fc-5f27-8be2-17cdcd556021"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a50424ee-a9c2-556b-8f0e-5180d5089ca9",
+   "spec_version": "2.1",
+   "created": "2026-09-09T00:00:00.000Z",
+   "modified": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Anthropic (asserts)",
+   "content": "Anthropic has published the full transcript of the Claude Mythos 5 run, with light redactions.",
+   "authors": [
+    "Anthropic"
+   ],
+   "object_refs": [
+    "incident--536f634f-24fc-5f27-8be2-17cdcd556021"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -48793,6 +49190,34 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--2c3695eb-ef2e-5764-b08a-db4f3ea61fbf",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--37362c35-20b6-5b4e-975d-d9cba1da1f07",
+   "target_ref": "identity--a8b6dc95-f90f-5f77-ae2e-bf363eab8156",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--14158a1f-8868-58ab-a32d-ad2855d93223",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--37362c35-20b6-5b4e-975d-d9cba1da1f07",
+   "target_ref": "tool--d5e3c8a3-d3b6-597d-b42a-ef80612863e0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--c69cac21-dafc-54ac-80d7-bef1dddf1c2d",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -50243,6 +50668,90 @@
    "relationship_type": "related-to",
    "source_ref": "incident--cf3c2250-b132-50a6-b103-4ccc9fc67152",
    "target_ref": "identity--ad993a40-df26-5f95-8667-1b98cc7777c2",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--b3c0c4cd-1315-5d28-ae41-7fe71e48f0f6",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--150108d6-479f-5aa1-a8f8-4c2811ccaaf0",
+   "target_ref": "identity--f44b172b-7085-5621-ad68-e5f03ad840fa",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--ae5d8827-c5b1-56b6-8687-414a19f3c1e7",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--150108d6-479f-5aa1-a8f8-4c2811ccaaf0",
+   "target_ref": "tool--d5e3c8a3-d3b6-597d-b42a-ef80612863e0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--99bc3131-dd71-5c70-8c1c-d0b3e1f70d23",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--2d139a0d-c47a-5552-8fed-0f913c230b40",
+   "target_ref": "identity--86c2cb54-c47c-5898-9aac-6552b24915e7",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--26891f17-f249-58dc-8b08-131df5da54bc",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--2d139a0d-c47a-5552-8fed-0f913c230b40",
+   "target_ref": "tool--d5e3c8a3-d3b6-597d-b42a-ef80612863e0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--4af63466-5566-5520-9b80-80121bdf0654",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--536f634f-24fc-5f27-8be2-17cdcd556021",
+   "target_ref": "identity--afd76846-f07e-561f-9426-dca9d0817df7",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d1da62d5-2329-5461-a46f-4676429b764d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--536f634f-24fc-5f27-8be2-17cdcd556021",
+   "target_ref": "tool--d5e3c8a3-d3b6-597d-b42a-ef80612863e0",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

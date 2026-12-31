@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-31T12:43:28Z",
+  "generated": "2026-12-31T13:07:03Z",
   "data_cutoff": "2026-12-31",
   "counts": {
-   "events": 500,
+   "events": 504,
    "campaigns": 19,
-   "entities": 540,
+   "entities": 544,
    "tools": 16,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1026
+   "sources": 1029
   }
  },
  "sources": [
@@ -2937,6 +2937,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-32ac40c413",
+   "url": "https://techcrunch.com/2026/07/30/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests/",
+   "title": "Anthropic says its own AI models breached three companies during security tests",
+   "publisher": "TechCrunch",
+   "author": null,
+   "published": "2026-07-30",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-31",
    "machine_written": false,
    "via": null
   },
@@ -7764,6 +7777,19 @@
    "via": null
   },
   {
+   "id": "SRC-8e96172c31",
+   "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+   "title": "An alignment assessment of recent cybersecurity incidents",
+   "publisher": "Anthropic",
+   "author": null,
+   "published": "2026-09-09",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-8efb9bfd01",
    "url": "https://www.itiger.com/news/1106095777",
    "title": "Five Hong Kong Insurers Hit by Cyber Intrusions, Roughly 160,000 Individuals' Data Potentially Exposed",
@@ -11084,6 +11110,19 @@
    "machine_written": false,
    "via": null,
    "origin": "Kansas News Service"
+  },
+  {
+   "id": "SRC-d382e1dba0",
+   "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+   "title": "Investigating three incidents in our cybersecurity evaluations",
+   "publisher": "Anthropic",
+   "author": null,
+   "published": "2026-07-30",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2026-12-31",
+   "machine_written": false,
+   "via": null
   },
   {
    "id": "SRC-d41aa00b71",

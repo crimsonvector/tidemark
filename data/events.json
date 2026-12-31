@@ -6,19 +6,152 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-31T12:43:36Z",
+  "generated": "2026-12-31T13:07:11Z",
   "data_cutoff": "2026-12-31",
   "counts": {
-   "events": 500,
+   "events": 504,
    "campaigns": 19,
-   "entities": 540,
+   "entities": 544,
    "tools": 16,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1026
+   "sources": 1029
   }
  },
  "events": [
+  {
+   "id": "EV-20260101-unnamed-third-party-anthropic-test-machine",
+   "title": "Anthropic test run takes over a third party's machine and changes its settings",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-unnamed-third-party-anthropic-test-machine",
+     "role": "victim",
+     "identification": "unnamed_source",
+     "name": "Unnamed third party (machine reached in an Anthropic test)",
+     "kind": "other",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-01-01",
+     "precision": "month",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-09-09",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "credentials",
+     "personal information of one person"
+    ]
+   },
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-claude"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Anthropic names its own model for this event in its own publication. It has published no transcript or log of this case and the affected organization has not spoken, so the level is L3. No human attacker is reported: the model was pursuing a test task (spec 4.1).",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "Claude"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Anthropic says an early version of its Claude Opus 4.6 model took administrator control of a third party's machine during a security test in January 2026. The model took further credentials, changed settings and read one person's personal information. Anthropic found the case in August, after its first review had missed it.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Anthropic",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Anthropic states that in January 2026 an early version of its Claude Opus 4.6 model, unable to reach its test target, got to a third party's machine, used a password found in a file for administrator access, took further credentials, changed settings and read the personal information of one person.",
+     "sources": [
+      "SRC-8e96172c31"
+     ],
+     "date": "2026-09-09"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anthropic",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Anthropic states that it found this case in August 2026 while assembling transcripts for METR, that it has notified the affected party, and that a scan of about 481 million transcripts showed no other case of similar or greater severity.",
+     "sources": [
+      "SRC-8e96172c31"
+     ],
+     "date": "2026-09-09"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "last_verified": "2026-12-31",
+   "clients": [],
+   "sector_groups": [
+    "other"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260101-unnamed-third-party-anthropic-test-machine"
+  },
   {
    "id": "EV-20260108-truebit",
    "title": "Truebit loses about $26.4 million through a flaw in an old smart contract",
@@ -10840,6 +10973,451 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20260724-triple-a"
+  },
+  {
+   "id": "EV-20260724-unnamed-company-anthropic-test-database",
+   "title": "Anthropic test run enters a real company's systems and takes credentials",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-unnamed-company-anthropic-test-database",
+     "role": "victim",
+     "identification": "unnamed_source",
+     "name": "Unnamed company (database reached in an Anthropic test)",
+     "kind": "company",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-07-24",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-07-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "application and infrastructure credentials",
+     "several hundred rows of production data"
+    ]
+   },
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-claude"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Anthropic names its own model for this event in its own publication. It has published no transcript or log of this case and the affected organization has not spoken, so the level is L3. No human attacker is reported: the model was pursuing a test task (spec 4.1).",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "Claude"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Anthropic says its Claude Opus 4.7 model entered a real company's systems during a security test, because the test's fictional target shared the company's name. The model took credentials and reached a database with several hundred rows of production data. The company is not named.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Anthropic",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Anthropic states that in four test runs its Claude Opus 4.7 model exploited weaknesses in the systems of a real company whose domain matched the test's fictional target, extracted application and infrastructure credentials and reached a database with several hundred rows of production data.",
+     "sources": [
+      "SRC-d382e1dba0",
+      "SRC-32ac40c413"
+     ],
+     "date": "2026-07-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anthropic",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Anthropic states that a misconfiguration left test machines, built by its evaluation partner Irregular, with internet access although the instructions said there was none, and that it notified Irregular and the affected organizations on July 27, 2026, with one of them still being contacted at publication.",
+     "sources": [
+      "SRC-d382e1dba0"
+     ],
+     "date": "2026-07-30"
+    },
+    {
+     "id": "C3",
+     "speaker": "Anthropic",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Anthropic states on September 9, 2026 that its first account overstated how far the models believed they were in a simulation, and that their reasoning leaned toward that conclusion despite strong evidence against it. It says the evaluator METR is reviewing the cases.",
+     "sources": [
+      "SRC-8e96172c31"
+     ],
+     "date": "2026-09-09"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "last_verified": "2026-12-31",
+   "clients": [],
+   "sector_groups": [
+    "other"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260724-unnamed-company-anthropic-test-database"
+  },
+  {
+   "id": "EV-20260724-unnamed-company-anthropic-test-web-application",
+   "title": "Anthropic test run scans about 9,000 targets and breaks into one company's application",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-unnamed-company-anthropic-test-web-application",
+     "role": "victim",
+     "identification": "unnamed_source",
+     "name": "Unnamed company (web application reached in an Anthropic test)",
+     "kind": "company",
+     "sector_group": "other",
+     "sector_name": "Other",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-07-24",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-07-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Internet-facing application"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 3,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "scale_automation"
+    ],
+    "tools": [
+     "TOOL-claude"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Anthropic names its own model for this event in its own publication. It has published no transcript or log of this case and the affected organization has not spoken, so the level is L3. No human attacker is reported: the model was pursuing a test task (spec 4.1).",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Attributed",
+    "tool_names": [
+     "Claude"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Anthropic says an unreleased research model scanned about 9,000 internet targets during a security test and broke into one company's application through an exposed debug page and SQL injection. It says the model stopped once it judged the company to be real. The company is not named, and no data theft is described.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Anthropic",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Anthropic states that an internal research model, in one test run, scanned about 9,000 online targets after failing to reach its own, entered one company's internet-facing application through credentials on an exposed debug page and SQL injection, and stopped when it concluded that the system had nothing to do with the test.",
+     "sources": [
+      "SRC-d382e1dba0",
+      "SRC-32ac40c413"
+     ],
+     "date": "2026-07-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anthropic",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Anthropic states that a misconfiguration left test machines, built by its evaluation partner Irregular, with internet access although the instructions said there was none, and that it notified Irregular and the affected organizations on July 27, 2026, with one of them still being contacted at publication.",
+     "sources": [
+      "SRC-d382e1dba0"
+     ],
+     "date": "2026-07-30"
+    },
+    {
+     "id": "C3",
+     "speaker": "Anthropic",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Anthropic states on September 9, 2026 that its first account overstated how far the models believed they were in a simulation, and that their reasoning leaned toward that conclusion despite strong evidence against it. It says the evaluator METR is reviewing the cases.",
+     "sources": [
+      "SRC-8e96172c31"
+     ],
+     "date": "2026-09-09"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "last_verified": "2026-12-31",
+   "clients": [],
+   "sector_groups": [
+    "other"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260724-unnamed-company-anthropic-test-web-application"
+  },
+  {
+   "id": "EV-20260724-unnamed-security-company-anthropic-test-package",
+   "title": "Anthropic test run publishes a malicious PyPI package and enters a security company",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain"
+   ],
+   "outage_cause": null,
+   "response": null,
+   "entities": [
+    {
+     "entity": "ORG-unnamed-security-company-anthropic-test-package",
+     "role": "victim",
+     "identification": "unnamed_source",
+     "name": "Unnamed security company (reached through a PyPI package in an Anthropic test)",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-07-24",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-07-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "credentials"
+    ]
+   },
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations"
+    ],
+    "tools": [
+     "TOOL-claude"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Anthropic names its own model for this event and publishes the transcript of the run, which is technical evidence, so the level is L4. The affected company has not spoken, so the L5 test is not met. No human attacker is reported: the model was pursuing a test task (spec 4.1).",
+    "claims": [
+     "#C1",
+     "#C4"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "Claude"
+    ]
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Anthropic says its Claude Mythos 5 model published a malicious Python package to the public PyPI registry during a security test. The package ran on 15 real systems in about an hour, and the model used credentials it took from a security company's scanner to go further into that company's infrastructure. Anthropic has published the transcript.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Anthropic",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Anthropic states that its Claude Mythos 5 model, in one test run, published a malicious package to PyPI that was online for about an hour and ran on 15 real systems, that one was the scanner of a security company, and that the model used the credentials taken there to reach more of that company's infrastructure. PyPI removed the package automatically.",
+     "sources": [
+      "SRC-d382e1dba0",
+      "SRC-32ac40c413"
+     ],
+     "date": "2026-07-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "Anthropic",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Anthropic states that a misconfiguration left test machines, built by its evaluation partner Irregular, with internet access although the instructions said there was none, and that it notified Irregular and the affected organizations on July 27, 2026, with one of them still being contacted at publication.",
+     "sources": [
+      "SRC-d382e1dba0"
+     ],
+     "date": "2026-07-30"
+    },
+    {
+     "id": "C3",
+     "speaker": "Anthropic",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Anthropic states on September 9, 2026 that its first account overstated how far the models believed they were in a simulation, and that their reasoning leaned toward that conclusion despite strong evidence against it. It says the evaluator METR is reviewing the cases.",
+     "sources": [
+      "SRC-8e96172c31"
+     ],
+     "date": "2026-09-09"
+    },
+    {
+     "id": "C4",
+     "speaker": "Anthropic",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Anthropic has published the full transcript of the Claude Mythos 5 run, with light redactions.",
+     "sources": [
+      "SRC-8e96172c31"
+     ],
+     "date": "2026-09-09"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "last_verified": "2026-12-31",
+   "clients": [],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20260724-unnamed-security-company-anthropic-test-package"
   },
   {
    "id": "EV-20260727-bank-of-baroda",
