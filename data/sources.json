@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-31T13:07:03Z",
-  "data_cutoff": "2026-12-31",
+  "generated": "2027-01-01T06:10:01Z",
+  "data_cutoff": "2027-01-01",
   "counts": {
-   "events": 504,
+   "events": 511,
    "campaigns": 19,
-   "entities": 544,
+   "entities": 557,
    "tools": 16,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1029
+   "sources": 1046
   }
  },
  "sources": [
@@ -108,6 +108,19 @@
    "tier": "C",
    "language": "ja",
    "accessed": "2026-12-25",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-02110a26e8",
+   "url": "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf",
+   "title": "BOV619: Company Announcement",
+   "publisher": "Bank of Valletta p.l.c. (Malta Stock Exchange)",
+   "author": null,
+   "published": "2026-12-28",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2027-01-01",
    "machine_written": false,
    "via": null
   },
@@ -537,6 +550,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-22",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-0974bcb1b3",
+   "url": "https://www.economymagazine.it/banche-lallarme-hacker-ferma-lhome-banking-sospesi-i-servizi-di-5-milioni-di-utenti-per-85-ore/",
+   "title": "Banche, l'allarme hacker ferma l'home banking. Sospesi i servizi di 5 milioni di utenti per 85 ore",
+   "publisher": "Economy Magazine",
+   "author": null,
+   "published": "2026-12-31",
+   "tier": "C",
+   "language": "it",
+   "accessed": "2027-01-01",
    "machine_written": false,
    "via": null
   },
@@ -1011,6 +1037,19 @@
    "via": null
   },
   {
+   "id": "SRC-10c01ef1a9",
+   "url": "https://nos.nl/liveblog/2645724-sommige-gemeenten-kunnen-geen-uitkeringen-betalen-cyberincident-bij-drie-banken",
+   "title": "Sommige gemeenten kunnen geen uitkeringen betalen, cyberincident bij drie banken",
+   "publisher": "NOS",
+   "author": null,
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "nl",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-1143e7a4a2",
    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3374260/hong-kong-sogo-data-breach-puts-personal-information-820000-members-risk",
    "title": "820,000 Sogo members at risk as department store, Chow Sang Sang hit by data breaches",
@@ -1046,6 +1085,19 @@
    "tier": "C",
    "language": "fi",
    "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-11f867ee18",
+   "url": "https://www.ilfattoquotidiano.it/2026/12/31/attacco-hacker-banche-home-banking-notizie/8616822/",
+   "title": "Allarme hacker, 200 banche spengono home banking e app: cinque milioni di utenti senza accesso fino al 4 gennaio",
+   "publisher": "Il Fatto Quotidiano",
+   "author": null,
+   "published": "2026-12-31",
+   "tier": "C",
+   "language": "it",
+   "accessed": "2027-01-01",
    "machine_written": false,
    "via": null
   },
@@ -1154,6 +1206,19 @@
    "via": null
   },
   {
+   "id": "SRC-13ff296b2b",
+   "url": "https://melles750.fr/articles/2026/2026-12-25-cyberattaque-cegid-qonto-themis-banque-transcash",
+   "title": "Cyberattaque chez Cegid : 22 000 clients de Qonto touchés, Thémis Banque à l'arrêt",
+   "publisher": "Melles750",
+   "author": null,
+   "published": "2026-12-25",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-14324fa354",
    "url": "https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=650336",
    "title": "法務部調查局破獲駭侵消防救護系統案",
@@ -1202,6 +1267,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-18",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-14bcc0643f",
+   "url": "https://www.bngbank.nl/nieuws/verstoring-bereikbaarheid-mijn-bng-bank",
+   "title": "Vanwege een security incident is Mijn BNG in ieder geval tot aanstaande maandag niet beschikbaar",
+   "publisher": "BNG Bank",
+   "author": null,
+   "published": "2026-12-31",
+   "tier": "A",
+   "language": "nl",
+   "accessed": "2027-01-01",
    "machine_written": false,
    "via": null
   },
@@ -2783,6 +2861,19 @@
    "via": null
   },
   {
+   "id": "SRC-3018c6b8f7",
+   "url": "https://www.quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g",
+   "title": "Attacco hacker al consorzio CSE, bloccati 5 milioni di clienti online",
+   "publisher": "Quotidiano Nazionale",
+   "author": "Rosario Dimito",
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "it",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-30c7c8fb98",
    "url": "https://rapaport.com/news/jeweler-chow-sang-sang-reports-data-breach/",
    "title": "Jeweler Chow Sang Sang Reports Data Breach",
@@ -3762,6 +3853,19 @@
    "via": null
   },
   {
+   "id": "SRC-419584889c",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "publisher": "The Record",
+   "author": "Alexander Martin",
+   "published": "2026-12-31",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-41bdc8ff13",
    "url": "https://www.bleepingcomputer.com/news/security/hugging-face-breach-autonomous-ai-agent-system-internal-datasets-credentials/",
    "title": "Hugging Face warns an autonomous AI agent hacked its network",
@@ -4629,6 +4733,32 @@
    "tier": "A",
    "language": "zh",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-52147dec81",
+   "url": "https://nos.nl/artikel/2645833-spaarbank-nibc-maakt-inloggen-op-spaarrekening-weer-onmogelijk",
+   "title": "Spaarrekeningen bij NIBC opnieuw ontoegankelijk, bij Ayvens kan overboeken weer",
+   "publisher": "NOS",
+   "author": null,
+   "published": "2026-12-30",
+   "tier": "C",
+   "language": "nl",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-5232798610",
+   "url": "https://infomatin.fr/cyberattaque-cegid-qonto-paiements-entreprises/",
+   "title": "Cyberattaque chez Cegid : que se passe-t-il pour les entreprises clientes de Qonto ?",
+   "publisher": "Infomatin",
+   "author": null,
+   "published": "2026-12-24",
+   "tier": "C",
+   "language": "fr",
+   "accessed": "2027-01-01",
    "machine_written": false,
    "via": null
   },
@@ -7294,6 +7424,19 @@
    "via": null
   },
   {
+   "id": "SRC-8601db45fc",
+   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+   "title": "Hackers test bank accounts after cyberattack on French accounting firm",
+   "publisher": "The Record",
+   "author": "Alexander Martin",
+   "published": "2026-12-23",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-8607611418",
    "url": "https://www.onamae.com/news/article/11584",
    "title": "【重要】[お名前.com デスクトップクラウド]第三者による不正アクセスに関するお詫びとお知らせ(2026年10月21日 4:00時点)",
@@ -7921,6 +8064,20 @@
    "via": null
   },
   {
+   "id": "SRC-90f9242229",
+   "url": "https://srnnews.com/maltas-biggest-bank-keeps-online-services-suspended-for-third-day-over-cyber-fears/",
+   "title": "Malta's biggest bank partially resumes services after suspected cyber attack",
+   "publisher": "Reuters",
+   "author": "Chris Scicluna",
+   "published": "2026-12-30",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null,
+   "origin": "Reuters"
+  },
+  {
    "id": "SRC-91696dfdef",
    "url": "https://www.cyberdaily.au/security/14553-exclusive-estia-health-regis-healthcare-investigating-data-breaches-as-cyber-extortionist-lists-8-aussie-healthcare-providers",
    "title": "Exclusive: Estia Health, Regis Healthcare investigating data breaches as cyber extortionist lists 8 Aussie healthcare providers",
@@ -8235,6 +8392,19 @@
    "via": null
   },
   {
+   "id": "SRC-96d060127c",
+   "url": "https://www.governo.it/it/articolo/attacchi-cyber-ai-danni-di-soggetti-pubblici-e-privati-riunione-palazzo-chigi/33382",
+   "title": "Attacchi cyber ai danni di soggetti pubblici e privati, riunione a Palazzo Chigi",
+   "publisher": "Italian government (Palazzo Chigi)",
+   "author": null,
+   "published": "2026-12-30",
+   "tier": "A",
+   "language": "it",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-97060cc348",
    "url": "https://www.cyberdaily.au/security/14608-corrective-services-nsw-visitor-system-impacted-by-data-breach-major-incident-declared",
    "title": "Corrective Services NSW visitor system impacted by data breach, major incident declared",
@@ -8519,6 +8689,19 @@
    "tier": "C",
    "language": "en",
    "accessed": "2026-12-21",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-9d7f2b146d",
+   "url": "https://www.businesswise.nl/it/ayvens-bank-bng-nibc-inloggen~1fffac0",
+   "title": "IT-chaos bij zes Nederlandse banken vanwege cyberdreiging, ASN neemt geen nieuwe klanten aan, NIBC offline",
+   "publisher": "Businesswise",
+   "author": null,
+   "published": "2026-12-31",
+   "tier": "C",
+   "language": "nl",
+   "accessed": "2027-01-01",
    "machine_written": false,
    "via": null
   },
@@ -10088,6 +10271,19 @@
    "via": null
   },
   {
+   "id": "SRC-be652b0194",
+   "url": "https://theshiftnews.com/2026/12/31/bov-restores-payment-systems-but-online-banking-remains-suspended/",
+   "title": "BOV restores payment systems but online banking remains suspended",
+   "publisher": "The Shift News",
+   "author": null,
+   "published": "2026-12-31",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null
+  },
+  {
    "id": "SRC-bf0430179b",
    "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
    "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
@@ -10124,6 +10320,19 @@
    "tier": "C",
    "language": "zh",
    "accessed": "2026-12-23",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-bf678c763d",
+   "url": "https://www.ayvensbank.nl/hulp-en-contact/beschikbaarheid",
+   "title": "Beschikbaarheid van onze diensten",
+   "publisher": "Ayvens Bank",
+   "author": null,
+   "published": "2026-12-30",
+   "tier": "A",
+   "language": "nl",
+   "accessed": "2027-01-01",
    "machine_written": false,
    "via": null
   },
@@ -13197,6 +13406,19 @@
    "tier": "A",
    "language": "en",
    "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null
+  },
+  {
+   "id": "SRC-fa50de0026",
+   "url": "https://www.derstandard.at/story/3000000356414/hackerangriffe-belgische-und-niederl228ndische-banken-schr228nken-dienste-weiter-ein",
+   "title": "Hackerangriffe: Belgische und niederländische Banken schränken Dienste weiter ein",
+   "publisher": "Der Standard",
+   "author": null,
+   "published": "2026-12-30",
+   "tier": "C",
+   "language": "de",
+   "accessed": "2027-01-01",
    "machine_written": false,
    "via": null
   },

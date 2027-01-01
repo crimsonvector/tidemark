@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-31T13:07:03Z",
-  "data_cutoff": "2026-12-31",
+  "generated": "2027-01-01T06:10:01Z",
+  "data_cutoff": "2027-01-01",
   "counts": {
-   "events": 504,
+   "events": 511,
    "campaigns": 19,
-   "entities": 544,
+   "entities": 557,
    "tools": 16,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1029
+   "sources": 1046
   }
  },
  "entities": [
@@ -711,6 +711,54 @@
    "ticker": null
   },
   {
+   "id": "ORG-ayvens-bank",
+   "name": "Ayvens Bank",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "NL",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-banca-di-piacenza",
+   "name": "Banca di Piacenza",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "IT",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-banca-generali",
+   "name": "Banca Generali",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "IT",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-banca-popolare-pugliese",
+   "name": "Banca Popolare Pugliese",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "IT",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-bangladesh-agricultural-research-council",
    "name": "Bangladesh Agricultural Research Council",
    "aliases": [
@@ -815,6 +863,20 @@
    "country": "IN",
    "public_company": true,
    "ticker": "NSE: MAHABANK"
+  },
+  {
+   "id": "ORG-bank-of-valletta",
+   "name": "Bank of Valletta",
+   "aliases": [
+    "BOV"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "MT",
+   "public_company": true,
+   "ticker": null
   },
   {
    "id": "ORG-banks-in-ghana",
@@ -1023,6 +1085,20 @@
    "sector_group": "health",
    "naics": null,
    "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-bng-bank",
+   "name": "BNG Bank",
+   "aliases": [
+    "Bank Nederlandse Gemeenten"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "NL",
    "public_company": null,
    "ticker": null
   },
@@ -1286,6 +1362,18 @@
    "sector_group": "finance_insurance",
    "naics": null,
    "country": "TW",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-cegid",
+   "name": "Cegid",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "technology_telecom",
+   "naics": null,
+   "country": "FR",
    "public_company": null,
    "ticker": null
   },
@@ -1738,6 +1826,21 @@
    "ticker": "2208"
   },
   {
+   "id": "ORG-cse-consorzio-servizi-bancari",
+   "name": "CSE Consorzio Servizi Bancari",
+   "aliases": [
+    "CSE",
+    "Consorzio CSE"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "IT",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-csg",
    "name": "CSG",
    "aliases": [
@@ -1852,6 +1955,20 @@
    "sector_group": "government",
    "naics": null,
    "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-degroof-petercam",
+   "name": "Degroof Petercam",
+   "aliases": [
+    "Banque Degroof Petercam"
+   ],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "BE",
    "public_company": null,
    "ticker": null
   },
@@ -3529,6 +3646,18 @@
    "ticker": null
   },
   {
+   "id": "ORG-la-cassa-di-ravenna",
+   "name": "La Cassa di Ravenna",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "IT",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-lake-region-healthcare",
    "name": "Lake Region Healthcare",
    "aliases": [],
@@ -4386,6 +4515,18 @@
    "ticker": "NHF"
   },
   {
+   "id": "ORG-nibc",
+   "name": "NIBC Bank",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "NL",
+   "public_company": null,
+   "ticker": null
+  },
+  {
    "id": "ORG-nick-scali",
    "name": "Nick Scali Limited",
    "aliases": [
@@ -5153,6 +5294,18 @@
    "sector_group": "technology_telecom",
    "naics": null,
    "country": "ZZ",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-qonto",
+   "name": "Qonto",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "FR",
    "public_company": null,
    "ticker": null
   },
@@ -6407,6 +6560,18 @@
    "sector_group": "retail_consumer",
    "naics": null,
    "country": "US",
+   "public_company": null,
+   "ticker": null
+  },
+  {
+   "id": "ORG-themis-banque",
+   "name": "Thémis Banque",
+   "aliases": [],
+   "kind": "company",
+   "government_level": null,
+   "sector_group": "finance_insurance",
+   "naics": null,
+   "country": "FR",
    "public_company": null,
    "ticker": null
   },

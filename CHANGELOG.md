@@ -1,5 +1,15 @@
 # Changelog
 
+## 2027-01-01
+
+- Added: EV-20261220-cegid, Cegid takes two banking platforms offline after an intrusion, cutting services at Qonto
+- Added: EV-20261224-cse-consorzio-servizi-bancari, Attack on Italian bank supplier CSE cuts online banking for 5 million users
+- Added: EV-20261227-bank-of-valletta, Bank of Valletta suspends online banking after an incident exposes customer data
+- Added: EV-20261228-ayvens-bank, Ayvens Bank blocks customer logins after detecting raised cyber activity
+- Added: EV-20261228-bng-bank, Security incident at BNG Bank stops Dutch municipalities from paying benefits
+- Added: EV-20261229-degroof-petercam, Degroof Petercam closes its website and app as a precaution against cyber threats
+- Added: EV-20261229-nibc, NIBC closes its savings platform twice, citing raised cyber activity
+
 ## 2026-12-31
 
 - Added: EV-20260101-unnamed-third-party-anthropic-test-machine, Anthropic test run takes over a third party's machine and changes its settings

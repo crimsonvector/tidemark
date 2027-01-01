@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2026-12-31T13:07:11Z",
-  "data_cutoff": "2026-12-31",
+  "generated": "2027-01-01T06:10:10Z",
+  "data_cutoff": "2027-01-01",
   "counts": {
-   "events": 504,
+   "events": 511,
    "campaigns": 19,
-   "entities": 544,
+   "entities": 557,
    "tools": 16,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1029
+   "sources": 1046
   }
  },
  "events": [
@@ -62022,6 +62022,182 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261220-cathay-united-bank"
   },
   {
+   "id": "EV-20261220-cegid",
+   "title": "Cegid takes two banking platforms offline after an intrusion, cutting services at Qonto",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain",
+    "fraud"
+   ],
+   "outage_cause": "precautionary",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-cegid",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Cegid",
+     "kind": "company",
+     "sector_group": "technology_telecom",
+     "sector_name": "Technology and telecommunications",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-20",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-22",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Cegid Relations Bancaires",
+     "Cegid Serveur Bancaire",
+     "Qonto accounting connection",
+     "Thémis Banque online banking"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI in this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C4"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C4"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C2",
+      "#C4"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Cegid, a French business software maker, says it took two platforms that banks use offline after a security problem. Qonto says Cegid detected it on December 20, 2026, that about 22,000 of its customers lost the connection, and that small test payments were tried on a few accounts. Thémis Banque's online banking was also suspended.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Cegid",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Cegid says, as The Record reports, that it is investigating a security problem affecting its Cegid Relations Bancaires and Cegid Serveur Bancaire services and has taken both offline as a precaution; Infomatin dates its confirmation to Le Progrès to December 22, 2026.",
+     "sources": [
+      "SRC-8601db45fc",
+      "SRC-5232798610"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": "C2",
+     "speaker": "Qonto",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Qonto says that Cegid detected the incident on December 20, 2026, that it cut the connection, which about 22,000 of its customers used, and that its own systems were not compromised.",
+     "sources": [
+      "SRC-8601db45fc"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C3",
+     "speaker": "Qonto",
+     "speaker_type": "other",
+     "stance": "asserts",
+     "statement": "Qonto reports low-value testing attempts on a very limited number of customer accounts and does not say whether any succeeded.",
+     "sources": [
+      "SRC-8601db45fc"
+     ],
+     "date": "2026-12-23"
+    },
+    {
+     "id": "C4",
+     "speaker": "Melles750",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "Melles750 reports that Thémis Banque's online banking is suspended into January 2027 after the intrusion at Cegid.",
+     "sources": [
+      "SRC-13ff296b2b"
+     ],
+     "date": "2026-12-25"
+    }
+   ],
+   "first_seen": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "last_verified": "2027-01-01",
+   "clients": [
+    {
+     "entity": "ORG-qonto",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Qonto",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-themis-banque",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Thémis Banque",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "sector_groups": [
+    "technology_telecom"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261220-cegid"
+  },
+  {
    "id": "EV-20261220-coupler-io",
    "title": "Coupler.io says an attacker took stored customer connection credentials",
    "status": "published",
@@ -67417,6 +67593,206 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261224-csb-bank"
   },
   {
+   "id": "EV-20261224-cse-consorzio-servizi-bancari",
+   "title": "Attack on Italian bank supplier CSE cuts online banking for 5 million users",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "intrusion",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-cse-consorzio-servizi-bancari",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "CSE Consorzio Servizi Bancari",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "IT"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-29",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Online banking",
+     "Mobile banking",
+     "Connections from abroad"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "CSE's chief executive, speaking for the victim in a direct quotation, says the attack came through AI. He names no tool, model or method, so the level is L2. The Italian government separately says that AI contributes to the rise in attacks in the period.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": 0,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "CSE, which runs systems for 223 Italian banks, says it was attacked on December 24, 2026, through AI and from sites in Singapore and the Far East. It shut online and mobile banking until December 28 as a precaution, and again from December 31 to January 4. It says no customer data or money was taken.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Vittorio Lombardi, chief executive of CSE",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Vittorio Lombardi, chief executive of CSE, tells Quotidiano Nazionale that the attack took place on Christmas Eve \"via AI\" from sites in Singapore and the Far East, and that CSE's own monitoring caught it.",
+     "sources": [
+      "SRC-3018c6b8f7"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C2",
+     "speaker": "Vittorio Lombardi, chief executive of CSE",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Vittorio Lombardi states that CSE suspended app and online banking and connections from abroad as a precaution from December 24 to 28, 2026, that it links 223 banks with 5 million online users, and that no customer data or money was taken.",
+     "sources": [
+      "SRC-3018c6b8f7",
+      "SRC-419584889c"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C3",
+     "speaker": "CSE",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "CSE says, as Il Fatto Quotidiano and Economy Magazine report, that it suspends online and mobile banking a second time as a precaution, from 18:00 on December 31, 2026 to 07:00 on January 4, 2027.",
+     "sources": [
+      "SRC-11f867ee18",
+      "SRC-0974bcb1b3"
+     ],
+     "date": "2026-12-31"
+    },
+    {
+     "id": "C4",
+     "speaker": "Italian government",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Italian government states on December 30, 2026 that 1,422 incidents with confirmed impact were recorded in Italy from October 1 to December 28, against 137 a year earlier, that AI, agentic AI in particular, contributes to this development, and that banks and their IT suppliers are among the targets.",
+     "sources": [
+      "SRC-96d060127c"
+     ],
+     "date": "2026-12-30"
+    }
+   ],
+   "first_seen": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "last_verified": "2027-01-01",
+   "clients": [
+    {
+     "entity": "ORG-banca-generali",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Banca Generali",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-la-cassa-di-ravenna",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "La Cassa di Ravenna",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-banca-di-piacenza",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Banca di Piacenza",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    },
+    {
+     "entity": "ORG-banca-popolare-pugliese",
+     "role": "client",
+     "identification": "named_by_third_party",
+     "name": "Banca Popolare Pugliese",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261224-cse-consorzio-servizi-bancari"
+  },
+  {
    "id": "EV-20261224-france-ministry-of-the-interior",
    "title": "French Interior Ministry shuts its staff mobile phone system after suspicious connections",
    "status": "published",
@@ -69041,6 +69417,697 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261227-bank-of-cyprus"
+  },
+  {
+   "id": "EV-20261227-bank-of-valletta",
+   "title": "Bank of Valletta suspends online banking after an incident exposes customer data",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-bank-of-valletta",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Bank of Valletta",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "MT"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-27",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "detected": {
+     "date": "2026-12-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-28",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "securities_filing",
+   "impact": {
+    "services": [
+     "Internet banking",
+     "Mobile banking",
+     "Payments"
+    ],
+    "data_types": [
+     "basic customer data"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The bank's stock exchange announcement does not mention AI.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Bank of Valletta, Malta's largest bank, says it detected suspicious activity on December 27, 2026 that affected the confidentiality of certain customer information. It suspended internet and mobile banking, which were still closed on December 30 while some payments resumed. It says it has found no related unauthorized transactions.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Bank of Valletta",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bank of Valletta states in a stock exchange announcement of December 28, 2026 that suspicious activity detected on December 27 affected the confidentiality of certain customer information, that it suspended internet and mobile banking as a precaution, and that it has found no evidence of related unauthorized transactions.",
+     "sources": [
+      "SRC-02110a26e8"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C2",
+     "speaker": "Bank of Valletta",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Bank of Valletta says, as Reuters reports on December 30, 2026, that basic customer data was compromised but not passwords, PINs or transaction details, and that some services resumed after payments were disrupted for three days.",
+     "sources": [
+      "SRC-90f9242229"
+     ],
+     "date": "2026-12-30"
+    },
+    {
+     "id": "C3",
+     "speaker": "The Shift News",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "The Shift News reports that customers still could not use online and mobile banking on December 30, 2026.",
+     "sources": [
+      "SRC-be652b0194"
+     ],
+     "date": "2026-12-31"
+    }
+   ],
+   "first_seen": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "last_verified": "2027-01-01",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261227-bank-of-valletta"
+  },
+  {
+   "id": "EV-20261228-ayvens-bank",
+   "title": "Ayvens Bank blocks customer logins after detecting raised cyber activity",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-ayvens-bank",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Ayvens Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "NL"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-28",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-28",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Online savings accounts",
+     "Savings app"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The bank's notice does not mention AI.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 1,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Ayvens Bank, a Dutch savings bank, says it detected raised cyber activity and switched off customer logins on the evening of December 28, 2026 as a precaution. Logins through the website returned on December 29 and transfers on December 30. The savings app stayed unavailable.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Ayvens Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Ayvens Bank says on December 28, 2026 that it detected raised cyber activity and, as a precaution, switched off customer logins and the opening of new savings accounts.",
+     "sources": [
+      "SRC-bf678c763d"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C2",
+     "speaker": "Ayvens Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Ayvens Bank says that logins through its website returned at 19:00 on December 29, 2026 and transfers on December 30, and that its savings app stays unavailable for now.",
+     "sources": [
+      "SRC-bf678c763d"
+     ],
+     "date": "2026-12-30"
+    }
+   ],
+   "first_seen": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "last_verified": "2027-01-01",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261228-ayvens-bank"
+  },
+  {
+   "id": "EV-20261228-bng-bank",
+   "title": "Security incident at BNG Bank stops Dutch municipalities from paying benefits",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-bng-bank",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "BNG Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "NL"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-28",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-28",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Customer portal Mijn BNG",
+     "Outgoing payments by public bodies"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The bank's notice does not mention AI or a cause.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 3,
+     "claims": [
+      "#C2",
+      "#C3"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "BNG Bank, the house bank of most Dutch municipalities, says it took systems offline because of a security incident. Its customer portal has been closed since December 28, 2026 and stays closed until at least January 4, 2027. Municipalities could not pay benefits through it and used other banks. The bank was still investigating whether anyone had gained access.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "BNG Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BNG Bank says on December 31, 2026 that customers have been unable to use its portal Mijn BNG since the morning of December 28 because of a security incident, that it switched off systems itself as a precaution, and that the portal stays closed until at least Monday, January 4.",
+     "sources": [
+      "SRC-14bcc0643f"
+     ],
+     "date": "2026-12-31"
+    },
+    {
+     "id": "C2",
+     "speaker": "BNG Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "BNG Bank says municipalities cannot enter payments of benefits and living allowances in the portal, and that all customers known to have urgent payment problems have found another way, such as an account at another bank.",
+     "sources": [
+      "SRC-14bcc0643f"
+     ],
+     "date": "2026-12-31"
+    },
+    {
+     "id": "C3",
+     "speaker": "NOS",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "NOS reports on December 29, 2026 that the bank is investigating whether there was unauthorized access, that 116 residents of Wageningen had not received their weekly allowance, and that the Dutch NCSC finds it unclear whether the incidents at several banks are related.",
+     "sources": [
+      "SRC-10c01ef1a9"
+     ],
+     "date": "2026-12-29"
+    }
+   ],
+   "first_seen": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "last_verified": "2027-01-01",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261228-bng-bank"
+  },
+  {
+   "id": "EV-20261229-degroof-petercam",
+   "title": "Degroof Petercam closes its website and app as a precaution against cyber threats",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-degroof-petercam",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Degroof Petercam",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "BE"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-29",
+     "precision": "on_or_before",
+     "claims": [
+      "#C3"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-29",
+     "precision": "on_or_before",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "public website",
+     "mobile app"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI for this incident.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Degroof Petercam suspended its website and app as a precaution against cyber threats, Belga reports; ITdaily reports on December 29, 2026 that they had been offline for several days and that the core banking system was not affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Degroof Petercam",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Nagelmackers and Degroof Petercam say, as Belga reports through La Libre Belgique on December 29, 2026, that they temporarily suspended access to their websites and apps because of cyber threats, as a precaution so that their IT teams could run checks.",
+     "sources": [
+      "SRC-7389fd7f63"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C2",
+     "speaker": "Degroof Petercam",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Degroof Petercam told La Libre, as ITdaily reports, that it closed its website and app as a precaution because of a sharp increase in cyber threats across the sector, and that its core banking system is not affected.",
+     "sources": [
+      "SRC-57a589aead"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C3",
+     "speaker": "ITdaily",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "ITdaily reports on December 29, 2026 that the private bank's website and app had been offline for several days.",
+     "sources": [
+      "SRC-57a589aead"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C4",
+     "speaker": "Degroof Petercam",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Degroof Petercam says, as Der Standard reports on December 30, 2026, that its online services were unreachable for a second day as a precaution that gives its IT teams time for thorough checks.",
+     "sources": [
+      "SRC-fa50de0026"
+     ],
+     "date": "2026-12-30"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "last_updated": "2027-01-01",
+   "last_verified": "2027-01-01",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261229-degroof-petercam"
+  },
+  {
+   "id": "EV-20261229-nibc",
+   "title": "NIBC closes its savings platform twice, citing raised cyber activity",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "outage",
+    "precautionary_takedown"
+   ],
+   "outage_cause": "precautionary",
+   "response": "precautionary_takedown",
+   "entities": [
+    {
+     "entity": "ORG-nibc",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "NIBC Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "NL"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-29",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-29",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Online savings accounts"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read mentions AI in this event.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 2,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "NIBC, a Dutch savings bank, says it closed its savings platform on December 29, 2026 because of raised cyber activity. It reopened the platform that afternoon and closed it again on December 30. Customers still could not log in on December 31. The bank calls the closure a precaution and reports no intrusion.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "NIBC Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "NIBC says, as NOS reports, that it took its savings platform offline on December 29, 2026 because of raised cyber activity, let customers in again that afternoon and closed access again on December 30.",
+     "sources": [
+      "SRC-10c01ef1a9",
+      "SRC-52147dec81"
+     ],
+     "date": "2026-12-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "NIBC Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "NIBC says, as Businesswise reports on December 31, 2026, that the platform stays closed as a precaution because of continuing cyber activity and that new savings accounts cannot be opened.",
+     "sources": [
+      "SRC-9d7f2b146d"
+     ],
+     "date": "2026-12-31"
+    }
+   ],
+   "first_seen": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "last_verified": "2027-01-01",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261229-nibc"
   },
   {
    "id": "EV-20261230-rs-group",

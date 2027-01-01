@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--822337cb-6690-5bb0-9ff7-70e3f5880c71",
+ "id": "bundle--f7d570ae-7611-544b-8094-4a0e8f0d3bb7",
  "objects": [
   {
    "type": "identity",
@@ -798,6 +798,70 @@
   },
   {
    "type": "identity",
+   "id": "identity--f3516f7c-345f-53cf-ad9f-55a437abc503",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Ayvens Bank",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--3ec56f5a-500a-59ff-9769-619d2494688c",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Banca di Piacenza",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--7dce7dfc-ed50-56a0-ab60-4b7c1e38bbd0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Banca Generali",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--8a02dec8-a600-5339-8af2-0c7d73888c9a",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Banca Popolare Pugliese",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--681ecf38-6db1-5c0e-b0c3-233536d272da",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -900,6 +964,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Bank of Maharashtra",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--d63f9128-dc77-5fe3-a93d-b02437d19bb5",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Bank of Valletta",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -1159,6 +1239,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--a9725af2-aee0-5a04-8e20-e617ec6cc572",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "BNG Bank",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1463,6 +1559,22 @@
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--b8e4a7ea-b005-5f7f-980f-85728223717f",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Cegid",
+   "identity_class": "organization",
+   "sectors": [
+    "technology_telecom"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1998,6 +2110,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--f3854239-71c7-58df-a672-5a2118c13834",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "CSE Consorzio Servizi Bancari",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--534c6d3e-7899-5275-9d60-19be0d18c30f",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -2119,6 +2247,22 @@
    "identity_class": "organization",
    "sectors": [
     "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--17c4e4d5-ab5b-5c6a-a958-6bb7574c7533",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Degroof Petercam",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -4030,6 +4174,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--5e459ddb-7add-5626-9819-08c893f77299",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "La Cassa di Ravenna",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--7256a707-6889-5a06-959f-64452f875f6b",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -5006,6 +5166,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--c031d7a1-6279-57d4-8fff-d5236b189fb0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "NIBC Bank",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--77249729-69ee-5f63-8c6d-8636b37901c0",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -5895,6 +6071,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--deeadb69-d284-5b17-9ae1-cf6c4bd82408",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Qonto",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7351,6 +7543,22 @@
    "identity_class": "organization",
    "sectors": [
     "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--d012d1ae-8a8c-5108-8ac3-1d376099362e",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Thémis Banque",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -44836,6 +45044,111 @@
   },
   {
    "type": "incident",
+   "id": "incident--f102702d-956a-5fbd-a1ec-1cb242250c6b",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Cegid takes two banking platforms offline after an intrusion, cutting services at Qonto",
+   "description": "Cegid, a French business software maker, says it took two platforms that banks use offline after a security problem. Qonto says Cegid detected it on December 20, 2026, that about 22,000 of its customers lost the connection, and that small test payments were tried on a few accounts. Thémis Banque's online banking was also suspended.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261220-cegid",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261220-cegid"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain",
+    "fraud"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--3eb4e3f0-8fef-53ff-8f9b-08abab72631d",
+   "spec_version": "2.1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Cegid (asserts)",
+   "content": "Cegid says, as The Record reports, that it is investigating a security problem affecting its Cegid Relations Bancaires and Cegid Serveur Bancaire services and has taken both offline as a precaution; Infomatin dates its confirmation to Le Progrès to December 22, 2026.",
+   "authors": [
+    "Cegid"
+   ],
+   "object_refs": [
+    "incident--f102702d-956a-5fbd-a1ec-1cb242250c6b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--b34fe727-2f06-55ba-b06e-800349ff45d4",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Qonto (asserts)",
+   "content": "Qonto says that Cegid detected the incident on December 20, 2026, that it cut the connection, which about 22,000 of its customers used, and that its own systems were not compromised.",
+   "authors": [
+    "Qonto"
+   ],
+   "object_refs": [
+    "incident--f102702d-956a-5fbd-a1ec-1cb242250c6b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--fb981cb0-a29c-5a03-8892-9d788d47a585",
+   "spec_version": "2.1",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Qonto (asserts)",
+   "content": "Qonto reports low-value testing attempts on a very limited number of customer accounts and does not say whether any succeeded.",
+   "authors": [
+    "Qonto"
+   ],
+   "object_refs": [
+    "incident--f102702d-956a-5fbd-a1ec-1cb242250c6b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--136d1204-1f0c-593d-9bc0-82e77e4ab1ec",
+   "spec_version": "2.1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Melles750 (asserts)",
+   "content": "Melles750 reports that Thémis Banque's online banking is suspended into January 2027 after the intrusion at Cegid.",
+   "authors": [
+    "Melles750"
+   ],
+   "object_refs": [
+    "incident--f102702d-956a-5fbd-a1ec-1cb242250c6b"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--d09461cc-0008-5442-ba0e-5b832c530754",
    "spec_version": "2.1",
    "created": "2026-12-29T00:00:00.000Z",
@@ -47666,6 +47979,110 @@
   },
   {
    "type": "incident",
+   "id": "incident--8fa265cb-d7e6-5634-b9c8-e50580361651",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Attack on Italian bank supplier CSE cuts online banking for 5 million users",
+   "description": "CSE, which runs systems for 223 Italian banks, says it was attacked on December 24, 2026, through AI and from sites in Singapore and the Far East. It shut online and mobile banking until December 28 as a precaution, and again from December 31 to January 4. It says no customer data or money was taken.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261224-cse-consorzio-servizi-bancari",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261224-cse-consorzio-servizi-bancari"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "intrusion",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--c91f0e17-fa1c-5df0-98e2-254af6b91c90",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Vittorio Lombardi, chief executive of CSE (asserts)",
+   "content": "Vittorio Lombardi, chief executive of CSE, tells Quotidiano Nazionale that the attack took place on Christmas Eve \"via AI\" from sites in Singapore and the Far East, and that CSE's own monitoring caught it.",
+   "authors": [
+    "Vittorio Lombardi, chief executive of CSE"
+   ],
+   "object_refs": [
+    "incident--8fa265cb-d7e6-5634-b9c8-e50580361651"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a3605ba1-4d3b-58cd-91c5-147e56cf415b",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Vittorio Lombardi, chief executive of CSE (asserts)",
+   "content": "Vittorio Lombardi states that CSE suspended app and online banking and connections from abroad as a precaution from December 24 to 28, 2026, that it links 223 banks with 5 million online users, and that no customer data or money was taken.",
+   "authors": [
+    "Vittorio Lombardi, chief executive of CSE"
+   ],
+   "object_refs": [
+    "incident--8fa265cb-d7e6-5634-b9c8-e50580361651"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f6ae6660-4fb5-55dc-bdf4-79419eec69ef",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CSE (asserts)",
+   "content": "CSE says, as Il Fatto Quotidiano and Economy Magazine report, that it suspends online and mobile banking a second time as a precaution, from 18:00 on December 31, 2026 to 07:00 on January 4, 2027.",
+   "authors": [
+    "CSE"
+   ],
+   "object_refs": [
+    "incident--8fa265cb-d7e6-5634-b9c8-e50580361651"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0c56b1d5-24fd-55fd-b9a7-ca9997dcde07",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Italian government (asserts)",
+   "content": "The Italian government states on December 30, 2026 that 1,422 incidents with confirmed impact were recorded in Italy from October 1 to December 28, against 137 a year earlier, that AI, agentic AI in particular, contributes to this development, and that banks and their IT suppliers are among the targets.",
+   "authors": [
+    "Italian government"
+   ],
+   "object_refs": [
+    "incident--8fa265cb-d7e6-5634-b9c8-e50580361651"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--3c3d9c70-987f-5994-8faa-4d74a4cffbef",
    "spec_version": "2.1",
    "created": "2026-12-27T00:00:00.000Z",
@@ -48601,6 +49018,404 @@
    ],
    "object_refs": [
     "incident--a4ff1b43-d9aa-5891-9962-1682ef833802"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--daefc689-9729-5e29-9cb2-f153b12df35d",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Bank of Valletta suspends online banking after an incident exposes customer data",
+   "description": "Bank of Valletta, Malta's largest bank, says it detected suspicious activity on December 27, 2026 that affected the confidentiality of certain customer information. It suspended internet and mobile banking, which were still closed on December 30 while some payments resumed. It says it has found no related unauthorized transactions.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261227-bank-of-valletta",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261227-bank-of-valletta"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--08d893ba-1527-5a62-8ebc-689cdab67140",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bank of Valletta (asserts)",
+   "content": "Bank of Valletta states in a stock exchange announcement of December 28, 2026 that suspicious activity detected on December 27 affected the confidentiality of certain customer information, that it suspended internet and mobile banking as a precaution, and that it has found no evidence of related unauthorized transactions.",
+   "authors": [
+    "Bank of Valletta"
+   ],
+   "object_refs": [
+    "incident--daefc689-9729-5e29-9cb2-f153b12df35d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--4fcae744-fe1e-5c96-9d63-1137658f3df9",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Bank of Valletta (asserts)",
+   "content": "Bank of Valletta says, as Reuters reports on December 30, 2026, that basic customer data was compromised but not passwords, PINs or transaction details, and that some services resumed after payments were disrupted for three days.",
+   "authors": [
+    "Bank of Valletta"
+   ],
+   "object_refs": [
+    "incident--daefc689-9729-5e29-9cb2-f153b12df35d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--927cca3c-6e92-5035-9a9b-66f9d87c29e1",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "The Shift News (asserts)",
+   "content": "The Shift News reports that customers still could not use online and mobile banking on December 30, 2026.",
+   "authors": [
+    "The Shift News"
+   ],
+   "object_refs": [
+    "incident--daefc689-9729-5e29-9cb2-f153b12df35d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--e3c89727-472c-51a3-94fe-e845e9884548",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Ayvens Bank blocks customer logins after detecting raised cyber activity",
+   "description": "Ayvens Bank, a Dutch savings bank, says it detected raised cyber activity and switched off customer logins on the evening of December 28, 2026 as a precaution. Logins through the website returned on December 29 and transfers on December 30. The savings app stayed unavailable.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261228-ayvens-bank",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261228-ayvens-bank"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a84710c8-984b-5ecc-8d52-11bdd8d659df",
+   "spec_version": "2.1",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ayvens Bank (asserts)",
+   "content": "Ayvens Bank says on December 28, 2026 that it detected raised cyber activity and, as a precaution, switched off customer logins and the opening of new savings accounts.",
+   "authors": [
+    "Ayvens Bank"
+   ],
+   "object_refs": [
+    "incident--e3c89727-472c-51a3-94fe-e845e9884548"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--8a92729c-5312-5cf9-af4a-c4bd21955876",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ayvens Bank (asserts)",
+   "content": "Ayvens Bank says that logins through its website returned at 19:00 on December 29, 2026 and transfers on December 30, and that its savings app stays unavailable for now.",
+   "authors": [
+    "Ayvens Bank"
+   ],
+   "object_refs": [
+    "incident--e3c89727-472c-51a3-94fe-e845e9884548"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--d1756c75-699b-55e4-a05e-4292b1ca9d85",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Security incident at BNG Bank stops Dutch municipalities from paying benefits",
+   "description": "BNG Bank, the house bank of most Dutch municipalities, says it took systems offline because of a security incident. Its customer portal has been closed since December 28, 2026 and stays closed until at least January 4, 2027. Municipalities could not pay benefits through it and used other banks. The bank was still investigating whether anyone had gained access.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261228-bng-bank",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261228-bng-bank"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9cc2247e-36e6-50bd-ac00-149f7ff1c340",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BNG Bank (asserts)",
+   "content": "BNG Bank says on December 31, 2026 that customers have been unable to use its portal Mijn BNG since the morning of December 28 because of a security incident, that it switched off systems itself as a precaution, and that the portal stays closed until at least Monday, January 4.",
+   "authors": [
+    "BNG Bank"
+   ],
+   "object_refs": [
+    "incident--d1756c75-699b-55e4-a05e-4292b1ca9d85"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--72450758-0cc5-5185-9ae6-0a95b31e80db",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "BNG Bank (asserts)",
+   "content": "BNG Bank says municipalities cannot enter payments of benefits and living allowances in the portal, and that all customers known to have urgent payment problems have found another way, such as an account at another bank.",
+   "authors": [
+    "BNG Bank"
+   ],
+   "object_refs": [
+    "incident--d1756c75-699b-55e4-a05e-4292b1ca9d85"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--73d74573-a589-591c-8d4e-042661697212",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "NOS (asserts)",
+   "content": "NOS reports on December 29, 2026 that the bank is investigating whether there was unauthorized access, that 116 residents of Wageningen had not received their weekly allowance, and that the Dutch NCSC finds it unclear whether the incidents at several banks are related.",
+   "authors": [
+    "NOS"
+   ],
+   "object_refs": [
+    "incident--d1756c75-699b-55e4-a05e-4292b1ca9d85"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--ed58b9e1-881e-55a1-895f-623ec93cf747",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Degroof Petercam closes its website and app as a precaution against cyber threats",
+   "description": "Degroof Petercam suspended its website and app as a precaution against cyber threats, Belga reports; ITdaily reports on December 29, 2026 that they had been offline for several days and that the core banking system was not affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261229-degroof-petercam",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261229-degroof-petercam"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a9a23719-c65f-5f10-86e3-c7ec9dcbd418",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Degroof Petercam (asserts)",
+   "content": "Nagelmackers and Degroof Petercam say, as Belga reports through La Libre Belgique on December 29, 2026, that they temporarily suspended access to their websites and apps because of cyber threats, as a precaution so that their IT teams could run checks.",
+   "authors": [
+    "Degroof Petercam"
+   ],
+   "object_refs": [
+    "incident--ed58b9e1-881e-55a1-895f-623ec93cf747"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f3f96d92-4fbe-5cb4-bfec-d3185a64c58a",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Degroof Petercam (asserts)",
+   "content": "Degroof Petercam told La Libre, as ITdaily reports, that it closed its website and app as a precaution because of a sharp increase in cyber threats across the sector, and that its core banking system is not affected.",
+   "authors": [
+    "Degroof Petercam"
+   ],
+   "object_refs": [
+    "incident--ed58b9e1-881e-55a1-895f-623ec93cf747"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1b443f16-686f-57e4-be4f-644adba80837",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "ITdaily (asserts)",
+   "content": "ITdaily reports on December 29, 2026 that the private bank's website and app had been offline for several days.",
+   "authors": [
+    "ITdaily"
+   ],
+   "object_refs": [
+    "incident--ed58b9e1-881e-55a1-895f-623ec93cf747"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--eeb211a1-a461-5efb-89f8-4e64302a356d",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Degroof Petercam (asserts)",
+   "content": "Degroof Petercam says, as Der Standard reports on December 30, 2026, that its online services were unreachable for a second day as a precaution that gives its IT teams time for thorough checks.",
+   "authors": [
+    "Degroof Petercam"
+   ],
+   "object_refs": [
+    "incident--ed58b9e1-881e-55a1-895f-623ec93cf747"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--e4671cd7-eaeb-5f4b-8f18-5b896b695407",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "NIBC closes its savings platform twice, citing raised cyber activity",
+   "description": "NIBC, a Dutch savings bank, says it closed its savings platform on December 29, 2026 because of raised cyber activity. It reopened the platform that afternoon and closed it again on December 30. Customers still could not log in on December 31. The bank calls the closure a precaution and reports no intrusion.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261229-nibc",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261229-nibc"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "outage",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--81ede130-f617-5cef-b0d3-2ee2714fcfad",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "NIBC Bank (asserts)",
+   "content": "NIBC says, as NOS reports, that it took its savings platform offline on December 29, 2026 because of raised cyber activity, let customers in again that afternoon and closed access again on December 30.",
+   "authors": [
+    "NIBC Bank"
+   ],
+   "object_refs": [
+    "incident--e4671cd7-eaeb-5f4b-8f18-5b896b695407"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--f7a24344-7cfb-5f20-9f74-54379c652908",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "NIBC Bank (asserts)",
+   "content": "NIBC says, as Businesswise reports on December 31, 2026, that the platform stays closed as a precaution because of continuing cyber activity and that new savings accounts cannot be opened.",
+   "authors": [
+    "NIBC Bank"
+   ],
+   "object_refs": [
+    "incident--e4671cd7-eaeb-5f4b-8f18-5b896b695407"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -56848,6 +57663,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--75640257-f0a7-5cd6-8b55-57cc087f09c3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--f102702d-956a-5fbd-a1ec-1cb242250c6b",
+   "target_ref": "identity--b8e4a7ea-b005-5f7f-980f-85728223717f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--a1721157-fcc3-5c82-9f73-2b9f1ade5153",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -57450,6 +58279,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--d9e29f71-beae-5971-b035-0d3f14e1bf65",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--8fa265cb-d7e6-5634-b9c8-e50580361651",
+   "target_ref": "identity--f3854239-71c7-58df-a672-5a2118c13834",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--dcba8bab-88e2-5962-bf10-ffd42569e786",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -57612,6 +58455,76 @@
    "relationship_type": "related-to",
    "source_ref": "incident--a4ff1b43-d9aa-5891-9962-1682ef833802",
    "target_ref": "identity--abcad2df-69f5-5952-b717-07a1ba83e7a9",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--bba9a5fc-97f8-5c06-a742-949236bb86fa",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--daefc689-9729-5e29-9cb2-f153b12df35d",
+   "target_ref": "identity--d63f9128-dc77-5fe3-a93d-b02437d19bb5",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--00feef7b-640b-59b9-8c4c-baa59a772ac0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--e3c89727-472c-51a3-94fe-e845e9884548",
+   "target_ref": "identity--f3516f7c-345f-53cf-ad9f-55a437abc503",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--3bf1f4c4-40c8-57d4-90aa-bbcdd5896332",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d1756c75-699b-55e4-a05e-4292b1ca9d85",
+   "target_ref": "identity--a9725af2-aee0-5a04-8e20-e617ec6cc572",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--669d0acd-b001-5ca4-8047-8ec2f5b1f5f3",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--ed58b9e1-881e-55a1-895f-623ec93cf747",
+   "target_ref": "identity--17c4e4d5-ab5b-5c6a-a958-6bb7574c7533",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--61c84831-573f-506a-94bf-6327f1276385",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--e4671cd7-eaeb-5f4b-8f18-5b896b695407",
+   "target_ref": "identity--c031d7a1-6279-57d4-8fff-d5236b189fb0",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
