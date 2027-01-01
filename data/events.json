@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2027-01-01T06:10:10Z",
+  "generated": "2027-01-01T06:14:52Z",
   "data_cutoff": "2027-01-01",
   "counts": {
-   "events": 511,
+   "events": 512,
    "campaigns": 19,
-   "entities": 557,
+   "entities": 558,
    "tools": 16,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1046
+   "sources": 1048
   }
  },
  "events": [
@@ -62164,7 +62164,7 @@
      "sources": [
       "SRC-13ff296b2b"
      ],
-     "date": "2026-12-25"
+     "date": "2026-12-24"
     }
    ],
    "first_seen": "2027-01-01",
@@ -63880,6 +63880,156 @@
     "health"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261221-erkapharm"
+  },
+  {
+   "id": "EV-20261221-hanseatic-bank",
+   "title": "Hanseatic Bank shuts online banking and app after an attack through a supplier",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-hanseatic-bank",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Hanseatic Bank",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "dates": {
+    "started": {
+     "date": "2026-12-21",
+     "precision": "on_or_before",
+     "claims": [
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-29",
+     "precision": "day",
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "Online banking",
+     "Mobile banking app",
+     "Online product applications"
+    ],
+    "data_types": [
+     "names",
+     "dates of birth",
+     "postal addresses",
+     "phone numbers",
+     "email addresses"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "The bank's statements, as reported, do not mention AI.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": 3,
+     "claims": [
+      "#C2"
+     ]
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 2,
+     "claims": [
+      "#C3"
+     ]
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "Hanseatic Bank, a German bank with more than a million customers, says it was attacked through a third-party provider it does not name. Online banking and the app have been closed since December 21, 2026. The bank told customers of the attack on December 29 and says personal data of a limited number of them was affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Hanseatic Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Hanseatic Bank says, as Der Standard reports on December 30, 2026, that it found an anomaly in its IT caused by a third-party provider, then shut its online banking and app, and that personal data of a limited number of customers was affected without known financial loss.",
+     "sources": [
+      "SRC-fa50de0026",
+      "SRC-603891e77b"
+     ],
+     "date": "2026-12-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "IT Finanzmagazin",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "IT Finanzmagazin reports that customers have been locked out of online banking and the app since December 21, 2026, that the bank spoke of technical updates until December 28, and that customers learned of the attack a day later.",
+     "sources": [
+      "SRC-2d91fa6159"
+     ],
+     "date": "2026-12-30"
+    },
+    {
+     "id": "C3",
+     "speaker": "Hanseatic Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Hanseatic Bank's email to affected customers, as IT Finanzmagazin reports, lists names, dates of birth, postal addresses, phone numbers and email addresses among the affected data and says the attack came through a service provider.",
+     "sources": [
+      "SRC-2d91fa6159"
+     ],
+     "date": "2026-12-29"
+    }
+   ],
+   "first_seen": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "last_verified": "2027-01-01",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261221-hanseatic-bank"
   },
   {
    "id": "EV-20261221-hellofresh",
@@ -67740,6 +67890,17 @@
       "SRC-96d060127c"
      ],
      "date": "2026-12-30"
+    },
+    {
+     "id": "C5",
+     "speaker": "Vittorio Lombardi, chief executive of CSE",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Vittorio Lombardi tells La Repubblica, as Economy Magazine reports, that CSE closes its digital channels a second time because it does not want to take risks during the holidays; the article adds that CSE uses the days to fix weaknesses that AI tools make easier to find.",
+     "sources": [
+      "SRC-0974bcb1b3"
+     ],
+     "date": "2026-12-31"
     }
    ],
    "first_seen": "2027-01-01",
@@ -69686,6 +69847,17 @@
       "SRC-bf678c763d"
      ],
      "date": "2026-12-30"
+    },
+    {
+     "id": "C3",
+     "speaker": "Ayvens Bank",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Ayvens Bank says, as NOS reports on December 29, 2026, that it has more than 280,000 customers and no indication that money is missing or personal data has reached the wrong hands.",
+     "sources": [
+      "SRC-10c01ef1a9"
+     ],
+     "date": "2026-12-29"
     }
    ],
    "first_seen": "2027-01-01",
@@ -69820,6 +69992,17 @@
      "speaker_type": "press",
      "stance": "asserts",
      "statement": "NOS reports on December 29, 2026 that the bank is investigating whether there was unauthorized access, that 116 residents of Wageningen had not received their weekly allowance, and that the Dutch NCSC finds it unclear whether the incidents at several banks are related.",
+     "sources": [
+      "SRC-10c01ef1a9"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C4",
+     "speaker": "NOS",
+     "speaker_type": "press",
+     "stance": "asserts",
+     "statement": "NOS reports on December 29, 2026 that BNG Bank notified the Dutch data protection authority and the central bank of the incident, and that most Dutch municipalities could not make payments in their usual way.",
      "sources": [
       "SRC-10c01ef1a9"
      ],

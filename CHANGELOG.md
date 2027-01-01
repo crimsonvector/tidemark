@@ -2,6 +2,10 @@
 
 ## 2027-01-01
 
+- Added: EV-20261221-hanseatic-bank, Hanseatic Bank shuts online banking and app after an attack through a supplier
+
+## 2027-01-01
+
 - Added: EV-20261220-cegid, Cegid takes two banking platforms offline after an intrusion, cutting services at Qonto
 - Added: EV-20261224-cse-consorzio-servizi-bancari, Attack on Italian bank supplier CSE cuts online banking for 5 million users
 - Added: EV-20261227-bank-of-valletta, Bank of Valletta suspends online banking after an incident exposes customer data

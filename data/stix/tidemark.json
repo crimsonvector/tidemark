@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--f7d570ae-7611-544b-8094-4a0e8f0d3bb7",
+ "id": "bundle--f2b088df-07ad-5ea4-82dc-fc1fa3d342c3",
  "objects": [
   {
    "type": "identity",
@@ -3188,6 +3188,22 @@
    "modified": "2026-12-17T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "name": "Grinex",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--f36059d7-f097-5484-99f0-a1150c910f5b",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Hanseatic Bank",
    "identity_class": "organization",
    "sectors": [
     "finance_insurance"
@@ -45132,7 +45148,7 @@
    "type": "note",
    "id": "note--136d1204-1f0c-593d-9bc0-82e77e4ab1ec",
    "spec_version": "2.1",
-   "created": "2026-12-25T00:00:00.000Z",
+   "created": "2026-12-24T00:00:00.000Z",
    "modified": "2027-01-01T00:00:00.000Z",
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "Melles750 (asserts)",
@@ -46047,6 +46063,92 @@
    ],
    "object_refs": [
     "incident--5fc2b410-f05f-5594-8eb4-b40ae4e31fb7"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--b59374e6-acd8-5691-865a-dd94c745f30c",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Hanseatic Bank shuts online banking and app after an attack through a supplier",
+   "description": "Hanseatic Bank, a German bank with more than a million customers, says it was attacked through a third-party provider it does not name. Online banking and the app have been closed since December 21, 2026. The bank told customers of the attack on December 29 and says personal data of a limited number of them was affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261221-hanseatic-bank",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261221-hanseatic-bank"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "outage",
+    "precautionary_takedown",
+    "supply_chain"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5ab003af-e510-52cc-b4f5-207920bc9198",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hanseatic Bank (asserts)",
+   "content": "Hanseatic Bank says, as Der Standard reports on December 30, 2026, that it found an anomaly in its IT caused by a third-party provider, then shut its online banking and app, and that personal data of a limited number of customers was affected without known financial loss.",
+   "authors": [
+    "Hanseatic Bank"
+   ],
+   "object_refs": [
+    "incident--b59374e6-acd8-5691-865a-dd94c745f30c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--62a6efa3-d134-5d3c-9fef-0808b0d3b0b0",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "IT Finanzmagazin (asserts)",
+   "content": "IT Finanzmagazin reports that customers have been locked out of online banking and the app since December 21, 2026, that the bank spoke of technical updates until December 28, and that customers learned of the attack a day later.",
+   "authors": [
+    "IT Finanzmagazin"
+   ],
+   "object_refs": [
+    "incident--b59374e6-acd8-5691-865a-dd94c745f30c"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--2431212c-f77d-56de-97ac-309e3cbc3907",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Hanseatic Bank (asserts)",
+   "content": "Hanseatic Bank's email to affected customers, as IT Finanzmagazin reports, lists names, dates of birth, postal addresses, phone numbers and email addresses among the affected data and says the attack came through a service provider.",
+   "authors": [
+    "Hanseatic Bank"
+   ],
+   "object_refs": [
+    "incident--b59374e6-acd8-5691-865a-dd94c745f30c"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -48082,6 +48184,25 @@
    ]
   },
   {
+   "type": "note",
+   "id": "note--b0857d4c-2a9d-5dd7-9b7f-beb24c5b7da8",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Vittorio Lombardi, chief executive of CSE (asserts)",
+   "content": "Vittorio Lombardi tells La Repubblica, as Economy Magazine reports, that CSE closes its digital channels a second time because it does not want to take risks during the holidays; the article adds that CSE uses the days to fix weaknesses that AI tools make easier to find.",
+   "authors": [
+    "Vittorio Lombardi, chief executive of CSE"
+   ],
+   "object_refs": [
+    "incident--8fa265cb-d7e6-5634-b9c8-e50580361651"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
    "type": "incident",
    "id": "incident--3c3d9c70-987f-5994-8faa-4d74a4cffbef",
    "spec_version": "2.1",
@@ -49173,6 +49294,25 @@
    ]
   },
   {
+   "type": "note",
+   "id": "note--37944aa1-fcdf-5796-b392-46fc61d736da",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Ayvens Bank (asserts)",
+   "content": "Ayvens Bank says, as NOS reports on December 29, 2026, that it has more than 280,000 customers and no indication that money is missing or personal data has reached the wrong hands.",
+   "authors": [
+    "Ayvens Bank"
+   ],
+   "object_refs": [
+    "incident--e3c89727-472c-51a3-94fe-e845e9884548"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
    "type": "incident",
    "id": "incident--d1756c75-699b-55e4-a05e-4292b1ca9d85",
    "spec_version": "2.1",
@@ -49245,6 +49385,25 @@
    "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
    "abstract": "NOS (asserts)",
    "content": "NOS reports on December 29, 2026 that the bank is investigating whether there was unauthorized access, that 116 residents of Wageningen had not received their weekly allowance, and that the Dutch NCSC finds it unclear whether the incidents at several banks are related.",
+   "authors": [
+    "NOS"
+   ],
+   "object_refs": [
+    "incident--d1756c75-699b-55e4-a05e-4292b1ca9d85"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--1a1cb57c-8350-56f1-b6b6-05dcde0495ac",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "NOS (asserts)",
+   "content": "NOS reports on December 29, 2026 that BNG Bank notified the Dutch data protection authority and the central bank of the incident, and that most Dutch municipalities could not make payments in their usual way.",
    "authors": [
     "NOS"
    ],
@@ -57839,6 +57998,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--5fc2b410-f05f-5594-8eb4-b40ae4e31fb7",
    "target_ref": "identity--711ca6c5-83ad-570e-8110-699b5863ecf3",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--b369a98c-92f0-5a90-90e2-dc567977c6a0",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--b59374e6-acd8-5691-865a-dd94c745f30c",
+   "target_ref": "identity--f36059d7-f097-5484-99f0-a1150c910f5b",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
