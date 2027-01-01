@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2027-01-01T06:14:52Z",
+  "generated": "2027-01-01T11:41:47Z",
   "data_cutoff": "2027-01-01",
   "counts": {
-   "events": 512,
-   "campaigns": 19,
-   "entities": 558,
+   "events": 517,
+   "campaigns": 20,
+   "entities": 563,
    "tools": 16,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1048
+   "sources": 1054
   }
  },
  "events": [
@@ -28227,6 +28227,113 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261114-prism-medical-products"
   },
   {
+   "id": "EV-20261114-uchealth",
+   "title": "UCHealth reports a health data breach affecting 128,968 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-uchealth",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "UCHealth",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-14",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "UCHealth, a Colorado healthcare provider, reported a breach of protected health information affecting 128,968 people to the US Department of Health and Human Services on November 14, 2026. The department's breach portal lists it as a hacking or IT incident involving network server, other. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "UCHealth",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on November 14, 2026 by University of Colorado Health Affiliated Covered Entity (CO), a healthcare provider, covering 128,968 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server, other.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2027-01-01"
+    }
+   ],
+   "first_seen": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "last_verified": "2027-01-01",
+   "clients": [],
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261114-uchealth"
+  },
+  {
    "id": "EV-20261115-agco",
    "title": "AGCO reports unauthorized access to systems of its precision agriculture unit",
    "status": "published",
@@ -30750,6 +30857,113 @@
     "retail_consumer"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261118-unnamed-company-gambit-extortion"
+  },
+  {
+   "id": "EV-20261118-valley-family-health-care",
+   "title": "Valley Family Health Care reports a health data breach affecting 117,810 people",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "none_reported",
+   "entities": [
+    {
+     "entity": "ORG-valley-family-health-care",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Valley Family Health Care",
+     "kind": "company",
+     "sector_group": "health",
+     "sector_name": "Health care",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "dates": {
+    "disclosed": {
+     "date": "2026-11-18",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "regulator_notice",
+   "impact": {
+    "services": [],
+    "data_types": [
+     "protected health information"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported. The portal entry names no attacker or method.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "High",
+   "summary": "Valley Family Health Care, an Idaho healthcare provider, reported a breach of protected health information affecting 117,810 people to the US Department of Health and Human Services on November 18, 2026. The department's breach portal lists it as a hacking or IT incident involving network server. The entry gives no dates for the incident itself.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Valley Family Health Care",
+     "speaker_type": "regulator_filing",
+     "stance": "asserts",
+     "statement": "The breach portal of the US Department of Health and Human Services lists a report filed on November 18, 2026 by Valley Family Health Care, Inc. (ID), a healthcare provider, covering 117,810 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+     "sources": [
+      "SRC-7003f7c703"
+     ],
+     "date": "2027-01-01"
+    }
+   ],
+   "first_seen": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "last_verified": "2027-01-01",
+   "clients": [],
+   "sector_groups": [
+    "health"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261118-valley-family-health-care"
   },
   {
    "id": "EV-20261119-fbi-national-crime-information-center",
@@ -68078,6 +68292,131 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261224-france-ministry-of-the-interior"
   },
   {
+   "id": "EV-20261224-new-zealand-police",
+   "title": "New Zealand Police says attackers retrieved some information from a vendor-run system",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach",
+    "supply_chain",
+    "precautionary_takedown"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-new-zealand-police",
+     "role": "victim",
+     "identification": "named_by_official",
+     "name": "New Zealand Police",
+     "kind": "government",
+     "sector_group": "government",
+     "sector_name": "Government and public administration",
+     "government_level": "national"
+    }
+   ],
+   "countries": [
+    "NZ"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-24",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-27",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "government_statement",
+   "impact": {
+    "services": [
+     "an externally provided police system run by a vendor",
+     "Media Event Publisher",
+     "Vetting Portal"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No AI involvement is reported in the sources read.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "New Zealand Police said that attackers retrieved some information from an externally provided system on December 24, 2026 before the vendor shut it down, and that core operational systems were not affected. On December 31 it said some applications, including the Vetting Portal, were offline as a precaution after suspicious activity on a web server.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "New Zealand Police",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "New Zealand Police chief information officer Matt Winter told RNZ that suspicious activity was noticed on one of its externally provided systems on December 24, 2026, that the vendor and its cyber security centre shut down the system and contained the attack, that attackers managed to retrieve some information, and that core operational systems were not affected, as 1News carries the RNZ report on December 27.",
+     "sources": [
+      "SRC-28abe1a908"
+     ],
+     "date": "2026-12-27"
+    },
+    {
+     "id": "C2",
+     "speaker": "New Zealand Police",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "New Zealand Police chief information officer Matt Winter told 1News on December 31, 2026 that police are investigating suspicious activity on a web server, have taken some applications offline as a precaution, including the Media Event Publisher and the Vetting Portal, and that core operational systems are not affected.",
+     "sources": [
+      "SRC-6bea60fa74"
+     ],
+     "date": "2026-12-31"
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "last_updated": "2027-01-01",
+   "last_verified": "2026-12-27",
+   "clients": [],
+   "sector_groups": [
+    "government"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261224-new-zealand-police"
+  },
+  {
    "id": "EV-20261224-northern-arizona-university",
    "title": "Northern Arizona University closes its student, HR and finance portals after an incident",
    "status": "published",
@@ -69353,6 +69692,142 @@
    "url": "https://crimsonvector.com/tidemark/#EV-20261226-nagelmackers"
   },
   {
+   "id": "EV-20261226-singapore-pools",
+   "title": "Singapore Pools says identity data of about 494,000 customers was accessed",
+   "status": "published",
+   "lane": "B",
+   "event_types": [
+    "intrusion",
+    "data_breach"
+   ],
+   "outage_cause": null,
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-singapore-pools",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "Singapore Pools",
+     "kind": "company",
+     "sector_group": "retail_consumer",
+     "sector_name": "Retail and consumer services",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "SG"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-26",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-29",
+     "precision": "day",
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "customer identity verification system"
+    ],
+    "data_types": [
+     "names",
+     "identification numbers",
+     "residential addresses",
+     "dates of birth",
+     "nationalities",
+     "identity verification documents"
+    ]
+   },
+   "ai_link": {
+    "level": 0,
+    "modifiers": [],
+    "roles": [],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "No source read ties AI to this incident. Anadolu Agency says recent attacks in Singapore involved AI tools and that no such connection has been established for this breach.",
+    "claims": [],
+    "level_name": "None",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": 2,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "criticality": {
+     "score": 0,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": 3,
+     "claims": [
+      "#C1",
+      "#C2"
+     ]
+    },
+    "consequence": {
+     "score": null,
+     "claims": []
+    }
+   },
+   "confidence": "Moderate",
+   "summary": "Singapore Pools says unauthorized access to its customer identity verification system was detected on December 26, 2026, exposing names, identification numbers, addresses, dates of birth and nationalities of about 494,000 people and about 500 verification documents. It says betting accounts, passwords and balances were not accessed and the affected system is suspended.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Singapore Pools",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Singapore Pools said on December 29, 2026, as The Straits Times reports through The Star, that an incident detected on December 26 exposed names, identification numbers, residential addresses, dates of birth and nationalities of about 494,000 people who verified their identities at branches or by video call, with about 500 supporting documents, that Singpass users were not affected, that the onboarding system is suspended and that betting operations continue as usual.",
+     "sources": [
+      "SRC-9ab180b811"
+     ],
+     "date": "2026-12-29"
+    },
+    {
+     "id": "C2",
+     "speaker": "Singapore Pools",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "Singapore Pools confirmed on December 29, 2026, as Anadolu Agency reports citing Bloomberg, unauthorized access to its customer identity verification system detected on December 26 affecting about 494,000 customers, and said betting accounts, passwords and account balances were not accessed and no unauthorized betting or financial transactions occurred.",
+     "sources": [
+      "SRC-8d23c59766"
+     ],
+     "date": "2026-12-29"
+    }
+   ],
+   "first_seen": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "last_verified": "2027-01-01",
+   "clients": [],
+   "sector_groups": [
+    "retail_consumer"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261226-singapore-pools"
+  },
+  {
    "id": "EV-20261227-axis-bank",
    "title": "Axis Bank reports a cyber security incident to the stock exchanges",
    "status": "published",
@@ -70017,6 +70492,135 @@
     "finance_insurance"
    ],
    "url": "https://crimsonvector.com/tidemark/#EV-20261228-bng-bank"
+  },
+  {
+   "id": "EV-20261229-cex-io",
+   "title": "CEX.IO pauses deposits and withdrawals after an attack on its internal services",
+   "status": "published",
+   "lane": "A",
+   "event_types": [
+    "ddos",
+    "intrusion",
+    "outage"
+   ],
+   "outage_cause": "cyber_confirmed",
+   "response": "containment_takedown",
+   "entities": [
+    {
+     "entity": "ORG-cex-io",
+     "role": "victim",
+     "identification": "named_by_victim",
+     "name": "CEX.IO",
+     "kind": "company",
+     "sector_group": "finance_insurance",
+     "sector_name": "Finance and insurance",
+     "government_level": null
+    }
+   ],
+   "countries": [
+    "ZZ"
+   ],
+   "dates": {
+    "detected": {
+     "date": "2026-12-29",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    },
+    "disclosed": {
+     "date": "2026-12-30",
+     "precision": "day",
+     "claims": [
+      "#C1"
+     ]
+    }
+   },
+   "disclosure_channel": "company_statement",
+   "impact": {
+    "services": [
+     "fiat and crypto deposits",
+     "withdrawals"
+    ],
+    "data_types": []
+   },
+   "ai_link": {
+    "level": 2,
+    "modifiers": [],
+    "roles": [
+     "unspecified"
+    ],
+    "tools": [],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "CEX.IO, the victim, says on its own blog that the attack combined denial of service with methods that likely involved AI tools. It names no tool, model or method and gives no evidence, so the level is L2.",
+    "claims": [
+     "#C1"
+    ],
+    "level_name": "Asserted",
+    "tool_names": []
+   },
+   "campaigns": [],
+   "severity": {
+    "duration": {
+     "score": null,
+     "claims": []
+    },
+    "reach": {
+     "score": null,
+     "claims": []
+    },
+    "criticality": {
+     "score": 2,
+     "claims": [
+      "#C1"
+     ]
+    },
+    "data": {
+     "score": null,
+     "claims": []
+    },
+    "consequence": {
+     "score": 1,
+     "claims": [
+      "#C2"
+     ]
+    }
+   },
+   "confidence": "High",
+   "summary": "CEX.IO, a cryptocurrency exchange, says an attack on its internal services detected on December 29, 2026 combined denial of service with methods likely involving AI tools. It paused deposits and withdrawals as a precaution, restored them by 11:37 UTC on December 30, and says it has found no sign that customer funds were affected.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "CEX.IO",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "CEX.IO says on its blog on December 30, 2026 that its monitoring tools detected unusual activity on one of its internal systems on December 29, that the attack was directed at its internal services, and that \"It combined DDoS with methods that likely involved AI tools.\"",
+     "sources": [
+      "SRC-7ef92acfd3"
+     ],
+     "date": "2026-12-30"
+    },
+    {
+     "id": "C2",
+     "speaker": "CEX.IO",
+     "speaker_type": "victim",
+     "stance": "asserts",
+     "statement": "CEX.IO says it paused fiat and crypto deposits and withdrawals as a precaution, that deposits were available again by 09:24 UTC and withdrawals and other services by 11:37 UTC on December 30, that spot and margin trading stayed available, and that it has so far found no evidence that customer funds were affected.",
+     "sources": [
+      "SRC-7ef92acfd3"
+     ],
+     "date": "2026-12-30"
+    }
+   ],
+   "first_seen": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "last_verified": "2027-01-01",
+   "clients": [],
+   "sector_groups": [
+    "finance_insurance"
+   ],
+   "url": "https://crimsonvector.com/tidemark/#EV-20261229-cex-io"
   },
   {
    "id": "EV-20261229-degroof-petercam",

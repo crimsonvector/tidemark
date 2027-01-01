@@ -2,6 +2,14 @@
 
 ## 2027-01-01
 
+- Added: EV-20261114-uchealth, UCHealth reports a health data breach affecting 128,968 people
+- Added: EV-20261118-valley-family-health-care, Valley Family Health Care reports a health data breach affecting 117,810 people
+- Added: EV-20261224-new-zealand-police, New Zealand Police says attackers retrieved some information from a vendor-run system
+- Added: EV-20261226-singapore-pools, Singapore Pools says identity data of about 494,000 customers was accessed
+- Added: EV-20261229-cex-io, CEX.IO pauses deposits and withdrawals after an attack on its internal services
+
+## 2027-01-01
+
 - Added: EV-20261221-hanseatic-bank, Hanseatic Bank shuts online banking and app after an attack through a supplier
 
 ## 2027-01-01

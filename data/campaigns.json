@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2027-01-01T06:14:44Z",
+  "generated": "2027-01-01T11:41:47Z",
   "data_cutoff": "2027-01-01",
   "counts": {
-   "events": 512,
-   "campaigns": 19,
-   "entities": 558,
+   "events": 517,
+   "campaigns": 20,
+   "entities": 563,
    "tools": 16,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1048
+   "sources": 1054
   }
  },
  "campaigns": [
@@ -925,6 +925,91 @@
    ],
    "first_seen": "2026-12-17",
    "last_updated": "2026-12-17",
+   "members": []
+  },
+  {
+   "id": "CMP-caravancrawler-2026",
+   "name": "CaravanCrawler intrusions across Uzbekistan, documented by Group-IB",
+   "kind": "operator",
+   "status": "published",
+   "first_public": {
+    "date": "2026-12-28",
+    "precision": "day",
+    "claims": [
+     "#C1"
+    ]
+   },
+   "operators": [
+    "CaravanCrawler"
+   ],
+   "tools": [
+    "TOOL-pentestcode",
+    "TOOL-glm"
+   ],
+   "vulnerabilities": [],
+   "ai_link": {
+    "level": 4,
+    "modifiers": [],
+    "roles": [
+     "initial_access",
+     "operations",
+     "scale_automation"
+    ],
+    "tools": [
+     "TOOL-pentestcode",
+     "TOOL-glm"
+    ],
+    "vulnerabilities": [],
+    "defender_use": false,
+    "rationale": "Group-IB publishes findings from the operator's exposed framework files, including engagement state, decision and change logs, agent reports and the model configuration, names PentestCode and Z.ai's GLM-5.3, and publishes the server address as an indicator. Published technical evidence ties named tools to the operation, so the level is L4.",
+    "claims": [
+     "#C1",
+     "#C2"
+    ],
+    "level_name": "Evidenced",
+    "tool_names": [
+     "PentestCode",
+     "GLM"
+    ]
+   },
+   "summary": "Group-IB reports that an operator it calls CaravanCrawler ran the PentestCode multi-agent framework on Z.ai's GLM-5.3 model against Uzbek address space for about 16 hours on October 12 and 13, 2026, and that the agents logged access to 37 systems in government, finance, telecommunications and hosting. It names no victim and says success is unknown.",
+   "claims": [
+    {
+     "id": "C1",
+     "speaker": "Group-IB",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Group-IB reports that files on an exposed server show an operator it calls CaravanCrawler running PentestCode, an open-source multi-agent penetration-testing framework driven by a language model, configured with Z.ai's GLM-5.3 model, against all 224 IPv4 prefixes announced for Uzbekistan from 13:00 UTC on October 12 to 05:14 UTC on October 13, 2026.",
+     "sources": [
+      "SRC-a8331014a3"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C2",
+     "speaker": "Group-IB",
+     "speaker_type": "vendor",
+     "stance": "asserts",
+     "statement": "Group-IB reports that the agents recorded 9,378 hosts and logged access to 37 systems across government, financial, telecommunications, hosting and enterprise organizations, one of them a honeypot, that every flaw they exploited was already public, that the files held more than 400,000 credentials for Uzbek services, and that whether the attacks succeeded is unknown. It names no victim.",
+     "sources": [
+      "SRC-a8331014a3"
+     ],
+     "date": "2026-12-28"
+    },
+    {
+     "id": "C3",
+     "speaker": "Cybersecurity Center under the State Security Service of Uzbekistan",
+     "speaker_type": "government",
+     "stance": "asserts",
+     "statement": "The Cybersecurity Center under Uzbekistan's State Security Service told Gazeta.uz on December 30, 2026 that it has Group-IB's information and is studying it, and said the information is not confirmed. It gave no count of affected systems and named no organization.",
+     "sources": [
+      "SRC-f453004cf3"
+     ],
+     "date": "2026-12-30"
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "last_updated": "2027-01-01",
    "members": []
   },
   {

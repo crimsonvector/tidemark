@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--f2b088df-07ad-5ea4-82dc-fc1fa3d342c3",
+ "id": "bundle--3092710a-3c7a-5586-a0f9-748b5767769b",
  "objects": [
   {
    "type": "identity",
@@ -1607,6 +1607,22 @@
    "identity_class": "organization",
    "sectors": [
     "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--7bc7f0d9-04f6-59f2-8f9b-b70212c8be24",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "CEX.IO",
+   "identity_class": "organization",
+   "sectors": [
+    "finance_insurance"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -5102,6 +5118,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--55d1320a-ceaf-5443-9193-cafa82921817",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "New Zealand Police",
+   "identity_class": "organization",
+   "sectors": [
+    "government"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--bff0cf4a-281c-5111-a507-babaf597da99",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -6846,6 +6878,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--1aba4ec9-9f3d-51ad-a04a-1852e5f9ebf1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Singapore Pools",
+   "identity_class": "organization",
+   "sectors": [
+    "retail_consumer"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--48ddd12c-988b-5580-9bef-dde86dc367e8",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -7918,6 +7966,22 @@
   },
   {
    "type": "identity",
+   "id": "identity--a604bddb-0904-55ac-a986-f1b9efd988e1",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "UCHealth",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
    "id": "identity--19d11f51-2c38-5b87-816e-8069132a6f37",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -8439,6 +8503,22 @@
    "identity_class": "organization",
    "sectors": [
     "technology_telecom"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "identity",
+   "id": "identity--30ea6e88-05e4-500d-b6d6-ab5bfc83958d",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "name": "Valley Family Health Care",
+   "identity_class": "organization",
+   "sectors": [
+    "health"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9565,6 +9645,30 @@
      "source_name": "tidemark",
      "external_id": "CMP-cairn-cloud-credential-hunting",
      "url": "https://crimsonvector.com/tidemark/#CMP-cairn-cloud-credential-hunting"
+    }
+   ],
+   "labels": [
+    "ai-link-l4",
+    "kind-operator"
+   ]
+  },
+  {
+   "type": "campaign",
+   "id": "campaign--bd207d54-bec3-5838-a396-308b5e2c02b4",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "CaravanCrawler intrusions across Uzbekistan, documented by Group-IB",
+   "description": "Group-IB reports that an operator it calls CaravanCrawler ran the PentestCode multi-agent framework on Z.ai's GLM-5.3 model against Uzbek address space for about 16 hours on October 12 and 13, 2026, and that the agents logged access to 37 systems in government, finance, telecommunications and hosting. It names no victim and says success is unknown.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "CMP-caravancrawler-2026",
+     "url": "https://crimsonvector.com/tidemark/#CMP-caravancrawler-2026"
     }
    ],
    "labels": [
@@ -24673,6 +24777,51 @@
   },
   {
    "type": "incident",
+   "id": "incident--d4b04872-f00b-55a5-9ee6-a37be8370b12",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "UCHealth reports a health data breach affecting 128,968 people",
+   "description": "UCHealth, a Colorado healthcare provider, reported a breach of protected health information affecting 128,968 people to the US Department of Health and Human Services on November 14, 2026. The department's breach portal lists it as a hacking or IT incident involving network server, other. The entry gives no dates for the incident itself.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261114-uchealth",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261114-uchealth"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--5060b659-bdaf-5669-b089-3ad5196af1f9",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "UCHealth (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists a report filed on November 14, 2026 by University of Colorado Health Affiliated Covered Entity (CO), a healthcare provider, covering 128,968 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server, other.",
+   "authors": [
+    "UCHealth"
+   ],
+   "object_refs": [
+    "incident--d4b04872-f00b-55a5-9ee6-a37be8370b12"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--62738144-a81f-5ef3-acfb-a56f22070ffd",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -26087,6 +26236,51 @@
    ],
    "object_refs": [
     "incident--40a80a05-03dc-5fcf-b6c9-928bd5aa0c56"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--cddc4354-ff17-5212-9d5b-623b74a496f9",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Valley Family Health Care reports a health data breach affecting 117,810 people",
+   "description": "Valley Family Health Care, an Idaho healthcare provider, reported a breach of protected health information affecting 117,810 people to the US Department of Health and Human Services on November 18, 2026. The department's breach portal lists it as a hacking or IT incident involving network server. The entry gives no dates for the incident itself.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261118-valley-family-health-care",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261118-valley-family-health-care"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--ab09c6db-7fd6-58c1-a30f-6923acf79271",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Valley Family Health Care (asserts)",
+   "content": "The breach portal of the US Department of Health and Human Services lists a report filed on November 18, 2026 by Valley Family Health Care, Inc. (ID), a healthcare provider, covering 117,810 individuals, with the type of breach given as a hacking or IT incident and the location of the breached information as network server.",
+   "authors": [
+    "Valley Family Health Care"
+   ],
+   "object_refs": [
+    "incident--cddc4354-ff17-5212-9d5b-623b74a496f9"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -48268,6 +48462,72 @@
   },
   {
    "type": "incident",
+   "id": "incident--fa80ed86-9308-5f54-9764-b7003a424de9",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "New Zealand Police says attackers retrieved some information from a vendor-run system",
+   "description": "New Zealand Police said that attackers retrieved some information from an externally provided system on December 24, 2026 before the vendor shut it down, and that core operational systems were not affected. On December 31 it said some applications, including the Vetting Portal, were offline as a precaution after suspicious activity on a web server.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261224-new-zealand-police",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261224-new-zealand-police"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach",
+    "supply_chain",
+    "precautionary_takedown"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--0e42e55f-cf16-562f-9150-f4dd18ece1de",
+   "spec_version": "2.1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "New Zealand Police (asserts)",
+   "content": "New Zealand Police chief information officer Matt Winter told RNZ that suspicious activity was noticed on one of its externally provided systems on December 24, 2026, that the vendor and its cyber security centre shut down the system and contained the attack, that attackers managed to retrieve some information, and that core operational systems were not affected, as 1News carries the RNZ report on December 27.",
+   "authors": [
+    "New Zealand Police"
+   ],
+   "object_refs": [
+    "incident--fa80ed86-9308-5f54-9764-b7003a424de9"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--bb9acfe3-17fe-53e3-8218-64de1b22c8c9",
+   "spec_version": "2.1",
+   "created": "2026-12-31T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "New Zealand Police (asserts)",
+   "content": "New Zealand Police chief information officer Matt Winter told 1News on December 31, 2026 that police are investigating suspicious activity on a web server, have taken some applications offline as a precaution, including the Media Event Publisher and the Vetting Portal, and that core operational systems are not affected.",
+   "authors": [
+    "New Zealand Police"
+   ],
+   "object_refs": [
+    "incident--fa80ed86-9308-5f54-9764-b7003a424de9"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--50e85d0e-e422-5ace-9718-82c4f88d5d28",
    "spec_version": "2.1",
    "created": "2026-12-30T00:00:00.000Z",
@@ -49038,6 +49298,70 @@
   },
   {
    "type": "incident",
+   "id": "incident--0198511d-0eb5-5dcd-bf1d-952edd46801e",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "Singapore Pools says identity data of about 494,000 customers was accessed",
+   "description": "Singapore Pools says unauthorized access to its customer identity verification system was detected on December 26, 2026, exposing names, identification numbers, addresses, dates of birth and nationalities of about 494,000 people and about 500 verification documents. It says betting accounts, passwords and balances were not accessed and the affected system is suspended.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261226-singapore-pools",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261226-singapore-pools"
+    }
+   ],
+   "labels": [
+    "ai-link-l0",
+    "lane-B",
+    "intrusion",
+    "data_breach"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--a6a621f9-ed1d-52e1-8887-6b854d80768a",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Singapore Pools (asserts)",
+   "content": "Singapore Pools said on December 29, 2026, as The Straits Times reports through The Star, that an incident detected on December 26 exposed names, identification numbers, residential addresses, dates of birth and nationalities of about 494,000 people who verified their identities at branches or by video call, with about 500 supporting documents, that Singpass users were not affected, that the onboarding system is suspended and that betting operations continue as usual.",
+   "authors": [
+    "Singapore Pools"
+   ],
+   "object_refs": [
+    "incident--0198511d-0eb5-5dcd-bf1d-952edd46801e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--9de3be11-ec90-5ecf-bbe5-bff93ec1afa2",
+   "spec_version": "2.1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "Singapore Pools (asserts)",
+   "content": "Singapore Pools confirmed on December 29, 2026, as Anadolu Agency reports citing Bloomberg, unauthorized access to its customer identity verification system detected on December 26 affecting about 494,000 customers, and said betting accounts, passwords and account balances were not accessed and no unauthorized betting or financial transactions occurred.",
+   "authors": [
+    "Singapore Pools"
+   ],
+   "object_refs": [
+    "incident--0198511d-0eb5-5dcd-bf1d-952edd46801e"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
    "id": "incident--07853adc-9a9a-5e18-9cec-221c2d7733da",
    "spec_version": "2.1",
    "created": "2026-12-28T00:00:00.000Z",
@@ -49409,6 +49733,71 @@
    ],
    "object_refs": [
     "incident--d1756c75-699b-55e4-a05e-4292b1ca9d85"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "incident",
+   "id": "incident--4498f5b1-aed0-5e40-b83f-04b3976b8f7d",
+   "spec_version": "2.1",
+   "created": "2027-01-01T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "name": "CEX.IO pauses deposits and withdrawals after an attack on its internal services",
+   "description": "CEX.IO, a cryptocurrency exchange, says an attack on its internal services detected on December 29, 2026 combined denial of service with methods likely involving AI tools. It paused deposits and withdrawals as a precaution, restored them by 11:37 UTC on December 30, and says it has found no sign that customer funds were affected.",
+   "external_references": [
+    {
+     "source_name": "tidemark",
+     "external_id": "EV-20261229-cex-io",
+     "url": "https://crimsonvector.com/tidemark/#EV-20261229-cex-io"
+    }
+   ],
+   "labels": [
+    "ai-link-l2",
+    "lane-A",
+    "ddos",
+    "intrusion",
+    "outage"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--44663781-b083-5da2-903d-296bd4da4357",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CEX.IO (asserts)",
+   "content": "CEX.IO says on its blog on December 30, 2026 that its monitoring tools detected unusual activity on one of its internal systems on December 29, that the attack was directed at its internal services, and that \"It combined DDoS with methods that likely involved AI tools.\"",
+   "authors": [
+    "CEX.IO"
+   ],
+   "object_refs": [
+    "incident--4498f5b1-aed0-5e40-b83f-04b3976b8f7d"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "note",
+   "id": "note--e866d649-9fde-51f2-82ac-3fda5945fb0d",
+   "spec_version": "2.1",
+   "created": "2026-12-30T00:00:00.000Z",
+   "modified": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "abstract": "CEX.IO (asserts)",
+   "content": "CEX.IO says it paused fiat and crypto deposits and withdrawals as a precaution, that deposits were available again by 09:24 UTC and withdrawals and other services by 11:37 UTC on December 30, that spot and margin trading stayed available, and that it has so far found no evidence that customer funds were affected.",
+   "authors": [
+    "CEX.IO"
+   ],
+   "object_refs": [
+    "incident--4498f5b1-aed0-5e40-b83f-04b3976b8f7d"
    ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -49990,6 +50379,34 @@
    "relationship_type": "targets",
    "source_ref": "campaign--8470ca62-b202-592c-8c48-9056a3460e2e",
    "target_ref": "vulnerability--e9a1f250-7b65-5cc9-a8c0-367cfbfad6a7",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--ef14471f-3e38-5228-a247-d8443c652aa9",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--bd207d54-bec3-5838-a396-308b5e2c02b4",
+   "target_ref": "tool--a9821168-3b14-57e8-8b59-391a625b0569",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--98cd63d4-1cb7-5539-98b3-e3713a9f2ccd",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "uses",
+   "source_ref": "campaign--bd207d54-bec3-5838-a396-308b5e2c02b4",
+   "target_ref": "tool--de9cc50e-a368-5bf5-8b89-16e5fdf9fe50",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -53846,6 +54263,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--0b26d90e-8788-5c84-994c-09b6931ec316",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--d4b04872-f00b-55a5-9ee6-a37be8370b12",
+   "target_ref": "identity--a604bddb-0904-55ac-a986-f1b9efd988e1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--50f88642-a656-53f8-bf82-e71b7a8e60ef",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -54106,6 +54537,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--40a80a05-03dc-5fcf-b6c9-928bd5aa0c56",
    "target_ref": "tool--a9821168-3b14-57e8-8b59-391a625b0569",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--8b2150fd-9c1a-5741-8467-fdbef3226f57",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--cddc4354-ff17-5212-9d5b-623b74a496f9",
+   "target_ref": "identity--30ea6e88-05e4-500d-b6d6-ab5bfc83958d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -58480,6 +58925,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--5274d2bf-c3b1-586c-844c-f04040156081",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--fa80ed86-9308-5f54-9764-b7003a424de9",
+   "target_ref": "identity--55d1320a-ceaf-5443-9193-cafa82921817",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--3ce94556-001f-596d-bf82-b3a42c0b0d31",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -58606,6 +59065,20 @@
   },
   {
    "type": "relationship",
+   "id": "relationship--da347899-54f9-592a-94f1-434d513c7162",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--0198511d-0eb5-5dcd-bf1d-952edd46801e",
+   "target_ref": "identity--1aba4ec9-9f3d-51ad-a04a-1852e5f9ebf1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
    "id": "relationship--06d9c22d-a7fd-5bf1-a6d2-419de2791244",
    "spec_version": "2.1",
    "created": "2026-12-17T00:00:00.000Z",
@@ -58670,6 +59143,20 @@
    "relationship_type": "related-to",
    "source_ref": "incident--d1756c75-699b-55e4-a05e-4292b1ca9d85",
    "target_ref": "identity--a9725af2-aee0-5a04-8e20-e617ec6cc572",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--60e38a6c-1163-5684-bec9-63425a6998a4",
+   "spec_version": "2.1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "created_by_ref": "identity--b9f44c77-e197-5167-bb36-f8a8a8673eae",
+   "relationship_type": "related-to",
+   "source_ref": "incident--4498f5b1-aed0-5e40-b83f-04b3976b8f7d",
+   "target_ref": "identity--7bc7f0d9-04f6-59f2-8f9b-b70212c8be24",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

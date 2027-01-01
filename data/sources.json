@@ -6,16 +6,16 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "site": "https://crimsonvector.com/tidemark/",
-  "generated": "2027-01-01T06:14:44Z",
+  "generated": "2027-01-01T11:41:30Z",
   "data_cutoff": "2027-01-01",
   "counts": {
-   "events": 512,
-   "campaigns": 19,
-   "entities": 558,
+   "events": 517,
+   "campaigns": 20,
+   "entities": 563,
    "tools": 16,
    "vulnerabilities": 10,
    "observed": 4,
-   "sources": 1048
+   "sources": 1054
   }
  },
  "sources": [
@@ -2390,6 +2390,20 @@
    "accessed": "2026-12-27",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-28abe1a908",
+   "url": "https://www.1news.co.nz/2026/12/27/hackers-retrieve-information-in-attack-on-police-system/",
+   "title": "Hackers 'retrieve information' in attack on police system",
+   "publisher": "1News",
+   "author": "Sam Sherwood",
+   "published": "2026-12-27",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2026-12-27",
+   "machine_written": false,
+   "via": null,
+   "origin": "RNZ"
   },
   {
    "id": "SRC-28b88021bf",
@@ -6094,6 +6108,20 @@
    "via": null
   },
   {
+   "id": "SRC-6bea60fa74",
+   "url": "https://www.1news.co.nz/2026/12/31/nz-police-shut-down-multiple-online-services-after-suspicious-activity/",
+   "title": "NZ Police shut down multiple online services after 'suspicious activity'",
+   "publisher": "1News",
+   "author": "1News Reporters",
+   "published": "2026-12-31",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null,
+   "origin": null
+  },
+  {
    "id": "SRC-6c1ce2972e",
    "url": "https://tucson.com/news/local/education/college/article_6d4bd58a-008e-4ad1-82d1-7baf1438cdec.html",
    "title": "U of A hit by 'sophisticated cyberattack,' will take months to fully resolve, dean was told",
@@ -7058,6 +7086,20 @@
    "via": null
   },
   {
+   "id": "SRC-7ef92acfd3",
+   "url": "https://blog.cex.io/news/cex-io-resumes-deposits-and-withdrawals-after-targeted-attack-35869",
+   "title": "CEX.IO Resumes Deposits and Withdrawals After Targeted Attack",
+   "publisher": "CEX.IO",
+   "author": "Viktoriia Okhrymiuk",
+   "published": "2026-12-30",
+   "tier": "A",
+   "language": "en",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null,
+   "origin": null
+  },
+  {
    "id": "SRC-7f5e52fa42",
    "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen",
    "title": "AP: veel meer datalekken door cyberaanvallen",
@@ -7828,6 +7870,20 @@
    "via": null
   },
   {
+   "id": "SRC-8d23c59766",
+   "url": "https://aa.com.tr/en/asia-pacific/cyberattack-compromises-data-of-494-000-customers-at-singapore-lottery-operator/4174719",
+   "title": "Cyberattack compromises data of 494,000 customers at Singapore lottery operator",
+   "publisher": "Anadolu Agency",
+   "author": "Halis Sunnetci",
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null,
+   "origin": "Bloomberg"
+  },
+  {
    "id": "SRC-8d5ceec8fe",
    "url": "https://thestar.com.my/tech/tech-news/2026/12/24/singapore-healthcare-group-targeted-in-suspected-ai-hack-over-1-million-residents039-data-potentially-breached",
    "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
@@ -8587,6 +8643,20 @@
    "accessed": "2026-12-22",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-9ab180b811",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/singapore-pools-becomes-latest-victim-of-data-breach-almost-500000-customers-data-compromised",
+   "title": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers' data compromised",
+   "publisher": "The Star",
+   "author": null,
+   "published": "2026-12-29",
+   "tier": "C",
+   "language": "en",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null,
+   "origin": "The Straits Times"
   },
   {
    "id": "SRC-9b05901291",
@@ -13096,6 +13166,20 @@
    "accessed": "2026-12-17",
    "machine_written": false,
    "via": null
+  },
+  {
+   "id": "SRC-f453004cf3",
+   "url": "https://www.gazeta.uz/ru/2026/12/30/cyber-attacks-uzbekistan/",
+   "title": "Центр кибербезопасности изучает данные Group-IB о возможной кибератаке на Узбекистан",
+   "publisher": "Gazeta.uz",
+   "author": null,
+   "published": "2026-12-30",
+   "tier": "C",
+   "language": "ru",
+   "accessed": "2027-01-01",
+   "machine_written": false,
+   "via": null,
+   "origin": null
   },
   {
    "id": "SRC-f455b8870a",
